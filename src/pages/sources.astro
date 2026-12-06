@@ -15,7 +15,7 @@ import { buildSourceCatalog, type SourceRecord, type SourceType } from '../lib/s
 
 const articles = (await getCollection('articles', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const recordEntries = (await getCollection('records')).sort(
+const recordEntries = (await getCollection('records', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.eventDate.valueOf() - a.data.eventDate.valueOf(),
 );
 const catalog = buildSourceCatalog(

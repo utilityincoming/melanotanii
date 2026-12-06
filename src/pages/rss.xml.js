@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 
 export async function GET(context) {
   const articles = await getCollection('articles', ({ data }) => !data.draft);
-  const records = await getCollection('records');
+  const records = await getCollection('records', ({ data }) => !data.draft);
   const items = [
     ...articles.map((a) => ({
       title: a.data.title,

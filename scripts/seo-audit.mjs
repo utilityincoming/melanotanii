@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { collectionPages } from './collection-pages.mjs';
+
 const distDir = path.resolve('dist');
 const site = 'https://melanotanii.com';
 
@@ -103,12 +105,38 @@ if (!fs.existsSync(smPath)) {
   errors.push('dist/sitemap-0.xml missing');
 } else {
   const smXml = fs.readFileSync(smPath, 'utf8');
-  const smUrls = new Set([...smXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
-  for (const u of builtUrls) {
-    if (!smUrls.has(u)) errors.push(`Missing from sitemap-0.xml: ${u}`);
+  const entries = collectionPages();
+  const smUrls = new Map();
+  for (const [, xml] of smXml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+    const url = xml.match(/<loc>([^<]+)<\/loc>/)?.[1];
+    if (!url || smUrls.has(url)) errors.push(`Invalid or duplicate sitemap entry: ${url}`);
+    smUrls.set(url, xml.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]);
   }
-  for (const u of smUrls) {
-    if (!builtUrls.has(u)) errors.push(`In sitemap-0.xml but not built: ${u}`);
+
+  // Check against source entries as well as built files. A server build can
+  // omit a collection from both dist and the sitemap and look consistent.
+  for (const [pathname, entry] of entries) {
+    const url = site + pathname;
+    if (builtUrls.has(url) === entry.draft) {
+      errors.push(`${pathname}: ${entry.draft ? 'draft was built' : 'missing prerendered page'}`);
+    }
+    if (entry.draft || entry.scheduled) {
+      if (smUrls.has(url)) errors.push(`Unfiled or draft entry in sitemap: ${url}`);
+    } else if (Date.parse(smUrls.get(url)) !== Date.parse(entry.lastmod)) {
+      errors.push(`${pathname}: sitemap entry must have lastmod ${entry.lastmod}`);
+    }
+  }
+  for (const url of builtUrls) {
+    const pathname = new URL(url).pathname;
+    if (/^\/(articles|record)\/.+/.test(pathname) && !entries.has(pathname)) {
+      errors.push(`Built collection page without a source entry: ${pathname}`);
+    }
+    if (!entries.get(pathname)?.scheduled && !smUrls.has(url)) {
+      errors.push(`Missing from sitemap-0.xml: ${url}`);
+    }
+  }
+  for (const url of smUrls.keys()) {
+    if (!builtUrls.has(url)) errors.push(`In sitemap-0.xml but not built: ${url}`);
   }
 }
 

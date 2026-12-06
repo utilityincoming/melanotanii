@@ -220,4 +220,6 @@ explains is among the hardest in medicine. Until that result exists,
 evidence. It is the 1980s mission statement, forty years orphaned from
 its hypothesis, still doing sales work in a caption.
 
+For the same leap from a quiet afternoon to a claim about protection, see [the SPF tier list](/articles/the-spf-tier-list/).
+
 *Corrected 22 November 2026: melanotan is prescription-only (Schedule 4) in Australia, not a Schedule 9 possession offence. See the [correction log](/standards/#corrections).*

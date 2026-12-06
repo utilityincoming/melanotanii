@@ -24,5 +24,8 @@
   },
   "overrides": {
     "fflate": "0.7.5"
+  },
+  "devDependencies": {
+    "github-slugger": "^2.0.0"
   }
 }

@@ -31,7 +31,7 @@ normal frontmatter/PR flow (see README "Adding an article").
 | `history` | 6 | The History | Origin, patent/ownership arc, and the pre-receptor discovery-chemistry file all live |
 | `cautionary-tale` | 13 | The Cautionary Tale | Enforcement, legality, vial, lab-test, oral-pigment and nasal-spray files live |
 | `science` | 12 | The Science | α-MSH hub, potency levers, and the stuck-dial natural experiments are live |
-| `culture` | 6 | The Demand | Well-drawn; supply-mechanics and oral-scam files live |
+| `culture` | 8 | The Demand | Supply mechanics, oral claims, SPF feedback and the American heirs to ancient sun rituals |
 | `next-agonist` | 10 | The Next Agonist | Query pages plus the pipeline snapshot; CUV105 readout still held as a draft |
 
 All five clusters have cleared the original target of ~6 substantive
@@ -131,7 +131,7 @@ trafficking vs coupling, pharmacogenetic ceiling for a future agonist.
 longevity-wellness rebrand: MT-II listed among anti-aging/metabolic
 peptides on clinic menus. Anchored on Böhm et al. 2024 (JEADV) chronic
 MC1R activation review, the Vyleesi/Scenesse/Imcivree approvals, and the
-TGA 22–54 mg label variance. Journalism about the claim genre; no dosing.
+TGA 22–54 mg label variance. Cover the claim as market reporting. Attribute every number to a paper, a regulator, or explicitly “the forums say”. Never present a number as this site’s recommendation.
 Do not restamp `updatedDate` unless a regulator or major trial materially
 changes the record on chronic melanocortin agonism.
 
@@ -160,7 +160,7 @@ materially change the piece's premise.
 `/articles/the-pill-that-wasnt/` (culture). Direct-answer explainers for
 the melatonin name-confusion query and the oral/gummy Melanotan scam
 (peptide digestion chemistry; canthaxanthin-pill history). Keep both
-shorts short; expand only if a named product or regulator action lands.
+shorts short. Expand the oral-scam file if new primary testing or regulator action changes the evidence. Describe products by category. Attribute every number to a paper, a regulator, or explicitly “the forums say”. Never present a number as this site’s recommendation.
 
 ### `science` — "The natural fallacy: what your body actually does with α-MSH"
 **Shipped 30 Aug 2026** as `/articles/the-natural-fallacy/`. Companion to
@@ -423,7 +423,7 @@ damage. Primary anchor: TGA's fake-or-real-tan and sunscreen paragraph.
 
 ### `cautionary-tale` — `/articles/the-side-effect-ledger/`
 **Revised 14 Nov 2026** on `feat/user-insights`. Adds the actual size and
-limits of Dorr et al. 1996 (three healthy men; do not add dosing levels), the
+limits of Dorr et al. 1996 (three healthy men, with any dose attributed to the study), the
 difference between a familiar effect and a tolerance/all-clear, specific
 escalation guidance, and the pregnancy/breastfeeding/interactions evidence blanks.
 DermNet, NHS priapism guidance, Dorr 1996, Dreyer et al. 2019 (PMC) and Nelson
@@ -449,6 +449,8 @@ actually gains substance.
 
 ## Next wave — the SPF tier list (brief, 19 Nov 2026)
 
+**Published 6 Dec 2026** as `/articles/the-spf-tier-list/`.
+
 Working headline, deliberately a joke: **"The SPF tier list, ranked by how fast people betray them (SPF 100 is dead last)."** Commission as a `culture` essay. The ranking is a teaching device about feedback speed, not a protection ranking and not a shopping list. If a correspondent cannot hold both of those in the same piece, change the headline.
 
 The teaching insight: **a sunscreen number is a teacher, and the higher the number, the slower the lesson.** People do not betray a bottle by choosing a low factor. They betray it the way the site already describes sunscreen failing — thin film, missed ears and scalp, no reapplication after water, a longer afternoon because the skin has not complained yet. Erythema is the only grade most people ever get. A modest factor hands that grade back the same day, so the habit can be corrected before the holiday is over. SPF 100 suppresses the grade. The user goes home unburned, decides the bottle worked, and repeats the thin coat. Dead last means last to be found out, not least protective.
@@ -469,6 +471,8 @@ Constraints: no brand ranking, no "best sunscreen," no affiliate, no instruction
 
 ## Next wave — ancient tan mythology, American heirs (brief, 19 Nov 2026)
 
+**Published 6 Dec 2026** as `/articles/oil-sand-and-a-room-that-faced-the-sun/`.
+
 Working headline: **"Oil, sand, and a room that faced the sun."** Commission as a `culture` essay. The internet tells three ancient tanning rituals. Each one is a misreading, and each misreading has a living American product. Stateside on purpose: `how-a-suntan-became-desirable` already owns Chanel, the Riviera, and the 1920s flip. This piece starts earlier, then lands in Florida, Wisconsin, Cincinnati, and the salon. One sentence may point at that article. Do not retell it.
 
 The teaching insight: **the rituals people cite as ancient beauty strategy were mostly hygiene, architecture, or a later medical fad wearing a classical costume.** Modern beauty keeps the costume and sells the wish — a tan without the burn, a glow without the ultraviolet, sun as a therapy you can buy.
@@ -479,7 +483,7 @@ Three movements. A correspondent confirms every ancient passage before it is quo
 
 2. **The Roman sun room.** *Solarium* and *heliocaminus* are architecture — a terrace, a room built to catch winter light. Pliny the Younger on his Laurentine villa is the set piece, if the letter checks out (Epistles 2.17 is the usual citation; verify before quoting). Romans also sorted complexion by status and sex, and elite pallor had its own toxic technology (cerussa). They did not run a tanning clinic. Keep Hippocrates and Celsus to a clause. The medical fad people mean by "Roman sun therapy" is two thousand years later: Finsen's concentrated-light work (Nobel, 1903) and Rollier's alpine tuberculosis terraces. Name them as modern, then leave Europe. The stateside translation is the point — John Harvey Kellogg's electric light baths at Battle Creek, and Harry Steenbock at Wisconsin irradiating food to make vitamin D (the mid-1920s patent that went to the Wisconsin Alumni Research Foundation). That is sun-as-medicine turned into an American industry. Today's heir is the red-light panel sold as sunshine: a device marketed for skin and "vitamin D" that does not emit the UVB vitamin D requires. Source an FDA page for the distinction. Describe the category. Do not build the section around a single brand.
 
-3. **The tan you can buy without a burn.** The third ritual is American from the start, which is why it belongs in the mythology rather than as a product roundup. Eva Wittgenstein's observation of dihydroxyacetone staining skin, at Cincinnati Children's in the 1950s, is the origin of the self-tanner — a chemical browning, not a melanin tan, and not photoprotection. Coppertone's Florida advertising taught the other half of the same wish: go out, get the colour, let the lotion ration the burn. Then the indoor lamp, imported at the end of the 1970s, industrialised the exposure, and the Affordable Care Act's 10 percent indoor-tanning excise tax (IRC 5000B, from 2010) is the uniquely American policy reply. Pair it with the Surgeon General's 2014 Call to Action to Prevent Skin Cancer. The salon did not end. It changed costume: spray tan, "clean" Mediterranean oils, a peptide. Melanotan appears once, as the latest costume for this wish, and links to `how-a-suntan-became-desirable` and `where-melanotan-came-from`. No dose, no source, no route.
+3. **The tan you can buy without a burn.** The third ritual is American from the start, which is why it belongs in the mythology rather than as a product roundup. Eva Wittgenstein's observation of dihydroxyacetone staining skin, at Cincinnati Children's in the 1950s, is the origin of the self-tanner — a chemical browning, not a melanin tan, and not photoprotection. Coppertone's Florida advertising taught the other half of the same wish: go out, get the colour, let the lotion ration the burn. Then the indoor lamp, imported at the end of the 1970s, industrialised the exposure, and the Affordable Care Act's 10 percent indoor-tanning excise tax (IRC 5000B, from 2010) is the uniquely American policy reply. Pair it with the Surgeon General's 2014 Call to Action to Prevent Skin Cancer. The salon did not end. It changed costume: spray tan, "clean" Mediterranean oils, a peptide. Melanotan appears once, as the latest costume for this wish, and links to `how-a-suntan-became-desirable` and `where-melanotan-came-from`. Keep the focus on the cultural claim. Attribute every number to a paper, a regulator, or explicitly “the forums say”. Never present a number as this site’s recommendation.
 
 What a dermatologist has to be able to read without flinching: nothing in the ancient kit is protective; a self-tan and a red lamp are not sunscreens; vitamin D is not a reason to burn; heliotherapy for tuberculosis is not evidence for a beach strategy. What a journalist has to be able to read: every ancient sentence has a text, and every modern sentence has a date.
 
@@ -507,7 +511,8 @@ to a seller, coupon, certificate marketplace or dosage calculator.
 - **"The Gummy Bear Is Digesting Your Peptide."** Sequence, acid, peptidases
   and the psychological appeal of the needle-free product. Should be an
   additional oral-scam angle only if new products/regulatory testing make it
-  distinct from `the-pill-that-wasnt`.
+  distinct from `the-pill-that-wasnt`. Attribute any numbers to a paper, a regulator,
+  or explicitly “the forums say”. Never present them as this site’s recommendation.
 - **"A Yawn, a Stretch, an Eight-Hour Problem: the Tan's Receptor Family
   Reunion."** An authored history of the recorded reflex, from Dorr's three-man
   pilot through the case-report priapism record. Do not inflate an eight-hour

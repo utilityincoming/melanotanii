@@ -8,10 +8,28 @@ import { getCollection } from 'astro:content';
 import { publication, tagline, siteUrl, record } from '../data/brand';
 import { clusters, clustersByStrand, strandOrder, strands } from '../data/clusters';
 
+const guides = {
+  mission: [
+    ['History', '/history/', 'Follow the Arizona research from its first question to the two compounds that left the lab.'],
+  ],
+  market: [
+    ['The skin record', '/skin-record/', 'The published photographs behind the claims about pigment, moles and treatment.'],
+    ['Mole changes', '/skin-record/mole-changes/', 'Three clinical reports put the photographs beside the biopsy findings.'],
+    ['How to read a skin photo', '/skin-record/how-to-read-a-skin-photo/', 'What lighting, scale and an earlier photograph can tell you about a change.'],
+    ['Mole cases', '/mole-cases/', 'Read the mole reports in order, with the limits of each case in view.'],
+    ['Peptide stewardship', '/peptide-stewardship/', 'How to check a claim, document an exposure and report a suspected harm.'],
+    ['Frequently asked questions', '/faqs/', 'Short answers on names, approvals and where to turn after an exposure.'],
+    ['The record by country', '/countries/', 'Find the document behind a warning or enforcement action in each jurisdiction.'],
+  ],
+  approval: [
+    ['Melanotan I', '/melanotan-i/', 'Trace afamelanotide to the approved implant and the condition its label covers.'],
+  ],
+};
+
 export async function GET() {
   const all = (await getCollection('articles', ({ data }) => !data.draft))
     .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-  const records = (await getCollection('records')).sort(
+  const records = (await getCollection('records', ({ data }) => !data.draft)).sort(
     (a, b) => b.data.eventDate.valueOf() - a.data.eventDate.valueOf()
   );
 
@@ -40,6 +58,10 @@ export async function GET() {
     lines.push(`## ${meta.label}`);
     lines.push('');
     lines.push(`> ${meta.caption}`);
+    lines.push('');
+    for (const [title, path, description] of guides[strand]) {
+      lines.push(`- [${title}](${siteUrl}${path}): ${description}`);
+    }
     lines.push('');
     for (const clusterKey of clustersByStrand[strand]) {
       const cluster = clusters[clusterKey];

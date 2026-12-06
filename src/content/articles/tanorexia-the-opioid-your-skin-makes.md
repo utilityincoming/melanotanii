@@ -124,7 +124,7 @@ fashion, biology had wired a genuine reward into the act of getting one. By the
 time a peptide arrived promising the color with none of the sunburn, it was
 selling to a market whose appetite the sun had spent millennia cultivating.
 "Just wear sunscreen" was never going to win that argument, because it was
-never only an argument about looks.
+never only an argument about looks. Even with the bottle in hand, [the SPF tier list](/articles/the-spf-tier-list/) finds another reason the afternoon runs long.
 
 The tan, in other words, was never merely cosmetic. It sits on a reward pathway
 older than fashion, older than melanoma, older than us. Which is exactly why the

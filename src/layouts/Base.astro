@@ -62,7 +62,6 @@ const siteLd = websiteLd(Astro.site);
   <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json" set:html={JSON.stringify(orgLd)} is:inline />
   <script type="application/ld+json" set:html={JSON.stringify(siteLd)} is:inline />
-  <Analytics />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -112,5 +111,6 @@ const siteLd = websiteLd(Astro.site);
       <p>&copy; {new Date().getFullYear()} MelanotanII.com</p>
     </div>
   </footer>
+  <Analytics />
 </body>
 </html>

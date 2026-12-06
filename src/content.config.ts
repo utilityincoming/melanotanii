@@ -49,6 +49,8 @@ const records = defineCollection({
     jurisdiction: z.enum(['au', 'us', 'uk', 'eu', 'ca', 'global']),
     sourceUrl: z.string().url(),
     sourceLabel: z.string(),
+    // Publication date of the cited document, independent of the scheduled event.
+    sourceDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
     // Optional cross-links into the article file (article collection ids).
     related: z.array(z.string()).optional(),
     draft: z.boolean().default(false),

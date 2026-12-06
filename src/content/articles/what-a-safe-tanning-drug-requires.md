@@ -24,7 +24,7 @@ The Melanotan story reads as a series of near-misses only because we can now
 name what "hitting the target" would actually require. Four things. Three of
 them look tractable. The fourth is the wall.
 
-## One — selectivity
+## One. Selectivity
 
 The central lesson of Melanotan II is that hitting the entire melanocortin
 family makes a drug impossible for casual use: the appetite suppression, the
@@ -36,11 +36,11 @@ receptor, and nothing else.
 This is the most tractable of the four. Receptor-selective medicinal chemistry
 has advanced enormously since the 1980s, and selective melanocortin ligands
 are an active area of drug design. The shotgun was a product of its era, not a
-law of nature. What the unselective peptide actually maximises — potency,
-super-potency, and duration, without selectivity — is separated in
+law of nature. What the unselective peptide actually maximises (potency,
+super-potency, and duration, without selectivity) is separated in
 [potent, super-potent, relentless](/articles/potent-superpotent-relentless/).
 
-## Two — a safety profile built for healthy people
+## Two. A safety profile built for healthy people
 
 A drug for sick people can carry risks a drug for well people cannot. A
 photoprotective taken by millions of healthy adults would face the strictest
@@ -50,17 +50,16 @@ promote melanoma, or does it merely darken the moles we rely on to catch it
 ([the mole problem](/articles/the-mole-problem/))? A general-use drug has to
 *answer* that question, not inherit it.
 
-## Three — a delivery format people would actually use
+## Three. A delivery format people would actually use
 
 The approved cousin, afamelanotide, ships as an implant a clinician places
 under the skin ([the middle-ground agonist already exists](/articles/middle-ground-agonist-already-exists/)).
 That's entirely reasonable for a rare disease and a complete non-starter for
 the general public. A consumer version would need something people tolerate as
-routine: a self-administered injection on the model of the GLP-1 pens, or —
-better — a topical or an oral. The delivery problem is engineering, and
+routine: a self-administered injection on the model of the GLP-1 pens, or, better, a topical or an oral. The delivery problem is engineering, and
 engineering of a kind the industry is now very good at.
 
-## Four — proof that it protects, not just tans
+## Four. Proof that it protects, not just tans
 
 This is the hard one, and it gets its own article ([the prevention-trial
 problem](/articles/the-prevention-trial-problem/)). A tan is only modest

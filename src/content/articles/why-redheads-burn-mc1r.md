@@ -56,8 +56,8 @@ Melanotan story.
 ## The switch
 
 On the surface of every melanocyte sits a receptor called MC1R. When the
-hormone [α-MSH](/articles/the-misnamed-hormone/) docks onto it, MC1R fires a signal — carried by a messenger
-molecule called cyclic AMP — that flips the cell's pigment production toward
+hormone [α-MSH](/articles/the-misnamed-hormone/) docks onto it, MC1R fires a signal, carried by a messenger
+molecule called cyclic AMP, that flips the cell's pigment production toward
 protective eumelanin.
 
 Strong MC1R signaling means a brown-black, ultraviolet-absorbing tan. Weak
@@ -68,7 +68,7 @@ MC1R is, quite literally, the switch between tanning and burning.
 ## The redhead variants
 
 The MC1R gene is unusually variable in people of European ancestry, and a
-cluster of common variants — often called the "red-hair-colour" variants —
+cluster of common variants, often called the "red-hair-colour" variants,
 build a receptor that responds poorly to its signal. The consequences travel
 as a set: red or reddish hair, fair skin, freckling, and a strong tendency to
 burn rather than tan, because the pigment switch can't throw itself all the
@@ -87,7 +87,7 @@ It explains what the drugs were aiming at: switch on MC1R, get eumelanin,
 without waiting for the sun ([the tan without the sun](/articles/the-tan-without-the-sun/)).
 
 It explains a real limit of the drugs: people carrying strong loss-of-function
-MC1R variants — the very fair, the red-haired — may respond weakly even to a
+MC1R variants (the very fair, the red-haired) may respond weakly even to a
 melanocortin drug, because the keyhole itself is the malfunction. The people a
 tanning drug would most help are partly the people whose receptors answer it
 least. The [full spectrum](/articles/mc1r-variants-not-universal/) is not a

@@ -1,5 +1,5 @@
 ---
-title: "One letter, two different molecules"
+title: "Melatonin and Melanotan II act on different receptors"
 serpTitle: "Melatonin vs Melanotan: not the same thing"
 description: "Melatonin is a sleep supplement. Melanotan is an unapproved tanning peptide. One letter apart — different molecules, receptors, and law."
 pubDate: 2026-08-30
@@ -18,9 +18,7 @@ faq:
     a: "No. Melatonin is a sleep supplement and has no tanning effect, so a 'melatonin tanning tablet' or a 'pill that makes you tan' does not exist. The search conflates melatonin with Melanotan, an injectable peptide that is not sold as an approved tablet anywhere. No oral product safely and legally tans the skin."
 ---
 
-The names are one letter apart. The molecules are worlds apart, and the
-difference matters, because people searching for one keep landing on the
-other.
+On a supplement label, “melatonin” names a sleep hormone. The word “Melanotan” differs by one letter.
 
 **Melatonin** is a hormone the pineal gland makes when it gets dark. It
 is a small molecule built from tryptophan, sold over the counter in
@@ -28,7 +26,7 @@ nearly every country as a sleep supplement, and studied for decades. It
 works through melatonin receptors, which pharmacologists abbreviate MT1
 and MT2.
 
-**Melanotan** — Melanotan I and Melanotan II — are synthetic peptides
+**Melanotan I and Melanotan II** are synthetic peptides
 modeled on [α-MSH](/articles/the-misnamed-hormone/), the body's pigment hormone. Melanotan II is a ring of
 seven amino acids, not approved by any regulator for any use, sold on
 the gray market as an injection or nasal spray for tanning. It works

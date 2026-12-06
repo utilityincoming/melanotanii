@@ -6,7 +6,7 @@ pubDate: 2026-08-18
 cluster: culture
 faq:
   - q: "Why did Melanotan II become a gray-market drug instead of an approved one?"
-    a: "Because it served a want, not a need. Selling a tan as protection means proving a prevention claim — a decade-long trial in tens of thousands of people — which no company would fund for a cosmetic. The approved route was a commercial dead end, so legitimate supply was zero and the demand filled the vacuum from unregulated sources."
+    a: "Because it served a want, not a need. Selling a tan as protection means proving a prevention claim (a decade-long trial in tens of thousands of people) which no company would fund for a cosmetic. The approved route was a commercial dead end, so legitimate supply was zero and the demand filled the vacuum from unregulated sources."
   - q: "Why is a 'want, not a need' market especially dangerous?"
     a: "A need-driven gray market (smuggled insulin, generic HIV drugs) recruits people weighing genuine stakes. A want-driven one has no such ballast: the upside is a slightly faster tan, the downside is changing moles and an unresolved melanoma question, a vial nobody has verified, and the rest of the side-effect ledger. The cosmetic framing hides how lopsided that trade is."
 ---
@@ -25,7 +25,7 @@ commercially, a dead end — and for a specific reason.
 
 Selling a tan as *protection* means making a prevention claim, and prevention
 is the single hardest thing to prove in all of medicine. You have to
-demonstrate that something *didn't* happen — a cancer that never appeared — in
+demonstrate that something *didn't* happen, a cancer that never appeared, in
 very large numbers of people, followed for many years. That is
 [the prevention-trial problem](/articles/the-prevention-trial-problem/), and it
 is brutal arithmetic: no company was ever going to fund a decade-long,
@@ -58,11 +58,8 @@ strangers with no stake in how it turned out.
 
 ## The asymmetry that makes it dangerous
 
-Here is the part worth stating plainly, because it is where the "want, not a
-need" framing stops being a tidy observation and starts mattering.
-
-A *need*-driven gray market — think smuggled insulin, or generic HIV drugs
-crossing a border — tends to recruit people who have weighed genuine stakes:
+A *need*-driven gray market (think smuggled insulin, or generic HIV drugs
+crossing a border) tends to recruit people who have weighed genuine stakes:
 the risk of the unregulated supply against the risk of going without. The math,
 however grim, is real on both sides.
 

@@ -23,9 +23,7 @@ risky act becomes a health behaviour; the needle becomes prevention.
 
 The claim is not invented from nothing. That is what makes it durable.
 Skin-cancer prevention was the original brief — the reason the molecule
-existed at all. But there is a canyon between a research goal from the
-1980s and a fact you can put in a caption, and everything in the canyon
-is what this file is about.
+existed at all. The 1980s research goal survives in captions as a claim of proven benefit.
 
 ## Prevention was the mission, never the result
 
@@ -42,8 +40,8 @@ endpoint — and MT-II has never had one. The molecule's developers abandoned it
 as a general-use candidate decades ago. No company ever filed for a
 prevention indication. No regulator anywhere has ever assessed, let
 alone approved, Melanotan II for any use, which means the claim
-"prevents skin cancer" describes an event — a trial with a cancer
-endpoint — that has never taken place.
+"prevents skin cancer" describes an event, a trial with a cancer
+endpoint, that has never taken place.
 
 The caption is citing a result that does not exist.
 

@@ -11,16 +11,10 @@ faq:
     a: "Bremelanotide, sold as Vyleesi — a close relative tuned toward the central receptors and away from tanning. Palatin Technologies developed it, and the FDA approved it in 2019 for hypoactive sexual desire disorder in premenopausal women. A tanning peptide's overdose became a purpose-built desire drug."
 ---
 
-The most consequential thing anyone ever discovered about Melanotan II
-wasn't the tan. It was what happened when a researcher gave himself too
-much of it.
-
-## The self-experiment
-
 By the late 1980s the University of Arizona team had their cyclic analog in
 hand and a straightforward question: did it tan a human being the way it
 tanned laboratory animals? To find out, members of the lab tested it on
-themselves. As the story is usually told — and it has been told many times —
+themselves. In the usual account,
 one of the researchers, the biologist Mac Hadley, received roughly double
 the intended amount. He developed severe nausea and an erection that lasted
 some eight hours.
@@ -36,7 +30,7 @@ Melanotan II wasn't a tanning agent with an odd quirk. It was a whole-body
 melanocortin signal, and arousal was simply one of the many things that
 signal does when you shout it ([one hormone, five receptors](/articles/one-hormone-five-receptors/)).
 
-That reframing — from "tanning drug" to "systemic melanocortin agonist" —
+That reframing, from "tanning drug" to "systemic melanocortin agonist",
 is the hinge the entire commercial history turns on.
 
 ## From side effect to franchise
@@ -57,8 +51,7 @@ It is the Melanotan story, happening for the first time.
 
 ## The lawsuit over the leftovers
 
-Even the scraps were valuable. Competitive Technologies — the technology-
-transfer company that handled the University of Arizona's patents — sued
+Even the scraps were valuable. Competitive Technologies (the technology-transfer company that handled the University of Arizona's patents) sued
 Palatin over the rights to what came out of the program. They settled in
 2008: Palatin kept bremelanotide, handed the rights to Melanotan II back,
 and paid $800,000. Two companies went to court over ownership of a compound

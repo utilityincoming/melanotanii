@@ -14,12 +14,9 @@ faq:
     a: "DermNet says there is no clinical evidence for use during pregnancy or breastfeeding and recommends avoiding it. An absent study is not a safe result; a body-wide peptide with unknown contents adds uncertainty to exposures that could involve the baby. Raise any past exposure with a maternity clinician or pharmacist rather than assuming the course is over."
 ---
 
-Honest accounting cuts both ways. Overstating Melanotan II's dangers is as
-much a failure of accuracy as understating them, and the gray-market debate is
-loud with both. So here is the ledger, sorted not by how frightening each line
-is but by how well the evidence actually supports it.
+The Arizona pilot study and the case reports that followed it recorded very different kinds of evidence. A symptom observed under trial conditions and an emergency that reached a journal each have a place in the safety record.
 
-## The acute effects — consistent and expected
+## The consistent acute effects
 
 These follow directly from flooding the melanocortin system, and they show up
 reliably enough that they're essentially the drug's signature: nausea and
@@ -30,8 +27,8 @@ activation is independently known to produce in animals.
 None of this is mysterious or disputed. It's simply what happens when a signal
 meant to be whispered by one hormone is shouted by a drug across an entire
 receptor family ([one hormone, five receptors](/articles/one-hormone-five-receptors/)).
-Expected is not the same as trivial — the nausea in particular is often
-described as significant — but this row of the ledger is well understood.
+Expected is not the same as trivial (the nausea in particular is often
+described as significant) but this row of the ledger is well understood.
 
 **They are not tolerance milestones.** Feeling nauseated, flushing or noticing
 appetite change does not demonstrate purity, and a routine that once felt
@@ -48,8 +45,8 @@ Two exposure groups deserve a plain sentence rather than a reassurance.
 evidence for pregnancy or breastfeeding** and advises avoiding use in both.
 That is an evidence blank, not proof of fetal or infant safety. Similarly,
 DermNet identifies no established specific interactions, which is not evidence
-that combinations — including with prescription medicines or other
-gray-market products — have been tested. Someone managing pregnancy,
+that combinations (including with prescription medicines or other
+gray-market products) have been tested. Someone managing pregnancy,
 breastfeeding or prescriptions should tell a qualified clinician or pharmacist
 what the product was; "peptide supplement" is too vague, and a seller is not
 an interaction database.

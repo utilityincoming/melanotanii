@@ -7,7 +7,7 @@ updatedDate: 2026-11-14
 cluster: science
 faq:
   - q: "What is α-MSH (alpha-MSH, a-MSH)?"
-    a: "α-MSH (alpha-melanocyte-stimulating hormone) is a small 13-amino-acid peptide the body cuts from a larger precursor protein called POMC. In skin it is released locally — mostly by UV-damaged keratinocytes — and tells neighbouring pigment cells to make the brown pigment that darkens a tan. It is also cleared within minutes, so its signal is brief by design."
+    a: "α-MSH (alpha-melanocyte-stimulating hormone) is a small 13-amino-acid peptide the body cuts from a larger precursor protein called POMC. In skin it is released locally (mostly by UV-damaged keratinocytes) and tells neighbouring pigment cells to make the brown pigment that darkens a tan. It is also cleared within minutes, so its signal is brief by design."
   - q: "Is α-MSH the same thing as Melanotan?"
     a: "No. Melanotan I and II are engineered analogs patterned on α-MSH, not the hormone itself. The lab versions were deliberately altered to resist the enzymes that destroy natural α-MSH and to act far longer and more broadly — which is exactly why an injected analog produces whole-body effects the local hormone never would."
   - q: "Does the body make α-MSH when you tan?"
@@ -47,7 +47,7 @@ one place and a pigment signal in another.
 ## Where it comes from, and when
 
 In skin, the trigger is damage. Ultraviolet light breaks DNA in
-keratinocytes — the structural cells of the epidermis — and that damage
+keratinocytes (the structural cells of the epidermis) and that damage
 stabilises the p53 protein, the cell's emergency switch. p53 binds the POMC
 gene and turns it on. The keratinocyte cuts α-MSH from the POMC it has just
 made and releases it to the pigment cells sitting next to it. Those

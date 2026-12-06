@@ -84,7 +84,7 @@ on will switch on the pigment cells in your moles too.
 
 The practical translation is not “all new pigment is cancer,” which the case
 reports cannot establish. It is that a photograph of your old self is not a
-diagnosis, and a blanket explanation — “the peptide darkens everything” —
+diagnosis, and a blanket explanation, “the peptide darkens everything”,
 cannot clear an individual lesion. A dermatologist should assess new or
 changing moles, particularly one that is changing faster than the surrounding
 skin, bleeding, itching, ulcerated or noticeably different from the others.
@@ -143,8 +143,8 @@ already the thing their dermatologist watches most closely, blurring that
 picture isn't a cosmetic side effect. It's sabotage of the one defense they
 have.
 
-Pigment shows up in less obvious places too. Melanonychia — dark longitudinal
-bands in the nails — is a documented Melanotan effect, and is itself something
+Pigment shows up in less obvious places too. Melanonychia, dark longitudinal
+bands in the nails, is a documented Melanotan effect, and is itself something
 clinicians otherwise screen as a possible sign of cancer.
 
 The tan fades. The surveillance problem is what lingers — in the charts of the

@@ -27,8 +27,8 @@ biologically brilliant and pharmaceutically useless. Serum proteases chew a
 linear peptide to fragments within minutes. Inject it and it would never
 survive long enough to do anything, let alone darken skin over days.
 
-The team that set out to change that was at the University of Arizona — the
-chemist Victor Hruby, the biologist Mac Hadley, and their colleagues —
+The team that set out to change that was at the University of Arizona (the
+chemist Victor Hruby, the biologist Mac Hadley, and their colleagues)
 working in a state whose sun made the problem feel urgent ([where Melanotan
 came from](/articles/where-melanotan-came-from/)). Their goal was
 photoprotection: a melanin layer built pharmacologically, before UV damage,
@@ -38,9 +38,8 @@ offered them for the job fell apart on arrival.
 ## The instrument was a frog, not a receptor
 
 They had to make the peptide stable and potent, and to know whether they had
-succeeded they needed a readout. Here is the part that defines the whole
-story: the melanocortin receptors did not exist yet. MC1R, the tanning
-receptor, would not be cloned until 1992 — twelve years after the chemistry
+succeeded they needed a readout. The researchers had yet to identify the melanocortin receptors. MC1R, the tanning
+receptor, would not be cloned until 1992, twelve years after the chemistry
 that made this project famous. In the 1970s and 1980s the target was a black
 box.
 
@@ -54,8 +53,8 @@ about — does the skin darken?
 ## Two swaps turned a transient signal into a drug
 
 The chemistry is the elegant part. The team's work converged on the active
-core of the hormone — a four-residue message sequence, His-Phe-Arg-Trp, that
-carries the signal — and around that core they built a drug by making exactly
+core of the hormone (a four-residue message sequence, His-Phe-Arg-Trp, that
+carries the signal) and around that core they built a drug by making exactly
 two edits.
 
 At position four they swapped methionine for norleucine: the same side-chain
@@ -108,7 +107,7 @@ to the enzymes that had made the natural hormone a non-starter.
 <text x="334" y="356" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">the two swaps &#183; Nle&#8308; at 4, D-Phe&#8311; at 7</text>
 </svg>
 </div>
-<figcaption>Thirteen residues, two edits. Replace the methionine at position 4 with norleucine and the L-phenylalanine at position 7 with its D-form, and a hormone that dissolves in minutes becomes a long-acting, superpotent melanotropin. The message core — His-Phe-Arg-Trp — is what the two edits are built around.</figcaption>
+<figcaption>Thirteen residues, two edits. Replace the methionine at position 4 with norleucine and the L-phenylalanine at position 7 with its D-form, and a hormone that dissolves in minutes becomes a long-acting, superpotent melanotropin. The message core, His-Phe-Arg-Trp, is what the two edits are built around.</figcaption>
 </figure>
 
 ## From the linear analog to the cyclic one
@@ -138,10 +137,7 @@ late answer key. The frog skin, it turned out, had been reading MC1R all
 along; the bioassay had been faithfully reporting a single, real target that
 nobody could yet name.
 
-The discipline of the dark is worth respecting. You do not need to see a
-receptor to build a drug for it; you need a faithful readout and good
-chemistry, and the Arizona team had both. But the dark also charges a price.
-A molecule optimized for "darkens skin" was never optimized for "touches one
+A reliable readout allowed the Arizona team to build an active drug before anyone could name its receptor. A molecule optimized for "darkens skin" was never optimized for "touches one
 receptor and nothing else" — and that distinction is the difference between a
 medicine and everything that happened next. The compound got ahead of its own
 biology. Most of this site is about what followed ([the PK

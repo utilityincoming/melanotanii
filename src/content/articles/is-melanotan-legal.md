@@ -15,7 +15,7 @@ faq:
   - q: "Is Melanotan 2 legal?"
     a: "No. Melanotan 2 (Melanotan II) is not approved for any use in any country. Selling it is illegal in the US, UK, Australia, Ireland and the EU. Possession is treated inconsistently; Australia lists it prescription-only (Schedule 4) with no approved product, which closes lawful supply without making possession a prohibited-substance offence."
   - q: "Is any melanotan legal anywhere?"
-    a: "One related drug is: afamelanotide, the compound once called Melanotan I, is approved as the prescription implant Scenesse — but only for a rare genetic light-pain disease (EPP), only by specialist prescription, and only in some countries. Melanotan II, the peptide sold online for tanning, is approved nowhere for anything."
+    a: "One related drug is: afamelanotide, the compound once called Melanotan I, is approved as the prescription implant Scenesse, but only for a rare genetic light-pain disease (EPP), only by specialist prescription, and only in some countries. Melanotan II, the peptide sold online for tanning, is approved nowhere for anything."
 ---
 
 It is the first question anyone asks about the drug, and the honest answer
@@ -98,4 +98,4 @@ detail, kept current as agencies act, the standing reference is the
 [regulatory tracker](/regulatory/). For how the market holds anyway,
 start with [how it's sold now](/articles/how-its-sold-now/).
 
-*Corrected 22 November 2026: melanotan sits in Schedule 4 of the Australian Poisons Standard — prescription-only since the April 2018 scheduling decision — not Schedule 9; the listing does not criminalise possession. See the [correction log](/standards/#corrections).*
+*Corrected 22 November 2026: melanotan sits in Schedule 4 of the Australian Poisons Standard, prescription-only since the April 2018 scheduling decision, not Schedule 9; the listing does not criminalise possession. See the [correction log](/standards/#corrections).*

@@ -1,7 +1,7 @@
 ---
-title: "How a tan actually protects skin — and why that was the whole idea"
+title: "How a tan actually protects skin and why that was the whole idea"
 serpTitle: "Does a tan protect skin? How eumelanin works"
-description: "A tan is the body's sunscreen: eumelanin absorbing UV before it reaches DNA. How melanin protects skin — and why that was Melanotan's target."
+description: "A tan is the body's sunscreen: eumelanin absorbing UV before it reaches DNA. How melanin protects skin and why that was Melanotan's target."
 pubDate: 2026-08-18
 cluster: science
 faq:
@@ -30,7 +30,7 @@ of biology.
 <rect x="0" y="0" width="780" height="400" fill="#FBFAF7"/>
 <rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="48" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">How melanin shields DNA</text>
-<text x="40" y="72" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Two pigments do very different jobs &#8212; and geometry does the rest.</text>
+<text x="40" y="72" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Two pigments do very different jobs, and geometry does the rest.</text>
 <text x="50" y="120" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#6E665A">THE TWO PIGMENTS</text>
 <rect x="50" y="134" width="52" height="52" rx="8" fill="url(#pig3)"/>
 <text x="116" y="156" font-family="'Archivo',sans-serif" font-size="14" font-weight="700" fill="#17130E">Eumelanin</text>
@@ -52,13 +52,13 @@ of biology.
 <text x="576" y="352" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">melanosomes cap the sun-facing side of the nucleus</text>
 </svg>
 </div>
-<figcaption>Two pigments, one shield. Eumelanin &#8212; the protective brown&#8211;black pigment &#8212; is packed into melanosomes that stack over the sun-facing side of each cell&#8217;s nucleus, a built-in parasol. Pheomelanin, the red-yellow pigment of fair skin, barely shields at all.</figcaption>
+<figcaption>Two pigments, one shield. Eumelanin (the protective brown&#8211;black pigment) is packed into melanosomes that stack over the sun-facing side of each cell&#8217;s nucleus, a built-in parasol. Pheomelanin, the red-yellow pigment of fair skin, barely shields at all.</figcaption>
 </figure>
 
 ## Two pigments, not one
 
 Melanin isn't a single substance, and this distinction is the whole game.
-Melanocytes — the pigment cells at the base of the epidermis — can make two
+Melanocytes, the pigment cells at the base of the epidermis, can make two
 kinds.
 
 **Eumelanin** is the brown-black pigment. It absorbs and scatters ultraviolet
@@ -85,7 +85,7 @@ That arrangement is the mechanism in a sentence: melanin protects by
 physically standing in front of the genome. It's a parasol, held over the one
 thing UV must not be allowed to scramble.
 
-## Real protection — and its real limits
+## Real protection and its real limits
 
 Here honesty is essential, because the tanning industry has oversold this
 point for decades. A tan is genuine protection, but a *modest* one. An induced
@@ -109,5 +109,4 @@ If you could switch on eumelanin pharmacologically, in the people who can't
 switch it on themselves, you'd be installing the body's own defense precisely
 where it's missing. Whether a tan's modest SPF is enough to bend skin-cancer
 rates across a population is a genuine and unsettled question ([the prevention-
-trial problem](/articles/the-prevention-trial-problem/)). But the mechanism —
-melanin as a built-in ultraviolet filter — was never the far-fetched part.
+trial problem](/articles/the-prevention-trial-problem/)). But the mechanism, melanin as a built-in ultraviolet filter, was never the far-fetched part.

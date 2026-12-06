@@ -1,7 +1,7 @@
 ---
 title: "A ban with no borders: how each country tried to stop Melanotan II"
 serpTitle: "Melanotan II enforcement by country"
-description: "Melanotan II is unapproved almost everywhere. A country-by-country map of how the UK, Australia, Ireland and US fought the gray market — and why it held."
+description: "Melanotan II is unapproved almost everywhere. A country-by-country map of how the UK, Australia, Ireland and US fought the gray market and why it held."
 pubDate: 2026-09-24
 updatedDate: 2026-11-23
 cluster: cautionary-tale
@@ -10,11 +10,11 @@ faq:
   - q: "How has each country enforced Melanotan II?"
     a: "In no major market is Melanotan II an approved medicine. Sale and supply are unlawful in the United States, the United Kingdom, Australia, Ireland and across the EU. Possession for personal use is treated less consistently. The short legal answer by country is the Is Melanotan legal page; this page is the enforcement map."
   - q: "Why is Melanotan II still sold if it's banned?"
-    a: "Because enforcement targets sellers and advertisements, not the molecule's popularity. Regulators can fine suppliers, order ads removed, and suspend websites — the UK, Ireland and Australia have all done exactly this — but the cross-border, social-media nature of the market means new listings replace old ones faster than any single agency can act."
+    a: "Because enforcement targets sellers and advertisements, not the molecule's popularity. Regulators can fine suppliers, order ads removed, and suspend websites (the UK, Ireland and Australia have all done exactly this) but the cross-border, social-media nature of the market means new listings replace old ones faster than any single agency can act."
   - q: "What have regulators actually done about Melanotan II?"
     a: "The UK MHRA warned the public in 2008 and later helped suspend over 100 trading websites; Ireland's HPRA ordered more than 500 online ads removed between 2020 and 2022; and Australia's TGA issued 27 infringement notices totalling over A$100,000 to a single supplier, paid in 2026. The US FDA treats it as an unapproved new drug subject to import controls."
   - q: "Where do people actually buy Melanotan II?"
-    a: "By category: research-chemical storefronts online in every market; social-media and marketplace sellers, the fastest-growing layer in LegitScript's monitoring; physical counters in the UK — salons, sunbed shops, gyms — where the BBC's 2025 test found Melanotan II in six of ten sprays bought; and direct online sellers in Australia at roughly A$100 a bottle. No regulator has closed any category. This site names no vendors and takes no position on where to buy."
+    a: "By category: research-chemical storefronts online in every market; social-media and marketplace sellers, the fastest-growing layer in LegitScript's monitoring; physical counters in the UK (salons, sunbed shops, gyms) where the BBC's 2025 test found Melanotan II in six of ten sprays bought; and direct online sellers in Australia at roughly A$100 a bottle. No regulator has closed any category. This site names no vendors and takes no position on where to buy."
 ---
 
 Ask "is Melanotan II legal?" and you get a lawyer's answer: it depends where you
@@ -23,7 +23,7 @@ stand, and on which verb — *making*, *selling*, *advertising*, *buying*, *hold
 [is Melanotan legal?](/articles/is-melanotan-legal/).)
 What doesn't depend on geography is the underlying fact. In no major market is the
 peptide an approved medicine. Every regulator that has looked at it reached the
-same verdict. What differed — and what makes the story worth mapping — is the
+same verdict. What differed, and what makes the story worth mapping, is the
 *weapon* each one chose, and the fact that none of the weapons worked.
 
 This is the enforcement map: the same unapproved drug, five regulators, one
@@ -90,8 +90,8 @@ never needed a bespoke Melanotan campaign because the drug fails at the threshol
 it is an **unapproved new drug**, which makes its interstate sale and marketing
 unlawful and subjects it to import controls at the border. There is no approved
 Melanotan II product to prescribe, compound-for-tanning, or import for cosmetic
-use. (The distinction that matters — the approved melanocortin drugs that *did*
-come through the front door — is the subject of [the three doors](/articles/the-three-doors/).)
+use. (The distinction that matters (the approved melanocortin drugs that *did*
+come through the front door) is the subject of [the three doors](/articles/the-three-doors/).)
 
 The American wall is passive but high: no approval means no legitimate channel at
 all. Yet the same cross-border e-commerce reality that defeated the UK's takedowns
@@ -108,7 +108,7 @@ the question the map forces: what exactly is it that none of these
 agencies managed to switch off?
 
 **United Kingdom.** The injectable still moves through research-chemical
-storefronts — the direct descendants of the sites the MHRA began
+storefronts, the direct descendants of the sites the MHRA began
 suspending in 2008. The spray has gone physical: when the BBC bought ten
 sprays across online shops, beauty salons, and sunbed stores in 2025,
 six contained Melanotan II in varying strengths
@@ -123,8 +123,8 @@ cosmetics regulation too, as the CTSI's own warning and the health
 department's [written answer](/record/2025-12-15-dhsc-wran/) both state.
 
 **United States.** The storefront layer is the measured one:
-LegitScript's 2025 dataset — the first to track the trade across
-advertising, social media, and e-commerce at once — found marketplace
+LegitScript's 2025 dataset (the first to track the trade across
+advertising, social media, and e-commerce at once) found marketplace
 listings up 276 percent over five years and social-media content up 75
 percent in a year, with melanotan first among the most-observed product
 names
@@ -171,8 +171,8 @@ agencies are organised around borders, licensed sellers, and physical supply
 chains. The Melanotan market is organised around none of those things — it is
 peer-to-peer, platform-hosted, socially endorsed, and indifferent to jurisdiction.
 You can fine the seller you can find and suppress the site you can see. You cannot
-subpoena the demand, and the demand — as [the culture pillar](/articles/how-a-suntan-became-desirable/)
-of this record argues — is the part that was never really about the vial.
+subpoena the demand, and the demand (as [the culture pillar](/articles/how-a-suntan-became-desirable/)
+of this record argues) is the part that was never really about the vial.
 
 That is the sober conclusion of the map. The verdict on Melanotan II has been
 unanimous and unbroken for the better part of two decades. The enforcement has

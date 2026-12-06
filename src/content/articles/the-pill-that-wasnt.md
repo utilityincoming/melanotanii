@@ -49,8 +49,7 @@ else has its own ending. Canthaxanthin "tanning pills" were sold for
 decades before the FDA made its position plain: the colour additive is
 approved for food, not for tanning, and the pills have been linked to
 canthaxanthin retinopathy — crystals in the eye — and liver problems.
-Dyes colour the skin from the inside. They are not a tan, and they are
-not melanin.
+Dyes colour the skin from the inside. The resulting colour comes from deposited dye rather than melanin.
 
 Or the product does contain Melanotan II — in which case it is paying
 for a molecule that will be digested before it can reach a single

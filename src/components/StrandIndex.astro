@@ -17,6 +17,7 @@ interface Props {
 }
 const { items, name, accent } = Astro.props;
 const byDate = [...items].sort((a, b) => b.date.valueOf() - a.date.valueOf());
+const dateRank = new Map(byDate.map((item, index) => [item.id, index]));
 const clusterKeys = [...new Set(items.map((item) => item.cluster))];
 ---
 <div class="strand-index" style={`--accent: ${accent}`}>
@@ -26,7 +27,7 @@ const clusterKeys = [...new Set(items.map((item) => item.cluster))];
     <label for={`${name}-sub`}>By subcategory</label>
     <label for={`${name}-date`}>By date</label>
   </div>
-  <div class="view view-sub">
+  <div class="entries">
     {clusterKeys.map((key) => {
       const group = items.filter((item) => item.cluster === key);
       const lead = group.find((item) => item.id === clusters[key].lead);
@@ -35,30 +36,20 @@ const clusterKeys = [...new Set(items.map((item) => item.cluster))];
         <div class="sub">
           <h3>{clusters[key].label}</h3>
           {ordered.map((item) => (
-            <ArticleCard
-              href={item.href}
-              title={item.title}
-              description={item.description}
-              strand={clusters[key].label}
-              accent={clusterColorVar(key)}
-              date={item.date}
-            />
+            <div class="entry" style={`--date-order: ${dateRank.get(item.id)}`}>
+              <ArticleCard
+                href={item.href}
+                title={item.title}
+                description={item.description}
+                strand={clusters[key].label}
+                accent={clusterColorVar(key)}
+                date={item.date}
+              />
+            </div>
           ))}
         </div>
       );
     })}
-  </div>
-  <div class="view view-date">
-    {byDate.map((item) => (
-      <ArticleCard
-        href={item.href}
-        title={item.title}
-        description={item.description}
-        strand={clusters[item.cluster].label}
-        accent={clusterColorVar(item.cluster)}
-        date={item.date}
-      />
-    ))}
   </div>
 </div>
 
@@ -73,10 +64,12 @@ const clusterKeys = [...new Set(items.map((item) => item.cluster))];
     color: var(--ink-soft);
     cursor: pointer;
   }
-  .view-date { display: none; }
+  .index-switch:focus-within { outline: 2px solid var(--accent); }
   input[id$='-date']:checked ~ label[for$='-date'],
   input[id$='-sub']:checked ~ label[for$='-sub'] { color: var(--accent); }
-  .strand-index:has(input[id$='-date']:checked) .view-sub { display: none; }
-  .strand-index:has(input[id$='-date']:checked) .view-date { display: block; }
+  .strand-index:has(input[id$='-date']:checked) .entries { display: flex; flex-direction: column; reading-flow: flex-visual; }
+  .strand-index:has(input[id$='-date']:checked) .sub { display: contents; }
+  .strand-index:has(input[id$='-date']:checked) .sub > h3 { display: none; }
+  .strand-index:has(input[id$='-date']:checked) .entry { order: var(--date-order); }
   .sub h3 { font-size: 1.02rem; margin: 1rem 0 0; }
 </style>

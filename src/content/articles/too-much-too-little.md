@@ -6,18 +6,14 @@ pubDate: 2026-11-15
 cluster: science
 faq:
   - q: "Why does Addison’s disease darken the skin?"
-    a: "In primary adrenal insufficiency the adrenal no longer makes enough cortisol, so the pituitary keeps releasing ACTH. ACTH is cut from the same precursor as α-MSH and can activate the pigment receptor MC1R. The darkening is melanocortin drive with no drug involved — and it is a disease, not a cosmetic result."
+    a: "In primary adrenal insufficiency the adrenal no longer makes enough cortisol, so the pituitary keeps releasing ACTH. ACTH is cut from the same precursor as α-MSH and can activate the pigment receptor MC1R. The darkening is melanocortin drive with no drug involved. The darkening is a sign of disease."
   - q: "What happens when the body cannot make α-MSH?"
-    a: "People born with POMC deficiency cannot make the precursor that yields α-MSH and several other hormones. The recorded picture includes red hair, pale skin, adrenal failure, and early severe obesity, because MC1R and MC4R are both left without their signal. It is an ultra-rare genetic disease, not a tan that failed."
+    a: "People born with POMC deficiency cannot make the precursor that yields α-MSH and several other hormones. The recorded picture includes red hair, pale skin, adrenal failure, and early severe obesity, because MC1R and MC4R are both left without their signal. It is an ultra-rare genetic disease."
   - q: "Does this mean more agonist is better?"
     a: "No. The high state and the absent state are both illnesses. The system is built with an accelerator and a brake — α-MSH and the endogenous antagonist agouti signalling protein — so the dial can sit in the middle. A compound designed only to push the accelerator harder and longer is the opposite of that design."
 ---
 
-You can see what a signal is for by watching bodies where it is stuck. No
-peptide for sale is required. [α-MSH](/articles/the-misnamed-hormone/) and the
-family it belongs to already run, in public, at both ends of their range —
-too much upstream, and none at all. Both ends are diseases. That is the
-lesson.
+Darkened creases in Addison’s disease and pale skin in POMC deficiency trace opposite ends of the [α-MSH](/articles/the-misnamed-hormone/) signalling pathway.
 
 ## Too much: the skin darkens when the precursor will not stop
 
@@ -31,7 +27,7 @@ disease produces, it activates MC1R, the same pigment receptor α-MSH uses.
 Skin darkens: creases, scars, gums, sun-exposed skin, sometimes a new
 photograph that no longer matches the old one. Those sites are drawn, not
 photographed, in the [skin visual record](/skin-record/). Physicians have used that
-darkening as a clue for generations. It is not a tan anyone ordered. It is
+darkening as a clue for generations. It is
 melanocortin drive, unopposed, writing itself on the skin.
 
 The point for this site is narrow and worth being narrow about. Pigment can
@@ -39,8 +35,7 @@ be produced in a person by a melanocortin signal alone, without a week at the
 beach. That is what the peptide market borrows when it says a vial is "just
 turning on what the body already does." Addison's is the existence proof of
 the mechanism and, in the same breath, the warning: the high state is an
-illness. The darkening is not a benefit to be copied. Treating the adrenal
-failure is a medical problem this page does not advise on.
+illness. The darkening is not a benefit to be copied. Adrenal failure requires medical care.
 
 ## Too little: red hair, pale skin, and a receptor with nothing to read
 
@@ -63,8 +58,7 @@ That missing message is also why an MC4R agonist, setmelanotide (Imcivree),
 exists as a prescription drug for a handful of ultra-rare genetic obesities,
 POMC deficiency among them. The approved drug is named on the
 [wellness-menu piece](/articles/the-wellness-menu/), which is where its
-indication and its limits live. It is not a tanning product, and a disease
-in which the signal is absent is not evidence that healthy people need more
+indication and its limits live. A disease in which the signal is absent is not evidence that healthy people need more
 of it.
 
 ## The brake that was part of the design

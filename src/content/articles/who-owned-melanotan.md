@@ -40,8 +40,8 @@ Hruby, Hadley, and their colleague Fahad Al-Obeidi — that is the Melanotan II
 family. Its companion, US Patent 5,714,576, *Linear Analogs of Alpha-MSH
 Fragments*, covers the Melanotan I side — [one peptide, two completely
 different fates](/articles/melanotan-1-vs-melanotan-2/). Two further patents in Hadley's
-name — one from 1996 on treating erectile dysfunction, one from 2000 on
-stimulating sexual response in women — staked out the uses the lab's famous
+name (one from 1996 on treating erectile dysfunction, one from 2000 on
+stimulating sexual response in women) staked out the uses the lab's famous
 accident had exposed.
 
 Four documents, three named scientists, a decade of filing dates. Whatever
@@ -108,7 +108,7 @@ exactly how it split in two.
 <text x="390" y="322" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">(Vyleesi)</text>
 <rect x="324" y="336" width="132" height="22" rx="4" fill="#E7EFE9" stroke="#2F6A52"/>
 <text x="390" y="351" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.02em" fill="#2F6A52">FDA-APPROVED 2019</text>
-<text x="390" y="378" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="9.5" fill="#6E665A">for HSDD, not tanning</text>
+<text x="390" y="378" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="9.5" fill="#6E665A">for HSDD</text>
 <text x="610" y="196" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">patents expire</text>
 <text x="610" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">structure long public</text>
 <line x1="610" y1="216" x2="610" y2="230" stroke="#A6431F" stroke-width="1.2" stroke-dasharray="4 3"/>

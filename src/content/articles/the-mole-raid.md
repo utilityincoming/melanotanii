@@ -1,16 +1,16 @@
 ---
 title: "The mole raid: every published melanotan mole case, read in order"
 serpTitle: "Melanotan II mole changes: published cases"
-description: "Every published melanotan mole case, read in order against the science of mole surveillance — and what 17 years of case reports do and don't prove."
+description: "Every published melanotan mole case, read in order against the science of mole surveillance and what 17 years of case reports do and don't prove."
 pubDate: 2026-11-22
 cluster: cautionary-tale
 faq:
   - q: "Do Melanotan mole changes fade after stopping?"
-    a: "In the earliest reported case — a patient with a history of melanoma who erupted new nevi on an α-MSH product — the changes faded after the product was stopped, and the report is one of the few that documents the fade. But biopsies taken while the changes were present showed atypia, fading is not documented for every case, and no published rule tells a person which darkening mole is drug effect and which is something else. A lesion that is changing is a lesion for a dermatologist to assess, not to wait out."
+    a: "In the earliest reported case (a patient with a history of melanoma who erupted new nevi on an α-MSH product) the changes faded after the product was stopped, and the report is one of the few that documents the fade. But biopsies taken while the changes were present showed atypia, fading is not documented for every case, and no published rule tells a person which darkening mole is drug effect and which is something else. A lesion that is changing is a lesion for a dermatologist to assess, not to wait out."
   - q: "How many melanoma cases have been published in melanotan users?"
     a: "The peer-reviewed corpus carries at least five melanoma diagnoses: an invasive melanoma in the British Journal of Dermatology (2011), a melanoma in situ in the Australasian Journal of Dermatology (2012), a melanoma in Dermatology (2014), an oral mucosal melanoma questioned after a nasal spray (2025), and five primary melanomas in situ in a single patient with combined exposures (2026). Case reports raise an alarm; they cannot prove causation. Australia's FOI-released adverse-event file adds two melanoma reports among 89 spontaneous reports, with causality rated 'possible'."
   - q: "Why do case reports keep coming if nothing is proven?"
-    a: "Because the exposure keeps happening and the only publication channel that exists for it is the case report. Melanotan II has no trial programme, no market authorisation and no manufacturer pharmacovigilance anywhere it is sold for tanning, so harms surface one patient at a time — written up by whichever dermatologist saw them. Meanwhile the market grew: a December 2025 monitoring report found peptide advertising up 308% year-over-year, with melanotan first among the most observed product names."
+    a: "Because the exposure keeps happening and the only publication channel that exists for it is the case report. Melanotan II has no trial programme, no market authorisation and no manufacturer pharmacovigilance anywhere it is sold for tanning, so harms surface one patient at a time, written up by whichever dermatologist saw them. Meanwhile the market grew: a December 2025 monitoring report found peptide advertising up 308% year-over-year, with melanotan first among the most observed product names."
   - q: "Can mole mapping still catch a melanoma in someone who has used melanotan?"
     a: "Mole mapping, total-body photography and the ugly-duckling sign all compare present skin to a stable past. A drug that darkens existing moles and erupts new ones moves that baseline for the duration of exposure — one 2012 report documented dermoscopic changes during use that made it difficult to differentiate a naevus from a melanoma. The tools still work in professional hands; what they need from the patient is honesty. A dermatologist told the product name, the exposure dates and when changes were noticed can put the comparison back into context. The published literature contains no self-assessment shortcut, and this site will not invent one."
 ---
@@ -164,9 +164,8 @@ market was international.
   ([PMID 22724573](https://pubmed.ncbi.nlm.nih.gov/22724573/)). *Actas
   Dermo-Sifiliográficas* (Spanish): eruptive dysplastic nevi after melanotan
   use ([PMID 22425244](https://pubmed.ncbi.nlm.nih.gov/22425244/)).
-  *Dermatology Practical & Conceptual*: a teenager with FAMMM syndrome —
-  familial atypical multiple mole–melanoma syndrome, a germline
-  predisposition — whose melanocytic lesions changed after melanotan
+  *Dermatology Practical & Conceptual*: a teenager with FAMMM syndrome (familial atypical multiple mole–melanoma syndrome, a germline
+  predisposition) whose melanocytic lesions changed after melanotan
   injections paired with sunbed use
   ([PMID 23785612](https://pubmed.ncbi.nlm.nih.gov/23785612/)). And *Der
   Hautarzt* (German): videodermoscopic changes in melanocytic nevi *during*
@@ -333,7 +332,7 @@ applying, the product itself does not keep its promises: the TGA's August
 ([the record](/record/2026-08-17-tga-dosing-alert/)). The dose on the label
 is decoration.
 
-## What the corpus says — and what it can't
+## What the corpus says and what it can't
 
 Twenty-plus publications. Seventeen years of case reports after a pilot that
 called darkening success. Six countries, five languages, journals from the
@@ -345,14 +344,14 @@ the timeline runs from months to a single day; some biopsied lesions came
 back atypical. This is not disputed anywhere in the literature.
 
 **In some reports, the change reaches melanoma.** At least five diagnoses
-across the corpus — 2011, 2012, 2014, 2025's oral question, 2026's five in
-situ — plus two melanoma reports inside Australia's FOI-released
+across the corpus (2011, 2012, 2014, 2025's oral question, 2026's five in
+situ) plus two melanoma reports inside Australia's FOI-released
 adverse-event file, causality rated "possible"
 ([the record](/record/2026-07-06-foi-26-3029/)).
 
 What the corpus cannot say is *caused*. Case reports raise alarms; they
-don't prove them. The exposures stack — sunbeds, anabolic hormones, prior
-melanoma, germline syndromes — and there is no denominator: no trial, no
+don't prove them. The exposures stack (sunbeds, anabolic hormones, prior
+melanoma, germline syndromes) and there is no denominator: no trial, no
 authorisation, no manufacturer pharmacovigilance, anywhere melanotan is sold
 for tanning. That is what the Australian FOI file shows from the regulator's
 side: 89 spontaneous reports in four years for a substance with no safety
@@ -362,8 +361,8 @@ trial in melanoma-prone volunteers, and the fact that the question can only
 ever be answered by accidents of exposure is itself the indictment.
 
 What the corpus *does* establish needs no causation at all. Every tool built
-to catch melanoma early — the ugly duckling, the E, the serial map, the
-photograph — runs on a stable baseline, and this drug's defining action is
+to catch melanoma early (the ugly duckling, the E, the serial map, the
+photograph) runs on a stable baseline, and this drug's defining action is
 to move the baseline. The tan fades; the map has to be redrawn; and the
 literature, across thirty years and twenty-plus publications, has never
 produced a rule for telling which changed mole was the drug and which was

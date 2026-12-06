@@ -6,7 +6,7 @@ pubDate: 2026-08-30
 cluster: cautionary-tale
 faq:
   - q: "Is Melanotan II a longevity or wellness peptide?"
-    a: "No. Wellness clinics now list it among longevity peptides with claims of fat loss, hormone balance and vitality, but it is approved nowhere for anything. The pitch borrows real melanocortin receptor science — a mechanism that exists in a dish — and attaches it to an unmeasured, non-selective vial that is not a medicine."
+    a: "No. Wellness clinics now list it among longevity peptides with claims of fat loss, hormone balance and vitality, but it is approved nowhere for anything. The pitch borrows real melanocortin receptor science (a mechanism that exists in a dish) and attaches it to an unmeasured, non-selective vial that is not a medicine."
   - q: "What are the real approved melanocortin drugs?"
     a: "Three: afamelanotide (Scenesse), an MC1R implant for the rare disease EPP; bremelanotide (Vyleesi), for low sexual desire in premenopausal women; and setmelanotide (Imcivree), for three ultra-rare genetic obesity disorders. Each is selective, narrowly indicated and sold with mandated monitoring — the opposite of the wellness-menu vial."
 ---
@@ -54,7 +54,7 @@ the first, attached to a product that has none of the second.
 
 ## Three real melanocortin drugs already exist
 
-Here is the fact that makes the rebrand hollow. The melanocortin system
+The melanocortin system
 has genuine, approved medicines — and every one of them is the opposite
 of what the wellness menu offers.
 
@@ -160,8 +160,8 @@ an accident of history. Selectivity is what got them approved.
 
 The useful part is not the label. It is the machinery.
 
-When setmelanotide darkens skin — it did, in 56 percent of patients
-within the first month — the patient has had a baseline dermatologic
+When setmelanotide darkens skin (it did, in 56 percent of patients
+within the first month) the patient has had a baseline dermatologic
 examination first, and gets periodic ones after, because the label says
 so. When two high-risk patients in its program developed early melanomas,
 the mandated surveillance caught them at stage pT1a, in time for curative
@@ -212,11 +212,11 @@ everything it is not.
 
 Stripped of the vocabulary, the longevity listing is a confession.
 
-It concedes that the honest version of the product — an unapproved,
-unmeasured, non-selective peptide sold for a tan — has run out of market.
+It concedes that the honest version of the product (an unapproved,
+unmeasured, non-selective peptide sold for a tan) has run out of market.
 The warnings did their work on that pitch. So the market moved to a pitch
 the warnings have not reached yet, wearing the language of the very
-discipline — receptor-selective, labelled, monitored — that rejected the
+discipline (receptor-selective, labelled, monitored) that rejected the
 molecule decades ago.
 
 A legitimate photoprotective melanocortin drug is still the open

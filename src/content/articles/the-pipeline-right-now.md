@@ -18,10 +18,7 @@ The gray market froze Melanotan II in amber around 2008 — the same peptide, th
 same vials, the same [warnings that never quite worked](/articles/what-the-warnings-actually-did/).
 It is easy to mistake that stillness for the state of the whole field. It isn't.
 Behind the vial, the *legitimate* melanocortin drug class has kept moving, and in
-2026 it moved more than it has in years. This file is a snapshot of where the real
-programs stand — the ones with trial registries, endpoints, and regulators
-attached — kept honest about what they are and, more importantly, what they are
-not.
+2026 it moved more than it has in years. The trial registries track the change.
 
 Nothing below is a tan you can buy. Read it instead as the answer to the question
 this site's [Next Agonist](/articles/middle-ground-agonist-already-exists/) thread
@@ -52,7 +49,7 @@ Read that carefully, because it is both more and less than it sounds.
 [middle-ground file](/articles/middle-ground-agonist-already-exists/) named as
 missing. A clinic-administered implant is a rare-disease format; a daily oral
 agonist is, in principle, a mass-market one. The chemistry that the gray market
-proved people wanted — and that afamelanotide proved could be approved — now
+proved people wanted, and that afamelanotide proved could be approved, now
 exists in a form you take like any other tablet.
 
 *Less*, because the indication is, once again, narrow: erythropoietic
@@ -67,8 +64,7 @@ describing, now repeating with an oral drug instead of an implant.
 
 The other live program belongs to the drug that already made it:
 **afamelanotide (Scenesse)**, approved for EPP in the EU in 2014 and by the FDA
-in 2019. The query page — [Scenesse is a medicine, not a tan](/articles/scenesse/) —
-is the direct answer; this section is the program. What's changed is that its maker is no longer treating EPP as the
+in 2019. The [Scenesse label](/articles/scenesse/) covers EPP, but its maker is no longer treating EPP as the
 ceiling. Afamelanotide is now in clinical study across a spread of indications
 that, taken together, sketch the outline of a general photomedicine:
 
@@ -83,8 +79,7 @@ that, taken together, sketch the outline of a general photomedicine:
   rather than adding it.
 - **Xeroderma pigmentosum (XP)** — a study (CUV156) evaluating safety in XP-C
   patients and, tellingly, the drug's ability to *assist reparative processes*
-  after UV-provoked DNA damage. This is the frontier claim: not just pigment as
-  a sunshade, but melanocortin signalling as an input to DNA repair. If it holds
+  after UV-provoked DNA damage. This is the frontier claim: pigment as a sunshade and melanocortin signalling as an input to DNA repair. If it holds
   up, it reframes what "photoprotection" even means.
 - **Variegate porphyria** and **arterial ischaemic stroke** round out the list —
   neither cosmetic, both far afield from a tan, both evidence that the receptor
@@ -106,7 +101,7 @@ been since the Arizona lab:
 - **The indication ladder is real.** EPP was the beachhead; vitiligo and
   DNA-repair studies are the next rungs. Each one that clears widens what a
   regulator has seen this class safely do.
-- **The last rung is still missing.** Nobody — as of this writing — is running the
+- **The last rung is still missing.** Nobody, as of this writing, is running the
   large, long, expensive [prevention trial](/articles/who-would-pay-for-the-trial/)
   that a "reduces sun damage for healthy fair-skinned people" claim would demand.
   That gap is institutional, not chemical, and it is the same gap it has always

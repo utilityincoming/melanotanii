@@ -85,8 +85,8 @@ For the older story the beach borrowed, see [the Greek scraper and the Roman sun
 In 1923, the couturier Gabrielle "Coco" Chanel spent too long in the sun on a
 cruise to Cannes, and the press ran photographs of her stepping off the boat
 noticeably bronzed. It landed at exactly the moment the underlying economics
-had shifted. The Industrial Revolution had moved work *indoors* — into
-factories and offices — so the people now stuck out of the sun were the
+had shifted. The Industrial Revolution had moved work *indoors* (into
+factories and offices) so the people now stuck out of the sun were the
 labouring classes, and the people who could lie on a beach at Cap d'Antibes
 were the ones with money and time. Almost overnight, a tan stopped meaning
 *fieldwork* and started meaning *the Riviera*.

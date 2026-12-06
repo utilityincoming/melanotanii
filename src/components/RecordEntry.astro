@@ -12,8 +12,8 @@ const { href, title, when, authority, jurisdiction, status } = Astro.props;
 const filed = status === 'filed' ? 'Filed' : 'Scheduled';
 ---
 <a class="record-entry" href={href}>
-  <span class="record-kicker">{filed} · {jurisdictionLabel(jurisdiction)}</span>
-  <span class="record-title">{title}</span>
+  <span class="record-kicker">{filed} · {jurisdictionLabel(jurisdiction)}{' '}</span>
+  <span class="record-title">{title}{' '}</span>
   <span class="record-meta">{when} · {authority}</span>
 </a>
 

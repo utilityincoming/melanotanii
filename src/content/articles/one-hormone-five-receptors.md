@@ -81,7 +81,7 @@ molecule entirely, with nothing to do with pigment.
 
 ## The receptor family
 
-The body uses melanocortin peptides — [α-MSH](/articles/the-misnamed-hormone/) chief among them — as signals
+The body uses melanocortin peptides, [α-MSH](/articles/the-misnamed-hormone/) chief among them, as signals
 across at least five receptor types, each doing different work:
 
 **MC1R** sits on melanocytes and drives pigment production. This is the
@@ -121,7 +121,7 @@ rifles. The libido side effect was developed deliberately into bremelanotide
 (Vyleesi), an approved drug for hypoactive sexual desire disorder in women.
 The MC4R pathway became setmelanotide (Imcivree), approved for rare genetic
 obesity syndromes. And the MC1R goal survived in MT-II's older sibling
-Melanotan I, which — as the next section of this site covers — became an
+Melanotan I, which, as the next section of this site covers, became an
 approved photoprotective drug with a very narrow label.
 
 One failed tanning peptide, three approved-drug lineages, zero of them

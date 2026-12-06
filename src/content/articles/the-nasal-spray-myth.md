@@ -7,7 +7,7 @@ updatedDate: 2026-11-23
 cluster: cautionary-tale
 faq:
   - q: "Is a Melanotan II nasal spray safer than injecting?"
-    a: "No. The nasal spray contains the same unapproved peptide, with the same documented harms and the same lack of any tested product behind it. Removing the needle changes the packaging, not the molecule. It also removes the one thing an injection gives you — a known volume — because absorption across the nasal lining is erratic and unmeasured."
+    a: "No. The nasal spray contains the same unapproved peptide, with the same documented harms and the same lack of any tested product behind it. Removing the needle changes the packaging, not the molecule. It also removes the one thing an injection gives you, a known volume, because absorption across the nasal lining is erratic and unmeasured."
   - q: "Does a spray give a gentler, more gradual tan?"
     a: "That is a marketing frame, not a pharmacology. 'Gentle' and 'gradual' describe a dose you can control; a nasal spray is the route where the delivered amount is least knowable, because how much crosses the mucosa versus drips away or is swallowed varies dose to dose. Less control is not more safety."
   - q: "Is the nasal spray legal or approved?"
@@ -20,7 +20,7 @@ Of all the costumes the gray market has stitched for Melanotan II, the
 nasal spray is the one that sells itself as a mercy. No needle, no
 injection, no decision that feels medical. The pitch that rides along
 with it is gentler still: a spray, the story goes, lets the colour come
-up slowly and evenly — beauty developed in time rather than forced —
+up slowly and evenly (beauty developed in time rather than forced)
 where a syringe is crude and all-at-once. It is a persuasive frame. It
 is also backwards. The route that feels gentlest is the one where you
 know least about what you actually received.
@@ -140,12 +140,12 @@ There is a second thing the syringe was never the source of. The
 verification, no regulator who has seen the batch — belongs to the
 supply chain, not the delivery device. A nasal spray from an unknown
 vendor is the same untested reconstitution in a different bottle, now
-with an *added* layer of uncertainty stacked on top: not just what is in
-the liquid, but how much of it ever gets in. Needle-free subtracts the
+with an *added* layer of uncertainty stacked on top: both what is in
+the liquid and how much of it ever gets in. Needle-free subtracts the
 needle and nothing else.
 
-That is the whole of the myth. The nasal spray answers a real fear — of
-the needle, of the moment that feels like a medical act — and answers it
+That is the whole of the myth. The nasal spray answers a real fear (of
+the needle, of the moment that feels like a medical act) and answers it
 by moving the compound to the one route where the delivered amount is
 least knowable. It changes neither the molecule, its unapproved and
 unlawful status, nor the harms on the record. It removes only the single

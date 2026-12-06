@@ -31,7 +31,7 @@ Legitimate-drug and status queries get a `kind: query` page (FAQ first, `serpTit
 
 ## Stack
 
-- Astro 7, static output, near-zero client JS (only privacy-friendly Vercel Web Analytics)
+- Astro 7 prerenders every route at build time with `output: 'static'`. The Vercel adapter packages the static files. Vercel Web Analytics is the only client script.
 - Markdown articles in `src/content/articles/` (schema in `src/content.config.ts`)
 - Original inline-SVG scientific figures (site fonts, no JS), embedded per article
 - Sitemap + per-article JSON-LD

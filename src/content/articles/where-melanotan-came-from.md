@@ -57,6 +57,8 @@ chemists began synthesizing it for a customer base the researchers never
 intended — bodybuilders and tanning enthusiasts injecting an unapproved
 compound on forum advice.
 
+The everyday failure the researchers hoped to solve is still visible in [the SPF tier list](/articles/the-spf-tier-list/).
+
 The founding idea was never disproven. It was orphaned. And that gap between
 what the science proposed and what the market delivered is the reason this
 site exists.

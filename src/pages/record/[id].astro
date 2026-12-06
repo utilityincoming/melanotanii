@@ -7,7 +7,7 @@ import { authorLd, orgRef, recordRef } from '../../data/brand';
 import { jurisdictionLabel } from '../../data/jurisdictions';
 
 export async function getStaticPaths() {
-  const entries = await getCollection('records');
+  const entries = await getCollection('records', ({ data }) => !data.draft);
   return entries.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
 }
 
@@ -16,7 +16,7 @@ const { Content } = await render(entry);
 
 const relatedIds: string[] = entry.data.related ?? [];
 const relatedArticles = relatedIds.length
-  ? (await getCollection('articles')).filter((a) => relatedIds.includes(a.id))
+  ? (await getCollection('articles', ({ data }) => !data.draft)).filter((a) => relatedIds.includes(a.id))
   : [];
 
 const fullTitle = `${entry.data.title} — Tan Lines`;

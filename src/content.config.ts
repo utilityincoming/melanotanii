@@ -20,7 +20,8 @@ const articles = defineCollection({
     draft: z.boolean().default(false),
     // Direct-answer Q&A for the queries this article captures. Rendered as a
     // visible FAQ block and emitted as FAQPage JSON-LD (AEO / AI Overviews).
-    // Answers must obey the non-negotiables: no dosing, no sourcing, harms plain.
+    // Report dosing and sourcing by attribution. Tie numbers to a paper, a regulator,
+    // or explicitly “the forums say”. Never recommend a dose or vendor. State harms plainly.
     faq: z.array(z.object({ q: z.string(), a: z.string() })).min(2).optional(),
     // Labeled primary sources. When present, they render as the article's source list.
     sources: z.array(z.object({ label: z.string(), url: z.string().url() })).optional(),

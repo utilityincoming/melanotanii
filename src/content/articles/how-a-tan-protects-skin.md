@@ -103,7 +103,7 @@ Now hold the two facts together. Melanin is real ultraviolet protection — and
 the people who most need protection are exactly the ones whose skin can't
 produce enough of it on demand, the fair-skinned who burn rather than tan. Add
 the fact that our behavioral defenses fail constantly (sunscreen under-applied,
-forgotten, skipped), and the Arizona logic snaps into focus.
+forgotten, skipped), and the Arizona logic snaps into focus. [The SPF tier list](/articles/the-spf-tier-list/) follows what happens to exposure when the warning burn is slow to arrive.
 
 If you could switch on eumelanin pharmacologically, in the people who can't
 switch it on themselves, you'd be installing the body's own defense precisely

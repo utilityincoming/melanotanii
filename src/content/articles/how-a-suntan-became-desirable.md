@@ -30,6 +30,7 @@ marked you as someone who worked in fields under the sun. Pale was the
 aristocrat's colour. Parasols, long gloves, wide hats, and frankly toxic
 lead-based whiteners were all technologies in service of the same message: *I
 do not have to work in the light.*
+For the older story the beach borrowed, see [the Greek scraper and the Roman sun room](/articles/oil-sand-and-a-room-that-faced-the-sun/).
 
 <figure class="figure">
 <div class="figure-scroll" role="group" tabindex="0" aria-labelledby="tc2">

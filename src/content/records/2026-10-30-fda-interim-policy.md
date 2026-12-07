@@ -5,7 +5,7 @@ eventDate: 2026-10-30
 status: filed
 authority: "US FDA (Federal Register)"
 jurisdiction: us
-sourceUrl: "https://www.federalregister.gov/documents/2026-10-30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances"
+sourceUrl: "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances"
 sourceLabel: "Federal Register 2026-22192 — 'Enforcement Discretion Policy Regarding 503A Compounding Using Certain Peptide Bulk Drug Substances' (published 30 Oct 2026)"
 related: ['is-melanotan-legal']
 draft: false

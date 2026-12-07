@@ -18,10 +18,11 @@ const strandCards = [
 ];
 
 export async function getStaticPaths() {
-  const articles = await getCollection('articles', ({ data }) => !data.draft);
+  const articles = await getCollection('articles');
+  const articleStrands = new Map(articles.map((article) => [article.id, clusterStrand(article.data.cluster)]));
   const records = await getCollection('records', ({ data }) => !data.draft);
   return [
-    ...articles.map((a) => ({
+    ...articles.filter((article) => !article.data.draft).map((a) => ({
       params: { id: a.id },
       props: {
         title: a.data.title,
@@ -34,7 +35,7 @@ export async function getStaticPaths() {
       props: {
         title: entry.data.title,
         threadLabel: entry.data.status === 'filed' ? 'The Record' : 'Scheduled',
-        strand: 'mission',
+        strand: articleStrands.get(entry.data.related?.[0] ?? '') ?? 'mission',
       },
     })),
     ...strandCards.map((card) => ({ params: { id: card.id }, props: card })),

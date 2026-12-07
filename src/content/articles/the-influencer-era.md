@@ -52,33 +52,33 @@ done so little.
 <title id="tc4">How Melanotan II sells in the open</title>
 <desc id="dc4">Two non-overlapping domains, medicines law and cosmetics law, with the product falling in the gap between them. Below, a split: illegal to sell but legal to use.</desc>
 <defs>
-<marker id="ac4" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#A6431F"/></marker>
+<marker id="ac4" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--brand-market)"/></marker>
 </defs>
-<rect x="0" y="0" width="780" height="400" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">How it sells in plain sight</text>
 <text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">A drug marketed as a cosmetic &#8212; slipping past both rulebooks at once.</text>
-<rect x="311" y="104" width="158" height="184" rx="8" fill="#FBEEE8" stroke="#A6431F" stroke-width="1.2" stroke-dasharray="5 4"/>
-<rect x="60" y="120" width="248" height="150" rx="12" fill="#FFFFFF" stroke="#503296" stroke-width="1.5"/>
-<text x="184" y="152" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="#503296">Medicines law</text>
+<rect x="311" y="104" width="158" height="184" rx="8" fill="#FBEEE8" stroke="var(--brand-market)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="60" y="120" width="248" height="150" rx="12" fill="#FFFFFF" stroke="var(--brand-mission)" stroke-width="1.5"/>
+<text x="184" y="152" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="var(--brand-mission)">Medicines law</text>
 <text x="184" y="184" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">An unlicensed drug &#8212;</text>
 <text x="184" y="202" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">illegal to sell as</text>
 <text x="184" y="220" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">a medicine.</text>
-<rect x="472" y="120" width="248" height="150" rx="12" fill="#FFFFFF" stroke="#2F6A52" stroke-width="1.5"/>
-<text x="596" y="152" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="#2F6A52">Cosmetics law</text>
+<rect x="472" y="120" width="248" height="150" rx="12" fill="#FFFFFF" stroke="var(--brand-approval)" stroke-width="1.5"/>
+<text x="596" y="152" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="var(--brand-approval)">Cosmetics law</text>
 <text x="596" y="184" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Doesn&#8217;t cover it &#8212;</text>
 <text x="596" y="202" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">so it skips the checks</text>
 <text x="596" y="220" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">real cosmetics face.</text>
-<rect x="372" y="150" width="36" height="52" rx="6" fill="#EDE7F5" stroke="#503296" stroke-width="1.2"/>
-<rect x="379" y="142" width="22" height="12" rx="2" fill="#503296"/>
-<text x="390" y="230" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="600" fill="#A6431F">sold as a</text>
-<text x="390" y="244" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="600" fill="#A6431F">&#8220;cosmetic&#8221;</text>
-<text x="390" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" fill="#A6431F">falls in the gap</text>
+<rect x="372" y="150" width="36" height="52" rx="6" fill="#EDE7F5" stroke="var(--brand-mission)" stroke-width="1.2"/>
+<rect x="379" y="142" width="22" height="12" rx="2" fill="var(--brand-mission)"/>
+<text x="390" y="230" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="600" fill="var(--brand-market)">sold as a</text>
+<text x="390" y="244" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="600" fill="var(--brand-market)">&#8220;cosmetic&#8221;</text>
+<text x="390" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" fill="var(--brand-market)">falls in the gap</text>
 <line x1="60" y1="312" x2="720" y2="312" stroke="#E4DFD6" stroke-width="1"/>
-<text x="184" y="344" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="#A6431F">Illegal to sell</text>
+<text x="184" y="344" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="var(--brand-market)">Illegal to sell</text>
 <text x="184" y="364" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">(as a medicine)</text>
 <line x1="390" y1="322" x2="390" y2="372" stroke="#E4DFD6" stroke-width="1"/>
-<text x="596" y="344" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="#2F6A52">Legal to use</text>
+<text x="596" y="344" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="var(--brand-approval)">Legal to use</text>
 <text x="596" y="364" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">(the buyer breaks no law)</text>
 </svg>
 </div>

@@ -88,12 +88,12 @@ cannot turn the appearance of a particular patch into an answer for you.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" role="img" aria-labelledby="mouthtimeline mouthdesc">
 <title id="mouthtimeline">A three-month oral-pigmentation follow-up after Melanotan II</title>
 <desc id="mouthdesc">A case-report timeline: brown pigmentation of the gums and inner cheeks was documented during use. The cheeks had started improving after 28 days without it. Three months after stopping, the gums were reduced but still pigmented. One patient's course does not predict anyone else's.</desc>
-<rect x="0" y="0" width="780" height="340" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="340" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="324" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="48" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">The colour did not leave on the drug's schedule</text>
 <text x="40" y="76" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#5A4F44">Observed follow-up from one published case — not a promised recovery timeline.</text>
 <line x1="120" y1="180" x2="688" y2="180" stroke="#C9BEB0" stroke-width="2"/>
-<circle cx="140" cy="180" r="14" fill="#503296"/>
+<circle cx="140" cy="180" r="14" fill="var(--brand-mission)"/>
 <circle cx="412" cy="180" r="14" fill="#A9754C"/>
 <circle cx="660" cy="180" r="14" fill="#A9754C"/>
 <text x="140" y="136" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#17130E">During use</text>
@@ -104,7 +104,7 @@ cannot turn the appearance of a particular patch into an answer for you.
 <text x="412" y="237" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">gums still pigmented</text>
 <text x="660" y="136" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#17130E">Three months after stopping</text>
 <text x="660" y="215" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Gum colour reduced,</text>
-<text x="660" y="237" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#A6431F">but not resolved</text>
+<text x="660" y="237" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">but not resolved</text>
 <text x="40" y="294" font-family="'Archivo',sans-serif" font-size="12" fill="#6E665A">One patient with prior gum pigment, tobacco use and sunbed exposure. Clinical course is individual.</text>
 </svg>
 </div>

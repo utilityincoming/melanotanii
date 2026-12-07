@@ -69,14 +69,14 @@ depends entirely on this result and the one after it.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" aria-labelledby="tvit dvit">
 <title id="tvit">One pigment pathway, three different questions</title>
 <desc id="dvit">Three columns. Left: can the drug repigment skin lost to vitiligo? — the T-VASI50 endpoint CUV105 actually measures, in diagnosed patients. Middle: can it prevent sun damage? — no endpoint, no trial, the general public. Right: can it tan healthy skin cosmetically? — never a clinical endpoint, the gray market's customers. A result on the left answers only the left.</desc>
-<rect x="0" y="0" width="780" height="430" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="430" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="414" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="44" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">One pathway, three different questions</text>
 <text x="40" y="68" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">The same MC1R pigment machinery can be pointed at very different asks. CUV105 is built to answer one.</text>
 <!-- Column 1: repigmentation (measured) -->
-<rect x="40" y="92" width="220" height="282" rx="4" fill="#2F6A52" fill-opacity="0.12" stroke="#2F6A52" stroke-width="1.5"/>
-<text x="54" y="122" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="#2F6A52">Repigment skin that</text>
-<text x="54" y="142" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="#2F6A52">lost its colour?</text>
+<rect x="40" y="92" width="220" height="282" rx="4" fill="var(--brand-approval)" fill-opacity="0.12" stroke="var(--brand-approval)" stroke-width="1.5"/>
+<text x="54" y="122" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="var(--brand-approval)">Repigment skin that</text>
+<text x="54" y="142" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="var(--brand-approval)">lost its colour?</text>
 <text x="54" y="178" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.06em" fill="#3f6a58">WHAT IT MEASURES</text>
 <text x="54" y="198" font-family="'Archivo',sans-serif" font-size="11.5" fill="#3a4a42">T-VASI50 &#8212; &#8805;50% of the</text>
 <text x="54" y="214" font-family="'Archivo',sans-serif" font-size="11.5" fill="#3a4a42">body repigments (F-VASI75</text>
@@ -84,8 +84,8 @@ depends entirely on this result and the one after it.
 <text x="54" y="262" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.06em" fill="#3f6a58">IN WHOM</text>
 <text x="54" y="282" font-family="'Archivo',sans-serif" font-size="11.5" fill="#3a4a42">Diagnosed non-segmental</text>
 <text x="54" y="298" font-family="'Archivo',sans-serif" font-size="11.5" fill="#3a4a42">vitiligo patients</text>
-<rect x="54" y="330" width="178" height="26" rx="13" fill="#2F6A52"/>
-<text x="143" y="347" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#FBFAF7">&#10003; THE CUV105 ENDPOINT</text>
+<rect x="54" y="330" width="178" height="26" rx="13" fill="var(--brand-approval)"/>
+<text x="143" y="347" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="var(--brand-paper)">&#10003; THE CUV105 ENDPOINT</text>
 <!-- Column 2: photoprotection (untested) -->
 <rect x="280" y="92" width="220" height="282" rx="4" fill="none" stroke="#B7AC9C" stroke-width="1.4" stroke-dasharray="5 5"/>
 <text x="294" y="122" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="#6b6456">Prevent sun</text>

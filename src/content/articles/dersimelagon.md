@@ -22,22 +22,22 @@ The FDA application for **dersimelagon** covers two rare diseases in which sunli
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-labelledby="dst dsd">
 <title id="dst">What dersimelagon has cleared, and what it has not</title>
 <desc id="dsd">Three rungs. The oral pill exists and is under FDA review. The label, if it comes, is for two rare light-pain diseases. The cosmetic-tan rung is empty.</desc>
-<rect x="0" y="0" width="780" height="300" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="300" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="284" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">Three rungs. Two occupied.</text>
 <text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">The application covers two light-pain disorders.</text>
-<rect x="40" y="100" width="220" height="150" rx="8" fill="none" stroke="#2F6A52" stroke-width="1.6"/>
-<text x="150" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="#2F6A52">RUNG 1 · OCCUPIED</text>
+<rect x="40" y="100" width="220" height="150" rx="8" fill="none" stroke="var(--brand-approval)" stroke-width="1.6"/>
+<text x="150" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="var(--brand-approval)">RUNG 1 · OCCUPIED</text>
 <text x="150" y="168" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">An oral pill</text>
 <text x="150" y="192" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">under FDA review</text>
 <text x="150" y="214" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">decision due end Feb 2027</text>
-<rect x="280" y="100" width="220" height="150" rx="8" fill="none" stroke="#503296" stroke-width="1.6"/>
-<text x="390" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="#503296">RUNG 2 · THE LABEL</text>
+<rect x="280" y="100" width="220" height="150" rx="8" fill="none" stroke="var(--brand-mission)" stroke-width="1.6"/>
+<text x="390" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="var(--brand-mission)">RUNG 2 · THE LABEL</text>
 <text x="390" y="168" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">EPP and XLP</text>
 <text x="390" y="192" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">rare light-pain diseases</text>
 <text x="390" y="214" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">specialist indications</text>
-<rect x="520" y="100" width="220" height="150" rx="8" fill="none" stroke="#A6431F" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="630" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="#A6431F">RUNG 3 · EMPTY</text>
+<rect x="520" y="100" width="220" height="150" rx="8" fill="none" stroke="var(--brand-market)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="630" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="var(--brand-market)">RUNG 3 · EMPTY</text>
 <text x="630" y="168" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">A cosmetic tan</text>
 <text x="630" y="192" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">nobody is filing for this</text>
 <text x="630" y="214" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">no cosmetic application</text>

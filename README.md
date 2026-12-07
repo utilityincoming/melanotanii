@@ -45,6 +45,7 @@ npm run build    # static output in dist/
 ```
 
 ## Adding an article
+The [visual standard](docs/VISUAL.md) covers the palette, typography, figures and social cards.
 
 Bring a draft through the [voice review](docs/VOICE.md) and compare it with the [three published examples](docs/VOICE-EXAMPLES.md).
 

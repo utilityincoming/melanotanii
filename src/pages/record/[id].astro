@@ -57,7 +57,7 @@ const breadcrumbLd = {
 };
 ---
 
-<Base title={pageTitle} description={description} ogImage={`/og/record-${entry.id}.png`} ogType="article">
+<Base title={pageTitle} description={description} ogImage={`/og/record-${entry.id}.png`} ogType="article" ogImageAlt={`${entry.data.title} · The Record`}>
   <script type="application/ld+json" set:html={JSON.stringify(recordLd)} is:inline />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} is:inline />
   <article class="entry-page">

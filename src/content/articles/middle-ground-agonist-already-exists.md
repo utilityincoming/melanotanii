@@ -1,5 +1,5 @@
 ---
-title: "Why the Scenesse approval stopped at a rare disease"
+title: "Melanotan I made it to the clinic"
 serpTitle: "Scenesse (afamelanotide): the approved sun drug"
 description: "Afamelanotide (Scenesse) is an approved melanocortin drug that protects skin from light — locked in a rare-disease label. Why, and what a breakout would take."
 pubDate: 2026-08-18

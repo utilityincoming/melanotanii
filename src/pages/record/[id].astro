@@ -2,6 +2,7 @@
 // One record entry: date, authority, what the document says, and the document
 // itself. No argument, no advice — the file speaks through its primary source.
 import { getCollection, render } from 'astro:content';
+import { Picture } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import { authorLd, orgRef, recordRef } from '../../data/brand';
 import { jurisdictionLabel } from '../../data/jurisdictions';
@@ -78,6 +79,14 @@ const breadcrumbLd = {
         <strong>{entry.data.when}</strong> &middot; {entry.data.authority}
       </p>
 
+      {entry.data.illustration && (
+        <figure class="entry-plate">
+          <Picture src={entry.data.illustration.src} alt={entry.data.illustration.alt}
+            formats={['avif', 'webp']} fallbackFormat="webp" widths={[360, 640, 1080]}
+            sizes="(min-width: 44rem) 40rem, 90vw" width={1080} height={720} />
+          <figcaption>{entry.data.illustration.caption} <a href={entry.data.sourceUrl}>Source document</a></figcaption>
+        </figure>
+      )}
       <div class="prose entry-body">
         <Content />
       </div>
@@ -129,6 +138,9 @@ const breadcrumbLd = {
       padding-bottom: 1.25rem; border-bottom: 1px solid var(--line);
     }
     .meta-line strong { color: var(--ink); font-weight: 600; }
+    .entry-plate { margin: 0 0 2rem; }
+    .entry-plate :global(img) { display: block; width: 100%; height: auto; }
+    .entry-plate figcaption { padding-top: .6rem; color: var(--ink-soft); font-size: .85rem; }
     .entry-body { font-size: 1.02rem; line-height: 1.7; }
     .entry-body :global(p) { margin: 0 0 1.1rem; }
     .entry-body :global(a) { color: inherit; text-decoration: underline; text-decoration-color: rgba(166, 67, 31, 0.4); text-underline-offset: 3px; }

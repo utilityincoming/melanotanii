@@ -39,7 +39,12 @@ const articles = defineCollection({
 // (with a date) when the event lands.
 const records = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/records' }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
+    illustration: z.object({
+      src: image(),
+      alt: z.string(),
+      caption: z.string(),
+    }).optional(),
     title: z.string(),
     // Human date phrasing ("by end of February 2027"); eventDate drives sorting.
     when: z.string(),

@@ -29,36 +29,36 @@ regulator will let healthy people take the drug. The gray market never
 needed one. An approved general-public agonist cannot exist without one.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="ts1">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="ts1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="ts1 ds1">
 <title id="ts1">The molecule and the checkbook</title>
 <desc id="ds1">Two non-overlapping boxes: Clinuvel has the approved photoprotective and a rare-disease P&amp;L; GLP-1 sponsors have outcomes-trial budgets. The general-public sun drug sits in the gap. A third empty chair is public prevention funding.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">The molecule and the checkbook</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">They do not live at the same address.</text>
-<rect x="40" y="96" width="280" height="168" rx="10" fill="#FFFFFF" stroke="var(--brand-approval)" stroke-width="1.5"/>
-<text x="180" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-approval)">HAS THE DRUG</text>
-<text x="180" y="158" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">Clinuvel</text>
-<text x="180" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">~$61m from EPP implants</text>
-<text x="180" y="204" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">more than 90% of product sales</text>
-<text x="180" y="222" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">paying for vitiligo + cosmetics</text>
-<text x="180" y="244" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-approval)">not a prevention NDA</text>
-<rect x="460" y="96" width="280" height="168" rx="10" fill="#FFFFFF" stroke="var(--brand-mission)" stroke-width="1.5"/>
-<text x="600" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-mission)">HAS THE TRIAL</text>
-<text x="600" y="158" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">GLP-1 sponsors</text>
-<text x="600" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">SELECT: 804 sites, 41 countries</text>
-<text x="600" y="204" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Novo paid because insurers might</text>
-<text x="600" y="222" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">no melanocortin franchise</text>
-<text x="600" y="244" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-mission)">not this molecule</text>
-<rect x="332" y="130" width="116" height="100" rx="8" fill="#FBEEE8" stroke="var(--brand-market)" stroke-width="1.3" stroke-dasharray="5 4"/>
-<text x="390" y="172" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="var(--brand-market)">THE GAP</text>
-<text x="390" y="194" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#17130E">a sun drug for</text>
-<text x="390" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#17130E">ordinary skin</text>
-<line x1="40" y1="292" x2="740" y2="292" stroke="#E4DFD6"/>
-<text x="390" y="322" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Third chair: a public prevention funder</text>
-<text x="390" y="348" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Tamoxifen had one. A melanocortin photoprotective does not.</text>
-<text x="390" y="370" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">The empty chair is also an answer.</text>
+<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="46" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">The molecule and the checkbook</text>
+<text x="40" y="70" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">They do not live at the same address.</text>
+<rect x="40" y="96" width="280" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--brand-approval)" stroke-width="1.5"/>
+<text x="180" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-approval)">HAS THE DRUG</text>
+<text x="180" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--brand-ink)">Clinuvel</text>
+<text x="180" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">~$61m from EPP implants</text>
+<text x="180" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">more than 90% of product sales</text>
+<text x="180" y="222" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">paying for vitiligo + cosmetics</text>
+<text x="180" y="244" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-approval)">not a prevention NDA</text>
+<rect x="460" y="96" width="280" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.5"/>
+<text x="600" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-mission)">HAS THE TRIAL</text>
+<text x="600" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--brand-ink)">GLP-1 sponsors</text>
+<text x="600" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">SELECT: 804 sites, 41 countries</text>
+<text x="600" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Novo paid because insurers might</text>
+<text x="600" y="222" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">no melanocortin franchise</text>
+<text x="600" y="244" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-mission)">not this molecule</text>
+<rect x="332" y="130" width="116" height="100" rx="8" fill="var(--brand-paper)" stroke="var(--brand-market)" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="390" y="172" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--brand-market)">THE GAP</text>
+<text x="390" y="194" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-ink)">a sun drug for</text>
+<text x="390" y="210" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-ink)">ordinary skin</text>
+<line x1="40" y1="292" x2="740" y2="292" stroke="var(--pigment-1)"/>
+<text x="390" y="322" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Third chair: a public prevention funder</text>
+<text x="390" y="348" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">Tamoxifen had one. A melanocortin photoprotective does not.</text>
+<text x="390" y="370" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">The empty chair is also an answer.</text>
 </svg>
 </div>
 <figcaption>Two balance sheets, no overlap. The company that owns the approved photoprotective peptide cannot fund a general-public outcomes trial. The companies that can fund one do not own the peptide. Public prevention money has done this job before, for other drugs. Not this one.</figcaption>

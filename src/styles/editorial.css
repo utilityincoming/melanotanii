@@ -15,8 +15,6 @@
   --figure-paper: var(--brand-paper);
   --figure-rule: #dcd5cc;
   --pigment-scale: linear-gradient(90deg, var(--pigment-1), var(--pigment-2), var(--pigment-3), var(--pigment-4), var(--pigment-5), var(--pigment-6));
-  --font-display: 'Spectral', Georgia, serif;
-  --font-body: 'Archivo', system-ui, sans-serif;
   --space-section: clamp(2.75rem, 6vw, 5.5rem);
   --gutter: clamp(1rem, 3.5vw, 2.75rem);
   --radius: 0.45rem;
@@ -193,14 +191,11 @@ h1, h2, h3 {
   .foot-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Update the legacy line-art ink without recoloring data-bearing pigment swatches. */
-.prose figure svg [stroke="#E4DFD6" i] { stroke: var(--figure-rule); }
-
 /* Keep the original plate labels legible on narrow screens. */
 .figure-scroll { display: contents; }
 @media (max-width: 40rem) {
   .figure-scroll { display: block; overflow-x: auto; }
-  .prose figure .figure-scroll svg { min-width: 44rem; }
+  .prose figure .figure-scroll svg { min-width: var(--plate-width, 44rem); }
   .figure-scroll:focus-visible { outline: 2px solid var(--uv); outline-offset: -2px; }
 }
 

@@ -28,26 +28,26 @@ The code **PT-141** appears in the development history of Vyleesi and on researc
 | Indication | HSDD in premenopausal women; not for men or sexual performance | None | [FDA label, 2019](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210557s000lbl.pdf) |
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="ptt">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="ptt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 280" role="img" aria-labelledby="ptt ptd">
 <title id="ptt">PT-141 and Melanotan II, separated by approval</title>
 <desc id="ptd">Left: Vyleesi, an FDA-approved prescription for one sexual-desire disorder. Right: Melanotan II, approved for nothing. The research-chemical code PT-141 does not make a vial into the prescription.</desc>
 <rect x="0" y="0" width="780" height="280" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="264" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">One origin. Two legal objects.</text>
-<line x1="390" y1="78" x2="390" y2="248" stroke="#E4DFD6"/>
-<text x="200" y="108" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">Vyleesi</text>
-<text x="200" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-approval)">bremelanotide · FDA, June 2019</text>
-<text x="200" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">one labeled indication</text>
-<text x="200" y="188" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">a prescription, a manufacturer</text>
-<text x="200" y="212" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">sexual-desire disorder</text>
-<text x="200" y="236" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">dispensed on prescription</text>
-<text x="575" y="108" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">Melanotan II</text>
-<text x="575" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">approved for nothing</text>
-<text x="575" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">no label that holds</text>
-<text x="575" y="188" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">sold as a tan, a spray, a "peptide"</text>
-<text x="575" y="212" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">not a stand-in for Vyleesi</text>
-<text x="575" y="236" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">marketed under a research code</text>
+<rect x="8" y="8" width="764" height="264" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">One origin. Two legal objects.</text>
+<line x1="390" y1="78" x2="390" y2="248" stroke="var(--pigment-1)"/>
+<text x="200" y="108" text-anchor="middle" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--brand-ink)">Vyleesi</text>
+<text x="200" y="132" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-approval)">bremelanotide · FDA, June 2019</text>
+<text x="200" y="164" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-ink)">one labeled indication</text>
+<text x="200" y="188" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">a prescription, a manufacturer</text>
+<text x="200" y="212" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">sexual-desire disorder</text>
+<text x="200" y="236" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">dispensed on prescription</text>
+<text x="575" y="108" text-anchor="middle" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--brand-ink)">Melanotan II</text>
+<text x="575" y="132" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">approved for nothing</text>
+<text x="575" y="164" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-ink)">no label that holds</text>
+<text x="575" y="188" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">sold as a tan, a spray, a "peptide"</text>
+<text x="575" y="212" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">not a stand-in for Vyleesi</text>
+<text x="575" y="236" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">marketed under a research code</text>
 </svg>
 </div>
 <figcaption>Vyleesi is a prescription with one indication. Melanotan II has none. A website using the old code PT-141 has not become the prescription by changing the name.</figcaption>

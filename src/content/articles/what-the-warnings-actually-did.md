@@ -26,46 +26,46 @@ the missing approved drug, and they cannot police a molecule that keeps
 changing costume.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="te1">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="te1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" aria-labelledby="te1 de1">
 <title id="te1">What Melanotan II enforcement can reach</title>
 <desc id="de1">Four rungs of enforcement — listings, parcels, named sellers, and the strictest ban — with the form-factor change sitting underneath, out of reach.</desc>
 <rect x="0" y="0" width="780" height="430" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="414" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">What enforcement can reach</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Named supply is expensive to be. Anonymous demand is not.</text>
-<rect x="40" y="96" width="168" height="168" rx="10" fill="#FFFFFF" stroke="#E4DFD6"/>
-<text x="124" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#5A4F44">LISTINGS</text>
-<text x="124" y="160" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Cheap to kill.</text>
-<text x="124" y="184" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Ireland pulled 500</text>
-<text x="124" y="202" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">in a year. They</text>
-<text x="124" y="220" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">come back overnight.</text>
-<rect x="220" y="96" width="168" height="168" rx="10" fill="#FFFFFF" stroke="#E4DFD6"/>
-<text x="304" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#5A4F44">PARCELS</text>
-<text x="304" y="160" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Visible at the</text>
-<text x="304" y="182" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">border.</text>
-<text x="304" y="214" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Norway stopped ~2,500</text>
-<text x="304" y="232" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">units. Most destroyed,</text>
-<text x="304" y="250" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">not prosecuted.</text>
-<rect x="400" y="96" width="168" height="168" rx="10" fill="#FFFFFF" stroke="var(--brand-market)" stroke-width="1.4"/>
-<text x="484" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-market)">NAMED SELLERS</text>
-<text x="484" y="160" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">This is where</text>
-<text x="484" y="182" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">a fine lands.</text>
-<text x="484" y="214" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">$101,412, paid.</text>
-<text x="484" y="232" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">One U.S. felony.</text>
-<text x="484" y="250" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Then the name changes.</text>
-<rect x="580" y="96" width="160" height="168" rx="10" fill="#FBEEE8" stroke="var(--brand-market)" stroke-width="1.4"/>
-<text x="660" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-market)">THE WALL</text>
-<text x="660" y="160" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Prescription-only.</text>
-<text x="660" y="190" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Australia, since 2018.</text>
-<text x="660" y="208" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">No approved product:</text>
-<text x="660" y="226" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">every vial in circulation</text>
-<text x="660" y="244" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">is unlawful supply.</text>
-<line x1="40" y1="292" x2="740" y2="292" stroke="#E4DFD6" stroke-width="1"/>
-<rect x="40" y="312" width="700" height="88" rx="10" fill="#FFFFFF" stroke="var(--brand-mission)" stroke-width="1.4" stroke-dasharray="5 4"/>
-<text x="390" y="348" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="var(--brand-mission)">The form-factor change sits underneath all four</text>
-<text x="390" y="374" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">An injectable is a medicine. A nasal spray, sold as a cosmetic, often is not.</text>
-<text x="390" y="394" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">That is why the 2010s playbook stopped working on the 2020s product.</text>
+<rect x="8" y="8" width="764" height="414" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="46" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">What enforcement can reach</text>
+<text x="40" y="70" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">Named supply is expensive to be. Anonymous demand is not.</text>
+<rect x="40" y="96" width="168" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--pigment-1)"/>
+<text x="124" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-soft)">LISTINGS</text>
+<text x="124" y="160" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Cheap to kill.</text>
+<text x="124" y="184" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Ireland pulled 500</text>
+<text x="124" y="202" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">in a year. They</text>
+<text x="124" y="220" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">come back overnight.</text>
+<rect x="220" y="96" width="168" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--pigment-1)"/>
+<text x="304" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-soft)">PARCELS</text>
+<text x="304" y="160" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Visible at the</text>
+<text x="304" y="182" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">border.</text>
+<text x="304" y="214" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Norway stopped ~2,500</text>
+<text x="304" y="232" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">units. Most destroyed,</text>
+<text x="304" y="250" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">not prosecuted.</text>
+<rect x="400" y="96" width="168" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--brand-market)" stroke-width="1.4"/>
+<text x="484" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-market)">NAMED SELLERS</text>
+<text x="484" y="160" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">This is where</text>
+<text x="484" y="182" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">a fine lands.</text>
+<text x="484" y="214" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">$101,412, paid.</text>
+<text x="484" y="232" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">One U.S. felony.</text>
+<text x="484" y="250" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Then the name changes.</text>
+<rect x="580" y="96" width="160" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--brand-market)" stroke-width="1.4"/>
+<text x="660" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-market)">THE WALL</text>
+<text x="660" y="160" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Prescription-only.</text>
+<text x="660" y="190" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Australia, since 2018.</text>
+<text x="660" y="208" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">No approved product:</text>
+<text x="660" y="226" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">every vial in circulation</text>
+<text x="660" y="244" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">is unlawful supply.</text>
+<line x1="40" y1="292" x2="740" y2="292" stroke="var(--pigment-1)" stroke-width="1"/>
+<rect x="40" y="312" width="700" height="88" rx="10" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="390" y="348" text-anchor="middle" font-family="var(--font-display)" font-size="16" font-weight="600" fill="var(--brand-mission)">The form-factor change sits underneath all four</text>
+<text x="390" y="374" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-ink)">An injectable is a medicine. A nasal spray, sold as a cosmetic, often is not.</text>
+<text x="390" y="394" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">That is why the 2010s playbook stopped working on the 2020s product.</text>
 </svg>
 </div>
 <figcaption>Four things a regulator can actually do. Listings and parcels are cheap to replace. Named sellers can be fined or, once, imprisoned. Australia walled off lawful supply. Underneath all of it: a spray that no longer counts as a medicine.</figcaption>

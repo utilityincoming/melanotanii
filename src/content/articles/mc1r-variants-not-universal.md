@@ -24,46 +24,46 @@ the receptor actually is, in living populations, and what that does to the
 dream of a tanning drug for the people who burn.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="tv1">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tv1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" role="img" aria-labelledby="tv1 dv1">
 <title id="tv1">MC1R is a spectrum, not a switch</title>
 <desc id="dv1">Four genotypes from wild-type through weak r alleles and mixed R/r to strong R/R. Red hair concentrates at the far end; melanoma risk and poor tanning start earlier.</desc>
 <rect x="0" y="0" width="780" height="420" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="404" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">A dimmer, not a switch</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Red hair is the last stop. Risk and poor tanning start several stops earlier.</text>
-<rect x="40" y="96" width="162" height="188" rx="10" fill="#FFFFFF" stroke="var(--brand-approval)" stroke-width="1.4"/>
-<text x="121" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em" fill="var(--brand-approval)">+/+</text>
-<text x="121" y="158" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Wild-type</text>
-<text x="121" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Receptor answers.</text>
-<text x="121" y="204" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Skin can tan.</text>
-<text x="121" y="238" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-approval)">Least medical need.</text>
-<text x="121" y="256" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-approval)">Drug would work.</text>
-<rect x="218" y="96" width="162" height="188" rx="10" fill="#FFFFFF" stroke="#E4DFD6"/>
-<text x="299" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em" fill="#6E665A">r / r  or  r / +</text>
-<text x="299" y="158" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Weak alleles</text>
-<text x="299" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">V60L, V92M,</text>
-<text x="299" y="204" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">R163Q. Common.</text>
-<text x="299" y="238" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Almost never red.</text>
-<text x="299" y="256" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Still some extra risk.</text>
-<rect x="396" y="96" width="162" height="188" rx="10" fill="#FFFFFF" stroke="var(--brand-mission)" stroke-width="1.4"/>
-<text x="477" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em" fill="var(--brand-mission)">R / r  or  R / +</text>
-<text x="477" y="158" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">One strong copy</text>
-<text x="477" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Mostly not red hair.</text>
-<text x="477" y="204" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Fairer. Freckles.</text>
-<text x="477" y="238" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-mission)">The hidden majority</text>
-<text x="477" y="256" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-mission)">a drug would meet.</text>
-<rect x="574" y="96" width="166" height="188" rx="10" fill="#FBEEE8" stroke="var(--brand-market)" stroke-width="1.5"/>
-<text x="657" y="128" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em" fill="var(--brand-market)">R / R</text>
-<text x="657" y="158" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Two strong copies</text>
-<text x="657" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Red hair often.</text>
-<text x="657" y="204" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Burns. Highest risk.</text>
-<text x="657" y="238" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">The keyhole itself</text>
-<text x="657" y="256" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">is the malfunction.</text>
-<line x1="40" y1="312" x2="740" y2="312" stroke="#E4DFD6"/>
-<text x="390" y="344" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Need and response run in opposite directions</text>
-<text x="390" y="372" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">The people a photoprotective agonist would most help are partly</text>
-<text x="390" y="392" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">the people whose receptor answers it least. That is not a rounding error.</text>
+<rect x="8" y="8" width="764" height="404" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="46" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">A dimmer, not a switch</text>
+<text x="40" y="70" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">Red hair is the last stop. Risk and poor tanning start several stops earlier.</text>
+<rect x="40" y="96" width="162" height="188" rx="10" fill="var(--brand-paper)" stroke="var(--brand-approval)" stroke-width="1.4"/>
+<text x="121" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" letter-spacing="0.06em" fill="var(--brand-approval)">+/+</text>
+<text x="121" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Wild-type</text>
+<text x="121" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Receptor answers.</text>
+<text x="121" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Skin can tan.</text>
+<text x="121" y="238" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-approval)">Least medical need.</text>
+<text x="121" y="256" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-approval)">Drug would work.</text>
+<rect x="218" y="96" width="162" height="188" rx="10" fill="var(--brand-paper)" stroke="var(--pigment-1)"/>
+<text x="299" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" letter-spacing="0.06em" fill="var(--brand-soft)">r / r  or  r / +</text>
+<text x="299" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Weak alleles</text>
+<text x="299" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">V60L, V92M,</text>
+<text x="299" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">R163Q. Common.</text>
+<text x="299" y="238" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Almost never red.</text>
+<text x="299" y="256" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Still some extra risk.</text>
+<rect x="396" y="96" width="162" height="188" rx="10" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.4"/>
+<text x="477" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" letter-spacing="0.06em" fill="var(--brand-mission)">R / r  or  R / +</text>
+<text x="477" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">One strong copy</text>
+<text x="477" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Mostly not red hair.</text>
+<text x="477" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Fairer. Freckles.</text>
+<text x="477" y="238" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-mission)">The hidden majority</text>
+<text x="477" y="256" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-mission)">a drug would meet.</text>
+<rect x="574" y="96" width="166" height="188" rx="10" fill="var(--brand-paper)" stroke="var(--brand-market)" stroke-width="1.5"/>
+<text x="657" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" letter-spacing="0.06em" fill="var(--brand-market)">R / R</text>
+<text x="657" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Two strong copies</text>
+<text x="657" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Red hair often.</text>
+<text x="657" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Burns. Highest risk.</text>
+<text x="657" y="238" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">The keyhole itself</text>
+<text x="657" y="256" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">is the malfunction.</text>
+<line x1="40" y1="312" x2="740" y2="312" stroke="var(--pigment-1)"/>
+<text x="390" y="344" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Need and response run in opposite directions</text>
+<text x="390" y="372" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">The people a photoprotective agonist would most help are partly</text>
+<text x="390" y="392" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">the people whose receptor answers it least. That is not a rounding error.</text>
 </svg>
 </div>
 <figcaption>Four stops on one gene. Wild-type skin can tan and needs the drug least. Strong R/R genotypes burn and may not answer an agonist at all, because the protein is missing from the cell surface or cannot couple. Between them: the quiet majority a future trial would actually enroll.</figcaption>

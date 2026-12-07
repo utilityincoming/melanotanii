@@ -8,6 +8,10 @@ jurisdiction: eu
 sourceUrl: "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse"
 sourceLabel: "EMA — SCENESSE European public assessment report"
 related: ['scenesse']
+illustration:
+  src: "../../assets/editorial/scenesse-sunlight-diary.webp"
+  alt: "Sunlight cuts diagonally across an open lined notebook. A pencil rests on the sunlit page."
+  caption: "In the study described by the EMA, participants kept daily records of time spent in direct sunlight without pain."
 draft: false
 ---
 

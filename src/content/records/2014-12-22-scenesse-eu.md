@@ -8,10 +8,6 @@ jurisdiction: eu
 sourceUrl: "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse"
 sourceLabel: "EMA — SCENESSE European public assessment report"
 related: ['scenesse']
-illustration:
-  src: "../../assets/editorial/scenesse-sunlight-diary.webp"
-  alt: "Sunlight cuts diagonally across an open lined notebook. A pencil rests on the sunlit page."
-  caption: "In the study described by the EMA, participants kept daily records of time spent in direct sunlight without pain."
 draft: false
 ---
 
@@ -20,6 +16,15 @@ opinion adopted on 23 October 2014: SCENESSE (afamelanotide 16 mg), a
 subcutaneous implant, authorised for the prevention of phototoxicity in
 adults with erythropoietic protoporphyria (EPP). Orphan designation;
 authorised under exceptional circumstances.
+
+<figure class="sunlight-trial" aria-labelledby="trial-heading">
+  <small>Clinical evidence · EMA assessment</small>
+  <h2 id="trial-heading">Time in direct sunlight without pain</h2>
+  <p>Average hours per participant over six months</p>
+  <div class="trial-row"><span>Scenesse</span><span class="trial-track" aria-hidden="true"><i style="--hours:116"></i></span><strong>116 h</strong></div>
+  <div class="trial-row"><span>Placebo</span><span class="trial-track" aria-hidden="true"><i style="--hours:61"></i></span><strong>61 h</strong></div>
+  <figcaption>The EMA describes one study of 93 people with EPP who kept daily exposure records. <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse">EMA study summary</a></figcaption>
+</figure>
 
 Afamelanotide is a melanocortin-1 receptor agonist — the same receptor
 Melanotan II hits. The implant is administered by a trained health-care

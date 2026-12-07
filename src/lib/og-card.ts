@@ -1,3 +1,4 @@
+import { cardHeadline } from './card-headline.mjs';
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { readFileSync } from 'node:fs';
@@ -15,9 +16,6 @@ export interface OgCardInput {
   threadLabel: string;
   strand: Strand;
 }
-
-// The longest live headline is a 115-character written answer to Parliament.
-const titleLimit = 115;
 
 function titleSize(title: string): number {
   if (title.length > 86) return 50;
@@ -38,7 +36,8 @@ function strandRule(strand: Strand) {
 }
 
 export async function renderOgCard({ title, threadLabel, strand }: OgCardInput): Promise<Buffer> {
-  const headline = title.length > titleLimit ? title.slice(0, titleLimit - 1).trimEnd() + '…' : title;
+  const headline = cardHeadline(title);
+  const size = titleSize(headline);
   const accent = palette[strand];
   const tree = {
     type: 'div',
@@ -51,7 +50,7 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
         { type: 'div', props: { style: { fontFamily: 'Archivo', fontSize: 24, letterSpacing: 3, color: accent, textTransform: 'uppercase' }, children: threadLabel } },
         { type: 'img', props: { src: strandRule(strand), width: 392, height: 34, style: { marginTop: 20 } } },
         { type: 'div', props: { style: {
-          marginTop: 38, marginLeft: 4, maxWidth: 1006, fontSize: titleSize(headline), lineHeight: 1.1,
+          marginTop: 38, marginLeft: 4, maxWidth: 1006, maxHeight: 300, lineClamp: Math.floor(300 / (1.1 * size)), fontSize: size, lineHeight: 1.1,
           letterSpacing: -0.8, fontWeight: 600,
         }, children: headline } },
         { type: 'div', props: { style: {

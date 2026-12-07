@@ -5,6 +5,7 @@ import { getCollection, render } from 'astro:content';
 import { Picture } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import { authorLd, orgRef, recordRef } from '../../data/brand';
+import { clusterStrand, strandLabel } from '../../data/clusters';
 import { jurisdictionLabel } from '../../data/jurisdictions';
 
 export async function getStaticPaths() {
@@ -19,6 +20,9 @@ const relatedIds: string[] = entry.data.related ?? [];
 const relatedArticles = relatedIds.length
   ? (await getCollection('articles', ({ data }) => !data.draft)).filter((a) => relatedIds.includes(a.id))
   : [];
+
+const firstRelated = relatedArticles.find((article) => article.id === relatedIds[0]);
+const cardStrand = firstRelated ? clusterStrand(firstRelated.data.cluster) : 'mission';
 
 const fullTitle = `${entry.data.title} — Tan Lines`;
 const pageTitle = fullTitle.length <= 70 ? fullTitle : `${entry.data.title.slice(0, 56).replace(/\s+\S*$/, '')}… — Tan Lines`;
@@ -58,7 +62,7 @@ const breadcrumbLd = {
 };
 ---
 
-<Base title={pageTitle} description={description} ogImage={`/og/record-${entry.id}.png`} ogType="article" ogImageAlt={`${entry.data.title} · The Record`}>
+<Base title={pageTitle} description={description} ogImage={`/og/record-${entry.id}.png`} ogType="article" ogImageAlt={`${entry.data.title} · ${strandLabel(cardStrand)}`}>
   <script type="application/ld+json" set:html={JSON.stringify(recordLd)} is:inline />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} is:inline />
   <article class="entry-page">

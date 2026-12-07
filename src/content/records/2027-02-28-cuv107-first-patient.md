@@ -5,7 +5,7 @@ eventDate: 2027-02-28
 status: scheduled
 authority: "CLINUVEL Pharmaceuticals (ASX: CUV)"
 jurisdiction: global
-sourceUrl: "https://www.clinuvel.com/wp-content/uploads/2026-11-20261106-agm2026-managing-director-address.pdf"
+sourceUrl: "https://www.clinuvel.com/wp-content/uploads/2026/11/20261106-agm2026-managing-director-address.pdf"
 sourceLabel: "CLINUVEL — Managing Director's address to the 2026 Annual General Meeting (6 Nov 2026)"
 related: ['the-vitiligo-readout']
 draft: false

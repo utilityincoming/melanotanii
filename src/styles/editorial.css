@@ -1,20 +1,20 @@
 /* Shared editorial palette. Figure plates retain a light paper surface in both themes. */
 :root {
   color-scheme: light dark;
-  --paper: #FBFAF7;
+  --paper: var(--brand-paper);
   --surface: #fffdf9;
   --surface-raised: #f1ece4;
-  --ink: #201d29;
-  --ink-soft: #57525d;
+  --ink: var(--brand-ink);
+  --ink-soft: var(--brand-soft);
   --body: var(--ink-soft);
   --line: #dcd5cc;
-  --uv: #414077;
+  --uv: var(--brand-mission);
   --strand-mission: var(--uv);
-  --caution: #8e472f;
-  --approved: #2f6256;
-  --figure-paper: #fbfaf7;
+  --caution: var(--brand-market);
+  --approved: var(--brand-approval);
+  --figure-paper: var(--brand-paper);
   --figure-rule: #dcd5cc;
-  --pigment-scale: linear-gradient(90deg, #f3dcc8, #e4b98f, #c08a5a, #8a5a34, #55351d, #241a12);
+  --pigment-scale: linear-gradient(90deg, var(--pigment-1), var(--pigment-2), var(--pigment-3), var(--pigment-4), var(--pigment-5), var(--pigment-6));
   --font-display: 'Spectral', Georgia, serif;
   --font-body: 'Archivo', system-ui, sans-serif;
   --space-section: clamp(2.75rem, 6vw, 5.5rem);
@@ -206,12 +206,6 @@ h1, h2, h3 {
 .site-footer .foot-record a:hover { color: var(--uv); text-decoration: underline; text-underline-offset: 3px; }
 
 /* Update the legacy line-art ink without recoloring data-bearing pigment swatches. */
-.prose figure svg [fill="#503296" i] { fill: #414077; }
-.prose figure svg [stroke="#503296" i] { stroke: #414077; }
-.prose figure svg [fill="#A6431F" i] { fill: #8e472f; }
-.prose figure svg [stroke="#A6431F" i] { stroke: #8e472f; }
-.prose figure svg [fill="#2F6A52" i] { fill: #2f6256; }
-.prose figure svg [stroke="#2F6A52" i] { stroke: #2f6256; }
 .prose figure svg [stroke="#E4DFD6" i] { stroke: var(--figure-rule); }
 
 /* Keep the original plate labels legible on narrow screens. */
@@ -221,3 +215,7 @@ h1, h2, h3 {
   .prose figure .figure-scroll svg { min-width: 44rem; }
   .figure-scroll:focus-visible { outline: 2px solid var(--uv); outline-offset: -2px; }
 }
+
+/* Preserve the figure's coordinate scale for small type and horizontally scroll on narrow screens. */
+.prose .figure-scroll:has(.mole-plate) { display: block; overflow-x: auto; }
+.prose .figure-scroll .mole-plate { min-width: 780px; }

@@ -165,7 +165,7 @@ research into the present tense of fact. What remains is the caption.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 484" role="img" aria-labelledby="pct pcd">
 <title id="pct">How a qualified finding becomes a skin-cancer prevention caption</title>
 <desc id="pcd">A three-stage diagram. At the top, the careful 2024 Böhm review finding: melanocortin photoprotection may reduce melanoma risk but does not prevent melanoma, shown only in the lab and never tested in people for this purpose — with those four qualifiers highlighted. In the middle, the four qualifiers are struck out. At the bottom, once the hedges are deleted and the tense shifted from research to fact, what remains is the caption: Melanotan prevents skin cancer.</desc>
-<rect x="0" y="0" width="820" height="484" fill="#FBFAF7"/>
+<rect x="0" y="0" width="820" height="484" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="468" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="36" y="44" font-family="'Spectral',Georgia,serif" font-size="21" font-weight="600" fill="#17130E">How a qualified finding becomes a caption</text>
 <text x="36" y="66" font-family="'Archivo',sans-serif" font-size="12.5" fill="#5A4F44">Start with the one true thing. Delete every qualifier. Shift the tense. What&#8217;s left is the post.</text>
@@ -179,27 +179,27 @@ research into the present tense of fact. What remains is the caption.
 <text x="36" y="216" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">Delete the four qualifiers:</text>
 <!-- chips -->
 <g font-family="'Archivo',sans-serif" font-size="11.5">
-<rect x="36" y="226" width="175" height="38" rx="6" fill="#FBFAF7" stroke="#E4DFD6"/>
+<rect x="36" y="226" width="175" height="38" rx="6" fill="var(--brand-paper)" stroke="#E4DFD6"/>
 <text x="123" y="250" text-anchor="middle" fill="#6E665A">may reduce</text>
-<line x1="60" y1="246" x2="187" y2="246" stroke="#A6431F" stroke-width="1.4"/>
-<rect x="227" y="226" width="175" height="38" rx="6" fill="#FBFAF7" stroke="#E4DFD6"/>
+<line x1="60" y1="246" x2="187" y2="246" stroke="var(--brand-market)" stroke-width="1.4"/>
+<rect x="227" y="226" width="175" height="38" rx="6" fill="var(--brand-paper)" stroke="#E4DFD6"/>
 <text x="314" y="250" text-anchor="middle" fill="#6E665A">does not prevent</text>
-<line x1="251" y1="246" x2="378" y2="246" stroke="#A6431F" stroke-width="1.4"/>
-<rect x="418" y="226" width="175" height="38" rx="6" fill="#FBFAF7" stroke="#E4DFD6"/>
+<line x1="251" y1="246" x2="378" y2="246" stroke="var(--brand-market)" stroke-width="1.4"/>
+<rect x="418" y="226" width="175" height="38" rx="6" fill="var(--brand-paper)" stroke="#E4DFD6"/>
 <text x="505" y="250" text-anchor="middle" fill="#6E665A">only in the lab</text>
-<line x1="442" y1="246" x2="569" y2="246" stroke="#A6431F" stroke-width="1.4"/>
-<rect x="609" y="226" width="175" height="38" rx="6" fill="#FBFAF7" stroke="#E4DFD6"/>
+<line x1="442" y1="246" x2="569" y2="246" stroke="var(--brand-market)" stroke-width="1.4"/>
+<rect x="609" y="226" width="175" height="38" rx="6" fill="var(--brand-paper)" stroke="#E4DFD6"/>
 <text x="696" y="250" text-anchor="middle" fill="#6E665A">never tested in people</text>
-<line x1="633" y1="246" x2="760" y2="246" stroke="#A6431F" stroke-width="1.4"/>
+<line x1="633" y1="246" x2="760" y2="246" stroke="var(--brand-market)" stroke-width="1.4"/>
 </g>
 <!-- arrow + tense label -->
 <line x1="410" y1="276" x2="410" y2="306" stroke="#6E665A" stroke-width="1.4"/>
 <path d="M405 302 L410 312 L415 302 Z" fill="#6E665A"/>
 <text x="410" y="330" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-style="italic" fill="#5A4F44">then shift the tense &#8212; the future of research becomes the present of fact</text>
 <!-- caption card -->
-<rect x="36" y="344" width="748" height="96" rx="6" fill="#A6431F" fill-opacity="0.08" stroke="#A6431F" stroke-opacity="0.55"/>
-<text x="52" y="366" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="#A6431F">WHAT REMAINS &#183; THE CAPTION</text>
-<text x="410" y="410" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="26" font-weight="600" fill="#A6431F">&#8220;Melanotan prevents skin cancer&#8221;</text>
+<rect x="36" y="344" width="748" height="96" rx="6" fill="var(--brand-market)" fill-opacity="0.08" stroke="var(--brand-market)" stroke-opacity="0.55"/>
+<text x="52" y="366" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="var(--brand-market)">WHAT REMAINS &#183; THE CAPTION</text>
+<text x="410" y="410" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="26" font-weight="600" fill="var(--brand-market)">&#8220;Melanotan prevents skin cancer&#8221;</text>
 <!-- footer -->
 <line x1="36" y1="454" x2="784" y2="454" stroke="#EDE7DE" stroke-width="1"/>
 <text x="36" y="470" font-family="'Archivo',sans-serif" font-size="10" font-style="italic" fill="#6E665A">Every deleted phrase is a real finding of the literature. The caption keeps none of them.</text>

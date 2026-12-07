@@ -28,13 +28,13 @@ The narrow pink strip beside a swimsuit strap is an unusually good witness. The 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 218" role="img" aria-labelledby="spf-hours-title spf-hours-desc">
 <title id="spf-hours-title">A half-hour difference in the holiday diaries</title>
 <desc id="spf-hours-desc">Bars starting at zero show mean daily time sunbathing, 2.6 hours in the SPF 10 group and 3.1 hours in the SPF 30 group.</desc>
-<rect width="560" height="218" fill="#FBFAF7"/>
-<text x="24" y="39" font-family="var(--font-display)" font-size="23" fill="#201d29">Time spent sunbathing</text>
-<g font-family="var(--font-body)" font-size="16" fill="#201d29">
-<text x="24" y="92">SPF 10</text><rect x="110" y="74" width="260" height="23" fill="#414077"/><text x="381" y="92">2.6 h</text>
-<text x="24" y="139">SPF 30</text><rect x="110" y="121" width="310" height="23" fill="#414077"/><text x="431" y="139">3.1 h</text>
-<path d="M110 65v88" stroke="#57525d"/>
-<text x="24" y="189" fill="#57525d">Mean per day · Autier et al., 1999</text>
+<rect width="560" height="218" fill="var(--brand-paper)"/>
+<text x="24" y="39" font-family="var(--font-display)" font-size="23" fill="var(--brand-ink)">Time spent sunbathing</text>
+<g font-family="var(--font-body)" font-size="16" fill="var(--brand-ink)">
+<text x="24" y="92">SPF 10</text><rect x="110" y="74" width="260" height="23" fill="var(--brand-mission)"/><text x="381" y="92">2.6 h</text>
+<text x="24" y="139">SPF 30</text><rect x="110" y="121" width="310" height="23" fill="var(--brand-mission)"/><text x="431" y="139">3.1 h</text>
+<path d="M110 65v88" stroke="var(--brand-soft)"/>
+<text x="24" y="189" fill="var(--brand-soft)">Mean per day · Autier et al., 1999</text>
 </g>
 </svg>
 <figcaption>The holiday diaries put a duration on the habit. The two groups used about the same total weight of sunscreen.</figcaption>

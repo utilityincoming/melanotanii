@@ -140,7 +140,7 @@ const faqLd = faq && faq.length > 0
     }
   : null;
 ---
-<Base title={pageTitle} description={article.data.description} ogImage={`/og/${article.id}.png`} ogType="article">
+<Base title={pageTitle} description={article.data.description} ogImage={`/og/${article.id}.png`} ogType="article" ogImageAlt={`${article.data.title} · ${strand}`}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} is:inline />
   {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} is:inline />}

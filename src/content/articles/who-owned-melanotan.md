@@ -67,60 +67,60 @@ exactly how it split in two.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" role="img" aria-labelledby="tpt tpd">
 <title id="tpt">One patent portfolio, three destinations</title>
 <desc id="tpd">The University of Arizona's melanocortin patents were licensed along two paths that each produced an FDA-approved drug in 2019 — afamelanotide via EpiTan and Clinuvel, bremelanotide via Palatin — while the Melanotan II molecule itself, its patents expired and its structure long published, fell into the public domain and the gray market.</desc>
-<rect x="0" y="0" width="780" height="420" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="420" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="404" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="42" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">One portfolio, three destinations</text>
 <text x="40" y="64" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Two licensed forks became approved drugs. The molecule itself got away.</text>
 <rect x="40" y="80" width="700" height="46" rx="4" fill="#ECE6DC" stroke="#D8C3AA"/>
 <text x="390" y="101" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#17130E">UNIVERSITY OF ARIZONA &#183; melanocortin patent portfolio</text>
 <text x="390" y="117" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" fill="#5A4F44">inventors: V. J. Hruby &#183; M. E. Hadley &#183; F. Al-Obeidi &#183; issued 1996&#8211;2000</text>
-<line x1="170" y1="126" x2="170" y2="150" stroke="#503296" stroke-width="1.3"/>
-<line x1="390" y1="126" x2="390" y2="150" stroke="#503296" stroke-width="1.3"/>
-<line x1="610" y1="126" x2="610" y2="150" stroke="#A6431F" stroke-width="1.3" stroke-dasharray="4 3"/>
-<rect x="92" y="150" width="156" height="20" rx="10" fill="#EEE9F3" stroke="#503296"/>
-<text x="170" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.03em" fill="#503296">LICENSED &#183; THE TAN FORK</text>
-<rect x="300" y="150" width="180" height="20" rx="10" fill="#EEE9F3" stroke="#503296"/>
-<text x="390" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.03em" fill="#503296">LICENSED &#183; THE AROUSAL FORK</text>
-<rect x="533" y="150" width="154" height="20" rx="10" fill="#F3E4DD" stroke="#A6431F"/>
-<text x="610" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.03em" fill="#A6431F">UNLICENSED &#183; THE LEAK</text>
+<line x1="170" y1="126" x2="170" y2="150" stroke="var(--brand-mission)" stroke-width="1.3"/>
+<line x1="390" y1="126" x2="390" y2="150" stroke="var(--brand-mission)" stroke-width="1.3"/>
+<line x1="610" y1="126" x2="610" y2="150" stroke="var(--brand-market)" stroke-width="1.3" stroke-dasharray="4 3"/>
+<rect x="92" y="150" width="156" height="20" rx="10" fill="#EEE9F3" stroke="var(--brand-mission)"/>
+<text x="170" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.03em" fill="var(--brand-mission)">LICENSED &#183; THE TAN FORK</text>
+<rect x="300" y="150" width="180" height="20" rx="10" fill="#EEE9F3" stroke="var(--brand-mission)"/>
+<text x="390" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.03em" fill="var(--brand-mission)">LICENSED &#183; THE AROUSAL FORK</text>
+<rect x="533" y="150" width="154" height="20" rx="10" fill="#F3E4DD" stroke="var(--brand-market)"/>
+<text x="610" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.03em" fill="var(--brand-market)">UNLICENSED &#183; THE LEAK</text>
 <text x="170" y="196" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">Competitive Technologies</text>
 <text x="170" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">licenses Melanotan I</text>
-<line x1="170" y1="216" x2="170" y2="230" stroke="#503296" stroke-width="1.2"/>
-<path d="M166 228 L170 234 L174 228 Z" fill="#503296"/>
+<line x1="170" y1="216" x2="170" y2="230" stroke="var(--brand-mission)" stroke-width="1.2"/>
+<path d="M166 228 L170 234 L174 228 Z" fill="var(--brand-mission)"/>
 <text x="170" y="252" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">EpiTan 1999</text>
 <text x="170" y="266" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">&#8594; Clinuvel 2006</text>
-<line x1="170" y1="272" x2="170" y2="286" stroke="#503296" stroke-width="1.2"/>
-<path d="M166 284 L170 290 L174 284 Z" fill="#503296"/>
+<line x1="170" y1="272" x2="170" y2="286" stroke="var(--brand-mission)" stroke-width="1.2"/>
+<path d="M166 284 L170 290 L174 284 Z" fill="var(--brand-mission)"/>
 <text x="170" y="308" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">afamelanotide</text>
 <text x="170" y="322" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">(SCENESSE implant)</text>
-<rect x="104" y="336" width="132" height="22" rx="4" fill="#E7EFE9" stroke="#2F6A52"/>
-<text x="170" y="351" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.02em" fill="#2F6A52">FDA-APPROVED 2019</text>
+<rect x="104" y="336" width="132" height="22" rx="4" fill="#E7EFE9" stroke="var(--brand-approval)"/>
+<text x="170" y="351" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.02em" fill="var(--brand-approval)">FDA-APPROVED 2019</text>
 <text x="170" y="378" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="9.5" fill="#6E665A">for EPP, a rare light disease</text>
 <text x="390" y="196" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">Competitive Technologies</text>
 <text x="390" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">licenses MT-II rights</text>
-<line x1="390" y1="216" x2="390" y2="230" stroke="#503296" stroke-width="1.2"/>
-<path d="M386 228 L390 234 L394 228 Z" fill="#503296"/>
+<line x1="390" y1="216" x2="390" y2="230" stroke="var(--brand-mission)" stroke-width="1.2"/>
+<path d="M386 228 L390 234 L394 228 Z" fill="var(--brand-mission)"/>
 <text x="390" y="252" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">Palatin, 2000</text>
 <text x="390" y="266" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">(drops MT-II itself)</text>
-<line x1="390" y1="272" x2="390" y2="286" stroke="#503296" stroke-width="1.2"/>
-<path d="M386 284 L390 290 L394 284 Z" fill="#503296"/>
+<line x1="390" y1="272" x2="390" y2="286" stroke="var(--brand-mission)" stroke-width="1.2"/>
+<path d="M386 284 L390 290 L394 284 Z" fill="var(--brand-mission)"/>
 <text x="390" y="308" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">bremelanotide</text>
 <text x="390" y="322" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">(Vyleesi)</text>
-<rect x="324" y="336" width="132" height="22" rx="4" fill="#E7EFE9" stroke="#2F6A52"/>
-<text x="390" y="351" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.02em" fill="#2F6A52">FDA-APPROVED 2019</text>
+<rect x="324" y="336" width="132" height="22" rx="4" fill="#E7EFE9" stroke="var(--brand-approval)"/>
+<text x="390" y="351" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.02em" fill="var(--brand-approval)">FDA-APPROVED 2019</text>
 <text x="390" y="378" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="9.5" fill="#6E665A">for HSDD</text>
 <text x="610" y="196" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">patents expire</text>
 <text x="610" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">structure long public</text>
-<line x1="610" y1="216" x2="610" y2="230" stroke="#A6431F" stroke-width="1.2" stroke-dasharray="4 3"/>
-<path d="M606 228 L610 234 L614 228 Z" fill="#A6431F"/>
+<line x1="610" y1="216" x2="610" y2="230" stroke="var(--brand-market)" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M606 228 L610 234 L614 228 Z" fill="var(--brand-market)"/>
 <text x="610" y="252" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">Melanotan II</text>
 <text x="610" y="266" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">unchanged</text>
-<line x1="610" y1="272" x2="610" y2="286" stroke="#A6431F" stroke-width="1.2" stroke-dasharray="4 3"/>
-<path d="M606 284 L610 290 L614 284 Z" fill="#A6431F"/>
+<line x1="610" y1="272" x2="610" y2="286" stroke="var(--brand-market)" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M606 284 L610 290 L614 284 Z" fill="var(--brand-market)"/>
 <text x="610" y="308" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">gray-market</text>
 <text x="610" y="322" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#5A4F44">synthesis</text>
-<rect x="544" y="336" width="132" height="22" rx="4" fill="#F3E4DD" stroke="#A6431F"/>
-<text x="610" y="351" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.02em" fill="#A6431F">PUBLIC DOMAIN</text>
+<rect x="544" y="336" width="132" height="22" rx="4" fill="#F3E4DD" stroke="var(--brand-market)"/>
+<text x="610" y="351" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.02em" fill="var(--brand-market)">PUBLIC DOMAIN</text>
 <text x="610" y="378" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="9.5" fill="#6E665A">illegal to sell for human use</text>
 </svg>
 </div>

@@ -1,161 +1,76 @@
-// Build-time Open Graph card renderer.
-//
-// Satori and resvg produce interoperable PNGs for social crawlers.
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { palette, pigments } from '../data/visual';
+import type { Strand } from '../data/clusters';
 
-// Resolve from the project root (process.cwd() at both dev and build time), so
-// the path survives Astro's bundling of this module into dist/.prerender/.
 const font = (file: string) => readFileSync(join(process.cwd(), 'src/assets/fonts', file));
-const spectralRegular = font('Spectral-Regular.ttf');
-const spectralSemiBold = font('Spectral-SemiBold.ttf');
-
-// Brand hex values (satori can't read the CSS custom properties in editorial.css,
-// so the strand palette is mirrored here — keep in sync with editorial.css).
-const PAPER = '#FBFAF7';
-const INK = '#201d29';
-const INK_SOFT = '#57525d';
-const STRAND_HEX: Record<string, string> = {
-  mission: '#414077', // UV violet — the photoprotection goal
-  market: '#8e472f', // rust — the gray market
-  approval: '#2f6256', // green — the approved spinoffs
-};
-// The pigment scale, matching --pigment-scale in editorial.css.
-const PIGMENT =
-  'linear-gradient(90deg, #F3DCC8 0%, #E4B98F 20%, #C08A5A 40%, #8A5A34 60%, #55351D 80%, #241A12 100%)';
+const spectral = font('Spectral-SemiBold.ttf');
+const alpha = font('SerifAlpha.ttf');
+const archivo = font('Archivo-SemiBold.ttf');
 
 export interface OgCardInput {
   title: string;
   threadLabel: string;
-  strand: string;
+  strand: Strand;
 }
 
-// Keep the headline from overrunning the card: smaller type for longer titles.
+// The longest live headline is a 115-character written answer to Parliament.
+const titleLimit = 115;
+
 function titleSize(title: string): number {
-  const n = title.length;
-  if (n > 86) return 50;
-  if (n > 64) return 58;
-  if (n > 44) return 66;
+  if (title.length > 86) return 50;
+  if (title.length > 64) return 58;
+  if (title.length > 44) return 66;
   return 74;
 }
 
-export async function renderOgCard({ title, threadLabel, strand }: OgCardInput): Promise<Buffer> {
-  const accent = STRAND_HEX[strand] ?? STRAND_HEX.mission;
+function strandRule(strand: Strand) {
+  const accent = palette[strand];
+  const marks = {
+    mission: `<path d="M1 24H152C220 24 247 5 333 5H378" fill="none" stroke="${accent}" stroke-width="3"/><circle cx="384" cy="5" r="4" fill="${palette.paper}" stroke="${accent}" stroke-width="2.5"/>`,
+    market: pigments.map((fill, index) => `<rect x="${index * 64}" y="13" width="64" height="9" fill="${fill}"/>`).join(''),
+    approval: `<path d="M6 5H105C160 5 179 17 238 17H384M6 29H105C160 29 179 17 238 17" fill="none" stroke="${accent}" stroke-width="3"/><g fill="${accent}"><circle cx="6" cy="5" r="4"/><circle cx="6" cy="29" r="4"/></g>`,
+  };
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 34">${marks[strand]}</svg>`;
+  return `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`;
+}
 
+export async function renderOgCard({ title, threadLabel, strand }: OgCardInput): Promise<Buffer> {
+  const headline = title.length > titleLimit ? title.slice(0, titleLimit - 1).trimEnd() + '…' : title;
+  const accent = palette[strand];
   const tree = {
     type: 'div',
     props: {
       style: {
-        display: 'flex',
-        flexDirection: 'column',
-        width: '1200px',
-        height: '630px',
-        backgroundColor: PAPER,
-        backgroundImage: 'linear-gradient(125deg, #FBFAF7 48%, #ece4da 100%)',
-        fontFamily: 'Spectral',
+        display: 'flex', flexDirection: 'column', width: 1200, height: 630,
+        padding: 58, backgroundColor: palette.paper, color: palette.ink, fontFamily: 'Spectral',
       },
       children: [
-        // Pigment-scale signature bar
-        { type: 'div', props: { style: { display: 'flex', height: '10px', width: '100%', backgroundImage: PIGMENT } } },
-        // Body
-        {
-          type: 'div',
-          props: {
-            style: {
-              display: 'flex',
-              flexDirection: 'column',
-              flex: 1,
-              justifyContent: 'space-between',
-              padding: '58px 76px 55px',
-              position: 'relative',
-            },
-            children: [
-              // Small registration rings echo the branching diagram on the homepage.
-              ...[30, 54, 78].map((size) => ({
-                type: 'div',
-                props: { style: {
-                  position: 'absolute', display: 'flex',
-                  top: `${86 - size / 2}px`, right: `${111 - size / 2}px`,
-                  width: `${size}px`, height: `${size}px`,
-                  border: `1px solid ${accent}`, opacity: 0.48, borderRadius: '50%',
-                } },
-              })),
-              // Top: thread eyebrow + headline
-              {
-                type: 'div',
-                props: {
-                  style: { display: 'flex', flexDirection: 'column' },
-                  children: [
-                    {
-                      type: 'div',
-                      props: {
-                        style: {
-                          display: 'flex',
-                          fontSize: '22px',
-                          fontWeight: 600,
-                          letterSpacing: '3px',
-                          textTransform: 'uppercase',
-                          color: accent,
-                        },
-                        children: threadLabel,
-                      },
-                    },
-                    {
-                      type: 'div',
-                      props: {
-                        style: {
-                          display: 'flex',
-                          marginTop: '28px',
-                          fontSize: `${titleSize(title)}px`,
-                          fontWeight: 600,
-                          lineHeight: 1.12,
-                          letterSpacing: '-0.5px',
-                          color: INK,
-                          maxWidth: '1010px',
-                        },
-                        children: title,
-                      },
-                    },
-                  ],
-                },
-              },
-              // Bottom: strand rule + masthead row
-              {
-                type: 'div',
-                props: {
-                  style: { display: 'flex', flexDirection: 'column' },
-                  children: [
-                    { type: 'div', props: { style: { display: 'flex', height: '2px', width: '100%', backgroundColor: accent, marginBottom: '20px' } } },
-                    {
-                      type: 'div',
-                      props: {
-                        style: { display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', width: '100%' },
-                        children: [
-                          { type: 'div', props: { style: { display: 'flex', fontSize: '34px', fontWeight: 600, color: INK }, children: 'Tan Lines' } },
-                          { type: 'div', props: { style: { display: 'flex', fontSize: '22px', fontWeight: 400, color: INK_SOFT }, children: 'melanotanii.com' } },
-                        ],
-                      },
-                    },
-                  ],
-                },
-              },
-            ],
-          },
-        },
+        { type: 'div', props: { style: { fontFamily: 'Archivo', fontSize: 24, letterSpacing: 3, color: accent, textTransform: 'uppercase' }, children: threadLabel } },
+        { type: 'img', props: { src: strandRule(strand), width: 392, height: 34, style: { marginTop: 20 } } },
+        { type: 'div', props: { style: {
+          marginTop: 38, marginLeft: 4, maxWidth: 1006, fontSize: titleSize(headline), lineHeight: 1.1,
+          letterSpacing: -0.8, fontWeight: 600,
+        }, children: headline } },
+        { type: 'div', props: { style: {
+          display: 'flex', position: 'absolute', bottom: 58, left: 58, right: 58,
+          paddingTop: 18, borderTop: `2px solid ${accent}`, alignItems: 'baseline', justifyContent: 'space-between',
+        }, children: [
+          { type: 'div', props: { style: { fontSize: 36 }, children: 'Tan Lines' } },
+          { type: 'div', props: { style: { fontFamily: 'Archivo', fontSize: 21, color: palette.soft }, children: 'melanotanii.com' } },
+        ] } },
       ],
     },
-  } as const;
-
-  const svg = await satori(tree as unknown as Parameters<typeof satori>[0], {
-    width: 1200,
-    height: 630,
+  };
+  const svg = await satori(tree as Parameters<typeof satori>[0], {
+    width: 1200, height: 630,
     fonts: [
-      { name: 'Spectral', data: spectralRegular, weight: 400, style: 'normal' },
-      { name: 'Spectral', data: spectralSemiBold, weight: 600, style: 'normal' },
+      { name: 'Spectral', data: spectral, weight: 600, style: 'normal' },
+      { name: 'SerifAlpha', data: alpha, weight: 600, style: 'normal' },
+      { name: 'Archivo', data: archivo, weight: 600, style: 'normal' },
     ],
   });
-
-  return Buffer.from(new Resvg(svg, { fitTo: { mode: 'width', value: 1200 } }).render().asPng());
+  return Buffer.from(new Resvg(svg).render().asPng());
 }

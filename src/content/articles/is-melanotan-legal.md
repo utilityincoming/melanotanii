@@ -40,7 +40,7 @@ prohibited-substance listing would.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-labelledby="lgtt lgtd">
 <title id="lgtt">The status by jurisdiction</title>
 <desc id="lgtd">Five jurisdictions. Selling is illegal in all five. Australia lists melanotan prescription-only with no approved product; possession is treated inconsistently everywhere. Approved nowhere.</desc>
-<rect x="0" y="0" width="780" height="300" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="300" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="284" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="44" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">Approved nowhere. Illegal to sell everywhere.</text>
 <text x="40" y="68" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Five jurisdictions, one verdict — the verbs differ, the verdict doesn't.</text>
@@ -51,7 +51,7 @@ prohibited-substance listing would.
 <text x="40" y="208" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#5A4F44">AUSTRALIA</text>
 <text x="40" y="228" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Schedule 4 · prescription-only · no approved product · six-figure supplier fines, paid 2026</text>
 <rect x="40" y="252" width="700" height="1" fill="#E4DFD6"/>
-<text x="40" y="276" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#A6431F">EU · CANADA · DENMARK — not authorised. Where it is sold, it is sold outside the law.</text>
+<text x="40" y="276" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-market)">EU · CANADA · DENMARK — not authorised. Where it is sold, it is sold outside the law.</text>
 </svg>
 </div>
 <figcaption>Jurisdiction changes the verb, not the verdict. The map and the full dated file live on the <a href="/regulatory">regulatory tracker</a>.</figcaption>

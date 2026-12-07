@@ -3,7 +3,7 @@ interface Props {
   href: string;
   title: string;
   description: string;
-  strand: string;
+  strand?: string;
   accent: string;
   date?: Date;
 }
@@ -13,7 +13,7 @@ const dateLabel = date
   : '';
 ---
 <article class="article-card" style={`--accent: ${accent}`}>
-  <p class="card-kicker">{strand}</p>
+  {strand && <p class="card-kicker">{strand}</p>}
   <h3><a href={href}>{title}</a></h3>
   <p class="card-desc">{description}</p>
   {date && <time datetime={date.toISOString().slice(0, 10)}>{dateLabel}</time>}

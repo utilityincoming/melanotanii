@@ -1,5 +1,5 @@
 ---
-title: "How a tan actually protects skin and why that was the whole idea"
+title: "How a tan actually protects skin — and why that was the whole idea"
 serpTitle: "Does a tan protect skin? How eumelanin works"
 description: "A tan is the body's sunscreen: eumelanin absorbing UV before it reaches DNA. How melanin protects skin and why that was Melanotan's target."
 pubDate: 2026-08-18
@@ -95,7 +95,7 @@ reduces the ultraviolet dose reaching your DNA; it does not cancel it.
 And overstating that protection is itself a hazard. Someone who believes a tan
 is armor stays out longer, and ends up further behind on cumulative damage,
 not ahead. The protective value of melanin is real and worth engineering
-around — but only if you're honest about its ceiling.
+around, but only if you're honest about its ceiling.
 
 ## Why it made such a tempting drug target
 

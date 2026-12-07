@@ -1,5 +1,5 @@
 ---
-title: "The protocol illusion: why dosing math can't fix a vial nobody tested"
+title: "The dose on paper and the contents of the vial"
 serpTitle: "Melanotan II dosing guides: why they fail"
 description: "Melanotan II dosing guides carry titration schedules and maintenance plans. The dosing record — trial doses, assayed vials — every number to its source."
 pubDate: 2026-08-30

@@ -1,5 +1,5 @@
 ---
-title: "The nasal-spray myth: why needle-free isn't safer"
+title: "The nasal-spray myth: an unmeasured dose"
 serpTitle: "Melanotan II nasal spray: is needle-free safer? No"
 description: "A Melanotan II nasal spray changes the packaging, not the molecule. Why 'needle-free' removes the one thing an injection gives — a known dose."
 pubDate: 2026-09-29

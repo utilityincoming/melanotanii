@@ -44,7 +44,7 @@ The FDA application for **dersimelagon** covers two rare diseases in which sunli
 <text x="630" y="214" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">no cosmetic application</text>
 </svg>
 </div>
-<figcaption>The filing covers an oral treatment for two rare diseases.</figcaption>
+<figcaption>The pill and its proposed indication occupy two rungs. The cosmetic rung is empty.</figcaption>
 </figure>
 
 ## What is actually in front of the FDA
@@ -91,7 +91,7 @@ endpoint. The September release did not confirm that enrollment figure.
 
 A priority-review date is a clock, not a verdict. By the end of February
 2027 the FDA can approve the application, issue a complete response, or
-extend the review. Each outcome concerns a treatment for rare light-pain disorders. None turns dersimelagon into the cosmetic the gray market has been selling for eighteen years.
+extend the review. None of those outcomes turns dersimelagon into the cosmetic the gray market has been selling for eighteen years.
 
 Oral delivery addresses the practical obstacle described in the [middle-ground essay](/articles/middle-ground-agonist-already-exists/). The [class snapshot](/articles/the-pipeline-right-now/) compares the proposed indication with afamelanotide’s existing approval.
 

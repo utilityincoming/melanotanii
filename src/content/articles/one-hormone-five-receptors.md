@@ -1,5 +1,5 @@
 ---
-title: "One hormone, five receptors: why Melanotan II did so much more than tan"
+title: "One hormone, five receptors: pigment, appetite and libido"
 serpTitle: "Melanocortin receptors: why MT-II does more"
 description: "Why Melanotan II tans, suppresses appetite, and affects libido at once: one non-selective agonist hitting all five melanocortin receptors."
 pubDate: 2026-08-18

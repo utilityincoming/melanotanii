@@ -10,7 +10,6 @@
 import SourceLink from '../components/SourceLink.astro';
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { strandLabel, strandOrder, clusterStrand } from '../data/clusters';
 import oralLedger from '../data/oral-citations.json';
 import { buildSourceCatalog, type SourceRecord, type SourceType } from '../lib/source-registry';
 
@@ -54,24 +53,6 @@ const typeShort: Record<SourceType, string> = {
 };
 
 const articleTitle = new Map(articles.map((item) => [item.id, item.data.title]));
-const articleStrand = new Map(articles.map((item) => [item.id, strandLabel(clusterStrand(item.data.cluster))]));
-const rows = sources.map((source) => {
-  const memberships = strandOrder.map(strandLabel).filter((label) =>
-    source.articleIds.some((id) => articleStrand.get(id) === label));
-  return {
-    source,
-    type: typeLabel[source.type],
-    year: source.year ?? 'Undated',
-    strand: memberships.join(' · ') || 'Record entries',
-  };
-});
-const years = [...new Set(rows.map((row) => row.year))].sort((a, b) =>
-  a === 'Undated' ? 1 : b === 'Undated' ? -1 : b.localeCompare(a));
-const groups = [
-  ...typeOrder.map((key) => ({ mode: 'type', label: typeLabel[key] })),
-  ...years.map((label) => ({ mode: 'year', label })),
-  ...[...new Set(rows.map((row) => row.strand))].sort().map((label) => ({ mode: 'strand', label })),
-];
 function renderMeta(source: SourceRecord) {
   return [typeShort[source.type], source.year, source.pmid ? `PMID ${source.pmid}` : '']
     .filter(Boolean)
@@ -96,25 +77,22 @@ const ledger = (oralLedger as { oral: string[][] }).oral;
   </header>
 
   <div class="source-index">
-    <fieldset class="index-switch" hidden>
-      <legend>Group sources by</legend>
-      {['type', 'year', 'strand'].map((mode) => (
-        <label><input type="radio" name="sources-group" value={mode} checked={mode === 'type'} />{mode}</label>
-      ))}
-    </fieldset>
-    {groups.map(({ mode, label }) => {
-      const initial = mode === 'type' ? rows.filter((row) => row.type === label) : [];
+    {typeOrder.map((type) => {
+      const group = sources.filter((source) => source.type === type);
+      if (!group.length) return null;
       return (
-        <section data-mode={mode} data-label={label} hidden={!initial.length}>
-          <h2>{label} <span>{initial.length}</span></h2>
+        <section>
+          <h2>{typeLabel[type]} <span>{group.length}</span></h2>
           <ul>
-            {initial.map(({ source, type, year, strand }) => (
-              <li data-type={type} data-year={year} data-strand={strand}>
-                <SourceLink {source} />
-                <span>{renderMeta(source)}</span>
-                {source.articleIds.length > 0 && <span class="article-refs">{source.articleIds.map((id) => articleTitle.get(id)).filter(Boolean).slice(0, 3).join(' · ')}</span>}
-              </li>
-            ))}
+            {group.map((source) => {
+              const gloss = source.articleIds.map((id) => articleTitle.get(id)).filter(Boolean).slice(0, 3).join(' · ');
+              return (
+                <li>
+                  <SourceLink {source} />
+                  <span>{renderMeta(source)}{gloss && ` · ${gloss}`}</span>
+                </li>
+              );
+            })}
           </ul>
         </section>
       );
@@ -148,50 +126,18 @@ const ledger = (oralLedger as { oral: string[][] }).oral;
     ))}
   </section>
 
-  <script>
-    const index = document.querySelector<HTMLElement>('.source-index')!;
-    const controls = index.querySelector('fieldset')!;
-    const entries = [...index.querySelectorAll<HTMLLIElement>('li')];
-    const sections = [...index.querySelectorAll<HTMLElement>('section[data-mode]')];
-    controls.hidden = false;
-    controls.addEventListener('change', (event) => {
-      const mode = (event.target as HTMLInputElement).value;
-      for (const section of sections) {
-        const active = section.dataset.mode === mode;
-        section.hidden = !active;
-        if (!active) continue;
-        const members = entries.filter((entry) => entry.dataset[mode] === section.dataset.label);
-        section.querySelector('ul')!.append(...members);
-        section.querySelector('h2 span')!.textContent = String(members.length);
-        section.hidden = members.length === 0;
-      }
-    });
-  </script>
   <style>
     .page-head { margin-top: 3rem; max-width: 46rem; }
     .page-head .eyebrow { margin: 0 0 0.35rem; }
     .page-title { font-size: 2.2rem; margin: 0; }
     .page-sub { color: var(--ink-soft); margin: 0.5rem 0 0; }
     .source-index { max-width: 52rem; margin-top: 2rem; }
-    .index-switch { margin: 0; padding: 0; border: 0; }
-    .index-switch legend { font: 600 .8rem var(--font-body); color: var(--ink-soft); margin-bottom: .5rem; }
-    .index-switch label { display: inline-flex; align-items: center; gap: .4rem; padding: .4rem .9rem .4rem 0; cursor: pointer; text-transform: capitalize; }
-    .index-switch input { margin: 0; accent-color: var(--uv); }
     .source-index section { margin-top: 1.6rem; }
     .source-index h2 { font-size: 1.2rem; margin: 0 0 0.5rem; }
     .source-index h2 span { color: var(--ink-soft); font-size: 0.85rem; }
     .source-index ul { list-style: none; margin: 0; padding: 0; }
     .source-index li { border-top: 1px solid var(--line); padding: 0.65rem 0; }
     .source-index li span { display: block; color: var(--ink-soft); font-size: 0.8rem; }
-    .source-index section:not([data-mode="strand"]) .article-refs { display: none; }
-    .cited { max-width: 52rem; margin-top: 2.5rem; }
-    .cited-article { border-top: 1px solid var(--line); padding: 1.3rem 0; }
-    .cited-article h2 { font-size: 1.15rem; margin: 0 0 0.5rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem; }
-    .cited-article h2 a { text-decoration: none; }
-    .cited-article h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .cited-article .strand { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--uv); font-family: var(--font-body); }
-    .cited-article ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
-    .cited-article li { font-size: 0.88rem; word-break: break-all; }
     .ledger { max-width: 52rem; margin-top: 3rem; padding-top: 1.6rem; border-top: 3px solid var(--uv); }
     .ledger-title { font-size: 1.5rem; margin: 0; }
     .ledger-sub { color: var(--ink-soft); margin: 0.4rem 0 1.4rem; }
@@ -201,7 +147,7 @@ const ledger = (oralLedger as { oral: string[][] }).oral;
     .ledger-entry h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
     .ledger-entry .kind { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-family: var(--font-body); }
     .ledger-entry dl { margin: 0; display: grid; grid-template-columns: 9rem 1fr; gap: 0.5rem 1rem; font-size: 0.9rem; }
-    .ledger-entry dt { color: var(--ink-soft); font-weight: 600; }
+    .ledger-entry dt { color: var(--ink-soft); font-variant-caps: all-small-caps; font-weight: 700; letter-spacing: .045em; border-inline-start: 2px solid var(--line); padding-inline-start: .5rem; }
     .ledger-entry dd { margin: 0; }
     @media (max-width: 40rem) {
       .ledger-entry dl { grid-template-columns: 1fr; }

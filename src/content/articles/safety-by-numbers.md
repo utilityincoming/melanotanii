@@ -1,7 +1,7 @@
 ---
-title: "The attribution gap: why 'no deaths reported' isn't a safety record"
+title: "The uncounted users behind 'no deaths reported'"
 serpTitle: "Has anyone died from Melanotan II?"
-description: "A Bolton inquest, a BMJ editorial and Australian adverse-event reports show what can be counted when the number of Melanotan II users is unknown."
+description: "The market claims Melanotan II is safe. Nobody knows how many people have used it, and no reliable count exists of deaths attributable to it."
 pubDate: 2026-09-14
 updatedDate: 2026-12-06
 cluster: cautionary-tale

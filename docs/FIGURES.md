@@ -42,7 +42,7 @@
 | [The prevention-trial problem: why 'stops skin cancer' is so hard to prove](../src/content/articles/the-prevention-trial-problem.md) | 1 | Three endpoints, three claims |
 | [The dose on paper and the contents of the vial](../src/content/articles/the-protocol-illusion.md) | 1 | Why a gray-market dosing protocol cannot work |
 | [The side-effect ledger: what Melanotan II is actually documented to do](../src/content/articles/the-side-effect-ledger.md) | 0 | Text only |
-| [The SPF tier list, ranked by how fast people betray them](../src/content/articles/the-spf-tier-list.md) | 1 | A half-hour difference in the holiday diaries |
+| [The SPF tier list, ranked by how fast people betray them](../src/content/articles/the-spf-tier-list.md) | 1 | Time spent sunbathing in the two SPF groups |
 | [The tan without the sun: what a peptide short-circuits that UV does the hard way](../src/content/articles/the-tan-without-the-sun.md) | 1 | The tan without the sun |
 | [The three doors: the U.S. regulatory map for a melanocortin sun drug](../src/content/articles/the-three-doors.md) | 1 | The three doors |
 | [The vitiligo readout: what CUV105 settles, and what it doesn't](../src/content/articles/the-vitiligo-readout.md) | 1 | One pigment pathway, three different questions |

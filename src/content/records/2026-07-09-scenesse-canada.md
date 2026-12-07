@@ -5,7 +5,7 @@ eventDate: 2026-07-09
 status: filed
 authority: "Health Canada"
 jurisdiction: ca
-sourceUrl: "https://www.clinuvel.com/wp-content/uploads/2026-07-20260713-scenesse-approved-for-epp-in-canada.pdf"
+sourceUrl: "https://www.clinuvel.com/wp-content/uploads/2026/07/20260713-scenesse-approved-for-epp-in-canada.pdf"
 sourceLabel: "CLINUVEL — 'SCENESSE approved for EPP in Canada' (announced 13 Jul 2026)"
 related: ['scenesse', 'the-three-doors']
 draft: false

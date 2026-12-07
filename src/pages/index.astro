@@ -64,17 +64,20 @@ function articlesForStrand(key: Strand) {
 
   <section class="record-intro" aria-labelledby="home-record">
     <div class="section-head">
-    <h2 id="home-record">The Record</h2>
-    <p>Follow dated developments or explore the clinical reports, diagrams, and trial results behind our skin coverage.</p>
-    <p class="hero-cta">
-      <a href="/record/">Browse record entries &rarr;</a>
-      <a href="/skin-record/">Explore the skin record &rarr;</a>
-    </p>
+      <h2 id="home-record">The Record</h2>
+      <p>In October 2019 the FDA <a href="/record/2019-10-08-fda-scenesse/">approved the Scenesse implant</a> for adults with erythropoietic protoporphyria. Each amber glass vial holds a single rod, described in the label as white to off-white.</p>
+      <p class="hero-cta">
+        <a href="/record/">Browse record entries &rarr;</a>
+        <a href="/skin-record/">Explore the skin record &rarr;</a>
+      </p>
     </div>
-    <Picture src={recordStudy} formats={['avif', 'webp']} fallbackFormat="webp"
-      widths={[360, 540, 720, 1080]} sizes="(min-width: 42rem) 38vw, 92vw"
-      width={1080} height={720} loading="lazy" decoding="async"
-      alt="A folding brass loupe enlarges rust-coloured ink dots on the torn edge of a halftone print." />
+    <figure class="record-plate">
+      <Picture src={recordStudy} formats={['avif', 'webp']} fallbackFormat="webp"
+        widths={[360, 540, 720, 1080]} sizes="(min-width: 42rem) 38vw, 92vw"
+        width={1080} height={720} loading="lazy" decoding="async"
+        alt="A stoppered amber vial tilts on its side. A thin, pale rod rests against the base." />
+      <figcaption>Illustration after the <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">FDA’s 2019 Scenesse label</a>, section 16.</figcaption>
+    </figure>
   </section>
 
   <section class="thesis" aria-label="One origin, three strands">
@@ -214,6 +217,8 @@ function articlesForStrand(key: Strand) {
     /* Threads */
     .record-intro { display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; gap: 2rem; margin-block: var(--space-section); border-block: 1px solid var(--line); padding-block: 2rem; }
     .record-intro .section-head { margin: 0; }
+    .record-plate { margin: 0; }
+    .record-plate figcaption { margin-top: .5rem; font: .82rem/1.5 var(--font-body); color: var(--ink-soft); }
     .record-intro :global(img) { display: block; width: 100%; height: auto; }
     @media (max-width: 41.99rem) {
       .thesis { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }

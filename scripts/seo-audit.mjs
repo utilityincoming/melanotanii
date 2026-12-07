@@ -1,5 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { parse } from 'ultrahtml';
+import { querySelectorAll } from 'ultrahtml/selector';
 
 import { collectionPages } from './collection-pages.mjs';
 
@@ -36,6 +38,8 @@ function attr(tag, name) {
 
 const errors = [];
 const builtUrls = new Set();
+const entries = collectionPages();
+const linkedFromArticles = new Set();
 
 for (const file of walk(distDir)) {
   const rel = path.relative(distDir, file).replace(/\\/g, '/');
@@ -51,6 +55,14 @@ for (const file of walk(distDir)) {
   builtUrls.add(expected);
 
   const html = fs.readFileSync(file, 'utf8');
+  if (urlPath.startsWith('/articles/') && entries.get(urlPath)?.draft === false) {
+    const bodyLinks = querySelectorAll(parse(html), '.article-body a[href]');
+    for (const link of bodyLinks) {
+      const target = URL.parse(link.attributes.href, expected);
+      if (target?.origin === site) linkedFromArticles.add(target.pathname.replace(/\/?$/, '/'));
+    }
+  }
+
   const headMatch = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i);
   const head = headMatch ? headMatch[1] : '';
 
@@ -105,7 +117,6 @@ if (!fs.existsSync(smPath)) {
   errors.push('dist/sitemap-0.xml missing');
 } else {
   const smXml = fs.readFileSync(smPath, 'utf8');
-  const entries = collectionPages();
   const smUrls = new Map();
   for (const [, xml] of smXml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
     const url = xml.match(/<loc>([^<]+)<\/loc>/)?.[1];
@@ -140,6 +151,15 @@ if (!fs.existsSync(smPath)) {
   }
 }
 
+let recordCount = 0;
+for (const [pathname, entry] of entries) {
+  if (!pathname.startsWith('/record/') || entry.draft) continue;
+  recordCount++;
+  if (!linkedFromArticles.has(pathname)) {
+    errors.push(`${pathname}: missing a link from a published article body`);
+  }
+}
+
 if (errors.length > 0) {
   console.error(`SEO audit failed (${errors.length} issue${errors.length === 1 ? '' : 's'}):`);
   for (const e of errors) console.error(' -', e);
@@ -147,3 +167,4 @@ if (errors.length > 0) {
 }
 
 console.log(`SEO audit passed: ${builtUrls.size} pages verified (titles, descriptions, canonicals, og:url, h1, JSON-LD, sitemap-0.xml).`);
+console.log(`All ${recordCount} published Record entries have a link from a published article body.`);

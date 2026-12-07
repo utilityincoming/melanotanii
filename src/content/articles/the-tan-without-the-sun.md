@@ -21,14 +21,14 @@ up *after* the damage has already been done.
 <desc id="d2">A UV tan is a damage response: UV to DNA damage to p53 to alpha-MSH to MC1R to eumelanin. Melanotan II activates MC1R directly, producing the same pigment without the DNA damage.</desc>
 <defs>
 <linearGradient id="pigmentV" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#E4B98F"/>
-<stop offset="0.4" stop-color="#8A5A34"/>
-<stop offset="1" stop-color="#241A12"/>
+<stop offset="0" stop-color="var(--pigment-2)"/>
+<stop offset="0.4" stop-color="var(--pigment-4)"/>
+<stop offset="1" stop-color="var(--pigment-6)"/>
 </linearGradient>
 <marker id="ar" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#17130E"/></marker>
-<marker id="arUV" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#503296"/></marker>
+<marker id="arUV" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--brand-mission)"/></marker>
 </defs>
-<rect x="0" y="0" width="780" height="420" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="420" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="404" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="48" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">The tan without the sun</text>
 <text x="40" y="72" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">A suntan is a wound response. Melanotan skips the wound.</text>
@@ -36,11 +36,11 @@ up *after* the damage has already been done.
 <text x="688" y="276" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Eumelanin</text>
 <text x="688" y="293" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">the protective pigment</text>
 <text x="600" y="200" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#17130E">MC1R</text>
-<circle cx="600" cy="221" r="10" fill="#FBFAF7" stroke="#17130E" stroke-width="1.6"/>
+<circle cx="600" cy="221" r="10" fill="var(--brand-paper)" stroke="#17130E" stroke-width="1.6"/>
 <line x1="612" y1="221" x2="633" y2="221" stroke="#17130E" stroke-width="1.5" marker-end="url(#ar)"/>
 <text x="40" y="112" font-family="'Spectral',Georgia,serif" font-style="italic" font-size="13" fill="#5A4F44">the long way &#8212; damage first</text>
-<g stroke="#A6431F" stroke-width="1.6">
-<circle cx="78" cy="140" r="10" fill="#FBFAF7"/>
+<g stroke="var(--brand-market)" stroke-width="1.6">
+<circle cx="78" cy="140" r="10" fill="var(--brand-paper)"/>
 <line x1="78" y1="123" x2="78" y2="117"/><line x1="78" y1="163" x2="78" y2="157"/>
 <line x1="61" y1="140" x2="55" y2="140"/><line x1="101" y1="140" x2="95" y2="140"/>
 <line x1="66" y1="128" x2="62" y2="124"/><line x1="90" y1="152" x2="94" y2="156"/>
@@ -54,23 +54,23 @@ up *after* the damage has already been done.
 <line x1="-9" y1="12" x2="9" y2="12"/>
 <line x1="-9" y1="36" x2="9" y2="36"/>
 </g>
-<path d="M176,138 L186,132 L182,144 L192,138" stroke="#A6431F" stroke-width="2" fill="none"/>
-<text x="185" y="182" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="#A6431F">DNA damage</text>
+<path d="M176,138 L186,132 L182,144 L192,138" stroke="var(--brand-market)" stroke-width="2" fill="none"/>
+<text x="185" y="182" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" fill="var(--brand-market)">DNA damage</text>
 <line x1="205" y1="140" x2="250" y2="140" stroke="#17130E" stroke-width="1.4" marker-end="url(#ar)"/>
-<rect x="258" y="125" width="62" height="30" rx="6" fill="#FBFAF7" stroke="#17130E" stroke-width="1.3"/>
+<rect x="258" y="125" width="62" height="30" rx="6" fill="var(--brand-paper)" stroke="#17130E" stroke-width="1.3"/>
 <text x="289" y="144" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">p53</text>
 <line x1="322" y1="140" x2="360" y2="140" stroke="#17130E" stroke-width="1.4" marker-end="url(#ar)"/>
-<rect x="366" y="125" width="76" height="30" rx="6" fill="#FBFAF7" stroke="#17130E" stroke-width="1.3"/>
+<rect x="366" y="125" width="76" height="30" rx="6" fill="var(--brand-paper)" stroke="#17130E" stroke-width="1.3"/>
 <text x="404" y="144" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">&#945;-MSH</text>
 <path d="M444,140 C512,140 548,192 590,216" fill="none" stroke="#17130E" stroke-width="1.4" marker-end="url(#ar)"/>
-<text x="40" y="300" font-family="'Spectral',Georgia,serif" font-style="italic" font-size="13" fill="#503296">the shortcut &#8212; no damage</text>
-<circle cx="96" cy="326" r="18" fill="#FBFAF7" stroke="#503296" stroke-width="1.6"/>
-<circle cx="96" cy="326" r="12" fill="none" stroke="#503296" stroke-width="1"/>
-<circle cx="108" cy="326" r="2.6" fill="#503296"/><circle cx="102" cy="316" r="2.6" fill="#503296"/>
-<circle cx="90" cy="316" r="2.6" fill="#503296"/><circle cx="84" cy="326" r="2.6" fill="#503296"/>
-<circle cx="90" cy="336" r="2.6" fill="#503296"/><circle cx="102" cy="336" r="2.6" fill="#503296"/>
-<text x="96" y="362" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#503296">Melanotan II</text>
-<path d="M118,308 C320,308 430,232 590,226" fill="none" stroke="#503296" stroke-width="2.2" marker-end="url(#arUV)"/>
+<text x="40" y="300" font-family="'Spectral',Georgia,serif" font-style="italic" font-size="13" fill="var(--brand-mission)">the shortcut &#8212; no damage</text>
+<circle cx="96" cy="326" r="18" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.6"/>
+<circle cx="96" cy="326" r="12" fill="none" stroke="var(--brand-mission)" stroke-width="1"/>
+<circle cx="108" cy="326" r="2.6" fill="var(--brand-mission)"/><circle cx="102" cy="316" r="2.6" fill="var(--brand-mission)"/>
+<circle cx="90" cy="316" r="2.6" fill="var(--brand-mission)"/><circle cx="84" cy="326" r="2.6" fill="var(--brand-mission)"/>
+<circle cx="90" cy="336" r="2.6" fill="var(--brand-mission)"/><circle cx="102" cy="336" r="2.6" fill="var(--brand-mission)"/>
+<text x="96" y="362" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-mission)">Melanotan II</text>
+<path d="M118,308 C320,308 430,232 590,226" fill="none" stroke="var(--brand-mission)" stroke-width="2.2" marker-end="url(#arUV)"/>
 <text x="390" y="404" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">Same pigment, same receptor &#8212; one path pays for it in DNA damage, the other doesn&#8217;t.</text>
 </svg>
 </div>

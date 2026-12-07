@@ -33,7 +33,7 @@ The distinction matters again with the red-light panel sold as indoor sunshine. 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 238" role="img" aria-labelledby="oil-objects-title oil-objects-desc">
 <title id="oil-objects-title">Three objects, three different jobs</title>
 <desc id="oil-objects-desc">A curved Greek scraper lifts oil away. A Roman window admits winter light. A brown stain in the outer layer of skin shows where a sunless tanner acts.</desc>
-<rect width="660" height="238" fill="#fbfaf7"/>
+<rect width="660" height="238" fill="var(--brand-paper)"/>
 <g stroke="#ded8cb" fill="none"><path d="M220 24v184m220-184v184"/></g>
 <g stroke="#77543b" stroke-width="4" stroke-linejoin="round" fill="none">
 <path d="M55 103l40-22q26-14 37-49l8 3q-3 42-31 60l-44 23z" fill="#e8d6b7"/>

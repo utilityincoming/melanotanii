@@ -59,11 +59,11 @@ targeting has a cost, and that cost is the rest of this story.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 392" role="img" aria-labelledby="pkt pkd">
 <title id="pkt">How long each part of a Melanotan II dose lasts</title>
 <desc id="pkd">A logarithmic time scale from ten minutes to a month. The body's own alpha-MSH signal in the blood lasts only minutes. Melanotan II, engineered for stability, persists in the blood for hours. The acute effects it triggers (nausea, flushing, arousal) last hours. The tan it produces, once melanin is made, lasts weeks.</desc>
-<rect x="0" y="0" width="780" height="392" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="392" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="376" rx="10" fill="none" stroke="#E4DFD6"/>
 <defs>
 <linearGradient id="pigpk" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#E4B98F"/><stop offset="0.5" stop-color="#A9754C"/><stop offset="1" stop-color="#55351D"/>
+<stop offset="0" stop-color="var(--pigment-2)"/><stop offset="0.5" stop-color="#A9754C"/><stop offset="1" stop-color="var(--pigment-5)"/>
 </linearGradient>
 </defs>
 <text x="40" y="42" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">Built to vanish, engineered to linger</text>
@@ -76,9 +76,9 @@ targeting has a cost, and that cost is the rest of this story.
 <text x="112" y="110" font-family="'Archivo',sans-serif" font-size="11.5" fill="#17130E">Native &#945;-MSH in the blood &#8212; the body&#8217;s own signal</text>
 <rect x="92" y="116" width="138" height="15" rx="2" fill="#C9BEB0"/>
 <text x="112" y="158" font-family="'Archivo',sans-serif" font-size="11.5" fill="#17130E">Melanotan II in the blood &#8212; engineered for stability</text>
-<rect x="92" y="164" width="314" height="15" rx="2" fill="#503296"/>
+<rect x="92" y="164" width="314" height="15" rx="2" fill="var(--brand-mission)"/>
 <text x="112" y="206" font-family="'Archivo',sans-serif" font-size="11.5" fill="#17130E">The acute effects &#8212; nausea, flushing, arousal</text>
-<rect x="92" y="212" width="387" height="15" rx="2" fill="#A6431F"/>
+<rect x="92" y="212" width="387" height="15" rx="2" fill="var(--brand-market)"/>
 <text x="112" y="248" font-family="'Archivo',sans-serif" font-size="11.5" fill="#17130E">The tan &#8212; melanin, once it has been made</text>
 <rect x="92" y="254" width="643" height="15" rx="2" fill="url(#pigpk)"/>
 <line x1="90" y1="336" x2="740" y2="336" stroke="#17130E" stroke-width="1.2"/>

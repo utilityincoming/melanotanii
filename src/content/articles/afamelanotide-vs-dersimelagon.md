@@ -24,18 +24,18 @@ tolerance in rare genetic photodermatoses.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-labelledby="avd-t avd-d">
 <title id="avd-t">Afamelanotide (Scenesse) versus dersimelagon (MT-7117)</title>
 <desc id="avd-d">Side-by-side comparison. Left: afamelanotide, a 13-amino-acid peptide implant approved in the EU, U.S., Australia, and Canada for EPP. Right: dersimelagon, a once-daily oral small molecule under FDA priority review for EPP and XLP with a decision due by end of February 2027.</desc>
-<rect x="0" y="0" width="780" height="300" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="300" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="284" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">Same receptor. Different molecule, route, and status.</text>
 <line x1="390" y1="74" x2="390" y2="262" stroke="#E4DFD6"/>
 <text x="200" y="102" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">Afamelanotide (Scenesse)</text>
-<text x="200" y="126" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#2F6A52">APPROVED · PEPTIDE IMPLANT</text>
+<text x="200" y="126" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-approval)">APPROVED · PEPTIDE IMPLANT</text>
 <text x="200" y="156" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">13-amino-acid α-MSH analogue</text>
 <text x="200" y="182" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Clinic subcutaneous implant (EPP)</text>
 <text x="200" y="206" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">EU 2014 · FDA 2019 · Canada 2026</text>
 <text x="200" y="230" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Phase 3 vitiligo readout expected Dec 2026</text>
 <text x="580" y="102" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">Dersimelagon (MT-7117)</text>
-<text x="580" y="126" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#503296">UNDER REVIEW · ORAL SMALL MOLECULE</text>
+<text x="580" y="126" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-mission)">UNDER REVIEW · ORAL SMALL MOLECULE</text>
 <text x="580" y="156" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">Non-peptide selective MC1R agonist</text>
 <text x="580" y="182" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">Once-daily oral tablet (EPP and XLP)</text>
 <text x="580" y="206" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">INSPIRE Phase 3 positive (Jan 2026)</text>

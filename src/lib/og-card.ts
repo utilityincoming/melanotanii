@@ -12,19 +12,8 @@ const font = (file: string) => readFileSync(join(process.cwd(), 'src/assets/font
 const spectralRegular = font('Spectral-Regular.ttf');
 const spectralSemiBold = font('Spectral-SemiBold.ttf');
 
-// Brand hex values (satori can't read the CSS custom properties in editorial.css,
-// so the strand palette is mirrored here — keep in sync with editorial.css).
-const PAPER = '#FBFAF7';
-const INK = '#201d29';
-const INK_SOFT = '#57525d';
-const STRAND_HEX: Record<string, string> = {
-  mission: '#414077', // UV violet — the photoprotection goal
-  market: '#8e472f', // rust — the gray market
-  approval: '#2f6256', // green — the approved spinoffs
-};
-// The pigment scale, matching --pigment-scale in editorial.css.
-const PIGMENT =
-  'linear-gradient(90deg, #F3DCC8 0%, #E4B98F 20%, #C08A5A 40%, #8A5A34 60%, #55351D 80%, #241A12 100%)';
+import { palette, pigments } from '../data/visual';
+import type { Strand } from '../data/clusters';
 
 export interface OgCardInput {
   title: string;
@@ -42,7 +31,7 @@ function titleSize(title: string): number {
 }
 
 export async function renderOgCard({ title, threadLabel, strand }: OgCardInput): Promise<Buffer> {
-  const accent = STRAND_HEX[strand] ?? STRAND_HEX.mission;
+  const accent = palette[strand as Strand] ?? palette.mission;
 
   const tree = {
     type: 'div',
@@ -52,13 +41,13 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
         flexDirection: 'column',
         width: '1200px',
         height: '630px',
-        backgroundColor: PAPER,
-        backgroundImage: 'linear-gradient(125deg, #FBFAF7 48%, #ece4da 100%)',
+        backgroundColor: palette.paper,
+        backgroundImage: `linear-gradient(125deg, ${palette.paper} 48%, #ece4da 100%)`,
         fontFamily: 'Spectral',
       },
       children: [
         // Pigment-scale signature bar
-        { type: 'div', props: { style: { display: 'flex', height: '10px', width: '100%', backgroundImage: PIGMENT } } },
+        { type: 'div', props: { style: { display: 'flex', height: '10px', width: '100%', backgroundImage: `linear-gradient(90deg, ${pigments.join(', ')})` } } },
         // Body
         {
           type: 'div',
@@ -112,7 +101,7 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
                           fontWeight: 600,
                           lineHeight: 1.12,
                           letterSpacing: '-0.5px',
-                          color: INK,
+                          color: palette.ink,
                           maxWidth: '1010px',
                         },
                         children: title,
@@ -133,8 +122,8 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
                       props: {
                         style: { display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', width: '100%' },
                         children: [
-                          { type: 'div', props: { style: { display: 'flex', fontSize: '34px', fontWeight: 600, color: INK }, children: 'Tan Lines' } },
-                          { type: 'div', props: { style: { display: 'flex', fontSize: '22px', fontWeight: 400, color: INK_SOFT }, children: 'melanotanii.com' } },
+                          { type: 'div', props: { style: { display: 'flex', fontSize: '34px', fontWeight: 600, color: palette.ink }, children: 'Tan Lines' } },
+                          { type: 'div', props: { style: { display: 'flex', fontSize: '22px', fontWeight: 400, color: palette.soft }, children: 'melanotanii.com' } },
                         ],
                       },
                     },

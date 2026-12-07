@@ -1,5 +1,6 @@
 ---
 import '../styles/editorial.css';
+import { palette, visualProperties } from '../data/visual';
 import Analytics from '@vercel/analytics/astro';
 import { publication, tagline, organizationLd, websiteLd } from '../data/brand';
 interface Props {
@@ -27,7 +28,7 @@ const orgLd = organizationLd(Astro.site);
 const siteLd = websiteLd(Astro.site);
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" style={visualProperties}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -41,7 +42,7 @@ const siteLd = websiteLd(Astro.site);
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content={palette.paper} media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#191823" media="(prefers-color-scheme: dark)" />
   <!-- Open Graph / social share -->
   <meta property="og:title" content={title} />

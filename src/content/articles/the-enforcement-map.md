@@ -147,7 +147,7 @@ The second category is the border: because the compound is an unapproved
 new drug, orders shipped in from overseas sellers are the channel the
 FDA's import controls were built for — the one enforcement posture that
 applies to every seller at once, foreign or domestic. The third is
-closed rather than open: there is no lawful compounding channel, the
+closed rather than open: there is [no lawful compounding channel](/record/2026-10-30-fda-interim-policy/), the
 peptide's nomination having been withdrawn from the FDA's Category 2
 list in April 2026
 ([the record](/record/2026-04-15-category-2/)), with the agency's own

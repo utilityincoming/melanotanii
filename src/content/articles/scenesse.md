@@ -51,6 +51,7 @@ Scenesse is the brand name of afamelanotide, a melanocortin-1 receptor
 agonist. The [European Commission granted a marketing authorisation](/record/2014-12-22-scenesse-eu/) for it
 on 22 December 2014, for erythropoietic protoporphyria.
 ([EMA EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse).)
+The EMA’s medicines committee later backed [year-round Scenesse treatment](/record/2025-09-23-scenesse-year-round/) for adults with that condition.
 The FDA's 2019 label indicates it to increase pain-free light exposure in
 adults with a history of phototoxic reactions from that same disease.
 ([Prescribing information, revised October 2019](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf).)

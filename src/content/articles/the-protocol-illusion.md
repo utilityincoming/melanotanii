@@ -14,16 +14,13 @@ faq:
     a: "The formal record is clinical: 0.025 mg/kg per day subcutaneously, recommended by the 1996 Arizona pilot and used in the 20-man study that followed, where 12.9 percent of subjects had severe nausea at that dose. The gray market's 1 mg baseline exists in the literature only through a case report — a 6 mg overdose described as \"six times the recommended starting dose per the patient.\" No regulator has ever set a dose, and assayed vials have never matched their labels: 4.32–8.84 mg in vials sold as 10 mg, 22–54 mg in bottles sold as 30 mg."
 ---
 
-Every serious Melanotan II guide on the internet has the same shape.
-A starting dose. A titration schedule — go slow, increase weekly, never
+A forum guide opens with a starting dose, then a titration schedule — go slow, increase weekly, never
 daily. A maintenance plan. A reconstitution section with milligrams per
 millilitre worked out to a decimal. The formatting is clinical. The
 tables are aligned. The whole artefact reads like something a
 pharmacologist signed off on.
 
-None of them were. This file is about what the genre is, and what it
-cannot be. The dosing record — the numbers people actually took, each
-attached to the document it came from — is set out below. None of it is
+No pharmacologist signed these forum tables. None of it is
 a recommendation, because no regulator, manufacturer, or prescriber
 stands behind any of it. The structure, not the arithmetic, is still
 the story.
@@ -35,12 +32,12 @@ academics have read it the way this site is reading it. A 2021
 qualitative study in *Dermatology* — Gilhooley, Daly, and McKenna —
 extracted Melanotan II discussions from UK and Ireland forums between
 January 2016 and October 2017 and examined how users talk about the
-compound. The pattern they found is the one this file describes: users
+compound. They found that users
 construct dosing regimens, share titration advice, and police one
 another's protocols with the confidence of people administering a known
 drug.
 
-The confidence is the product. In a space where no regulator has ever
+In a space where no regulator has ever
 set a standard for the substance, the forum protocol performs the
 function that approval, labelling, and prescribing normally perform. It
 converts an unknown into a schedule.
@@ -130,15 +127,14 @@ laboratory result.
 Australia's regulator seized nasal-spray bottles labelled "30 mg" and had
 five of them tested. The Melanotan II content came back between 22 and
 54 milligrams, against a labelled 20-millilitre volume. That is the
-TGA's own finding, published on its own letterhead, in August 2026 —
-and it is the single most important number in this file.
+TGA's own finding, published on its own letterhead, in August 2026.
 
 Take the widest spread a protocol can imagine and compare it with that
 result. The guide's precision operates at the second decimal place. The
 vial's actual content varies by a factor of more than two, in products
 that carried a printed specification. No reconstitution math survives
 contact with a label that is off by 80 percent. Every number downstream
-of it — every "milligram per injection," every weekly total — inherits
+of it (every "milligram per injection," every weekly total) inherits
 the error it was computed from.
 
 The vial problem is usually told as a purity story
@@ -157,14 +153,14 @@ The dosing record of this compound can be stated in full, because every
 number in it has a document behind it.
 
 The only humans who ever received Melanotan II under a monitored
-protocol were clinical subjects. The 1996 Arizona pilot — three healthy
-men, saline alternating with drug across two weeks — started at 0.01 mg
+protocol were clinical subjects. The 1996 Arizona pilot (three healthy
+men, saline alternating with drug across two weeks) started at 0.01 mg
 per kilogram of body weight and escalated in 0.005 mg/kg steps to a
 maximum of 0.03; the dose its own authors recommended for future Phase I
 work was **0.025 mg/kg per day**
 ([Dorr et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8637402/)). The study
-that followed — twenty men with erectile dysfunction, double-blind,
-placebo-controlled crossover — used that same 0.025 mg/kg and recorded
+that followed (twenty men with erectile dysfunction, double-blind,
+placebo-controlled crossover) used that same 0.025 mg/kg and recorded
 what it bought: **severe nausea in 12.9 percent of subjects**
 ([Wessells et al. 2000](https://pubmed.ncbi.nlm.nih.gov/11035391/)).
 That is the entire formal dosing record of Melanotan II in humans:
@@ -182,7 +178,7 @@ rhabdomyolysis, creatine kinase peaking at 17,773 IU/L. One documented
 baseline, one documented consequence, and nothing in between.
 
 Around that number sits practice, documented the way practice gets
-documented. The forum study — 623 entries, 205 participants — found
+documented. The forum study (623 entries, 205 participants) found
 dosing regimens, titration advice, and users policing one another's
 protocols among its central themes
 ([Gilhooley et al. 2021](https://pubmed.ncbi.nlm.nih.gov/34464955/)).
@@ -209,8 +205,7 @@ held **4.32 to 8.84 mg** when three online shops were assayed
 bottles sold as "30 mg" held 22 to 54 mg in the regulator's own
 laboratory — the finding above, now with company. A range that wide is
 not a dosing range. It is a distribution of guesses about an
-uncharacterised powder — which is the finding, and the reason this file
-records numbers instead of recommending any.
+uncharacterised powder.
 
 ## The developers ran a protocol. They stopped.
 
@@ -256,8 +251,7 @@ decimal point.* No guide ever runs that version, because it cannot be
 formatted into a table.
 
 The [enforcement file](/articles/what-the-warnings-actually-did/) keeps
-the dates of what regulators have done about the supply. This file
-records the other half: the demand side built a control system out of
+the dates of what regulators have done about the supply. On the demand side, users built a control system out of
 typography. The TGA measured the label. It was off by a factor of two.
 Between those two facts is everything the protocol genre cannot survive
 being asked — and the reason the market has never once tried to answer

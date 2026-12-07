@@ -8,7 +8,7 @@ faq:
   - q: "Why are Melanotan nasal sprays all over TikTok, and are they safe?"
     a: "Social media restyled a bodybuilding-forum injectable as a scrollable wellness treat — nasal sprays and flavoured drops ('vacation peptide,' peach and bubblegum), aimed at a far younger audience than the forums reached. The pharmacology didn't change: every documented harm rode along, and the inhaled sprays added respiratory irritation serious enough to hospitalise some users."
   - q: "How can an unapproved drug be advertised so openly?"
-    a: "In the UK it falls through a gap between two rulebooks. It is illegal to sell as a medicine, so sellers market it as a cosmetic — but cosmetics law doesn't cover it either, so it skips the checks real cosmetics face. And while selling is illegal, using is not, so the buyer breaks no law. The product lives in the gap."
+    a: "In the UK it falls through a gap between two rulebooks. It is illegal to sell as a medicine, so sellers market it as a cosmetic, but cosmetics law doesn't cover it either, so it skips the checks real cosmetics face. And while selling is illegal, using is not, so the buyer breaks no law. The product lives in the gap."
 ---
 
 The [forum era](/articles/barbie-drug-gray-market/) sold Melanotan II to a
@@ -34,8 +34,8 @@ has appeared in dermatology journals since around 2010 for the tan-plus-
 appetite-plus-libido profile — got a softer coat of paint for the feed: "the
 vacation peptide," "the Barbie peptide," terms engineered to sound like a treat
 rather than an unlicensed hormone. By 2026, trading-standards bodies were
-flagging something blunter still: flavoured versions — peach, bubblegum, grape,
-strawberry — sold as sprays, drops, and [gummies that cannot actually work](/articles/the-pill-that-wasnt/). You do not flavour a product
+flagging something blunter still: flavoured versions (peach, bubblegum, grape,
+strawberry) sold as sprays, drops, and [gummies that cannot actually work](/articles/the-pill-that-wasnt/). You do not flavour a product
 peach for an audience of adults who inject their own peptides. The target
 market of a bubblegum tanning drop is not subtle.
 
@@ -82,7 +82,7 @@ done so little.
 <text x="596" y="364" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">(the buyer breaks no law)</text>
 </svg>
 </div>
-<figcaption>Between two rulebooks. Melanotan II is illegal to sell as a medicine, so it is marketed as a cosmetic — but cosmetics law doesn't cover it either, so it escapes the scrutiny genuine beauty products face. And while selling is illegal, using is not, so the buyer breaks no law. The product lives in the gap, which is why it can be advertised in daylight.</figcaption>
+<figcaption>Between two rulebooks. Melanotan II is illegal to sell as a medicine, so it is marketed as a cosmetic, but cosmetics law doesn't cover it either, so it escapes the scrutiny genuine beauty products face. And while selling is illegal, using is not, so the buyer breaks no law. The product lives in the gap, which is why it can be advertised in daylight.</figcaption>
 </figure>
 
 It is illegal to sell Melanotan II as a *medicine* — it is an unlicensed drug.
@@ -91,7 +91,7 @@ cover it, which means it dodges the safety scrutiny every legitimate
 over-the-counter beauty product must pass. It is too drug-like for cosmetics
 law and sold too cosmetically for medicines law to catch at the point of sale.
 A second split widens the door: it is illegal to *sell*, but not illegal to
-*use*. The buyer, therefore, breaks no law at all — which makes the whole
+*use*. The buyer, therefore, breaks no law at all, which makes the whole
 transaction feel consequence-free, even as it isn't.
 
 ## The harm did not rebrand

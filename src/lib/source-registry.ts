@@ -35,7 +35,7 @@ interface RecordInput {
   title: string;
   sourceUrl: string;
   sourceLabel: string;
-  eventDate: Date;
+  sourceDate?: string;
   body?: string;
 }
 
@@ -141,7 +141,7 @@ export function buildSourceCatalog(articles: ArticleInput[], records: RecordInpu
         url,
         title,
         type: inferSourceType(url, title),
-        date: date ?? null,
+        date: null,
         pmid: pmidFrom(url),
         articleIds: [],
         recordIds: [],
@@ -159,7 +159,6 @@ export function buildSourceCatalog(articles: ArticleInput[], records: RecordInpu
       if (!list.includes(url)) list.push(url);
       urlsByArticle.set(articleId, list);
     }
-    return url;
   }
 
   for (const article of articles) {
@@ -167,8 +166,7 @@ export function buildSourceCatalog(articles: ArticleInput[], records: RecordInpu
     for (const citation of found) touch(citation.url, citation.label, article.id);
   }
   for (const record of records) {
-    const iso = record.eventDate.toISOString().slice(0, 10);
-    touch(record.sourceUrl, record.sourceLabel, undefined, record.id, iso);
+    touch(record.sourceUrl, record.sourceLabel, undefined, record.id, record.sourceDate);
     for (const citation of citationsFromMarkdown(record.body)) {
       touch(citation.url, citation.label, undefined, record.id);
     }

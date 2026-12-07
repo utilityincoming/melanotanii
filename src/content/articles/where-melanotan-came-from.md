@@ -20,8 +20,8 @@ could protect entire populations from skin cancer.
 
 The research emerged where the problem was sharpest. Arizona has some of the
 most intense UV exposure in the United States, and researchers at the
-University of Arizona in the 1980s — most prominently the chemist Victor
-Hruby and the biologist Mac Hadley — were studying [α-MSH](/articles/the-misnamed-hormone/),
+University of Arizona in the 1980s (most prominently the chemist Victor
+Hruby and the biologist Mac Hadley) were studying [α-MSH](/articles/the-misnamed-hormone/),
 alpha-melanocyte-stimulating hormone, the body's own signal telling
 melanocytes to produce pigment.
 
@@ -29,7 +29,7 @@ Natural α-MSH breaks down in the body too quickly to be a practical drug. So
 the team engineered synthetic analogs: peptides shaped enough like α-MSH to
 activate the same receptors, but stable enough to last. The stabilized
 linear analog became known as Melanotan I. A later, more potent cyclic
-variant — smaller, and active at more receptor types — became Melanotan II.
+variant (smaller, and active at more receptor types) became Melanotan II.
 From that single fork the two would diverge completely: [one became an
 approved medicine, the other the gray market's favorite](/articles/melanotan-1-vs-melanotan-2/).
 
@@ -44,7 +44,7 @@ researchers imagined something like a vaccination model for melanoma risk.
 It's worth sitting with how reasonable that was. Sunscreen fails constantly
 in practice: people under-apply it, forget to reapply, skip it entirely.
 A durable, biological layer of protection that didn't depend on daily
-compliance was — and remains — a genuinely good idea.
+compliance was, and remains, a genuinely good idea.
 
 ## The fork in the road
 

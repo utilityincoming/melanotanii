@@ -7,6 +7,7 @@
  * (src/data/oral-citations.json). The point of the page: any claim on this
  * site can be checked against a primary source a reader can open.
  */
+import SourceLink from '../components/SourceLink.astro';
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { strandLabel, strandOrder, clusterStrand } from '../data/clusters';
@@ -31,7 +32,7 @@ const catalog = buildSourceCatalog(
     title: item.data.title,
     sourceUrl: item.data.sourceUrl,
     sourceLabel: item.data.sourceLabel,
-    eventDate: item.data.eventDate,
+    sourceDate: item.data.sourceDate,
     body: item.body,
   })),
 );
@@ -101,8 +102,8 @@ const ledger = (oralLedger as { oral: string[][] }).oral;
             <ul>
               {group.map((source) => (
                 <li>
-                  <a href={source.url} rel="noopener noreferrer">{source.title}</a>
-                  <span>{renderMeta(source)}</span>
+                  <SourceLink {source} />
+                  <span> · {renderMeta(source)}</span>
                 </li>
               ))}
             </ul>
@@ -120,8 +121,8 @@ const ledger = (oralLedger as { oral: string[][] }).oral;
             <ul>
               {group.map((source) => (
                 <li>
-                  <a href={source.url} rel="noopener noreferrer">{source.title}</a>
-                  <span>{renderMeta(source)}</span>
+                  <SourceLink {source} />
+                  <span> · {renderMeta(source)}</span>
                 </li>
               ))}
             </ul>
@@ -142,9 +143,9 @@ const ledger = (oralLedger as { oral: string[][] }).oral;
             <ul>
               {group.map((source) => (
                 <li>
-                  <a href={source.url} rel="noopener noreferrer">{source.title}</a>
+                  <SourceLink {source} />
                   <span>
-                    {source.articleIds.map((id) => articleTitle.get(id)).filter(Boolean).slice(0, 3).join(' · ')}
+                    {source.articleIds.length > 0 && ' · '}{source.articleIds.map((id) => articleTitle.get(id)).filter(Boolean).slice(0, 3).join(' · ')}
                   </span>
                 </li>
               ))}
@@ -166,7 +167,7 @@ const ledger = (oralLedger as { oral: string[][] }).oral;
       <article class="ledger-entry">
         <h3>
           <a href={row[2]} rel="noopener noreferrer nofollow">{row[0]} {row[1]}</a>
-          <span class="kind">{row[5]}</span>
+          <span class="kind"> · {row[5]}</span>
         </h3>
         <dl>
           <dt>The source reports</dt>

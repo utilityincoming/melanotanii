@@ -12,7 +12,7 @@ faq:
 ---
 
 The gray market makes Melanotan II look like the whole story of melanocortin
-tanning in America. It isn't. It is one door of three — and by far the least
+tanning in America. It isn't. It is one door of three, and by far the least
 interesting one. The technology this site keeps pointing at, a melanocortin
 agonist that builds photoprotective pigment without ultraviolet, is not
 hypothetical and not banned. One is already approved by the FDA. The real
@@ -21,21 +21,21 @@ a legitimate one comes through, and how far that door can open.* This is that
 map — a primer for a technology that is arriving whether or not the gray market
 ever tidies itself up.
 
-The country-by-country verdict — approved nowhere, illegal to sell,
-possession murkier — is [Is Melanotan legal?](/articles/is-melanotan-legal/).
+The country-by-country verdict (approved nowhere, illegal to sell,
+possession murkier) is [Is Melanotan legal?](/articles/is-melanotan-legal/).
 This page is only the American map.
 
 ## The door marked "approved" is already open
 
 On October 8, 2019, the FDA approved a drug called SCENESSE. Its active
 ingredient, afamelanotide, is a selective agonist of the melanocortin-1
-receptor — the same receptor at the center of
+receptor, the same receptor at the center of
 [how the tanning signal works](/articles/one-hormone-five-receptors/), the same
 family Melanotan II hits. It is, in the plainest terms, a melanocortin agonist
 that works by driving the skin to make more eumelanin.
 
 It was approved to prevent phototoxicity in adults with erythropoietic
-protoporphyria (EPP) — a rare inherited disorder in which sunlight triggers
+protoporphyria (EPP), a rare inherited disorder in which sunlight triggers
 severe, burning skin pain. The label is precise: to increase pain-free light
 exposure in patients with a history of phototoxic reactions. It is delivered as
 a subcutaneous implant placed by a clinician every couple of months — a real
@@ -93,7 +93,7 @@ Here it is something else: the proof that the front door opens.
 <text x="620" y="309" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="600" fill="#A6431F">not a pathway.</text>
 </svg>
 </div>
-<figcaption>The map, in three doors. A melanocortin sun drug can reach Americans through FDA approval, through compounding, or through the gray market — but only the first yields a medicine anyone can trust, and afamelanotide (SCENESSE) has already proved that door opens. Melanotan II is stuck in the third.</figcaption>
+<figcaption>The map, in three doors. A melanocortin sun drug can reach Americans through FDA approval, through compounding, or through the gray market, but only the first yields a medicine anyone can trust, and afamelanotide (SCENESSE) has already proved that door opens. Melanotan II is stuck in the third.</figcaption>
 </figure>
 
 ## Reading the map
@@ -101,22 +101,22 @@ Here it is something else: the proof that the front door opens.
 Three doors lead toward an American with sun-sensitive skin. They are not
 equal.
 
-**Door one — FDA approval.** A New Drug Application, usually smoothed by orphan-
+**Door one: FDA approval.** A New Drug Application, usually smoothed by orphan-
 drug designation for a rare condition. It is slow, expensive, and merciless
 about evidence, and it is the only door that ends in a medicine you can trust.
 SCENESSE went through it. This is how the technology actually reaches people.
 
-**Door two — compounding.** Licensed 503A and 503B pharmacies can compound
+**Door two: compounding.** Licensed 503A and 503B pharmacies can compound
 certain drugs, and this is the ambiguous middle. For Melanotan II it is
 currently *shut*: the FDA places it in the restricted "Category 2" of bulk
 substances that may present significant safety risks, and it is not on the
-approved compounding list. Even the pharmacy route isn't open to it today —
+approved compounding list. Even the pharmacy route isn't open to it today,
 though, tellingly, the FDA's advisory committee is scheduled to *review*
 Melanotan II for that list around February 2027. The question of whether it
 partly legitimizes is, for the first time,
 [formally on a calendar](/regulatory/).
 
-**Door three — the gray market.** The "research chemical, not for human
+**Door three: the gray market.** The "research chemical, not for human
 consumption" trade, where Melanotan II has always actually flowed. It is not a
 pathway to legitimacy; it is a permanent side alley, and it is
 [the subject of its own chapter](/articles/barbie-drug-gray-market/). Nothing
@@ -141,7 +141,7 @@ on disease first, and the sunshine case follows behind.
 That expansion is happening right now, with the very same molecule. Clinuvel's
 CUV105 is a Phase III trial of afamelanotide in **vitiligo**, fully enrolled at
 more than 200 patients, with topline results expected in December 2026 and a
-pivotal follow-up trial planned to begin the same year — with regulatory
+pivotal follow-up trial planned to begin the same year, with regulatory
 engagement that explicitly includes North America. One melanocortin agonist,
 walking from its first approved indication toward its second. And the
 technology is diversifying beneath it: a separate oral MC1R agonist, MT-7117, is

@@ -6,7 +6,7 @@ pubDate: 2026-08-18
 cluster: next-agonist
 faq:
   - q: "Why is 'prevents skin cancer' so hard to prove?"
-    a: "Because prevention means demonstrating the absence of an event — a cancer that never appeared — in enormous numbers of healthy people followed for years. Big cohort, long horizon, a rare-ish endpoint: it's one of the most expensive shapes a trial can take. By contrast, afamelanotide cleared trials for a rare disease where the endpoint showed up in weeks."
+    a: "Because prevention means demonstrating the absence of an event, a cancer that never appeared, in enormous numbers of healthy people followed for years. Big cohort, long horizon, a rare-ish endpoint: it's one of the most expensive shapes a trial can take. By contrast, afamelanotide cleared trials for a rare disease where the endpoint showed up in weeks."
   - q: "Couldn't surrogate endpoints make the trial faster?"
     a: "Proxies like reduced UV-induced DNA damage or slower burning could de-risk the early phases, but regulators are rightly wary of surrogates for cancer prevention — a drug can move a proxy without moving the outcome that matters. The shortcut can start the journey; it can't finish it. Someone still has to run the long, real study."
 ---
@@ -25,13 +25,12 @@ some people, and asks you to prove the absence was your doing.
 
 To show a drug prevents melanoma or other skin cancers, you enroll an enormous
 number of healthy people, give half of them the drug, and follow everyone for
-years — long enough for a real gap in cancer rates to open between the two
+years, long enough for a real gap in cancer rates to open between the two
 groups. Big cohort, long horizon, a rare-ish endpoint: that combination is one
 of the most expensive shapes a clinical trial can take.
 
 The contrast with the approved melanocortin drug is stark. Afamelanotide
-cleared trials for a rare light-sensitivity disease where the endpoint —
-pain-free time under light — appears in weeks ([the middle-ground agonist
+cleared trials for a rare light-sensitivity disease where the endpoint, pain-free time under light, appears in weeks ([the middle-ground agonist
 already exists](/articles/middle-ground-agonist-already-exists/)). Same class
 of molecule; incomparably easier proof. The disease was the easy customer.
 Prevention is the hard one.

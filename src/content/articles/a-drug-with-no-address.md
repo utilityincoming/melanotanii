@@ -6,16 +6,16 @@ pubDate: 2026-08-26
 cluster: science
 faq:
   - q: "Why does one dose of Melanotan II tan, sicken, and arouse at once?"
-    a: "Because of where it goes and how long it lasts. A subcutaneous dose is absorbed into the general circulation and, engineered to resist the enzymes that erase the body's own α-MSH in minutes, it persists for hours — reaching every melanocortin receptor in the body, brain included, more or less at once. The molecule has no address, so it isn't aimed at the skin; it's broadcast everywhere."
+    a: "Because of where it goes and how long it lasts. A subcutaneous dose is absorbed into the general circulation and, engineered to resist the enzymes that erase the body's own α-MSH in minutes, it persists for hours, reaching every melanocortin receptor in the body, brain included, more or less at once. The molecule has no address, so it isn't aimed at the skin; it's broadcast everywhere."
   - q: "Are Melanotan II's side effects caused by bad batches?"
     a: "No. The nausea, flushing and arousal are not contaminants or dosing mistakes — they are the pharmacology of a stable, systemic, non-selective agonist behaving exactly as it must. A perfectly pure, correctly synthesised vial delivers them just the same."
 ---
 
-Here is the puzzle at the center of the whole Melanotan story. A single small
+A single small
 injection, and within hours the skin begins to darken, the stomach turns, the
 face flushes, and circuits in the brain governing appetite and arousal light
-up at once. People reach for the obvious mental model &mdash; a "tanning shot"
-that acts on the skin &mdash; and the obvious model is wrong. A tanning shot
+up at once. People reach for the obvious mental model (a "tanning shot"
+that acts on the skin) and the obvious model is wrong. A tanning shot
 does not make you nauseated and aroused.
 
 The reason it does isn't really about the receptors; another article covers
@@ -34,9 +34,8 @@ minutes; give animals a dose and it is essentially undetectable a couple of
 hours later.
 
 That brevity is not a flaw the body never got around to fixing. It is the
-control system. Melanocortin signalling does many unrelated jobs &mdash;
-pigment in the skin, appetite and arousal in the brain, secretions in the
-glands &mdash; and the way the body keeps those jobs from bleeding into one
+control system. Melanocortin signalling does many unrelated jobs (pigment in the skin, appetite and arousal in the brain, secretions in the
+glands) and the way the body keeps those jobs from bleeding into one
 another is by keeping the signal short, local, and quickly erased. A messenger
 that vanishes in minutes can say one thing, in one place, and then be gone.
 
@@ -59,7 +58,7 @@ targeting has a cost, and that cost is the rest of this story.
 <div class="figure-scroll" role="group" tabindex="0" aria-labelledby="pkt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 392" role="img" aria-labelledby="pkt pkd">
 <title id="pkt">How long each part of a Melanotan II dose lasts</title>
-<desc id="pkd">A logarithmic time scale from ten minutes to a month. The body's own alpha-MSH signal in the blood lasts only minutes. Melanotan II, engineered for stability, persists in the blood for hours. The acute effects it triggers — nausea, flushing, arousal — last hours. The tan it produces, once melanin is made, lasts weeks.</desc>
+<desc id="pkd">A logarithmic time scale from ten minutes to a month. The body's own alpha-MSH signal in the blood lasts only minutes. Melanotan II, engineered for stability, persists in the blood for hours. The acute effects it triggers (nausea, flushing, arousal) last hours. The tan it produces, once melanin is made, lasts weeks.</desc>
 <rect x="0" y="0" width="780" height="392" fill="#FBFAF7"/>
 <rect x="8" y="8" width="764" height="376" rx="10" fill="none" stroke="#E4DFD6"/>
 <defs>
@@ -110,7 +109,7 @@ receptors get the identical message and do their own work &mdash; turning the
 stomach, cutting appetite, driving arousal. The glands get it too. Nothing
 about the drug is *aimed*. It isn't sent to the skin; it is broadcast to the
 whole body, and each tissue answers with whatever that tissue does when a
-melanocortin receptor is switched on. The molecule has no address.
+melanocortin receptor is switched on. The molecule has no address. <!-- aphorism -->
 
 ## The dose you cannot aim
 
@@ -162,9 +161,9 @@ agonist, engineered for persistence, pushed body-wide in one uncontrolled
 dose. It was never going to be only a tan. Its pharmacokinetics ruled that out
 before the chemistry ever reached a receptor.
 
-That gap — a body that whispers this signal, a vial that broadcasts it — is
+That gap (a body that whispers this signal, a vial that broadcasts it) is
 why the market's favourite word doesn't survive contact with the
 pharmacology. That is [the natural fallacy](/articles/the-natural-fallacy/).
-The three levers that produce the broadcast — potency, super-potency, and
-duration — are separated in
+The three levers that produce the broadcast (potency, super-potency, and
+duration) are separated in
 [potent, super-potent, relentless](/articles/potent-superpotent-relentless/).

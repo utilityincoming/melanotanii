@@ -18,8 +18,8 @@ faq:
     a: "No. Melanotan 1 is a linear 13-amino-acid analog later approved as afamelanotide (Scenesse) for a rare light-pain disease. Melanotan 2 is a smaller cyclic peptide that reached only a pilot Phase I trial and has never been approved. Almost everything sold as a tanning injection is Melanotan 2."
 ---
 
-The two compounds — Melanotan I and Melanotan II, written as often as not as
-Melanotan 1 and Melanotan 2 — are separated by a single digit in their names
+The two compounds (Melanotan I and Melanotan II, written as often as not as
+Melanotan 1 and Melanotan 2) are separated by a single digit in their names
 and a small change in their chemistry. They could hardly have ended up in more different
 places: one is an approved pharmaceutical made under regulatory supervision;
 the other is a powder sold in unlabeled vials. How one number came to mean so
@@ -99,8 +99,8 @@ on pigment ([one hormone, five receptors](/articles/one-hormone-five-receptors/)
 Both were licensed out through the university's technology-transfer arm, and
 here the paths split for good.
 
-Melanotan I went to an Australian company, Epitan — which renamed itself
-Clinuvel in 2006 — and was developed slowly, properly, over decades. It
+Melanotan I went to an Australian company, Epitan (which renamed itself
+Clinuvel in 2006) and was developed slowly, properly, over decades. It
 became SCENESSE, approved in Europe in 2014 and by the FDA in 2019, for a
 rare light-sensitivity disease ([the middle-ground agonist already exists](/articles/middle-ground-agonist-already-exists/);
 the query answer is [Scenesse is not a tan](/articles/scenesse/)).
@@ -114,7 +114,7 @@ published, and a gray market grew up around it ([the Barbie drug](/articles/barb
 ## Why the messier molecule won the street
 
 Here is the irony that makes the pair worth studying together. The more
-selective, better-behaved sibling — Melanotan I — became medicine. The
+selective, better-behaved sibling, Melanotan I, became medicine. The
 promiscuous one — Melanotan II — became the gray market's star, and it became
 the star *because* of its promiscuity. The extra receptors MT-II hit were
 exactly the extra effects forum users wanted: a faster, deeper tan, plus

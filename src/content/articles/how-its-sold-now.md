@@ -15,17 +15,14 @@ faq:
 The [forum era](/articles/barbie-drug-gray-market/) had a shape you could
 draw: a message board, a "research chemical" website, a parcel. The
 [influencer era](/articles/the-influencer-era/) explained what happened to the
-product's *image* — the spray, the flavours, the vacation-peptide voice. This
-file is about the machinery underneath the image. Not why people want it; the
-rest of this pillar covers that. Not what regulators did about it; the
-[enforcement file](/articles/what-the-warnings-actually-did/) is that ledger.
+product's *image* — the spray, the flavours, the vacation-peptide voice. The [enforcement file](/articles/what-the-warnings-actually-did/) tracks the regulatory response.
 This is the supply side as it actually operates: how a compound that is
 approved nowhere, and that most of its own sellers will not name, moves from
 a factory to a checkout to a nostril.
 
 The short version is that Melanotan II is now sold through a complete,
-modern, direct-to-consumer retail stack — storefront, marketing channel,
-commissioned salesforce, physical counter, payment rails — and every layer of
+modern, direct-to-consumer retail stack (storefront, marketing channel,
+commissioned salesforce, physical counter, payment rails) and every layer of
 that stack has learned the same trick. When pressure lands, the molecule
 stays and the costume changes.
 
@@ -33,7 +30,7 @@ stays and the costume changes.
 <div class="figure-scroll" role="group" tabindex="0" aria-labelledby="ts1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 520" role="img" aria-labelledby="ts1 ds1">
 <title id="ts1">The Melanotan II supply stack and its costume changes</title>
-<desc id="ds1">Five layers of the modern supply machine — storefront, shop window, salesforce, counter, checkout — each paired with the pressure applied to it and the costume change that answers the pressure.</desc>
+<desc id="ds1">Five layers of the modern supply machine (storefront, shop window, salesforce, counter, checkout) each paired with the pressure applied to it and the costume change that answers the pressure.</desc>
 <rect x="0" y="0" width="780" height="520" fill="#FBFAF7"/>
 <rect x="8" y="8" width="764" height="504" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">The costume rack</text>
@@ -93,13 +90,13 @@ stays and the costume changes.
 </g>
 </svg>
 </div>
-<figcaption>Five layers, one reflex. Each layer of the modern supply machine has absorbed its own form of pressure — takedowns, hashtag bans, ad policy, medicines law, merchant monitoring — and answered with the same move: keep the molecule, change the costume. The checkout layer is the newest front, and the least visible.</figcaption>
+<figcaption>Five layers, one reflex. Each layer of the modern supply machine has absorbed its own form of pressure (takedowns, hashtag bans, ad policy, medicines law, merchant monitoring) and answered with the same move: keep the molecule, change the costume. The checkout layer is the newest front, and the least visible.</figcaption>
 </figure>
 
 ## The storefront wears a lab coat
 
-The oldest costume is still the load-bearing one. The dedicated websites that
-sell Melanotan II — and there are many — overwhelmingly present as suppliers
+The oldest costume is still the load-bearing one. The many dedicated websites that
+sell Melanotan II overwhelmingly present as suppliers
 of *research chemicals*: vials "for laboratory use only," "not for human
 consumption," no dosing instructions on the page because officially there is
 no one to dose. The disclaimer is the business model. It is an attempt to
@@ -214,13 +211,12 @@ whose job is to watch it. Every layer has professionalised. The only thing
 the stack is missing is the one thing every legitimate DTC brand has: a
 product it is allowed to name.
 
-That absence is the point, and it is why this file sits in the culture
-pillar and not the crime pages. A demand strong enough to sustain
+A demand strong enough to sustain
 commissioned salespeople, salon distribution, and payment-system
 camouflage is the same demand this pillar has traced from
 [the sun's reward loop](/articles/tanorexia-the-opioid-your-skin-makes/)
 through [a century of manufactured desire](/articles/how-a-suntan-became-desirable/).
-The machine is sophisticated because the want is real. Enforcement can and
+The machine is sophisticated because the want is real. <!-- aphorism --> Enforcement can and
 should keep raising the cost of each costume — but a market that has
 survived takedowns, hashtag bans, border seizures, and merchant monitoring
 is not going to be dismantled layer by layer. It will be made obsolete, if

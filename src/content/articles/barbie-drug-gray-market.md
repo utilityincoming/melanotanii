@@ -59,7 +59,7 @@ not reassuring.
 
 **No safety data at the doses and durations people actually use.** The
 formal human trials were small, short, and decades old. Everything beyond
-them — years-long use, stacked compounds, forum dosing — is uncontrolled
+them (years-long use, stacked compounds, forum dosing) is uncontrolled
 experimentation with no one collecting the results.
 
 ## The part most coverage misses

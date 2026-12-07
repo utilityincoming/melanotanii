@@ -140,11 +140,10 @@ a New South Wales individual for the alleged unlawful supply of Melanotan II.
 The notices were paid that month. There are no Melanotan II products on the
 Australian Register of Therapeutic Goods.
 
-In August the same investigation produced the number this file has been
-waiting for. The TGA seized nasal-spray bottles labelled "Pure Tans Triple
+In August the TGA investigation turned to seized nasal-spray bottles labelled "Pure Tans Triple
 Strength 30 MG." Laboratory testing of five of them, based on the labelled
 volume of 20 mL, put the Melanotan II content between 22 mg and 54 mg. The
-label was not a specification. It was a suggestion. That is the
+label was not a specification. It was a suggestion. <!-- aphorism --> That is the
 [vial problem](/articles/whats-in-the-vial/), measured, on a regulator's
 letterhead.
 

@@ -6,12 +6,12 @@ pubDate: 2026-08-18
 cluster: next-agonist
 faq:
   - q: "How could a melanocortin drug ever reach the general public?"
-    a: "Through beachheads — narrow indications where the benefit-risk math already works, each building the safety record, manufacturing base and delivery experience the next step needs. EPP is the first rung (approved); vitiligo is in Phase III now; transplant recipients and inherited high-risk groups are the logical next ones. The path to 'everyone' runs through a series of 'someones.'"
+    a: "Through beachheads, narrow indications where the benefit-risk math already works, each building the safety record, manufacturing base and delivery experience the next step needs. EPP is the first rung (approved); vitiligo is in Phase III now; transplant recipients and inherited high-risk groups are the logical next ones."
   - q: "Is afamelanotide being tested for vitiligo?"
     a: "Yes. Clinuvel, which developed afamelanotide, is running a global Phase III trial (CUV105) of the drug alongside narrowband-UVB phototherapy to repigment vitiligo, with more than 200 patients enrolled and first results expected in the second half of 2026 — a pigment indication in a much larger population than EPP."
 ---
 
-*Analysis — but this one is anchored to trials that are actually running.*
+*Analysis.* The Scenesse implant reached clinics through a rare-disease indication.
 
 The leap from "treats a rare disease" to "protects the general public" almost
 never happens in a single jump. It happens through beachheads: narrower
@@ -21,8 +21,7 @@ step will need. GLP-1 drugs spent years as diabetes treatments before the
 evidence and the nerve existed to bring them to the far larger population that
 wanted them for weight.
 
-A melanocortin photoprotective has its own ladder of beachheads — and, unlike
-the general-public drug, several of its rungs are real and occupied right now.
+For melanocortin drugs, EPP and vitiligo are the first two rungs.
 
 <figure class="figure">
 <div class="figure-scroll" role="group" tabindex="0" aria-labelledby="t7">
@@ -32,7 +31,7 @@ the general-public drug, several of its rungs are real and occupied right now.
 <rect x="0" y="0" width="780" height="400" fill="#FBFAF7"/>
 <rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">The beachhead ladder</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">The path to &#8216;everyone&#8217; runs through a series of &#8216;someones.&#8217; Two rungs are already real.</text>
+<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">The EPP approval and the vitiligo trial occupy the first two rungs.</text>
 <polyline points="145,300 315,240 485,180 645,120" fill="none" stroke="#C9BEB0" stroke-width="1.4" stroke-dasharray="4 5"/>
 <rect x="60" y="300" width="170" height="60" rx="4" fill="#2F6A52" fill-opacity="0.12" stroke="#2F6A52" stroke-width="1.5"/>
 <text x="72" y="292" font-family="'Archivo',sans-serif" font-size="14" font-weight="700" fill="#2F6A52">EPP</text>
@@ -50,19 +49,19 @@ the general-public drug, several of its rungs are real and occupied right now.
 <text x="582" y="146" font-family="'Archivo',sans-serif" font-size="11" fill="#A69C8D">not yet &#8212; labeled hope</text>
 </svg>
 </div>
-<figcaption>The beachhead ladder. Each approved narrow indication builds the safety record and delivery experience the next step needs. Two rungs &#8212; EPP, and now vitiligo in Phase III &#8212; are already real; the general-public drug remains labeled hope.</figcaption>
+<figcaption>The beachhead ladder. Each approved narrow indication builds the safety record and delivery experience the next step needs. Two rungs (EPP, and now vitiligo in Phase III) are already real; the general-public drug remains labeled hope.</figcaption>
 </figure>
 
 ## The rungs that already exist
 
 **Erythropoietic protoporphyria.** The first beachhead, already taken.
-Afamelanotide — chemically the original Melanotan I — is approved for EPP
+Afamelanotide, chemically the original Melanotan I, is approved for EPP
 ([the middle-ground agonist already exists](/articles/middle-ground-agonist-already-exists/)).
 It proved the target is druggable, the molecule approvable, and a melanocortin
 implant manufacturable and shippable.
 
-**Vitiligo.** This is the live one, and it matters. Clinuvel — the company that
-developed afamelanotide — is running a global Phase III trial (designated
+**Vitiligo.** Clinuvel, the company that
+developed afamelanotide, is running a global Phase III trial (designated
 CUV105) testing afamelanotide alongside narrowband-UVB phototherapy to
 repigment vitiligo, with more than 200 patients enrolled as of 2025 and
 its first results expected in the second half of 2026. Vitiligo is another pigment
@@ -78,14 +77,14 @@ if the ladder keeps climbing:
 - **Organ-transplant recipients**, whose lifelong immunosuppression drives
   skin-cancer rates far above the general population's. Strong prevention
   rationale, and a risk tolerance to match it.
-- **Inherited high-risk groups** — xeroderma pigmentosum, familial atypical
+- **Inherited high-risk groups**: xeroderma pigmentosum, familial atypical
   multiple mole–melanoma syndrome, and other genetic photosensitivity and
   melanoma-predisposition conditions.
-- **Other photodermatoses** — polymorphic light eruption and related sun-driven
+- **Other photodermatoses**: polymorphic light eruption and related sun-driven
   diseases.
 
 Each is a population where "reduce ultraviolet damage" is plainly worth more
-than it costs — which is exactly the condition a trial needs to be runnable and
+than it costs, which is exactly the condition a trial needs to be runnable and
 approvable.
 
 ## Why this is the optimistic read
@@ -95,8 +94,6 @@ hope, as this pillar always labels it. But the beachheads are not hypothetical.
 A melanocortin pigment drug is, right now, being pushed from a rare disease
 into a more common one, by a company that has cleared the regulatory path
 before. Clinuvel is even exploring the same molecule in early Parkinson's
-disease — a sign the field keeps finding new ground under it.
+disease, a sign the field keeps finding new ground under it.
 
-The path to "everyone" runs through a long series of "someones," and someone is
-walking it. That — not a vial, not a forum protocol, not a promise — is the most
-concrete reason for optimism the honest version of this story allows.
+Those trials are the most concrete reason for optimism the honest version of this story allows.

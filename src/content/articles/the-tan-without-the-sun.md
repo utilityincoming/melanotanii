@@ -6,13 +6,12 @@ pubDate: 2026-08-18
 cluster: science
 faq:
   - q: "How is a Melanotan tan different from a sun tan?"
-    a: "A UV tan is a damage response: ultraviolet injures DNA, which trips the p53 alarm, which drives α-MSH, which activates MC1R, which finally makes protective eumelanin. Melanotan II enters that chain near the end — activating MC1R directly, producing the pigment without the DNA damage that normally pays for it. That was the whole premise: the tan decoupled from the wound."
+    a: "A UV tan is a damage response: ultraviolet injures DNA, which trips the p53 alarm, which drives α-MSH, which activates MC1R, which finally makes protective eumelanin. Melanotan II enters that chain near the end, activating MC1R directly, producing the pigment without the DNA damage that normally pays for it. That was the whole premise: the tan decoupled from the wound."
   - q: "Is a suntan a sign of skin damage?"
     a: "Yes. A natural tan is a scar — the protective pigment is the final step of a response to DNA damage that has already occurred, and the tan deepens with repeated exposure because the skin re-arms after each blow. Every shade of a UV tan is a receipt for damage taken."
 ---
 
-Here is the fact that turns Melanotan from a tanning-salon gimmick into a real
-scientific idea: a natural suntan is a scar. The protective pigment only shows
+A suntan begins with an injury to skin cells. The protective pigment only shows
 up *after* the damage has already been done.
 
 <figure class="figure">
@@ -81,8 +80,8 @@ up *after* the damage has already been done.
 ## A tan is a damage response
 
 The chain that produces a UV tan begins with injury. Ultraviolet light damages
-the DNA in your skin cells. That damage trips a cellular alarm — the guardian
-protein p53 — which switches on the skin's local production of [α-MSH](/articles/the-misnamed-hormone/). α-MSH
+the DNA in your skin cells. That damage trips a cellular alarm (the guardian
+protein p53) which switches on the skin's local production of [α-MSH](/articles/the-misnamed-hormone/). α-MSH
 activates the MC1R receptor, and MC1R orders up eumelanin
 ([why redheads burn](/articles/why-redheads-burn-mc1r/)).
 
@@ -94,7 +93,7 @@ repeated exposure. Every shade of a tan is a receipt for damage taken.
 
 ## What the peptide skips
 
-Melanotan enters the chain near the end. It activates MC1R directly — telling
+Melanotan enters the chain near the end. It activates MC1R directly, telling
 the melanocyte to produce eumelanin without waiting for ultraviolet, without
 the DNA damage, without the p53 alarm ever sounding.
 
@@ -125,6 +124,6 @@ Evolution only lets you tan after it hurts you. The Arizona idea was to delete
 the "after it hurts you" — to keep the pigment and drop the injury that
 normally earns it.
 
-Everything else on this site — the gray market, the approved spin-offs, the
-consumer drug that still doesn't exist — is the long story of how hard that one
+Everything else on this site (the gray market, the approved spin-offs, the
+consumer drug that still doesn't exist) is the long story of how hard that one
 deletion has turned out to be to actually deliver.

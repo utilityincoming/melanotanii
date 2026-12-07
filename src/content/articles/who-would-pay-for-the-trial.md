@@ -198,8 +198,7 @@ P&Ls that do not overlap.
 ## Labeled, again
 
 This site's only opinion is that a tested photoprotective agonist for
-ordinary people is still worth wanting. That has not changed. What this
-file adds is the reason wanting has not been enough. The science is not
+ordinary people is still worth wanting. That has not changed. The science is not
 waiting on a eureka. It is waiting on an institution whose math looks
 like Novo's and whose asset looks like Scenesse's. Those have never been
 the same institution.

@@ -9,7 +9,7 @@ faq:
   - q: "Has anyone died from Melanotan II?"
     a: "No death has ever been formally attributed to it in any court or regulator's finding. The closest examination was an inquest in Bolton in 2013: a 26-year-old woman had been injecting Melanotan II before collapsing and dying at a tanning salon, and the jury found heart failure related to obesity. The pathologist's evidence was not that the drug was innocent — it was that there was insufficient information about it to assess its role at all. That is a statement about the drug's data vacuum, not about its safety."
   - q: "How many people use Melanotan II?"
-    a: "Nobody knows, and the uncertainty is on the record. A 2009 BMJ editorial by the researchers who first tracked the drug through England's needle-and-syringe programmes stated plainly that the prevalence of its use is unknown. There are no prescriptions, no sales records, and no registry — so the 'millions of users' figure sellers quote has never had a source. It is the claim's load-bearing number, and it was never counted."
+    a: "Nobody knows, and the uncertainty is on the record. A 2009 BMJ editorial by the researchers who first tracked the drug through England's needle-and-syringe programmes stated plainly that the prevalence of its use is unknown. There are no prescriptions, no sales records, and no registry, so the 'millions of users' figure sellers quote has never had a source. It is the claim's load-bearing number, and it was never counted."
   - q: "Why aren't Melanotan II side effects reported to regulators?"
     a: "Because mandatory adverse-event reporting attaches to licensed medicines, and this product is not one. Harm surfaces only when it is dramatic enough to become a case report or an emergency admission. Australia's entire counted adverse-event file ran to 89 reports across 2022–2025, released case by case under a freedom-of-information request. Eighty-nine reports either proves a benign drug or proves a counting system that barely counts; you cannot tell which, and that is the problem."
   - q: "Does twenty years of gray-market use prove Melanotan II is safe?"
@@ -57,7 +57,7 @@ For a licensed medicine, harm has plumbing. The manufacturer must report
 adverse events; the prescriber can file a Yellow Card or a MedWatch report;
 pharmacovigilance is a funded department, not a favor. None of that plumbing
 exists for a drug that is not a drug. Reporting to regulators is technically
-open — anyone can submit a Yellow Card about anything — but the report needs a
+open (anyone can submit a Yellow Card about anything) but the report needs a
 product to name, and [you can't know what's in the vial](/articles/whats-in-the-vial/).
 It needs a clinician to suspect the right thing, and the side effects of
 melanocortin flooding are things most emergency staff have never seen filed
@@ -74,11 +74,10 @@ what has been dramatic enough to force its way into print, one case at a time:
   and kidney injury, already on the [side-effect ledger](/articles/the-side-effect-ledger/).
 
 Those are leaks through the floor of the counting system, not measurements of
-it. And the system's actual output — the complete Australian adverse-event
-file the regulator could point to — is small enough to hold in one sentence.
-According to [The Record](/regulatory/), the entire pool the TGA has counted —
-released case by case under
-freedom-of-information request 26-3029 — was 89 reports,
+it. And the system's actual output (the complete Australian adverse-event
+file the regulator could point to) is small enough to hold in one sentence.
+According to [The Record](/regulatory/), the entire pool the TGA has counted (released case by case under
+freedom-of-information request 26-3029) was 89 reports,
 over four years (2022–2025), including two melanoma diagnoses within eighteen
 months of use.
 
@@ -138,7 +137,7 @@ were never going to be reconcilable.
 In September 2012, a 26-year-old woman named Jenna Wilson-Vickers was found
 collapsed in a stand-up tanning cabinet at a salon in Bolton. The coroner's
 court heard that she had been injecting Melanotan II into her stomach for
-weeks — a vial bought from a UK tanning website — and that the morning she
+weeks (a vial bought from a UK tanning website) and that the morning she
 died was the third 12-minute session she had taken in three days. She was
 dead at the scene.
 
@@ -212,8 +211,8 @@ documents.
 
 ## Try the claim next time it needs you
 
-The next time the defense rolls out — millions of users, twenty years, no
-deaths — you don't need a horror story to answer it. You need three questions,
+The next time the defense rolls out (millions of users, twenty years, no
+deaths) you don't need a horror story to answer it. You need three questions,
 and the sources above to back them. Which millions, and who counted? Twenty
 years of what data, kept by whom? No deaths reported by what system?
 

@@ -9,7 +9,7 @@ faq:
   - q: "Is Melanotan II natural because the body makes α-MSH?"
     a: "No. Your body makes α-MSH, but Melanotan II is a re-engineered analog — deliberately altered to resist breakdown and act longer and more broadly than the natural signal. 'Based on a natural hormone' is not the same as natural, and the edits are the whole point."
   - q: "How is Melanotan II different from natural α-MSH?"
-    a: "Natural α-MSH is released locally and cleared within minutes, so its effects are brief and contained. Injected Melanotan II circulates for hours and reaches receptors all over the body, which is why it produces effects — on appetite, arousal, pigment — that the natural signal never would systemically."
+    a: "Natural α-MSH is released locally and cleared within minutes, so its effects are brief and contained. Injected Melanotan II circulates for hours and reaches receptors all over the body, which is why it produces effects (on appetite, arousal, pigment) that the natural signal never would systemically."
   - q: "Does 'natural' mean it's safe?"
     a: "No. Safety depends on dose, purity, and how a compound behaves in the body, not on whether a related molecule occurs naturally. An unapproved, unregulated injectable is not made safe by resembling a hormone."
 ---
@@ -44,7 +44,7 @@ a local signal, released in response to a local event.
 
 The other thing the body does with α-MSH is destroy it. Plasma enzymes
 chew the hormone up within minutes of release. That measured half-life
-is short — on the order of ten minutes — and it is not a flaw. It is the
+is short (on the order of ten minutes) and it is not a flaw. It is the
 control system. Melanocortin signalling runs several unrelated jobs:
 pigment in the skin, hunger and arousal in the brain, secretions in the
 glands. The body keeps those jobs from bleeding into one another by
@@ -92,7 +92,7 @@ but to do when a durable, non-selective agonist reaches every receptor it
 owns.
 
 The [pharmacokinetic file](/articles/a-drug-with-no-address/) covers the
-mechanics of this in detail. The point here is the vocabulary: the word
+mechanics of this in detail. The word
 "natural" describes the hormone. It does not describe the analog, the
 dose form, the route, or the duration. Four out of five things that
 determine what the molecule does in a body are engineered, and the market
@@ -102,7 +102,7 @@ sells you the fifth.
 <div class="figure-scroll" role="group" tabindex="0" aria-labelledby="nft">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 486" role="img" aria-labelledby="nft nfd">
 <title id="nft">Which parts of Melanotan II are natural and which are engineered</title>
-<desc id="nfd">A five-row ledger comparing the body's own alpha-MSH signal with Melanotan II. Only the first row — the signal the molecule is copied from — is shared and natural. The other four rows — the molecule itself, where it acts, how long it lasts, and what it reaches — are all deliberately engineered away from the natural signal. The market's "it's natural" claim describes only the one shared row.</desc>
+<desc id="nfd">A five-row ledger comparing the body's own alpha-MSH signal with Melanotan II. Only the first row, the signal the molecule is copied from, is shared and natural. The other four rows (the molecule itself, where it acts, how long it lasts, and what it reaches) are all deliberately engineered away from the natural signal. The market's "it's natural" claim describes only the one shared row.</desc>
 <rect x="0" y="0" width="820" height="486" fill="#FBFAF7"/>
 <rect x="8" y="8" width="804" height="470" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="36" y="44" font-family="'Spectral',Georgia,serif" font-size="21" font-weight="600" fill="#17130E">The one true thing, and the four engineered ones</text>

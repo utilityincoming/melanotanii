@@ -20,8 +20,8 @@ circuit, and the sun knows how to work it.
 
 ## The molecule that tans you also doses you
 
-When ultraviolet light hits the skin, it damages DNA in keratinocytes — the
-outer skin cells — and that damage switches on a gene called *POMC*,
+When ultraviolet light hits the skin, it damages DNA in keratinocytes (the
+outer skin cells) and that damage switches on a gene called *POMC*,
 pro-opiomelanocortin. POMC is a precursor: a long protein the cell snips into
 several smaller ones. Two of those pieces matter here. One is [α-MSH](/articles/the-misnamed-hormone/), the
 melanocyte-stimulating hormone that is the entire subject of
@@ -95,7 +95,7 @@ Mice are not people, and the honest caveats matter here more than usual. But
 there is a human hint, and it points the same way. In a small randomized trial
 published in 2006 in the *Journal of the American Academy of Dermatology*,
 researchers gave the opioid blocker naltrexone to habitual tanners. Four of the
-eight frequent tanners — and none of the infrequent ones — developed
+eight frequent tanners, and none of the infrequent ones, developed
 withdrawal-like symptoms: nausea, jitteriness, the feeling of being
 "emotionally drained." Opioid blockade also nudged down their preference for a
 UV light source over a sham one.
@@ -118,8 +118,8 @@ What it does *not* deliver is the β-endorphin. It is a receptor agonist, not a
 dose of UV, so it does not hand you the opioid reward directly.
 
 But it did not have to. The demand it walked into was already built. A century
-of culture had made a tan aspirational — that is
-[its own story](/articles/how-a-suntan-became-desirable/) — and underneath the
+of culture had made a tan aspirational (that is
+[its own story](/articles/how-a-suntan-became-desirable/)) and underneath the
 fashion, biology had wired a genuine reward into the act of getting one. By the
 time a peptide arrived promising the color with none of the sunburn, it was
 selling to a market whose appetite the sun had spent millennia cultivating.

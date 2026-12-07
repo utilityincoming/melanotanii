@@ -93,7 +93,7 @@ A priority-review date is a clock, not a verdict. By the end of February
 2027 the FDA can approve the application, issue a complete response, or
 extend the review. None of those outcomes turns dersimelagon into the cosmetic the gray market has been selling for eighteen years.
 
-Oral delivery addresses the practical obstacle described in the [middle-ground essay](/articles/middle-ground-agonist-already-exists/). The [class snapshot](/articles/the-pipeline-right-now/) compares the proposed indication with afamelanotide’s existing approval.
+Oral delivery addresses the practical obstacle described in the [middle-ground essay](/articles/middle-ground-agonist-already-exists/). The [class snapshot](/articles/the-pipeline-right-now/) compares the proposed indication with [afamelanotide’s existing approval](/articles/afamelanotide-vs-dersimelagon/).
 
 *The future-agonist hope — a tested medicine that protects ordinary skin
 from ultraviolet damage — is this site's labeled opinion, not a claim about

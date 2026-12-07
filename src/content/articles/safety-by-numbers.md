@@ -134,7 +134,7 @@ weeks (a vial bought from a UK tanning website) and that the morning she
 died was the third 12-minute session she had taken in three days. She was
 dead at the scene.
 
-The inquest the following year is the single most rigorous harm assessment the
+The [Bolton inquest](/record/2013-04-24-bolton-inquest/) the following year is the single most rigorous harm assessment the
 gray market has ever generated: a court, a pathologist, an examination. And
 the pathologist's evidence, quoted in full by the BBC, is the sentence this
 whole story turns on:

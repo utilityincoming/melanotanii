@@ -33,7 +33,7 @@ it.
 ## The developers narrowed, and the compound was orphaned
 
 The rights moved through Competitive Technologies, the firm handling the
-University of Arizona's patents, and out to two companies with two different
+[University of Arizona's patents](/articles/who-owned-melanotan/), and out to two companies with two different
 plans ([Melanotan I and Melanotan II](/articles/melanotan-1-vs-melanotan-2/)).
 Neither plan was "a tanning drug for the general public."
 

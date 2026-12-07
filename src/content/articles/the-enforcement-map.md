@@ -98,6 +98,21 @@ all. Yet the same cross-border e-commerce reality that defeated the UK's takedow
 routes around a border-control posture too, which is why "unapproved" and "widely
 available" have coexisted in the US for the entire period.
 
+<figure class="comparison-plate">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 253" role="img" aria-labelledby="the-enforcement-map-title the-enforcement-map-desc">
+<title id="the-enforcement-map-title">Four agencies, four points of intervention</title>
+<desc id="the-enforcement-map-desc">Two columns labelled Agency and Instrument. UK · MHRA paired with Website suspensions. Australia · TGA paired with Infringement notices. Ireland · HPRA paired with Advertisement removals. US · FDA paired with Import controls.</desc>
+<text x="12" y="32" font-family="var(--font-display)" font-size="22" fill="var(--brand-ink)">Four agencies, four points of intervention</text>
+<g font-family="var(--font-body)" fill="var(--brand-ink)">
+<g font-size="14" fill="var(--brand-mission)"><text x="12" y="62">Agency</text><text x="185" y="62">Instrument</text></g>
+<path d="M12 74H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="99">UK · MHRA</text><text x="185" y="99">Website suspensions</text></g>
+<path d="M12 116H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="141">Australia · TGA</text><text x="185" y="141">Infringement notices</text></g>
+<path d="M12 158H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="183">Ireland · HPRA</text><text x="185" y="183">Advertisement removals</text></g>
+<path d="M12 200H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="225">US · FDA</text><text x="185" y="225">Import controls</text></g>
+</g></svg>
+<figcaption>A suspended website, a paid fine and a removed advertisement measure different actions.</figcaption>
+</figure>
+
 ## Where people actually buy it
 
 The sections above are what the regulators did to the supply. This is

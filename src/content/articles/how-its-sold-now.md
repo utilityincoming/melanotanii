@@ -27,66 +27,66 @@ that stack has learned the same trick. When pressure lands, the molecule
 stays and the costume changes.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="ts1">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="ts1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 520" role="img" aria-labelledby="ts1 ds1">
 <title id="ts1">The Melanotan II supply stack and its costume changes</title>
 <desc id="ds1">Five layers of the modern supply machine (storefront, shop window, salesforce, counter, checkout) each paired with the pressure applied to it and the costume change that answers the pressure.</desc>
 <rect x="0" y="0" width="780" height="520" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="504" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">The costume rack</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Five layers of the supply machine. Pressure lands; the molecule stays; the costume changes.</text>
-<text x="40" y="104" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#5A4F44">THE LAYER</text>
-<text x="210" y="104" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#5A4F44">THE PRESSURE</text>
-<text x="500" y="104" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-market)">THE COSTUME CHANGE</text>
+<rect x="8" y="8" width="764" height="504" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="46" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">The costume rack</text>
+<text x="40" y="70" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">Five layers of the supply machine. Pressure lands; the molecule stays; the costume changes.</text>
+<text x="40" y="104" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-soft)">THE LAYER</text>
+<text x="210" y="104" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-soft)">THE PRESSURE</text>
+<text x="500" y="104" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-market)">THE COSTUME CHANGE</text>
 <g>
-<rect x="40" y="116" width="150" height="62" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
-<text x="115" y="152" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Storefront</text>
-<text x="210" y="142" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Drug listings get</text>
-<text x="210" y="159" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">taken down.</text>
+<rect x="40" y="116" width="150" height="62" rx="8" fill="var(--brand-paper)" stroke="var(--pigment-1)"/>
+<text x="115" y="152" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Storefront</text>
+<text x="210" y="142" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Drug listings get</text>
+<text x="210" y="159" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">taken down.</text>
 <line x1="440" y1="147" x2="484" y2="147" stroke="var(--brand-market)" stroke-width="1.4"/>
 <path d="M484,147 l-7,-4 v8 z" fill="var(--brand-market)"/>
-<text x="500" y="142" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">A &#8220;research chemical&#8221; page &#8212;</text>
-<text x="500" y="159" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">not for human consumption.</text>
+<text x="500" y="142" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">A &#8220;research chemical&#8221; page &#8212;</text>
+<text x="500" y="159" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">not for human consumption.</text>
 </g>
 <g>
-<rect x="40" y="192" width="150" height="62" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
-<text x="115" y="228" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Shop window</text>
-<text x="210" y="218" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">#melanotan2 is banned</text>
-<text x="210" y="235" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">on the platform.</text>
+<rect x="40" y="192" width="150" height="62" rx="8" fill="var(--brand-paper)" stroke="var(--pigment-1)"/>
+<text x="115" y="228" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Shop window</text>
+<text x="210" y="218" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">#melanotan2 is banned</text>
+<text x="210" y="235" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">on the platform.</text>
 <line x1="440" y1="223" x2="484" y2="223" stroke="var(--brand-market)" stroke-width="1.4"/>
 <path d="M484,223 l-7,-4 v8 z" fill="var(--brand-market)"/>
-<text x="500" y="218" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">New tags, new spellings,</text>
-<text x="500" y="235" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">&#8220;strengths,&#8221; MT2, or just &#8220;2.&#8221;</text>
+<text x="500" y="218" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">New tags, new spellings,</text>
+<text x="500" y="235" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">&#8220;strengths,&#8221; MT2, or just &#8220;2.&#8221;</text>
 </g>
 <g>
-<rect x="40" y="268" width="150" height="62" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
-<text x="115" y="304" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Salesforce</text>
-<text x="210" y="294" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Ad policy bars the</text>
-<text x="210" y="311" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">product outright.</text>
+<rect x="40" y="268" width="150" height="62" rx="8" fill="var(--brand-paper)" stroke="var(--pigment-1)"/>
+<text x="115" y="304" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Salesforce</text>
+<text x="210" y="294" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Ad policy bars the</text>
+<text x="210" y="311" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">product outright.</text>
 <line x1="440" y1="299" x2="484" y2="299" stroke="var(--brand-market)" stroke-width="1.4"/>
 <path d="M484,299 l-7,-4 v8 z" fill="var(--brand-market)"/>
-<text x="500" y="294" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">A before-and-after clip</text>
-<text x="500" y="311" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">and a discount code in a bio.</text>
+<text x="500" y="294" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">A before-and-after clip</text>
+<text x="500" y="311" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">and a discount code in a bio.</text>
 </g>
 <g>
-<rect x="40" y="344" width="150" height="62" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
-<text x="115" y="380" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">Counter</text>
-<text x="210" y="370" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Medicines law covers</text>
-<text x="210" y="387" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">the injectable.</text>
+<rect x="40" y="344" width="150" height="62" rx="8" fill="var(--brand-paper)" stroke="var(--pigment-1)"/>
+<text x="115" y="380" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-ink)">Counter</text>
+<text x="210" y="370" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Medicines law covers</text>
+<text x="210" y="387" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">the injectable.</text>
 <line x1="440" y1="375" x2="484" y2="375" stroke="var(--brand-market)" stroke-width="1.4"/>
 <path d="M484,375 l-7,-4 v8 z" fill="var(--brand-market)"/>
-<text x="500" y="370" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">An unlabelled spray</text>
-<text x="500" y="387" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">in a salon drawer.</text>
+<text x="500" y="370" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">An unlabelled spray</text>
+<text x="500" y="387" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">in a salon drawer.</text>
 </g>
 <g>
-<rect x="40" y="420" width="150" height="62" rx="8" fill="#FBEEE8" stroke="var(--brand-market)" stroke-width="1.4"/>
-<text x="115" y="456" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="var(--brand-market)">Checkout</text>
-<text x="210" y="446" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Card networks bar</text>
-<text x="210" y="463" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">the merchant.</text>
+<rect x="40" y="420" width="150" height="62" rx="8" fill="var(--brand-paper)" stroke="var(--brand-market)" stroke-width="1.4"/>
+<text x="115" y="456" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-market)">Checkout</text>
+<text x="210" y="446" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Card networks bar</text>
+<text x="210" y="463" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">the merchant.</text>
 <line x1="440" y1="451" x2="484" y2="451" stroke="var(--brand-market)" stroke-width="1.4"/>
 <path d="M484,451 l-7,-4 v8 z" fill="var(--brand-market)"/>
-<text x="500" y="446" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">A payment that looks like</text>
-<text x="500" y="463" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">it&#8217;s for something else.</text>
+<text x="500" y="446" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">A payment that looks like</text>
+<text x="500" y="463" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">it&#8217;s for something else.</text>
 </g>
 </svg>
 </div>

@@ -25,19 +25,28 @@ The bottle says 15. What was the number on the skin? The FDA test compares the d
 The narrow pink strip beside a swimsuit strap is an unusually good witness. The rest of the afternoon can be harder to reconstruct. In a double-blind holiday trial, Autier and colleagues gave young French and Swiss adults SPF 10 or SPF 30. The SPF 30 group recorded an average of 3.1 hours a day sunbathing against 2.6 in the SPF 10 group. They reported similar sunburn experience. Nobody even had to *see* the higher number for a longer afternoon to feel much the same. The study measured time and burn, and could only infer what made people stay. [Autier et al., *Journal of the National Cancer Institute*, 1999](https://pubmed.ncbi.nlm.nih.gov/10433619/).
 
 <figure class="figure">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 218" role="img" aria-labelledby="spf-hours-title spf-hours-desc">
-<title id="spf-hours-title">A half-hour difference in the holiday diaries</title>
-<desc id="spf-hours-desc">Bars starting at zero show mean daily time sunbathing, 2.6 hours in the SPF 10 group and 3.1 hours in the SPF 30 group.</desc>
-<rect width="480" height="218" fill="var(--brand-paper)"/>
-<text x="24" y="39" font-family="var(--font-display)" font-size="23" fill="var(--brand-ink)">Time spent sunbathing</text>
-<g font-family="var(--font-body)" font-size="16" fill="var(--brand-ink)">
-<text x="24" y="92">SPF 10</text><rect x="110" y="74" width="260" height="23" fill="var(--brand-mission)"/><text x="388" y="92">2.6 h</text>
-<text x="24" y="139">SPF 30</text><rect x="110" y="121" width="310" height="23" fill="var(--brand-mission)"/><text x="438" y="139">3.1 h</text>
-<path d="M110 65v88" stroke="var(--brand-soft)"/>
-<text x="24" y="189" fill="var(--brand-soft)">Mean per day · Autier et al., 1999</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 250" role="img" aria-labelledby="spf-hours-title spf-hours-desc">
+<title id="spf-hours-title">Time spent sunbathing</title>
+<desc id="spf-hours-desc">Two horizontal bars share a zero baseline. SPF 10 reaches 2.6 hours per day and SPF 30 reaches 3.1.</desc>
+<rect width="410" height="250" fill="var(--brand-paper)"/>
+<text x="20" y="40" font-family="var(--font-display)" font-size="25" font-weight="600" fill="var(--brand-ink)">Time spent sunbathing</text>
+<g font-family="var(--font-body)" fill="var(--brand-ink)" font-size="16">
+<text x="20" y="93">SPF 10</text>
+<text x="20" y="141">SPF 30</text>
+<g fill="var(--brand-mission)">
+<rect x="89" y="76" width="200.2" height="23"/>
+<rect x="89" y="124" width="238.7" height="23"/>
+</g>
+<text x="301" y="93">2.6</text>
+<text x="340" y="141">3.1</text>
+<path d="M89 70V173H351 M166 173v5 M243 173v5 M320 173v5 M89 173v5" stroke="var(--brand-soft)" fill="none"/>
+<g text-anchor="middle" font-size="14" fill="var(--brand-soft)">
+<text x="89" y="196">0</text><text x="166" y="196">1</text><text x="243" y="196">2</text><text x="320" y="196">3</text>
+</g>
+<text x="89" y="226" font-size="15">Mean hours per day</text>
 </g>
 </svg>
-<figcaption>The holiday diaries put a duration on the habit. The two groups used about the same total weight of sunscreen.</figcaption>
+<figcaption>The holiday diaries put a duration on the habit. The two groups used about the same total weight of sunscreen.<br/>Source: <a href="https://pubmed.ncbi.nlm.nih.gov/10433619/">Autier et al., <i>Journal of the National Cancer Institute</i>, 1999</a>.</figcaption>
 </figure>
 
 ## C tier · SPF 50, the second afternoon

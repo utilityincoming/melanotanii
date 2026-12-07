@@ -1,29 +1,22 @@
 ---
-title: "LegitScript data: melanotan leads a 308% surge in peptide advertising"
+title: "LegitScript observed 308% more ads for problematic peptides in 2024 than in 2023"
 when: "9 Dec 2025"
 eventDate: 2025-12-09
 status: filed
 authority: "LegitScript"
 jurisdiction: global
-sourceUrl: "https://www.businesswire.com/news/home/20251209572056/en/Problematic-Peptides-Market-LegitScript-Data-Reveals-Multi-Year-Surge-Across-Social-Media-E-Commerce-and-Advertisements"
-sourceLabel: "BusinessWire — 'Problematic Peptides Market: LegitScript Data Reveals Multi-Year Surge' (9 Dec 2025)"
+sourceUrl: "https://www.legitscript.com/about/press/problematic-peptides-legitscript-data-findings/"
+sourceLabel: "LegitScript — Problematic Peptides Market (9 Dec 2025)"
 related: ['how-its-sold-now', 'the-influencer-era']
 draft: false
 ---
 
-LegitScript's 9 December 2025 release reported multi-channel monitoring data
-from 2020–2025 covering problematic peptide advertising and listings.
-Advertisements increased 308% in 2024 versus 2023 — and 678% versus 2022.
-Social-media content for problematic peptides rose 75% year-over-year, and
-marketplace listings showed five-year growth of 276%, with 2025 on track to
-exceed 2024. Melanotan and Melanotan II appeared first among the most
-frequently observed product names, alongside BPC-157, TB-500, PT-141 and
-GLP-1s. The release described products presented "in ways that obscure their
-regulatory status".
+In its 9 December 2025 release, LegitScript counted 308% more advertisements
+for products it classed as problematic peptides in 2024 than in 2023, and
+678% more than in 2022. It also observed 75% more social-media posts in 2024
+than in 2023. The number of products offered on marketplaces rose 276% over
+five years. A product offered for sale can be counted without anyone buying it.
 
-These are counts of what a monitoring and certification vendor observed
-across the channels it reviews — not incidence estimates for use, and not a
-public-health dataset. LegitScript's findings feed platform and payment
-policies, which is why the surge numbers moved the market: the channels they
-described were the channels the sellers had migrated to, and the
-enforcement ecosystem grew with them.
+LegitScript named Melanotan among the products it frequently encountered,
+alongside BPC-157, TB-500, PT-141 and GLP-1s. The release gives neither a
+ranking nor a growth rate for individual peptides.

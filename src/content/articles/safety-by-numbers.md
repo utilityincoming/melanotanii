@@ -1,9 +1,9 @@
 ---
 title: "The attribution gap: why 'no deaths reported' isn't a safety record"
 serpTitle: "Has anyone died from Melanotan II?"
-description: "Millions of users, no deaths — the gray market's core safety claim fails at both numbers. A BMJ editorial, a Bolton inquest, and 89 counted reports explain why."
+description: "A Bolton inquest, a BMJ editorial and Australian adverse-event reports show what can be counted when the number of Melanotan II users is unknown."
 pubDate: 2026-09-14
-updatedDate: 2026-11-22
+updatedDate: 2026-12-06
 cluster: cautionary-tale
 faq:
   - q: "Has anyone died from Melanotan II?"
@@ -11,7 +11,7 @@ faq:
   - q: "How many people use Melanotan II?"
     a: "Nobody knows, and the uncertainty is on the record. A 2009 BMJ editorial by the researchers who first tracked the drug through England's needle-and-syringe programmes stated plainly that the prevalence of its use is unknown. There are no prescriptions, no sales records, and no registry, so the 'millions of users' figure sellers quote has never had a source. It is the claim's load-bearing number, and it was never counted."
   - q: "Why aren't Melanotan II side effects reported to regulators?"
-    a: "Because mandatory adverse-event reporting attaches to licensed medicines, and this product is not one. Harm surfaces only when it is dramatic enough to become a case report or an emergency admission. Australia's entire counted adverse-event file ran to 89 reports across 2022–2025, released case by case under a freedom-of-information request. Eighty-nine reports either proves a benign drug or proves a counting system that barely counts; you cannot tell which, and that is the problem."
+    a: "Some suspected reactions do reach regulators. Australia’s TGA released selected case reports under FOI 26-3029, including reports involving Melanotan II. The selections cover several peptides. Neither the number of people exposed nor the proportion who had a reaction can be determined from them."
   - q: "Does twenty years of gray-market use prove Melanotan II is safe?"
     a: "No. Twenty years of unlicensed use produce years, not data. Compare the closest approved relative: bremelanotide, an FDA-approved melanocortin agonist descended from the same research line, which won approval in 2019 on trials that enrolled 1,247 women — a small number, but every one of them counted, dosed, and watched. Volume and evidence are different things, and only one of them has ever existed for Melanotan II."
 ---
@@ -73,27 +73,20 @@ what has been dramatic enough to force its way into print, one case at a time:
 - The overdose case that reached the emergency department with rhabdomyolysis
   and kidney injury, already on the [side-effect ledger](/articles/the-side-effect-ledger/).
 
-Those are leaks through the floor of the counting system, not measurements of
-it. And the system's actual output (the complete Australian adverse-event
-file the regulator could point to) is small enough to hold in one sentence.
-According to [The Record](/regulatory/), the entire pool the TGA has counted (released case by case under
-freedom-of-information request 26-3029) was 89 reports,
-over four years (2022–2025), including two melanoma diagnoses within eighteen
-months of use.
+On page 28 of the [Australian disclosure](https://www.tga.gov.au/foi-disclosure-log/foi-26-3029-adverse-event-reports-associated-peptides), the TGA gives the search
+behind one set of reports. It selected 28 accepted cases from 1 January 2024
+to 27 April 2026 across several suspect or interacting peptides. Melanotan II
+was one of them. The first cover sheet lists a separate selection by case identifier.
 
-Sit with that number, because it cuts in both directions. If the user base is
-really "millions," then 89 reports in four years means the reporting pipe
-catches almost nothing — and "no deaths reported" measures the pipe, not the
-harm. If the 89 reports are close to the truth, then the denominator was never
-millions and the safety argument has no premise either. You cannot tell which
-world you are in, because nobody has the denominator. The claim's two numbers
-were never going to be reconcilable.
+[The Record](/regulatory/) tracks this release. It documents what reached the
+regulator under those filters. It cannot tell us how often a reaction occurred
+among Melanotan II users, because the number exposed is unknown.
 
 <figure class="figure">
 <div class="figure-scroll" role="group" tabindex="0" aria-labelledby="tc6">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" role="img" aria-labelledby="tc6 dc6">
 <title id="tc6">What twenty years of uncounted use produced</title>
-<desc id="dc6">A flow: a quarter-century of use entering an attribution machine that was never built, yielding four outputs — no user count, 89 adverse-event reports over four years, scattered case reports, and one inquest that could not assess the drug's role.</desc>
+<desc id="dc6">A flow: a quarter-century of use entering an attribution machine that was never built, yielding four outputs — no user count, selected Australian reports of suspected reactions, scattered case reports, and one inquest that could not assess the drug's role.</desc>
 <rect x="0" y="0" width="780" height="390" fill="#FBFAF7"/>
 <rect x="8" y="8" width="764" height="374" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">What twenty years produced</text>
@@ -116,8 +109,8 @@ were never going to be reconcilable.
 <text x="532" y="114" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E" letter-spacing="0.06em">USER COUNT</text>
 <text x="532" y="131" font-family="'Archivo',sans-serif" font-size="11.5" fill="#A6431F">never counted — &#8220;unknown&#8221; (BMJ 2009)</text>
 <rect x="518" y="148" width="222" height="44" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
-<text x="532" y="166" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E" letter-spacing="0.06em">HARM FILE</text>
-<text x="532" y="183" font-family="'Archivo',sans-serif" font-size="11.5" fill="#A6431F">89 reports / 4 yrs — all Australia has</text>
+<text x="532" y="166" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E" letter-spacing="0.06em">TGA DISCLOSURE</text>
+<text x="532" y="183" font-family="'Archivo',sans-serif" font-size="11.5" fill="#A6431F">Selected reports, several peptides</text>
 <rect x="518" y="200" width="222" height="44" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
 <text x="532" y="218" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E" letter-spacing="0.06em">CASE REPORTS</text>
 <text x="532" y="235" font-family="'Archivo',sans-serif" font-size="11.5" fill="#A6431F">only what leaked into print</text>
@@ -129,7 +122,7 @@ were never going to be reconcilable.
 <text x="40" y="366" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">&#8220;Millions of users, no deaths&#8221; — both halves are artifacts of not looking.</text>
 </svg>
 </div>
-<figcaption>Twenty years of gray-market use, run through an attribution system that was never built for it. What comes out the far end is not a safety record — it is a user count of "unknown," a national harm file of 89 reports, the case reports that were too dramatic to miss, and one death that the most rigorous process in the legal system could not assess.</figcaption>
+<figcaption>The Australian disclosure records suspected reactions. Published case reports document individual patients, and the Bolton inquest considered one death. None supplies a count of people exposed.</figcaption>
 </figure>
 
 ## The inquest: what the system does when harm is undeniable
@@ -201,7 +194,7 @@ describe a blood-pressure effect transient enough to be measured to the hour.
 
 That is a small number of people. It is also every one of those people counted
 — dosed, watched, reported. That is what twenty years of medicine looks like.
-The gray market's twenty years look like 89 reports, a handful of case
+The gray market's twenty years include reports of suspected reactions, a handful of case
 studies, and a coroner's "insufficient information." The comparison is the
 thesis of this whole publication in miniature: volume and evidence are
 different things — and the reason no one has ever enumerated the actual tanning
@@ -221,7 +214,9 @@ knows what this drug has cost, and there has never been a machine capable of
 knowing. That isn't reassurance and it isn't alarm. It is the absence of
 evidence, wearing the costume of evidence — and every year of "no deaths
 reported" adds nothing to count. This publication will keep counting what can
-be counted: the 89, the case reports, the label percentages, the jury words.
+be counted: the published cases, the label percentages, the jury words.
 Harms plain; uncertainty not smoothed.
 
-*Corrected 22 November 2026: the 89-report adverse-event file was released case by case under freedom-of-information request 26-3029; it did not accompany any Schedule 9 reclassification — melanotan II remains in Schedule 4. See the [correction log](/standards/#corrections).*
+*Corrected 22 November 2026: the TGA disclosure was released case by case under freedom-of-information request 26-3029; it did not accompany any Schedule 9 reclassification — melanotan II remains in Schedule 4. See the [correction log](/standards/#corrections).*
+
+*Corrected 6 December 2026. The article and figure previously treated selected peptide reports as a national Melanotan II total. See the [correction log](/standards/#corrections).*

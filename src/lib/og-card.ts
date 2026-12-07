@@ -1,3 +1,4 @@
+import { daybookPath } from './daybook';
 import { cardHeadline } from './card-headline.mjs';
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
@@ -35,6 +36,10 @@ function strandRule(strand: Strand) {
   return `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`;
 }
 
+const daybook = `data:image/svg+xml;base64,${Buffer.from(
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path d="${daybookPath}" fill="${palette.ink}"/></svg>`,
+).toString('base64')}`;
+
 export async function renderOgCard({ title, threadLabel, strand }: OgCardInput): Promise<Buffer> {
   const headline = cardHeadline(title);
   const size = titleSize(headline);
@@ -57,7 +62,10 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
           display: 'flex', position: 'absolute', bottom: 58, left: 58, right: 58,
           paddingTop: 18, borderTop: `2px solid ${accent}`, alignItems: 'baseline', justifyContent: 'space-between',
         }, children: [
-          { type: 'div', props: { style: { fontSize: 36 }, children: 'Tan Lines' } },
+          { type: 'div', props: { style: { display: 'flex', alignItems: 'center', fontSize: 36 }, children: [
+            { type: 'img', props: { src: daybook, width: 34, height: 34, style: { marginRight: 8 } } },
+            { type: 'span', props: { children: 'Tan Lines' } },
+          ] } },
           { type: 'div', props: { style: { fontFamily: 'Archivo', fontSize: 21, color: palette.soft }, children: 'melanotanii.com' } },
         ] } },
       ],

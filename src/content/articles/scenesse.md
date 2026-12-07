@@ -48,7 +48,7 @@ The Scenesse implant gives adults with a rare light-pain disease more time in da
 ## What the approvals actually say
 
 Scenesse is the brand name of afamelanotide, a melanocortin-1 receptor
-agonist. The European Commission granted a marketing authorisation for it
+agonist. The [European Commission granted a marketing authorisation](/record/2014-12-22-scenesse-eu/) for it
 on 22 December 2014, for erythropoietic protoporphyria.
 ([EMA EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse).)
 The FDA's 2019 label indicates it to increase pain-free light exposure in

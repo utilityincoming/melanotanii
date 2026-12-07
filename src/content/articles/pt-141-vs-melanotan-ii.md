@@ -73,7 +73,7 @@ developed that effect into bremelanotide as a prescription drug.
 
 The approved drug has a brand, a label, and a pharmacy. The code PT-141
 also circulates on the research-chemical market, next to Melanotan II,
-BPC-157, and the rest of the peptide menu. LegitScript's 2025 dataset,
+BPC-157, and the rest of the peptide menu. [LegitScript's 2025 dataset](/record/2025-12-09-legitscript/),
 cited in [how it's sold now](/articles/how-its-sold-now/), named that menu
 as one trade. A page that says "not for human consumption" and then sells
 a vial under a retired research code is not dispensing Vyleesi.

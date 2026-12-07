@@ -81,7 +81,7 @@ Legality is abstract until someone is fined. The record so far runs the
 way the [enforcement map](/articles/the-enforcement-map/) lays it out: the
 UK suspended more than a hundred trading websites; Ireland ordered over
 500 social-media and marketplace ads removed between 2020 and 2022;
-Australia issued A$101,412 in infringement notices to a single supplier,
+Australia issued [A$101,412 in infringement notices](/record/2026-05-21-infringement-notices/) to a single supplier,
 paid in May 2026. In every case the target was the *seller*. Personal
 buyers outside Australia have rarely faced charges — which is a
 description of enforcement priorities, not a legal status. "Nobody is

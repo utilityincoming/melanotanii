@@ -71,7 +71,7 @@ that, taken together, sketch the outline of a general photomedicine:
 - **Non-segmental vitiligo** — a Phase III program (CUV105, with a pivotal
   CUV107 study of around 300 patients) testing whether driving eumelanin can
   *repigment* skin that has lost its colour. In April 2026 the sponsor secured
-  final EMA scientific advice on the pivotal design. On 6 November 2026 it said
+  [final EMA scientific advice](/record/2026-04-24-ema-cuv107/) on the pivotal design. On 6 November 2026 it said
   protocol validation had slipped three months: the first CUV107 patient is now
   expected in February 2027, and the study has not started. Topline from the
   earlier CUV105 study is still expected in December 2026. This is the mirror

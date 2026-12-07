@@ -1,5 +1,5 @@
 ---
-title: "What the Scenesse implant is approved to treat"
+title: "Scenesse, by the terms of its label"
 serpTitle: "What is Scenesse (afamelanotide)?"
 description: "Scenesse is afamelanotide, an FDA-approved implant that a trained clinician administers to increase pain-free light exposure in adults with EPP."
 pubDate: 2026-10-25

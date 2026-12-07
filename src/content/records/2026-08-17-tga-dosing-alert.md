@@ -8,13 +8,16 @@ jurisdiction: au
 sourceUrl: "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/melanotan-ii-tanning-peptide-products-found-be-inconsistently-dosed"
 sourceLabel: "TGA safety alert — 'Melanotan II tanning peptide products found to be inconsistently dosed' (17 Aug 2026)"
 related: ['whats-in-the-vial', 'too-much-too-little']
+illustration:
+  src: "../../assets/editorial/tga-spray-assay.webp"
+  alt: "Five nasal-spray bottles with tapered pump tips and blank labels, drawn in ink."
+  caption: "The TGA tested five bottles bearing the same strength claim. The labels are omitted in this illustration."
 draft: false
 ---
 
 On 17 August 2026 the TGA issued a safety alert after products seized during
 an investigation were confirmed by TGA laboratory testing to contain
-Melanotan II. Assay of five nasal-spray bottles labelled "Pure Tans Triple
-Strength 30 MG" found estimated contents ranging from 22 mg to 54 mg per
+Melanotan II. Assay of five nasal-spray bottles labelled "30 MG" found estimated contents ranging from 22 mg to 54 mg per
 bottle, based on the labelled volume of 20 mL.
 
 The alert's own words: "The inconsistent dosing across bottles further

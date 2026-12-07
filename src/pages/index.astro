@@ -49,7 +49,7 @@ function articlesForStrand(key: Strand) {
         formats={['avif', 'webp']}
         fallbackFormat="webp"
         widths={[360, 540, 768, 1080]}
-        sizes="(min-width: 80rem) 34rem, (min-width: 56rem) 43vw, 92vw"
+        sizes="(min-width: 80rem) 34rem, (min-width: 45rem) 43vw, 92vw"
         width={1080}
         height={720}
         quality="mid"
@@ -73,7 +73,7 @@ function articlesForStrand(key: Strand) {
     </div>
     <figure class="record-plate">
       <Picture src={recordStudy} formats={['avif', 'webp']} fallbackFormat="webp"
-        widths={[360, 540, 720, 1080]} sizes="(min-width: 42rem) 38vw, 92vw"
+        widths={[360, 540, 720, 1080]} sizes="(min-width: 80rem) 34rem, (min-width: 42rem) 43vw, 92vw"
         width={1080} height={720} loading="lazy" decoding="async"
         alt="A stoppered amber vial tilts on its side. A thin, pale rod rests against the base." />
       <figcaption>Illustration after the <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">FDA’s 2019 Scenesse label</a>, section 16.</figcaption>
@@ -168,7 +168,7 @@ function articlesForStrand(key: Strand) {
     .hero h1 { font-size: clamp(2.55rem, 5.2vw, 4.75rem); line-height: 1.02; margin: 0.65rem 0 1.2rem; text-wrap: pretty; }
     .lede { max-width: 57ch; margin: 0; color: var(--ink-soft); }
     .hero-cta { margin: 1.65rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem 1.3rem; }
-    @media (min-width: 56rem) { .hero { grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); } }
+    @media (min-width: 45rem) { .hero { grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); } }
     .cta-primary {
       display: inline-block;
       background: var(--ink);
@@ -215,7 +215,7 @@ function articlesForStrand(key: Strand) {
     .strand-approval { --dot: var(--approved); }
 
     /* Threads */
-    .record-intro { display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; gap: 2rem; margin-block: var(--space-section); border-block: 1px solid var(--line); padding-block: 2rem; }
+    .record-intro { display: grid; grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); align-items: center; gap: clamp(1.75rem, 4vw, 4rem); margin: 0 0 clamp(1.5rem, 3vw, 3rem); border-block: 1px solid var(--line); padding-block: 2rem; }
     .record-intro .section-head { margin: 0; }
     .record-plate { margin: 0; }
     .record-plate figcaption { margin-top: .5rem; font: .82rem/1.5 var(--font-body); color: var(--ink-soft); }

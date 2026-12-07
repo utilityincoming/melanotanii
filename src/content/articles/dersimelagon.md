@@ -3,6 +3,7 @@ title: "Dersimelagon reaches the FDA"
 serpTitle: "Dersimelagon (MT-7117): the FDA review deadline"
 description: "Dersimelagon is an oral MC1R agonist under FDA priority review for two rare light-pain diseases. Decision due end of February 2027."
 pubDate: 2026-10-25
+updatedDate: 2026-12-06
 cluster: next-agonist
 kind: query
 answer: "Dersimelagon is an investigational oral drug for two rare light-pain diseases. The FDA is reviewing the application."
@@ -80,15 +81,17 @@ detailed safety table. Dermatology Times noted the absence the day of the
 release.
 ([Dermatology Times, 18 September 2026](https://www.dermatologytimes.com/view/dersimelagon-nda-accepted-fda-priority-review-epp-xlp).)
 
+LEO reported that INSPIRE met its endpoint. The magnitude of the benefit is still missing from that announcement — this page will not invent the numbers.
+
 The [regulatory file](/regulatory/) records an earlier sponsor announcement,
 in January 2026, that INSPIRE enrolled 165 patients and met its primary
 endpoint. The September release did not confirm that enrollment figure.
 
 ## What a February decision would settle
 
-By the end of February
+A priority-review date is a clock, not a verdict. By the end of February
 2027 the FDA can approve the application, issue a complete response, or
-extend the clock. The gray market has sold tanning peptides for eighteen years.
+extend the review. Each outcome concerns a treatment for rare light-pain disorders. None turns dersimelagon into the cosmetic the gray market has been selling for eighteen years.
 
 Oral delivery addresses the practical obstacle described in the [middle-ground essay](/articles/middle-ground-agonist-already-exists/). The [class snapshot](/articles/the-pipeline-right-now/) compares the proposed indication with afamelanotide’s existing approval.
 

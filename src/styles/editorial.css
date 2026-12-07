@@ -184,26 +184,14 @@ h1, h2, h3 {
 }
 .site-footer .wrap { padding-top: 2rem; padding-bottom: 3rem; }
 .site-footer p { max-width: 46rem; }
-.site-footer .foot-record {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.1rem;
-  margin-bottom: 1.1rem;
-  align-items: baseline;
+.foot-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem 2rem; padding-bottom: 1.25rem; margin-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.foot-links h2 { margin: 0 0 .4rem; font: 600 1.1rem/1.3 var(--font-display); color: var(--ink); }
+.foot-links ul { list-style: none; padding: 0; margin: 0; }
+.foot-links a { display: inline-block; padding-block: .15rem; color: var(--ink-soft); text-decoration: none; }
+.foot-links a:is(:hover, :focus-visible) { color: var(--uv); text-decoration: underline; }
+@media (max-width: 40rem) {
+  .foot-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-.site-footer .foot-kicker {
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  margin-right: 0.3rem;
-}
-.site-footer .foot-record a {
-  color: var(--ink);
-  text-decoration: none;
-  font-weight: 500;
-}
-.site-footer .foot-record a:hover { color: var(--uv); text-decoration: underline; text-underline-offset: 3px; }
 
 /* Update the legacy line-art ink without recoloring data-bearing pigment swatches. */
 .prose figure svg [stroke="#E4DFD6" i] { stroke: var(--figure-rule); }

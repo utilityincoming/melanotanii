@@ -22,7 +22,7 @@ Melanotan [confused with](/articles/not-melatonin/) — melatonin is a different
 molecule entirely, with nothing to do with pigment.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="t1">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" role="img" aria-labelledby="t1 d1">
 <title id="t1">One agonist, the whole melanocortin receptor family</title>
 <desc id="d1">Melanotan II fans out to five melanocortin receptors: MC1R (pigment), MC3R, MC4R, MC5R, and MC2R which it largely spares.</desc>
@@ -37,14 +37,14 @@ molecule entirely, with nothing to do with pigment.
 </linearGradient>
 </defs>
 <rect x="0" y="0" width="780" height="470" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="454" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="50" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">One agonist, the whole family</text>
-<text x="40" y="74" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#5A4F44">Why Melanotan II &#8220;did everything&#8221; &#8212; one molecule, five melanocortin receptors.</text>
+<rect x="8" y="8" width="764" height="454" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="50" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">One agonist, the whole family</text>
+<text x="40" y="74" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">Why Melanotan II &#8220;did everything&#8221; &#8212; one molecule, five melanocortin receptors.</text>
 <path d="M182,262 C360,262 380,110 551,110" fill="none" stroke="url(#pigment)" stroke-width="2.6"/>
 <path d="M182,262 C360,262 384,185 551,185" fill="none" stroke="var(--brand-mission)" stroke-width="1.6"/>
 <path d="M182,262 C360,258 410,260 551,260" fill="none" stroke="var(--brand-mission)" stroke-width="1.6"/>
 <path d="M182,262 C360,262 384,335 551,335" fill="none" stroke="var(--brand-mission)" stroke-width="1.6"/>
-<path d="M182,262 C360,262 384,410 551,410" fill="none" stroke="#C9BEB0" stroke-width="1.4" stroke-dasharray="3 4"/>
+<path d="M182,262 C360,262 384,410 551,410" fill="none" stroke="var(--pigment-2)" stroke-width="1.4" stroke-dasharray="3 4"/>
 <circle cx="150" cy="262" r="30" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.6"/>
 <circle cx="150" cy="262" r="22" fill="none" stroke="var(--brand-mission)" stroke-width="1.2"/>
 <circle cx="172" cy="262" r="3.4" fill="var(--brand-mission)"/>
@@ -53,27 +53,27 @@ molecule entirely, with nothing to do with pigment.
 <circle cx="128" cy="262" r="3.4" fill="var(--brand-mission)"/>
 <circle cx="139" cy="281" r="3.4" fill="var(--brand-mission)"/>
 <circle cx="161" cy="281" r="3.4" fill="var(--brand-mission)"/>
-<text x="150" y="320" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="#17130E">Melanotan II</text>
-<text x="150" y="338" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">non-selective agonist</text>
+<text x="150" y="320" text-anchor="middle" font-family="var(--font-display)" font-size="16" font-weight="600" fill="var(--brand-ink)">Melanotan II</text>
+<text x="150" y="338" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">non-selective agonist</text>
 <circle cx="560" cy="110" r="7" fill="var(--brand-paper)" stroke="var(--pigment-4)" stroke-width="2"/>
-<text x="584" y="106" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="#6B4A2A">MC1R</text>
-<text x="584" y="124" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">melanocytes &#8594; eumelanin &#8212; the tan</text>
+<text x="566" y="106" font-family="var(--font-body)" font-size="15" font-weight="700" fill="var(--brand-soft)">MC1R</text>
+<text x="566" y="124" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">melanocytes &#8594; eumelanin &#8212; the tan</text>
 <circle cx="560" cy="185" r="7" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="2"/>
-<text x="584" y="181" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="#17130E">MC3R</text>
-<text x="584" y="199" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">energy balance &amp; metabolism</text>
+<text x="566" y="181" font-family="var(--font-body)" font-size="15" font-weight="700" fill="var(--brand-ink)">MC3R</text>
+<text x="566" y="199" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">energy balance &amp; metabolism</text>
 <circle cx="560" cy="260" r="7" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="2"/>
-<text x="584" y="256" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="#17130E">MC4R</text>
-<text x="584" y="274" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">appetite &#8595; &#183; sexual arousal (CNS)</text>
+<text x="566" y="256" font-family="var(--font-body)" font-size="15" font-weight="700" fill="var(--brand-ink)">MC4R</text>
+<text x="566" y="274" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">appetite &#8595; &#183; sexual arousal (CNS)</text>
 <circle cx="560" cy="335" r="7" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="2"/>
-<text x="584" y="331" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="#17130E">MC5R</text>
-<text x="584" y="349" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">sebaceous &amp; exocrine glands</text>
-<circle cx="560" cy="410" r="7" fill="var(--brand-paper)" stroke="#C9BEB0" stroke-width="2"/>
-<text x="584" y="406" font-family="'Archivo',sans-serif" font-size="15" font-weight="700" fill="#6E665A">MC2R</text>
-<text x="584" y="424" font-family="'Archivo',sans-serif" font-size="12" fill="#6E665A">adrenal (ACTH) &#8212; largely spared</text>
+<text x="566" y="331" font-family="var(--font-body)" font-size="15" font-weight="700" fill="var(--brand-ink)">MC5R</text>
+<text x="566" y="349" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">sebaceous &amp; exocrine glands</text>
+<circle cx="560" cy="410" r="7" fill="var(--brand-paper)" stroke="var(--pigment-2)" stroke-width="2"/>
+<text x="566" y="406" font-family="var(--font-body)" font-size="15" font-weight="700" fill="var(--brand-soft)">MC2R</text>
+<text x="566" y="424" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">adrenal (ACTH) &#8212; largely spared</text>
 <line x1="250" y1="450" x2="276" y2="450" stroke="var(--brand-mission)" stroke-width="2"/>
-<text x="282" y="454" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">activated by MT-II</text>
-<line x1="430" y1="450" x2="456" y2="450" stroke="#C9BEB0" stroke-width="1.5" stroke-dasharray="3 4"/>
-<text x="462" y="454" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">largely spared</text>
+<text x="282" y="454" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">activated by MT-II</text>
+<line x1="430" y1="450" x2="456" y2="450" stroke="var(--pigment-2)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="462" y="454" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">largely spared</text>
 </svg>
 </div>
 <figcaption>One agonist, the whole family. Melanotan II activates MC1R (pigment), MC3R, MC4R and MC5R with real potency, and largely spares MC2R &mdash; the tan was only ever one output among several.</figcaption>

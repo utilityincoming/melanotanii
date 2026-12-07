@@ -29,22 +29,22 @@ In Battle Creek, Michigan, John Harvey Kellogg put his patients in electric ligh
 The distinction matters again with the red-light panel sold as indoor sunshine. A panel that emits only red light cannot deliver the UVB that starts vitamin D production in human skin. It gives no sunscreen protection, and vitamin D supplies no reason to burn. The claim turns on the wavelengths coming out of the device. Neither its brightness nor its resemblance to a summer sunset answers that question. [FDA on ultraviolet light and vitamin D](https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation)
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="oil-objects-title">
+<div class="figure-scroll" style="--plate-width: 660px" role="group" tabindex="0" aria-labelledby="oil-objects-title">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 238" role="img" aria-labelledby="oil-objects-title oil-objects-desc">
 <title id="oil-objects-title">Three objects, three different jobs</title>
 <desc id="oil-objects-desc">A curved Greek scraper lifts oil away. A Roman window admits winter light. A brown stain in the outer layer of skin shows where a sunless tanner acts.</desc>
 <rect width="660" height="238" fill="var(--brand-paper)"/>
-<g stroke="#ded8cb" fill="none"><path d="M220 24v184m220-184v184"/></g>
-<g stroke="#77543b" stroke-width="4" stroke-linejoin="round" fill="none">
-<path d="M55 103l40-22q26-14 37-49l8 3q-3 42-31 60l-44 23z" fill="#e8d6b7"/>
+<g stroke="var(--pigment-1)" fill="none"><path d="M220 24v184m220-184v184"/></g>
+<g stroke="var(--pigment-4)" stroke-width="4" stroke-linejoin="round" fill="none">
+<path d="M55 103l40-22q26-14 37-49l8 3q-3 42-31 60l-44 23z" fill="var(--pigment-1)"/>
 <path d="M283 117V44h88v73zm44-73v73m-44-39h88"/>
-<path d="M269 120h116" stroke="#4e4a43"/>
-<path d="M309 93l23-13m5-10 17-10" stroke="#bd7838"/>
-<path d="M478 80q18-8 36 0t36 0t36 0t36 0v27H478z" fill="#edd6bf"/>
-<path d="M478 75q18-8 36 0t36 0t36 0t36 0" stroke="#94532e" stroke-width="8"/>
+<path d="M269 120h116" stroke="var(--brand-soft)"/>
+<path d="M309 93l23-13m5-10 17-10" stroke="var(--pigment-3)"/>
+<path d="M478 80q18-8 36 0t36 0t36 0t36 0v27H478z" fill="var(--pigment-1)"/>
+<path d="M478 75q18-8 36 0t36 0t36 0t36 0" stroke="var(--brand-market)" stroke-width="8"/>
 </g>
-<g fill="#27221e" text-anchor="middle" style="font-family:var(--font-display)" font-size="22"><text x="110" y="158">The scraper</text><text x="330" y="158">The window</text><text x="550" y="158">The stain</text></g>
-<g fill="#544a41" text-anchor="middle" style="font-family:var(--font-body)" font-size="16"><text x="110" y="190">Oil comes off</text><text x="330" y="190">Light comes in</text><text x="550" y="190">Surface turns brown</text></g>
+<g fill="var(--brand-ink)" text-anchor="middle" style="font-family:var(--font-display)" font-size="22"><text x="110" y="158">The scraper</text><text x="330" y="158">The window</text><text x="550" y="158">The stain</text></g>
+<g fill="var(--brand-soft)" text-anchor="middle" style="font-family:var(--font-body)" font-size="16"><text x="110" y="190">Oil comes off</text><text x="330" y="190">Light comes in</text><text x="550" y="190">Surface turns brown</text></g>
 </svg>
 </div>
 <figcaption>What each object actually does. None measures how much ultraviolet reaches the skin.</figcaption>

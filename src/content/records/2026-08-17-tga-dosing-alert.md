@@ -11,7 +11,7 @@ related: ['whats-in-the-vial', 'too-much-too-little']
 illustration:
   src: "../../assets/editorial/tga-spray-assay.webp"
   alt: "Five nasal-spray bottles with tapered pump tips and blank labels, drawn in ink."
-  caption: "The TGA tested five bottles bearing the same strength claim. The labels are omitted in this illustration."
+  caption: "The TGA’s August 2026 safety alert describes five nasal-spray bottles bearing the same strength claim. The drawing omits the labels."
 draft: false
 ---
 

@@ -38,6 +38,19 @@ appetite and arousal circuits at the same time.
 One is a sleep signal. The other is a five-receptor shout. They share a
 spelling, nothing else.
 
+<figure class="comparison-plate">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 169" role="img" aria-labelledby="not-melatonin-title not-melatonin-desc">
+<title id="not-melatonin-title">Where the names diverge</title>
+<desc id="not-melatonin-desc">Two columns labelled Molecule and Receptor family. Melatonin paired with MT1 and MT2. Melanotan II paired with MC1R through MC5R.</desc>
+<text x="12" y="32" font-family="var(--font-display)" font-size="22" fill="var(--brand-ink)">Where the names diverge</text>
+<g font-family="var(--font-body)" fill="var(--brand-ink)">
+<g font-size="14" fill="var(--brand-mission)"><text x="12" y="62">Molecule</text><text x="185" y="62">Receptor family</text></g>
+<path d="M12 74H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="99">Melatonin</text><text x="185" y="99">MT1 and MT2</text></g>
+<path d="M12 116H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="141">Melanotan II</text><text x="185" y="141">MC1R through MC5R</text></g>
+</g></svg>
+<figcaption>MT-II is a forum name for the peptide. MT2 names a receptor.</figcaption>
+</figure>
+
 ## The abbreviation trap
 
 The confusion has a technical trap built into it. Melanotan II is known

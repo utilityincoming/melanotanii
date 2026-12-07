@@ -22,6 +22,6 @@ export function GET() {
     <rect x="398" y="0" width="20" height="512" fill="${palette.paper}" opacity="0.34"/>
   </g>
   <!-- keyline so the chip reads on light browser tabs -->
-  <rect x="5" y="5" width="502" height="502" rx="107" fill="none" stroke="#17130E" stroke-opacity="0.12" stroke-width="6"/>
+  <rect x="5" y="5" width="502" height="502" rx="107" fill="none" stroke="${palette.ink}" stroke-opacity="0.12" stroke-width="6"/>
 </svg>`, { headers: { 'Content-Type': 'image/svg+xml' } });
 }

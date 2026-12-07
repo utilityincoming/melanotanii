@@ -67,44 +67,44 @@ ran 26 times as potent as natural α-MSH, and it was "ultralong": resistant
 to the enzymes that had made the natural hormone a non-starter.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="bb1">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="bb1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="bb1 bd1">
 <title id="bb1">α-MSH, edited twice</title>
 <desc id="bd1">The 13-amino-acid α-MSH sequence with the two substitutions that produced NDP-MSH: methionine replaced by norleucine at position 4, and L-phenylalanine replaced by D-phenylalanine at position 7, flanking the His-Phe-Arg-Trp message core.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="52" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">&#945;-MSH, edited twice</text>
-<text x="40" y="76" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#5A4F44">Thirteen amino acids. Two substitutions turned a transient hormone into a drug.</text>
-<text x="410" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-mission)">His-Phe-Arg-Trp &#183; the message core</text>
-<text x="225" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-market)">Met &#8594; Nle</text>
+<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="52" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">&#945;-MSH, edited twice</text>
+<text x="40" y="76" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">Thirteen amino acids. Two substitutions turned a transient hormone into a drug.</text>
+<text x="410" y="132" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-mission)">His-Phe-Arg-Trp &#183; the message core</text>
+<text x="225" y="132" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-market)">Met &#8594; Nle</text>
 <rect x="302" y="184" width="217" height="50" rx="12" fill="none" stroke="var(--brand-mission)" stroke-width="1.5" stroke-dasharray="4 3"/>
 <line x1="225" y1="156" x2="225" y2="187" stroke="var(--brand-market)" stroke-width="1.2"/>
 <line x1="384" y1="233" x2="384" y2="284" stroke="var(--brand-market)" stroke-width="1.2"/>
-<text x="384" y="300" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-market)">Phe &#8594; D-Phe</text>
-<g font-family="'Archivo',sans-serif" font-size="10" fill="#6E665A" text-anchor="middle">
+<text x="384" y="300" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-market)">Phe &#8594; D-Phe</text>
+<g font-family="var(--font-body)" font-size="11" fill="var(--brand-ink)" text-anchor="middle">
 <text x="66" y="168">1</text><text x="119" y="168">2</text><text x="172" y="168">3</text><text x="225" y="168">4</text><text x="278" y="168">5</text><text x="331" y="168">6</text><text x="384" y="168">7</text><text x="437" y="168">8</text><text x="490" y="168">9</text><text x="543" y="168">10</text><text x="596" y="168">11</text><text x="649" y="168">12</text><text x="702" y="168">13</text>
 </g>
-<g fill="var(--brand-paper)" stroke="#C9BEB0" stroke-width="1.4" font-family="'Archivo',sans-serif" font-size="11" text-anchor="middle">
-<circle cx="66" cy="210" r="21"/><text x="66" y="215" fill="#17130E">Ser</text>
-<circle cx="119" cy="210" r="21"/><text x="119" y="215" fill="#17130E">Tyr</text>
-<circle cx="172" cy="210" r="21"/><text x="172" y="215" fill="#17130E">Ser</text>
-<circle cx="278" cy="210" r="21"/><text x="278" y="215" fill="#17130E">Glu</text>
-<circle cx="331" cy="210" r="21"/><text x="331" y="215" fill="#17130E">His</text>
-<circle cx="437" cy="210" r="21"/><text x="437" y="215" fill="#17130E">Arg</text>
-<circle cx="490" cy="210" r="21"/><text x="490" y="215" fill="#17130E">Trp</text>
-<circle cx="543" cy="210" r="21"/><text x="543" y="215" fill="#17130E">Gly</text>
-<circle cx="596" cy="210" r="21"/><text x="596" y="215" fill="#17130E">Lys</text>
-<circle cx="649" cy="210" r="21"/><text x="649" y="215" fill="#17130E">Pro</text>
-<circle cx="702" cy="210" r="21"/><text x="702" y="215" fill="#17130E">Val</text>
+<g fill="var(--brand-paper)" stroke="var(--pigment-2)" stroke-width="1.4" font-family="var(--font-body)" font-size="11" text-anchor="middle">
+<circle cx="66" cy="210" r="21"/><text x="66" y="215" stroke="none" fill="var(--brand-ink)">Ser</text>
+<circle cx="119" cy="210" r="21"/><text x="119" y="215" stroke="none" fill="var(--brand-ink)">Tyr</text>
+<circle cx="172" cy="210" r="21"/><text x="172" y="215" stroke="none" fill="var(--brand-ink)">Ser</text>
+<circle cx="278" cy="210" r="21"/><text x="278" y="215" stroke="none" fill="var(--brand-ink)">Glu</text>
+<circle cx="331" cy="210" r="21"/><text x="331" y="215" stroke="none" fill="var(--brand-ink)">His</text>
+<circle cx="437" cy="210" r="21"/><text x="437" y="215" stroke="none" fill="var(--brand-ink)">Arg</text>
+<circle cx="490" cy="210" r="21"/><text x="490" y="215" stroke="none" fill="var(--brand-ink)">Trp</text>
+<circle cx="543" cy="210" r="21"/><text x="543" y="215" stroke="none" fill="var(--brand-ink)">Gly</text>
+<circle cx="596" cy="210" r="21"/><text x="596" y="215" stroke="none" fill="var(--brand-ink)">Lys</text>
+<circle cx="649" cy="210" r="21"/><text x="649" y="215" stroke="none" fill="var(--brand-ink)">Pro</text>
+<circle cx="702" cy="210" r="21"/><text x="702" y="215" stroke="none" fill="var(--brand-ink)">Val</text>
 </g>
-<g fill="#F3E4DD" stroke="var(--brand-market)" stroke-width="1.6" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" text-anchor="middle">
-<circle cx="225" cy="210" r="21"/><text x="225" y="215" fill="var(--brand-market)">Met</text>
-<circle cx="384" cy="210" r="21"/><text x="384" y="215" fill="var(--brand-market)">Phe</text>
+<g fill="var(--pigment-1)" stroke="var(--brand-market)" stroke-width="1.6" font-family="var(--font-body)" font-size="11" font-weight="700" text-anchor="middle">
+<circle cx="225" cy="210" r="21"/><text x="225" y="215" stroke="none" fill="var(--brand-market)">Met</text>
+<circle cx="384" cy="210" r="21"/><text x="384" y="215" stroke="none" fill="var(--brand-market)">Phe</text>
 </g>
 <line x1="40" y1="352" x2="66" y2="352" stroke="var(--brand-mission)" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="74" y="356" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">the message core &#183; His-Phe-Arg-Trp</text>
+<text x="74" y="356" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">the message core &#183; His-Phe-Arg-Trp</text>
 <line x1="300" y1="352" x2="326" y2="352" stroke="var(--brand-market)" stroke-width="1.6"/>
-<text x="334" y="356" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">the two swaps &#183; Nle&#8308; at 4, D-Phe&#8311; at 7</text>
+<text x="334" y="356" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">the two swaps &#183; Nle&#8308; at 4, D-Phe&#8311; at 7</text>
 </svg>
 </div>
 <figcaption>Thirteen residues, two edits. Replace the methionine at position 4 with norleucine and the L-phenylalanine at position 7 with its D-form, and a hormone that dissolves in minutes becomes a long-acting, superpotent melanotropin. The message core, His-Phe-Arg-Trp, is what the two edits are built around.</figcaption>

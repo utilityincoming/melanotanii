@@ -24,29 +24,29 @@ wanted them for weight.
 For melanocortin drugs, EPP and vitiligo are the first two rungs.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="t7">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t7">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="t7 d7">
 <title id="t7">The beachhead ladder</title>
 <desc id="d7">Rising steps of indications for a melanocortin drug: EPP approved, vitiligo in Phase III now, transplant and high-risk groups as a logical next rung, general-population photoprotection not yet.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">The beachhead ladder</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">The EPP approval and the vitiligo trial occupy the first two rungs.</text>
-<polyline points="145,300 315,240 485,180 645,120" fill="none" stroke="#C9BEB0" stroke-width="1.4" stroke-dasharray="4 5"/>
+<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">The beachhead ladder</text>
+<text x="40" y="70" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">The EPP approval and the vitiligo trial occupy the first two rungs.</text>
+<polyline points="145,300 315,240 485,180 645,120" fill="none" stroke="var(--pigment-2)" stroke-width="1.4" stroke-dasharray="4 5"/>
 <rect x="60" y="300" width="170" height="60" rx="4" fill="var(--brand-approval)" fill-opacity="0.12" stroke="var(--brand-approval)" stroke-width="1.5"/>
-<text x="72" y="292" font-family="'Archivo',sans-serif" font-size="14" font-weight="700" fill="var(--brand-approval)">EPP</text>
-<text x="72" y="326" font-family="'Archivo',sans-serif" font-size="11" fill="#3f6a58">approved &#8212; SCENESSE</text>
-<text x="72" y="344" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.05em" fill="var(--brand-approval)">&#10003; DONE</text>
+<text x="72" y="292" font-family="var(--font-body)" font-size="14" font-weight="700" fill="var(--brand-approval)">EPP</text>
+<text x="72" y="326" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">approved &#8212; SCENESSE</text>
+<text x="72" y="344" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.05em" fill="var(--brand-approval)">&#10003; DONE</text>
 <rect x="230" y="240" width="170" height="120" rx="4" fill="var(--brand-mission)" fill-opacity="0.10" stroke="var(--brand-mission)" stroke-width="1.5"/>
-<text x="242" y="232" font-family="'Archivo',sans-serif" font-size="14" font-weight="700" fill="var(--brand-mission)">Vitiligo</text>
-<text x="242" y="266" font-family="'Archivo',sans-serif" font-size="11" fill="#5a4f6a">Phase III now (CUV105)</text>
-<text x="242" y="284" font-family="'Archivo',sans-serif" font-size="10" font-weight="700" letter-spacing="0.05em" fill="var(--brand-mission)">&#9679; IN TRIALS</text>
-<rect x="400" y="180" width="170" height="180" rx="4" fill="none" stroke="#B7AC9C" stroke-width="1.4" stroke-dasharray="5 5"/>
-<text x="412" y="172" font-family="'Archivo',sans-serif" font-size="14" font-weight="700" fill="#6E665A">Transplant &amp; high-risk</text>
-<text x="412" y="206" font-family="'Archivo',sans-serif" font-size="11" fill="#6E665A">a logical next rung</text>
-<rect x="570" y="120" width="150" height="240" rx="4" fill="none" stroke="#C9BEB0" stroke-width="1.4" stroke-dasharray="5 5"/>
-<text x="582" y="112" font-family="'Archivo',sans-serif" font-size="14" font-weight="700" fill="#A69C8D">General public</text>
-<text x="582" y="146" font-family="'Archivo',sans-serif" font-size="11" fill="#A69C8D">not yet &#8212; labeled hope</text>
+<text x="242" y="232" font-family="var(--font-body)" font-size="14" font-weight="700" fill="var(--brand-mission)">Vitiligo</text>
+<text x="242" y="266" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">Phase III now (CUV105)</text>
+<text x="242" y="284" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.05em" fill="var(--brand-mission)">&#9679; IN TRIALS</text>
+<rect x="400" y="180" width="170" height="180" rx="4" fill="none" stroke="var(--pigment-2)" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="412" y="172" font-family="var(--font-body)" font-size="14" font-weight="700" fill="var(--brand-soft)">Transplant &amp; high-risk</text>
+<text x="412" y="206" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">a logical next rung</text>
+<rect x="570" y="120" width="150" height="240" rx="4" fill="none" stroke="var(--pigment-2)" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="582" y="112" font-family="var(--font-body)" font-size="14" font-weight="700" fill="var(--brand-soft)">General public</text>
+<text x="582" y="146" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">not yet &#8212; labeled hope</text>
 </svg>
 </div>
 <figcaption>The beachhead ladder. Each approved narrow indication builds the safety record and delivery experience the next step needs. Two rungs (EPP, and now vitiligo in Phase III) are already real; the general-public drug remains labeled hope.</figcaption>

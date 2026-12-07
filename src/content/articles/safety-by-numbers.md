@@ -87,36 +87,36 @@ among Melanotan II users, because the number exposed is unknown.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" role="img" aria-labelledby="tc6 dc6">
 <title id="tc6">What twenty years of uncounted use produced</title>
 <desc id="dc6">A flow: a quarter-century of use entering an attribution machine that was never built, yielding four outputs — no user count, selected Australian reports of suspected reactions, scattered case reports, and one inquest that could not assess the drug's role.</desc>
-<rect x="0" y="0" width="780" height="390" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="390" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="374" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">What twenty years produced</text>
 <text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Volume and evidence are different things. Only one of them accumulated.</text>
-<rect x="40" y="118" width="176" height="88" rx="12" fill="#FFFFFF" stroke="#503296" stroke-width="1.5"/>
-<text x="128" y="152" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#503296">The market</text>
+<rect x="40" y="118" width="176" height="88" rx="12" fill="#FFFFFF" stroke="var(--brand-mission)" stroke-width="1.5"/>
+<text x="128" y="152" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="var(--brand-mission)">The market</text>
 <text x="128" y="176" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">20+ years of</text>
 <text x="128" y="192" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">gray-market use</text>
-<line x1="216" y1="162" x2="266" y2="162" stroke="#A6431F" stroke-width="1.6" marker-end="url(#as6)"/>
+<line x1="216" y1="162" x2="266" y2="162" stroke="var(--brand-market)" stroke-width="1.6" marker-end="url(#as6)"/>
 <defs>
-<marker id="as6" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#A6431F"/></marker>
+<marker id="as6" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--brand-market)"/></marker>
 </defs>
-<rect x="270" y="112" width="196" height="100" rx="10" fill="#FBEEE8" stroke="#A6431F" stroke-width="1.2" stroke-dasharray="5 4"/>
-<text x="368" y="146" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="14.5" font-weight="600" fill="#A6431F">Attribution system</text>
+<rect x="270" y="112" width="196" height="100" rx="10" fill="#FBEEE8" stroke="var(--brand-market)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="368" y="146" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="14.5" font-weight="600" fill="var(--brand-market)">Attribution system</text>
 <text x="368" y="170" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">for a licensed</text>
 <text x="368" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">medicine: never built.</text>
 <text x="368" y="202" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#5A4F44">For this product: none.</text>
-<line x1="466" y1="162" x2="514" y2="162" stroke="#A6431F" stroke-width="1.6" marker-end="url(#as6)"/>
+<line x1="466" y1="162" x2="514" y2="162" stroke="var(--brand-market)" stroke-width="1.6" marker-end="url(#as6)"/>
 <rect x="518" y="96" width="222" height="44" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
 <text x="532" y="114" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E" letter-spacing="0.06em">USER COUNT</text>
-<text x="532" y="131" font-family="'Archivo',sans-serif" font-size="11.5" fill="#A6431F">never counted — &#8220;unknown&#8221; (BMJ 2009)</text>
+<text x="532" y="131" font-family="'Archivo',sans-serif" font-size="11.5" fill="var(--brand-market)">never counted — &#8220;unknown&#8221; (BMJ 2009)</text>
 <rect x="518" y="148" width="222" height="44" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
 <text x="532" y="166" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E" letter-spacing="0.06em">TGA DISCLOSURE</text>
-<text x="532" y="183" font-family="'Archivo',sans-serif" font-size="11.5" fill="#A6431F">Selected reports, several peptides</text>
+<text x="532" y="183" font-family="'Archivo',sans-serif" font-size="11.5" fill="var(--brand-market)">Selected reports, several peptides</text>
 <rect x="518" y="200" width="222" height="44" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
 <text x="532" y="218" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E" letter-spacing="0.06em">CASE REPORTS</text>
-<text x="532" y="235" font-family="'Archivo',sans-serif" font-size="11.5" fill="#A6431F">only what leaked into print</text>
+<text x="532" y="235" font-family="'Archivo',sans-serif" font-size="11.5" fill="var(--brand-market)">only what leaked into print</text>
 <rect x="518" y="252" width="222" height="44" rx="8" fill="#FFFFFF" stroke="#E4DFD6"/>
 <text x="532" y="270" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E" letter-spacing="0.06em">ONE DEATH, TESTED</text>
-<text x="532" y="287" font-family="'Archivo',sans-serif" font-size="11.5" fill="#A6431F">&#8220;insufficient information&#8221; (Bolton 2013)</text>
+<text x="532" y="287" font-family="'Archivo',sans-serif" font-size="11.5" fill="var(--brand-market)">&#8220;insufficient information&#8221; (Bolton 2013)</text>
 <line x1="40" y1="316" x2="740" y2="316" stroke="#E4DFD6" stroke-width="1"/>
 <text x="40" y="344" font-family="'Spectral',Georgia,serif" font-size="15" font-weight="600" fill="#17130E">The claim needs two numbers. The system produced neither.</text>
 <text x="40" y="366" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">&#8220;Millions of users, no deaths&#8221; — both halves are artifacts of not looking.</text>

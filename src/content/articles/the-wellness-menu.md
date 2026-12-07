@@ -86,7 +86,7 @@ an accident of history. Selectivity is what got them approved.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" role="img" aria-labelledby="wmt wmd">
 <title id="wmt">Three approved melanocortin drugs versus the wellness-menu vial</title>
 <desc id="wmd">Three cards show the approved melanocortin medicines — afamelanotide (Scenesse), bremelanotide (Vyleesi), and setmelanotide (Imcivree) — each targeting one receptor selectively, approved for one narrow indication, and carrying mandated monitoring. A contrasting band below shows the wellness-menu Melanotan II vial: non-selective across all five receptor families, approved nowhere, and with no dermatologist in the loop. The point: selectivity and monitoring are what got the real drugs approved, and the vial has neither.</desc>
-<rect x="0" y="0" width="820" height="460" fill="#FBFAF7"/>
+<rect x="0" y="0" width="820" height="460" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="444" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="36" y="44" font-family="'Spectral',Georgia,serif" font-size="21" font-weight="600" fill="#17130E">Three real melanocortin drugs. And the one on the menu.</text>
 <text x="36" y="66" font-family="'Archivo',sans-serif" font-size="12.5" fill="#5A4F44">Each approved drug is narrow, selective, and monitored. That discipline is what got it approved.</text>
@@ -133,17 +133,17 @@ an accident of history. Selectivity is what got them approved.
 <path d="M568 243 l4 5 l9 -12" fill="none" stroke="#6E5327" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="588" y="247" font-family="'Archivo',sans-serif" font-size="10.5" fill="#6E5327">Mandated derm surveillance</text>
 <!-- CONTRAST BAND -->
-<rect x="36" y="284" width="746" height="98" rx="6" fill="#A6431F" fill-opacity="0.06" stroke="#A6431F" stroke-opacity="0.5"/>
-<rect x="36" y="284" width="4" height="98" rx="2" fill="#A6431F"/>
-<text x="54" y="306" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#A6431F">THE WELLNESS-MENU VIAL &#183; BORROWS THE LANGUAGE, KEEPS NONE OF IT</text>
+<rect x="36" y="284" width="746" height="98" rx="6" fill="var(--brand-market)" fill-opacity="0.06" stroke="var(--brand-market)" stroke-opacity="0.5"/>
+<rect x="36" y="284" width="4" height="98" rx="2" fill="var(--brand-market)"/>
+<text x="54" y="306" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="var(--brand-market)">THE WELLNESS-MENU VIAL &#183; BORROWS THE LANGUAGE, KEEPS NONE OF IT</text>
 <g font-family="'Archivo',sans-serif" font-size="10.5" fill="#17130E">
-<path d="M56 330 l11 11 M67 330 l-11 11" stroke="#A6431F" stroke-width="2" stroke-linecap="round"/>
+<path d="M56 330 l11 11 M67 330 l-11 11" stroke="var(--brand-market)" stroke-width="2" stroke-linecap="round"/>
 <text x="78" y="333">Non-selective &#8212; floods all</text>
 <text x="78" y="347">five receptor families at once</text>
-<path d="M296 330 l11 11 M307 330 l-11 11" stroke="#A6431F" stroke-width="2" stroke-linecap="round"/>
+<path d="M296 330 l11 11 M307 330 l-11 11" stroke="var(--brand-market)" stroke-width="2" stroke-linecap="round"/>
 <text x="318" y="333">Approved nowhere,</text>
 <text x="318" y="347">for anything</text>
-<path d="M536 330 l11 11 M547 330 l-11 11" stroke="#A6431F" stroke-width="2" stroke-linecap="round"/>
+<path d="M536 330 l11 11 M547 330 l-11 11" stroke="var(--brand-market)" stroke-width="2" stroke-linecap="round"/>
 <text x="558" y="333">No dermatologist in the</text>
 <text x="558" y="347">loop &#8212; because there is no loop</text>
 </g>

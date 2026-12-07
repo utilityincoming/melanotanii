@@ -69,22 +69,22 @@ a ring so the shape cannot unfold.
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" role="img" aria-labelledby="pst psd">
 <title id="pst">Three levers, and the one a real drug still needs</title>
 <desc id="psd">Three stacked bars labelled potency, super-potency, and duration, each filled, and a fourth bar labelled selectivity left empty. The point is that Melanotan II turns up the first three and does not supply the fourth.</desc>
-<rect x="0" y="0" width="820" height="300" fill="#FBFAF7"/>
+<rect x="0" y="0" width="820" height="300" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="284" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="36" y="44" font-family="'Spectral',Georgia,serif" font-size="21" font-weight="600" fill="#17130E">What “strong” actually separates into</text>
 <text x="36" y="66" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#5A4F44">The peptide turns up the first three. A drug would still have to add the fourth.</text>
 <text x="36" y="112" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">Potency</text>
-<rect x="200" y="96" width="420" height="22" rx="3" fill="#503296"/>
+<rect x="200" y="96" width="420" height="22" rx="3" fill="var(--brand-mission)"/>
 <text x="632" y="112" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">how little fires the lock</text>
 <text x="36" y="156" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">Super-potency</text>
-<rect x="200" y="140" width="500" height="22" rx="3" fill="#503296"/>
+<rect x="200" y="140" width="500" height="22" rx="3" fill="var(--brand-mission)"/>
 <text x="712" y="156" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">versus α-MSH</text>
 <text x="36" y="200" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">Duration</text>
-<rect x="200" y="184" width="460" height="22" rx="3" fill="#503296"/>
+<rect x="200" y="184" width="460" height="22" rx="3" fill="var(--brand-mission)"/>
 <text x="672" y="200" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">minutes become hours</text>
 <text x="36" y="248" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">Selectivity</text>
-<rect x="200" y="232" width="500" height="22" rx="3" fill="none" stroke="#A6431F" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="216" y="248" font-family="'Archivo',sans-serif" font-size="12" fill="#A6431F">not supplied — MC1R and the other four receptors alike</text>
+<rect x="200" y="232" width="500" height="22" rx="3" fill="none" stroke="var(--brand-market)" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="216" y="248" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">not supplied — MC1R and the other four receptors alike</text>
 </svg>
 </div>
 <figcaption>Potency, super-potency, and duration are three different claims. Melanotan II was built to maximise them. Selectivity — hitting the pigment receptor and not the others — is the property it does not have.</figcaption>

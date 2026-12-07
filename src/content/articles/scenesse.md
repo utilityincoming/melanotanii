@@ -24,18 +24,18 @@ The Scenesse implant gives adults with a rare light-pain disease more time in da
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 280" role="img" aria-labelledby="sct scd">
 <title id="sct">The clinic implant and the gray-market vial</title>
 <desc id="scd">Left: an approved clinic implant locked to a rare-disease label. Right: an unapproved vial with no label that holds. A shared pigment pathway does not make them the same product.</desc>
-<rect x="0" y="0" width="780" height="280" fill="#FBFAF7"/>
+<rect x="0" y="0" width="780" height="280" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="264" rx="10" fill="none" stroke="#E4DFD6"/>
 <text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">Two products from the Arizona research</text>
 <line x1="390" y1="78" x2="390" y2="248" stroke="#E4DFD6"/>
 <text x="200" y="108" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">Scenesse</text>
-<text x="200" y="134" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#2F6A52">approved · clinic implant</text>
+<text x="200" y="134" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-approval)">approved · clinic implant</text>
 <text x="200" y="162" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">EPP only</text>
 <text x="200" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">EU 2014 · FDA 2019</text>
 <text x="200" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">a trained clinician inserts it</text>
 <text x="200" y="234" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">supplied through clinics</text>
 <text x="575" y="108" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="18" font-weight="600" fill="#17130E">Gray-market Melanotan</text>
-<text x="575" y="134" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#A6431F">unapproved · a vial</text>
+<text x="575" y="134" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="var(--brand-market)">unapproved · a vial</text>
 <text x="575" y="162" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" fill="#17130E">no indication anywhere</text>
 <text x="575" y="186" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">almost always Melanotan II</text>
 <text x="575" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#5A4F44">no trial, no accountable maker</text>

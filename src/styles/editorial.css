@@ -207,3 +207,33 @@ h1, h2, h3 {
 /* Preserve the figure's coordinate scale for small type and horizontally scroll on narrow screens. */
 .prose .figure-scroll:has(.mole-plate) { display: block; overflow-x: auto; }
 .prose .figure-scroll .mole-plate { min-width: 780px; }
+
+.prose figure.sunlight-trial {
+  margin: 1.5rem 0;
+  padding: 1rem 0;
+  background: transparent;
+  border: 0;
+  border-block: 1px solid var(--line);
+  border-top: 2px solid var(--uv);
+  border-radius: 0;
+  font-family: var(--font-body);
+}
+.sunlight-trial small {
+  color: var(--uv);
+  font: 700 .72rem/1.4 monospace;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.prose .sunlight-trial h2 { margin: .55rem 0 .25rem; }
+.prose .sunlight-trial p { margin: 0 0 .8rem; font-size: .95rem; }
+.trial-row {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr) 3rem;
+  align-items: center;
+  gap: .55rem;
+  font-size: .9rem;
+}
+.trial-track { padding-block: .4rem; border-inline-start: 1px solid var(--ink-soft); }
+.trial-track i { display: block; width: calc(100% * var(--hours) / 120); height: .7rem; background: var(--uv); }
+.trial-row + .trial-row i { background: var(--ink-soft); }
+.prose .sunlight-trial figcaption { margin-top: .75rem; padding: 0; }

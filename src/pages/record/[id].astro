@@ -71,8 +71,7 @@ const breadcrumbLd = {
       </nav>
 
       <p class="eyebrow">
-        {entry.data.status === 'filed' ? 'Filed' : 'Scheduled'}
-        &middot; {jurisdictionLabel(entry.data.jurisdiction)}
+        {[entry.data.status === 'filed' ? 'Filed' : 'Scheduled', jurisdictionLabel(entry.data.jurisdiction)].join(' · ')}
       </p>
       <h1>{entry.data.title}</h1>
       <p class="meta-line">

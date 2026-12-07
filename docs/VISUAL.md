@@ -22,3 +22,11 @@ Start a bar at zero. If a different baseline is necessary, explain the choice be
 Put the primary source on its own line in the figure caption and link the document cited in the reporting. Use flat marks on the plate ground. Three-dimensional perspective, gradient fills and shadows distort the comparison.
 
 The [holiday diary chart](../src/content/articles/the-spf-tier-list.md) shows two groups on the same hours-per-day axis. Its caption identifies what the researchers measured.
+
+## Record illustrations
+
+Commission an illustration when the document describes a physical subject and the page still needs a visual anchor. Select the object the document can support. In the FDA label it is the pale implant inside an amber vial. In the TGA alert it is a set of nasal-spray bottles bearing the same strength claim. For a trial comparison, use the measured outcome and the chart grammar above.
+
+Draw the contour first. Use fill sparingly for material, shadow or a distinguishing feature of the object. Keep the ground light. Stock imagery and photorealistic reconstructions fall outside this register.
+
+The caption names and links the source document, identifies the observed detail and discloses any material omission in the drawing. Alt text describes visible objects, their arrangement and any relevant markings. Keep the editorial interpretation in the caption. The [FDA label illustration](../src/pages/index.astro) and [TGA alert illustration](../src/content/records/2026-08-17-tga-dosing-alert.md) are the reference pair.

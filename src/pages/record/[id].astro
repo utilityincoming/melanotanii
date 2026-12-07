@@ -17,11 +17,12 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 
 const relatedIds: string[] = entry.data.related ?? [];
-const relatedArticles = relatedIds.length
-  ? (await getCollection('articles', ({ data }) => !data.draft)).filter((a) => relatedIds.includes(a.id))
+const related = relatedIds.length
+  ? (await getCollection('articles')).filter((a) => relatedIds.includes(a.id))
   : [];
 
-const firstRelated = relatedArticles.find((article) => article.id === relatedIds[0]);
+const relatedArticles = related.filter((article) => !article.data.draft);
+const firstRelated = related.find((article) => article.id === relatedIds[0]);
 const cardStrand = firstRelated ? clusterStrand(firstRelated.data.cluster) : 'mission';
 
 const fullTitle = `${entry.data.title} — Tan Lines`;

@@ -31,3 +31,5 @@ Name the source of every number. Describe harms plainly and keep the limits of t
 Run `npm run voice:check` from the checkout. The report counts published articles, including the display and search headlines, description, direct answer, FAQ, and readable figure text. Markup, link destinations and drawing coordinates are excluded. A held draft enters the check when it goes live.
 
 Mark a retained aphorism beside its sentence with `<!-- aphorism -->` in Markdown. Use a YAML comment `# aphorism` beside one in the headline or FAQ. CI enforces the section and article limits on those editorial decisions. Reviewers also read for unmarked equivalents, concrete openings, documented scenes, gratuitous triples and sentences that merely announce a point. A clean numerical report cannot make those judgments.
+
+Review each item in the copy brief before closing a pass. Mark each one done or explicitly declined in the PR and give the reason for each decline. An item left unaddressed keeps the pass open.

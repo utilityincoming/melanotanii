@@ -1,5 +1,5 @@
 ---
-title: "How it's sold now: the market that can't say its own name"
+title: "Inside the market that sells Melanotan II under other names"
 serpTitle: "How Melanotan II is sold now: the DTC supply stack"
 description: "Research-chemical storefronts, banned hashtags, influencer commissions, salon shelves, disguised payments — the supply machine that sells Melanotan II now."
 pubDate: 2026-08-26

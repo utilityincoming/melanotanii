@@ -1,5 +1,5 @@
 ---
-title: "How a suntan became desirable"
+title: "A suntan goes from fieldwork to the Riviera"
 serpTitle: "How the suntan became desirable"
 description: "For most of history a tan meant labor; then, in one decade, it flipped. How Chanel, the Riviera, and the sunbed made tanned skin aspirational."
 pubDate: 2026-08-18

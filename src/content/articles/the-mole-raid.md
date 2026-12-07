@@ -1,7 +1,7 @@
 ---
 title: "The mole raid: every published melanotan mole case, read in order"
 serpTitle: "Melanotan II mole changes: published cases"
-description: "Every published melanotan mole case, read in order against the science of mole surveillance and what 17 years of case reports do and don't prove."
+description: "Every published melanotan mole case, read in order against the science of mole surveillance — and what 17 years of case reports do and don't prove."
 pubDate: 2026-11-22
 updatedDate: 2026-12-06
 cluster: cautionary-tale
@@ -354,7 +354,7 @@ authorisation, no manufacturer pharmacovigilance, anywhere melanotan is sold
 for tanning. Australia’s [TGA disclosure](/record/2026-07-06-foi-26-3029/)
 contains selected reports across several peptides. It supplies no national
 melanoma tally for Melanotan II. No RCT
-will ever close the question either — nobody should run a tanning peptide
+will ever close the question either. Nobody should run a tanning peptide
 trial in melanoma-prone volunteers, and the fact that the question can only
 ever be answered by accidents of exposure is itself the indictment.
 

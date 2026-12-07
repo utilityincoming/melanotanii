@@ -21,10 +21,11 @@ const dateRank = new Map(byDate.map((item, index) => [item.id, index]));
 const clusterKeys = [...new Set(items.map((item) => item.cluster))];
 ---
 <div class="strand-index" style={`--accent: ${accent}`}>
-  <div class="index-switch">
+  <div class="index-switch" role="group" aria-label="Article order">
     <input type="radio" name={name} id={`${name}-sub`} checked />
     <input type="radio" name={name} id={`${name}-date`} />
     <label for={`${name}-sub`}>By subcategory</label>
+    <span aria-hidden="true">{' · '}</span>
     <label for={`${name}-date`}>By date</label>
   </div>
   <div class="entries">
@@ -41,7 +42,6 @@ const clusterKeys = [...new Set(items.map((item) => item.cluster))];
                 href={item.href}
                 title={item.title}
                 description={item.description}
-                strand={clusters[key].label}
                 accent={clusterColorVar(key)}
                 date={item.date}
               />
@@ -54,19 +54,21 @@ const clusterKeys = [...new Set(items.map((item) => item.cluster))];
 </div>
 
 <style>
-  .index-switch { display: flex; gap: 0.8rem; margin: 0.6rem 0 0.2rem; }
+  .index-switch { display: flex; align-items: center; gap: 0.45rem; margin: 0.6rem 0 0.2rem; }
   .index-switch input { position: absolute; opacity: 0; pointer-events: none; }
   .index-switch label {
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.08em;
-    text-transform: uppercase;
+    padding: 0.25rem 0.45rem;
+    border-bottom: 2px solid transparent;
     color: var(--ink-soft);
     cursor: pointer;
   }
-  .index-switch:focus-within { outline: 2px solid var(--accent); }
+  input[id$='-date']:focus-visible ~ label[for$='-date'],
+  input[id$='-sub']:focus-visible ~ label[for$='-sub'] { outline: 2px solid var(--accent); outline-offset: 2px; }
   input[id$='-date']:checked ~ label[for$='-date'],
-  input[id$='-sub']:checked ~ label[for$='-sub'] { color: var(--accent); }
+  input[id$='-sub']:checked ~ label[for$='-sub'] { color: var(--accent); border-bottom-color: currentColor; }
   .strand-index:has(input[id$='-date']:checked) .entries { display: flex; flex-direction: column; reading-flow: flex-visual; }
   .strand-index:has(input[id$='-date']:checked) .sub { display: contents; }
   .strand-index:has(input[id$='-date']:checked) .sub > h3 { display: none; }

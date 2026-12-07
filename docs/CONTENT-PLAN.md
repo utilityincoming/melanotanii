@@ -149,7 +149,7 @@ from the Sep 2026 claim sweep (survival-bias genre: "millions of users, twenty
 years, no deaths"). Anchors: Evans-Brown et al. 2009 BMJ ("the prevalence of
 the use of these drugs is unknown"); the 2013 Bolton inquest (BBC court
 reporting; the pathologist's "insufficient information" quote); Australia's
-89-report adverse-event file, already on `/regulatory`; the 1,247-woman pivotal
+FOI disclosure of selected suspected reactions across several peptides, already on `/regulatory`; the 1,247-woman pivotal
 population in the 2019 Vyleesi label. Predecessors `the-side-effect-ledger` and
 `whats-in-the-vial` now forward-link. Do not restamp `updatedDate` unless a
 court or regulator's finding actually attributes a death to MT-II — that would

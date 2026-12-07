@@ -3,14 +3,15 @@ title: "The mole raid: every published melanotan mole case, read in order"
 serpTitle: "Melanotan II mole changes: published cases"
 description: "Every published melanotan mole case, read in order against the science of mole surveillance and what 17 years of case reports do and don't prove."
 pubDate: 2026-11-22
+updatedDate: 2026-12-06
 cluster: cautionary-tale
 faq:
   - q: "Do Melanotan mole changes fade after stopping?"
     a: "In the earliest reported case (a patient with a history of melanoma who erupted new nevi on an α-MSH product) the changes faded after the product was stopped, and the report is one of the few that documents the fade. But biopsies taken while the changes were present showed atypia, fading is not documented for every case, and no published rule tells a person which darkening mole is drug effect and which is something else. A lesion that is changing is a lesion for a dermatologist to assess, not to wait out."
   - q: "How many melanoma cases have been published in melanotan users?"
-    a: "The peer-reviewed corpus carries at least five melanoma diagnoses: an invasive melanoma in the British Journal of Dermatology (2011), a melanoma in situ in the Australasian Journal of Dermatology (2012), a melanoma in Dermatology (2014), an oral mucosal melanoma questioned after a nasal spray (2025), and five primary melanomas in situ in a single patient with combined exposures (2026). Case reports raise an alarm; they cannot prove causation. Australia's FOI-released adverse-event file adds two melanoma reports among 89 spontaneous reports, with causality rated 'possible'."
+    a: "The peer-reviewed corpus carries at least five melanoma diagnoses: an invasive melanoma in the British Journal of Dermatology (2011), a melanoma in situ in the Australasian Journal of Dermatology (2012), a melanoma in Dermatology (2014), an oral mucosal melanoma questioned after a nasal spray (2025), and five primary melanomas in situ in a single patient with combined exposures (2026). Case reports raise an alarm; they cannot prove causation."
   - q: "Why do case reports keep coming if nothing is proven?"
-    a: "Because the exposure keeps happening and the only publication channel that exists for it is the case report. Melanotan II has no trial programme, no market authorisation and no manufacturer pharmacovigilance anywhere it is sold for tanning, so harms surface one patient at a time, written up by whichever dermatologist saw them. Meanwhile the market grew: a December 2025 monitoring report found peptide advertising up 308% year-over-year, with melanotan first among the most observed product names."
+    a: "Because the exposure keeps happening and the only publication channel that exists for it is the case report. Melanotan II has no trial programme, no market authorisation and no manufacturer pharmacovigilance anywhere it is sold for tanning, so harms surface one patient at a time, written up by whichever dermatologist saw them. LegitScript observed 308% more ads for problematic peptides in 2024 than in 2023. It named Melanotan among the products it often saw and gave no individual growth rate."
   - q: "Can mole mapping still catch a melanoma in someone who has used melanotan?"
     a: "Mole mapping, total-body photography and the ugly-duckling sign all compare present skin to a stable past. A drug that darkens existing moles and erupts new ones moves that baseline for the duration of exposure — one 2012 report documented dermoscopic changes during use that made it difficult to differentiate a naevus from a melanoma. The tools still work in professional hands; what they need from the patient is honesty. A dermatologist told the product name, the exposure dates and when changes were noticed can put the comparison back into context. The published literature contains no self-assessment shortcut, and this site will not invent one."
 ---
@@ -320,10 +321,9 @@ A corpus that ended in 2014 could be filed as history. This one did not.
 - **2026.** *JAAD Case Reports* again, on the delivery mechanism itself: the
   dangers of social-media misinformation around Melanotan II
   ([PMID 43060386](https://pubmed.ncbi.nlm.nih.gov/43060386/)). A decade
-  after the corpus began, the exposure vector is a feed. The market data say
-  the same thing from the other side — LegitScript's December 2025 release
-  found problematic-peptide advertising up 308% year-over-year, melanotan
-  first among the most observed product names
+  after the corpus began, the exposure vector is a feed. LegitScript's December 2025 release
+  counted 308% more ads for problematic peptides in 2024 than in 2023.
+  It included Melanotan among the names it frequently observed
   ([the record](/record/2025-12-09-legitscript/)).
 
 And whatever the surveillance literature assumes about what a user is
@@ -345,17 +345,15 @@ back atypical. This is not disputed anywhere in the literature.
 
 **In some reports, the change reaches melanoma.** At least five diagnoses
 across the corpus (2011, 2012, 2014, 2025's oral question, 2026's five in
-situ) plus two melanoma reports inside Australia's FOI-released
-adverse-event file, causality rated "possible"
-([the record](/record/2026-07-06-foi-26-3029/)).
+situ).
 
 What the corpus cannot say is *caused*. Case reports raise alarms; they
 don't prove them. The exposures stack (sunbeds, anabolic hormones, prior
 melanoma, germline syndromes) and there is no denominator: no trial, no
 authorisation, no manufacturer pharmacovigilance, anywhere melanotan is sold
-for tanning. That is what the Australian FOI file shows from the regulator's
-side: 89 spontaneous reports in four years for a substance with no safety
-infrastructure at all, released only because someone filed a request. No RCT
+for tanning. Australia’s [TGA disclosure](/record/2026-07-06-foi-26-3029/)
+contains selected reports across several peptides. It supplies no national
+melanoma tally for Melanotan II. No RCT
 will ever close the question either — nobody should run a tanning peptide
 trial in melanoma-prone volunteers, and the fact that the question can only
 ever be answered by accidents of exposure is itself the indictment.

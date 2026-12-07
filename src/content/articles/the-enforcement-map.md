@@ -3,7 +3,7 @@ title: "A ban with no borders: how each country tried to stop Melanotan II"
 serpTitle: "Melanotan II enforcement by country"
 description: "Melanotan II is unapproved almost everywhere. A country-by-country map of how the UK, Australia, Ireland and US fought the gray market and why it held."
 pubDate: 2026-09-24
-updatedDate: 2026-11-23
+updatedDate: 2026-12-06
 cluster: cautionary-tale
 answer: "No major market has approved Melanotan II. The US, UK, Australia, Ireland, and the EU have acted against sale and supply. None of them has closed the market."
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "What have regulators actually done about Melanotan II?"
     a: "The UK MHRA warned the public in 2008 and later helped suspend over 100 trading websites; Ireland's HPRA ordered more than 500 online ads removed between 2020 and 2022; and Australia's TGA issued 27 infringement notices totalling over A$100,000 to a single supplier, paid in 2026. The US FDA treats it as an unapproved new drug subject to import controls."
   - q: "Where do people actually buy Melanotan II?"
-    a: "By category: research-chemical storefronts online in every market; social-media and marketplace sellers, the fastest-growing layer in LegitScript's monitoring; physical counters in the UK (salons, sunbed shops, gyms) where the BBC's 2025 test found Melanotan II in six of ten sprays bought; and direct online sellers in Australia at roughly A$100 a bottle. No regulator has closed any category. This site names no vendors and takes no position on where to buy."
+    a: "By category: research-chemical storefronts online in every market; social-media and marketplace sellers, both documented in LegitScript's monitoring; physical counters in the UK (salons, sunbed shops, gyms) where the BBC's 2025 test found Melanotan II in six of ten sprays bought; and direct online sellers in Australia at roughly A$100 a bottle. No regulator has closed any category. This site names no vendors and takes no position on where to buy."
 ---
 
 Ask "is Melanotan II legal?" and you get a lawyer's answer: it depends where you
@@ -123,12 +123,11 @@ cosmetics regulation too, as the CTSI's own warning and the health
 department's [written answer](/record/2025-12-15-dhsc-wran/) both state.
 
 **United States.** The storefront layer is the measured one:
-LegitScript's 2025 dataset (the first to track the trade across
-advertising, social media, and e-commerce at once) found marketplace
-listings up 276 percent over five years and social-media content up 75
-percent in a year, with melanotan first among the most-observed product
-names
-([LegitScript, Dec 2025](https://www.businesswire.com/news/home/20251209572056/en/Problematic-Peptides-Market-LegitScript-Data-Reveals-Multi-Year-Surge-Across-Social-Media-E-Commerce-and-Advertisements)).
+LegitScript counted 276 percent more products offered on marketplaces over
+five years and 75 percent more social-media posts in 2024 than in 2023.
+Both figures cover problematic peptides as a category. The analysts named
+Melanotan among the products they frequently saw, without ranking them
+([LegitScript, Dec 2025](https://www.legitscript.com/about/press/problematic-peptides-legitscript-data-findings/)).
 The second category is the border: because the compound is an unapproved
 new drug, orders shipped in from overseas sellers are the channel the
 FDA's import controls were built for — the one enforcement posture that

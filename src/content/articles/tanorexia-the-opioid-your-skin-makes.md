@@ -34,39 +34,39 @@ molecular event that browns your skin also releases an opioid inside it. The
 tan is the visible product. The endorphin is the hidden one.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="tc1">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tc1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="tc1 dc1">
 <title id="tc1">The reward loop the sun runs</title>
 <desc id="dc1">UV light drives skin cells to make POMC, which splits into alpha-MSH (the tan) and beta-endorphin (an opioid). The opioid reward creates a pull to seek more sun, closing a loop.</desc>
 <defs>
-<marker id="ac1" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#17130E"/></marker>
+<marker id="ac1" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--pigment-6)"/></marker>
 <marker id="ac1r" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--brand-market)"/></marker>
 </defs>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">The loop the sun runs</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">One event in the skin tans you and doses you &#8212; with an opioid your own cells make.</text>
+<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">The loop the sun runs</text>
+<text x="40" y="70" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">One event in the skin tans you and doses you &#8212; with an opioid your own cells make.</text>
 <circle cx="78" cy="150" r="22" fill="var(--pigment-1)" stroke="var(--pigment-3)" stroke-width="1.5"/>
 <g stroke="var(--pigment-3)" stroke-width="1.5"><line x1="78" y1="118" x2="78" y2="108"/><line x1="78" y1="192" x2="78" y2="182"/><line x1="46" y1="150" x2="36" y2="150"/><line x1="110" y1="150" x2="120" y2="150"/><line x1="55" y1="127" x2="48" y2="120"/><line x1="101" y1="127" x2="108" y2="120"/><line x1="55" y1="173" x2="48" y2="180"/><line x1="101" y1="173" x2="108" y2="180"/></g>
-<text x="78" y="215" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#5A4F44">UV light</text>
-<line x1="112" y1="150" x2="156" y2="150" stroke="#17130E" stroke-width="1.4" marker-end="url(#ac1)"/>
-<rect x="160" y="126" width="120" height="48" rx="8" fill="#FFFFFF" stroke="#D8C3AA" stroke-width="1"/>
-<text x="220" y="147" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" font-weight="500" fill="#17130E">skin cell</text>
-<text x="220" y="163" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" fill="#6E665A">keratinocyte</text>
-<line x1="280" y1="150" x2="322" y2="150" stroke="#17130E" stroke-width="1.4" marker-end="url(#ac1)"/>
-<rect x="326" y="126" width="96" height="48" rx="8" fill="#17130E"/>
-<text x="374" y="149" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="14" font-weight="700" fill="var(--brand-paper)">POMC</text>
-<text x="374" y="164" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="9.5" fill="#C9BEAF">the precursor</text>
+<text x="78" y="215" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-soft)">UV light</text>
+<line x1="112" y1="150" x2="156" y2="150" stroke="var(--pigment-6)" stroke-width="1.4" marker-end="url(#ac1)"/>
+<rect x="160" y="126" width="120" height="48" rx="8" fill="var(--brand-paper)" stroke="var(--pigment-2)" stroke-width="1"/>
+<text x="220" y="147" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="500" fill="var(--brand-ink)">skin cell</text>
+<text x="220" y="163" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-soft)">keratinocyte</text>
+<line x1="280" y1="150" x2="322" y2="150" stroke="var(--pigment-6)" stroke-width="1.4" marker-end="url(#ac1)"/>
+<rect x="326" y="126" width="96" height="48" rx="8" fill="var(--pigment-6)"/>
+<text x="374" y="149" text-anchor="middle" font-family="var(--font-body)" font-size="14" font-weight="700" fill="var(--brand-paper)">POMC</text>
+<text x="374" y="164" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--brand-paper)">the precursor</text>
 <path d="M422 140 C 460 128, 470 112, 500 100" fill="none" stroke="var(--pigment-3)" stroke-width="1.6" marker-end="url(#ac1)"/>
 <path d="M422 160 C 460 178, 470 232, 500 244" fill="none" stroke="var(--brand-mission)" stroke-width="1.6" marker-end="url(#ac1)"/>
-<rect x="504" y="78" width="232" height="46" rx="8" fill="#EBD9C5" stroke="var(--pigment-3)" stroke-width="1.2"/>
-<text x="620" y="100" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" font-weight="600" fill="#17130E">&#945;-MSH &#8594; pigment</text>
-<text x="620" y="115" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" fill="#5A4F44">the tan &#8212; the visible half</text>
-<rect x="504" y="222" width="232" height="46" rx="8" fill="#EDE7F5" stroke="var(--brand-mission)" stroke-width="1.2"/>
-<text x="620" y="244" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" font-weight="600" fill="var(--brand-mission)">&#946;-endorphin &#8594; reward</text>
-<text x="620" y="259" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" fill="#5A4F44">an opioid, morphine&#8217;s family</text>
+<rect x="504" y="78" width="232" height="46" rx="8" fill="var(--pigment-1)" stroke="var(--pigment-3)" stroke-width="1.2"/>
+<text x="620" y="100" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="600" fill="var(--brand-ink)">&#945;-MSH &#8594; pigment</text>
+<text x="620" y="115" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-soft)">the tan &#8212; the visible half</text>
+<rect x="504" y="222" width="232" height="46" rx="8" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.2"/>
+<text x="620" y="244" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="600" fill="var(--brand-mission)">&#946;-endorphin &#8594; reward</text>
+<text x="620" y="259" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-soft)">an opioid, morphine&#8217;s family</text>
 <path d="M620 268 C 620 340, 560 352, 470 352 L 205 352 C 120 352, 78 340, 78 184" fill="none" stroke="var(--brand-market)" stroke-width="2" marker-end="url(#ac1r)"/>
-<text x="360" y="345" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="600" fill="var(--brand-market)">the pull to do it again</text>
+<text x="360" y="345" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--brand-market)">the pull to do it again</text>
 </svg>
 </div>
 <figcaption>The pathway behind the pull. UV light drives skin cells to make POMC, which is cut into two products at once: α-MSH, which triggers the tan, and β-endorphin, an endogenous opioid. In animals, blocking that opioid produces genuine withdrawal — the sun runs a small reward loop, and the tan is only its visible half.</figcaption>

@@ -59,25 +59,25 @@ absorbed amount is not low so much as *unknown*, and unknown in a way that
 shifts from one application to the next.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="nst">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="nst">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" role="img" aria-labelledby="nst nsd">
 <title id="nst">What each route actually delivers</title>
 <desc id="nsd">Two routes for the same Melanotan II dose. An injection delivers a known, measurable amount to the bloodstream — the fraction that reaches circulation is consistent enough to study. A nasal spray delivers an unknown fraction: some crosses the nasal lining, but a variable and unmeasured amount drips away, is swallowed, or is cleared, so the delivered dose changes from one application to the next.</desc>
 <rect x="0" y="0" width="780" height="340" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="324" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="48" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">Needle-free removes the one honest number</text>
-<text x="40" y="72" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#5A4F44">The same molecule by two routes. Only one of them delivers a dose you could measure.</text>
-<text x="40" y="126" font-family="'Archivo',sans-serif" font-size="13" font-weight="700" fill="#17130E">Injection</text>
-<text x="40" y="145" font-family="'Archivo',sans-serif" font-size="11.5" fill="#5A4F44">A measured volume; a consistent fraction reaches the blood</text>
-<rect x="40" y="156" width="440" height="26" rx="3" fill="#A9754C"/>
-<text x="492" y="174" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-mission)">a known dose</text>
-<text x="40" y="222" font-family="'Archivo',sans-serif" font-size="13" font-weight="700" fill="#17130E">Nasal spray</text>
-<text x="40" y="241" font-family="'Archivo',sans-serif" font-size="11.5" fill="#5A4F44">Some crosses the lining; a variable amount drips, is swallowed, or clears</text>
-<rect x="40" y="252" width="118" height="26" rx="3" fill="#C9BEB0"/>
-<rect x="164" y="252" width="70" height="26" rx="3" fill="#E1D8CB"/>
-<rect x="240" y="252" width="52" height="26" rx="3" fill="#EDE7DE"/>
-<rect x="298" y="252" width="182" height="26" rx="3" fill="none" stroke="#C9BEB0" stroke-width="1.4" stroke-dasharray="5 4"/>
-<text x="492" y="270" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-market)">unknown, dose to dose</text>
+<rect x="8" y="8" width="764" height="324" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="48" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">Needle-free removes the one honest number</text>
+<text x="40" y="72" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">The same molecule by two routes. Only one of them delivers a dose you could measure.</text>
+<text x="40" y="126" font-family="var(--font-body)" font-size="13" font-weight="700" fill="var(--brand-ink)">Injection</text>
+<text x="40" y="145" font-family="var(--font-body)" font-size="11.5" fill="var(--brand-soft)">A measured volume; a consistent fraction reaches the blood</text>
+<rect x="40" y="156" width="440" height="26" rx="3" fill="var(--pigment-3)"/>
+<text x="492" y="174" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-mission)">a known dose</text>
+<text x="40" y="222" font-family="var(--font-body)" font-size="13" font-weight="700" fill="var(--brand-ink)">Nasal spray</text>
+<text x="40" y="241" font-family="var(--font-body)" font-size="11.5" fill="var(--brand-soft)">Some crosses the lining; a variable amount drips, is swallowed, or clears</text>
+<rect x="40" y="252" width="118" height="26" rx="3" fill="var(--pigment-2)"/>
+<rect x="164" y="252" width="70" height="26" rx="3" fill="var(--pigment-1)"/>
+<rect x="240" y="252" width="52" height="26" rx="3" fill="var(--pigment-1)"/>
+<rect x="298" y="252" width="182" height="26" rx="3" fill="none" stroke="var(--pigment-2)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="492" y="270" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-market)">unknown, dose to dose</text>
 </svg>
 </div>
 <figcaption>Same compound, same harms, same unapproved status. The route

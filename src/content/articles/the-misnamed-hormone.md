@@ -58,42 +58,42 @@ pigment that absorbs UV. That is a tan: a [wound response](/articles/the-tan-wit
 pigment made only after the harm that called for it.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="mht">
+<div class="figure-scroll" style="--plate-width: 820px" role="group" tabindex="0" aria-labelledby="mht">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 452" role="img" aria-labelledby="mht mhd">
 <title id="mht">The natural life of α-MSH: a local, short-lived signal</title>
 <desc id="mhd">A left-to-right diagram of the body's own α-MSH signal. UV light damages a keratinocyte's DNA, stabilising p53, which switches on the POMC gene; POMC is cut into α-MSH, which crosses a few microns to a neighbouring melanocyte, binds MC1R, raises cAMP and MITF, and drives eumelanin. A clock marks that plasma enzymes clear α-MSH within minutes. The whole signal is local and brief.</desc>
 <rect x="0" y="0" width="820" height="452" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="804" height="436" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="36" y="44" font-family="'Spectral',Georgia,serif" font-size="21" font-weight="600" fill="#17130E">What the body actually does with α-MSH</text>
-<text x="36" y="66" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#5A4F44">Made where it&#8217;s needed, acts across microns, gone in minutes. The signal is local and brief by design.</text>
+<rect x="8" y="8" width="804" height="436" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="36" y="44" font-family="var(--font-display)" font-size="21" font-weight="600" fill="var(--brand-ink)">What the body actually does with α-MSH</text>
+<text x="36" y="66" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-soft)">Made where it&#8217;s needed, acts across microns, gone in minutes. The signal is local and brief by design.</text>
 <!-- UV arrows -->
 <g stroke="var(--brand-mission)" stroke-width="1.6">
 <line x1="120" y1="104" x2="104" y2="140"/>
 <line x1="150" y1="104" x2="134" y2="140"/>
 <line x1="180" y1="104" x2="164" y2="140"/>
 </g>
-<text x="118" y="98" font-family="'Archivo',sans-serif" font-size="11" font-weight="700" letter-spacing="0.6" fill="var(--brand-mission)">UV</text>
+<text x="118" y="98" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.6" fill="var(--brand-mission)">UV</text>
 <!-- keratinocyte -->
 <rect x="70" y="150" width="190" height="210" rx="10" fill="var(--brand-mission)" fill-opacity="0.05" stroke="var(--brand-mission)" stroke-opacity="0.4"/>
-<text x="165" y="176" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-mission)">KERATINOCYTE</text>
-<text x="165" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12.5" fill="#17130E">DNA damage &#8594; p53</text>
-<text x="165" y="238" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12.5" fill="#17130E">p53 &#8594; POMC gene on</text>
-<text x="165" y="266" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12.5" fill="#17130E">POMC cut &#8594;</text>
-<text x="165" y="292" text-anchor="middle" font-family="'Spectral',Georgia,serif" font-size="16" font-weight="600" fill="var(--pigment-4)">α-MSH</text>
-<text x="165" y="330" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" font-style="italic" fill="#6E665A">a 13-amino-acid peptide</text>
+<text x="165" y="176" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-mission)">KERATINOCYTE</text>
+<text x="165" y="210" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-ink)">DNA damage &#8594; p53</text>
+<text x="165" y="238" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-ink)">p53 &#8594; POMC gene on</text>
+<text x="165" y="266" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-ink)">POMC cut &#8594;</text>
+<text x="165" y="292" text-anchor="middle" font-family="var(--font-display)" font-size="16" font-weight="600" fill="var(--pigment-4)">α-MSH</text>
+<text x="165" y="330" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" font-style="italic" fill="var(--brand-soft)">a 13-amino-acid peptide</text>
 <!-- paracrine arrow -->
 <path d="M268,262 C320,262 330,262 392,262" fill="none" stroke="var(--pigment-4)" stroke-width="2.4"/>
 <polygon points="392,262 380,256 380,268" fill="var(--pigment-4)"/>
-<text x="330" y="250" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10" fill="#6E665A">microns</text>
+<text x="330" y="250" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">microns</text>
 <!-- melanocyte -->
-<rect x="400" y="150" width="200" height="210" rx="10" fill="#A9754C" fill-opacity="0.08" stroke="#A9754C" stroke-opacity="0.55"/>
-<text x="500" y="176" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#6B4A2A">MELANOCYTE</text>
-<text x="500" y="210" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12.5" fill="#17130E">MC1R binds α-MSH</text>
-<text x="500" y="238" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12.5" fill="#17130E">cAMP &#8593; &#8594; MITF &#8593;</text>
-<text x="500" y="266" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12.5" fill="#17130E">eumelanin made</text>
+<rect x="400" y="150" width="200" height="210" rx="10" fill="var(--pigment-3)" fill-opacity="0.08" stroke="var(--pigment-3)" stroke-opacity="0.55"/>
+<text x="500" y="176" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-soft)">MELANOCYTE</text>
+<text x="500" y="210" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-ink)">MC1R binds α-MSH</text>
+<text x="500" y="238" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-ink)">cAMP &#8593; &#8594; MITF &#8593;</text>
+<text x="500" y="266" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-ink)">eumelanin made</text>
 <!-- pigment swatch -->
 <rect x="440" y="292" width="120" height="18" rx="3" fill="url(#mhgrad)"/>
-<text x="500" y="332" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" font-style="italic" fill="#6E665A">the brown that blocks UV</text>
+<text x="500" y="332" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" font-style="italic" fill="var(--brand-soft)">the brown that blocks UV</text>
 <defs>
 <linearGradient id="mhgrad" x1="0" y1="0" x2="1" y2="0">
 <stop offset="0" stop-color="var(--pigment-2)"/>
@@ -102,15 +102,15 @@ pigment made only after the harm that called for it.
 </linearGradient>
 </defs>
 <!-- clearance clock -->
-<circle cx="690" cy="236" r="40" fill="var(--brand-paper)" stroke="#C9BEB0" stroke-width="1.4"/>
-<line x1="690" y1="236" x2="690" y2="210" stroke="#5A4F44" stroke-width="2"/>
-<line x1="690" y1="236" x2="708" y2="246" stroke="#5A4F44" stroke-width="2"/>
-<text x="690" y="300" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#5A4F44">minutes</text>
-<text x="690" y="318" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" fill="#6E665A">enzymes clear it</text>
+<circle cx="690" cy="236" r="40" fill="var(--brand-paper)" stroke="var(--pigment-2)" stroke-width="1.4"/>
+<line x1="690" y1="236" x2="690" y2="210" stroke="var(--brand-soft)" stroke-width="2"/>
+<line x1="690" y1="236" x2="708" y2="246" stroke="var(--brand-soft)" stroke-width="2"/>
+<text x="690" y="300" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-soft)">minutes</text>
+<text x="690" y="318" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-soft)">enzymes clear it</text>
 <!-- footer -->
-<line x1="36" y1="400" x2="784" y2="400" stroke="#EDE7DE" stroke-width="1"/>
-<text x="36" y="424" font-family="'Spectral',Georgia,serif" font-size="13" font-weight="600" fill="#17130E">Local. Brief. Triggered by damage.</text>
-<text x="784" y="424" text-anchor="end" font-family="'Archivo',sans-serif" font-size="10" font-style="italic" fill="#6E665A">violet = the lab&#8217;s frame &#183; warm = the body&#8217;s</text>
+<line x1="36" y1="400" x2="784" y2="400" stroke="var(--pigment-1)" stroke-width="1"/>
+<text x="36" y="424" font-family="var(--font-display)" font-size="13" font-weight="600" fill="var(--brand-ink)">Local. Brief. Triggered by damage.</text>
+<text x="784" y="424" text-anchor="end" font-family="var(--font-body)" font-size="10" font-style="italic" fill="var(--brand-soft)">violet = the lab&#8217;s frame &#183; warm = the body&#8217;s</text>
 </svg>
 </div>
 <figcaption>The body makes α-MSH at the site of the damage, sends it a few microns to the cell next door, and destroys it within minutes. Two design features — made locally, cleared fast — are the whole control system, and the two things an injected analog is built to defeat.</figcaption>

@@ -33,47 +33,47 @@ do not have to work in the light.*
 For the older story the beach borrowed, see [the Greek scraper and the Roman sun room](/articles/oil-sand-and-a-room-that-faced-the-sun/).
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="tc2">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tc2">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="tc2 dc2">
 <title id="tc2">When the status meaning of a tan flipped</title>
 <desc id="dc2">A timeline from 1900 to 2015. Before 1923 pale skin signalled wealth; after Chanel's 1923 tan, a tan signalled wealth. Later the sunbed industrialised it and in 2009 the WHO classified sunbeds as a carcinogen.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
+<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <defs>
-<linearGradient id="pig2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--pigment-2)"/><stop offset="0.5" stop-color="#A9754C"/><stop offset="1" stop-color="var(--pigment-5)"/></linearGradient>
+<linearGradient id="pig2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--pigment-2)"/><stop offset="0.5" stop-color="var(--pigment-3)"/><stop offset="1" stop-color="var(--pigment-5)"/></linearGradient>
 </defs>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">When the status flipped</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">For centuries pale skin signalled wealth. In one decade, a tan did.</text>
-<text x="60" y="112" font-family="'Archivo',sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6E665A">WHAT SIGNALS WEALTH</text>
-<rect x="60" y="122" width="132" height="40" fill="#ECE6DC" stroke="#D8C3AA" stroke-width="1"/>
-<text x="126" y="146" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="600" fill="#7A6F62">PALE</text>
-<rect x="192" y="122" width="528" height="40" fill="url(#pig2)"/>
-<text x="456" y="146" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-paper)">TAN</text>
+<text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">When the status flipped</text>
+<text x="40" y="70" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">For centuries pale skin signalled wealth. In one decade, a tan did.</text>
+<text x="60" y="112" font-family="var(--font-body)" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="var(--brand-soft)">WHAT SIGNALS WEALTH</text>
+<rect x="60" y="122" width="132" height="8" fill="var(--pigment-1)" stroke="var(--pigment-2)" stroke-width="1"/>
+<text x="126" y="146" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--brand-soft)">PALE</text>
+<rect x="192" y="122" width="528" height="8" fill="url(#pig2)"/>
+<text x="456" y="146" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-ink)">TAN</text>
 <line x1="192" y1="116" x2="192" y2="266" stroke="var(--brand-mission)" stroke-width="1.5" stroke-dasharray="4 3"/>
-<line x1="60" y1="250" x2="720" y2="250" stroke="#17130E" stroke-width="1.2"/>
-<g font-family="'Archivo',sans-serif" font-size="10" fill="#6E665A">
-<line x1="60" y1="250" x2="60" y2="256" stroke="#6E665A"/><text x="60" y="270" text-anchor="middle">1900</text>
-<line x1="203" y1="250" x2="203" y2="256" stroke="#6E665A"/><text x="203" y="270" text-anchor="middle">1925</text>
-<line x1="347" y1="250" x2="347" y2="256" stroke="#6E665A"/><text x="347" y="270" text-anchor="middle">1950</text>
-<line x1="490" y1="250" x2="490" y2="256" stroke="#6E665A"/><text x="490" y="270" text-anchor="middle">1975</text>
-<line x1="634" y1="250" x2="634" y2="256" stroke="#6E665A"/><text x="634" y="270" text-anchor="middle">2000</text>
+<line x1="60" y1="250" x2="720" y2="250" stroke="var(--pigment-6)" stroke-width="1.2"/>
+<g font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">
+<line x1="60" y1="250" x2="60" y2="256" stroke="var(--brand-soft)"/><text x="60" y="270" text-anchor="middle">1900</text>
+<line x1="203" y1="250" x2="203" y2="256" stroke="var(--brand-soft)"/><text x="203" y="270" text-anchor="middle">1925</text>
+<line x1="347" y1="250" x2="347" y2="256" stroke="var(--brand-soft)"/><text x="347" y="270" text-anchor="middle">1950</text>
+<line x1="490" y1="250" x2="490" y2="256" stroke="var(--brand-soft)"/><text x="490" y="270" text-anchor="middle">1975</text>
+<line x1="634" y1="250" x2="634" y2="256" stroke="var(--brand-soft)"/><text x="634" y="270" text-anchor="middle">2000</text>
 </g>
 <g>
 <circle cx="192" cy="250" r="4.5" fill="var(--brand-mission)"/>
 <line x1="192" y1="250" x2="192" y2="300" stroke="var(--brand-mission)" stroke-width="1"/>
-<text x="192" y="316" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="var(--brand-mission)">1923 &#183; Chanel&#8217;s Riviera tan</text>
-<text x="192" y="331" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="10.5" fill="#5A4F44">hits the papers &#8212; the flip</text>
+<text x="192" y="316" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--brand-mission)">1923 &#183; Chanel&#8217;s Riviera tan</text>
+<text x="192" y="331" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-soft)">hits the papers &#8212; the flip</text>
 </g>
 <g>
-<circle cx="490" cy="250" r="4.5" fill="#17130E"/>
-<line x1="490" y1="250" x2="490" y2="352" stroke="#17130E" stroke-width="1"/>
-<text x="490" y="368" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="#17130E">1975 &#183; the sunbed industrialises it</text>
+<circle cx="490" cy="250" r="4.5" fill="var(--pigment-6)"/>
+<line x1="490" y1="250" x2="490" y2="352" stroke="var(--pigment-6)" stroke-width="1"/>
+<text x="490" y="368" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--brand-ink)">1975 &#183; the sunbed industrialises it</text>
 </g>
 <g>
 <circle cx="686" cy="250" r="4.5" fill="var(--brand-market)"/>
 <line x1="686" y1="250" x2="686" y2="300" stroke="var(--brand-market)" stroke-width="1"/>
-<text x="712" y="316" text-anchor="end" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="600" fill="var(--brand-market)">2009 &#183; WHO: sunbeds are a</text>
-<text x="712" y="331" text-anchor="end" font-family="'Archivo',sans-serif" font-size="10.5" fill="var(--brand-market)">Group 1 carcinogen</text>
+<text x="712" y="316" text-anchor="end" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--brand-market)">2009 &#183; WHO: sunbeds are a</text>
+<text x="712" y="331" text-anchor="end" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-market)">Group 1 carcinogen</text>
 </g>
 </svg>
 </div>

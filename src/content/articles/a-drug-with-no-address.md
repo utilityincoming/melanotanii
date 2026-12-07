@@ -55,41 +55,41 @@ designer wants. And for a targeted medicine it is. But durability without
 targeting has a cost, and that cost is the rest of this story.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="pkt">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="pkt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 392" role="img" aria-labelledby="pkt pkd">
 <title id="pkt">How long each part of a Melanotan II dose lasts</title>
 <desc id="pkd">A logarithmic time scale from ten minutes to a month. The body's own alpha-MSH signal in the blood lasts only minutes. Melanotan II, engineered for stability, persists in the blood for hours. The acute effects it triggers (nausea, flushing, arousal) last hours. The tan it produces, once melanin is made, lasts weeks.</desc>
 <rect x="0" y="0" width="780" height="392" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="376" rx="10" fill="none" stroke="#E4DFD6"/>
+<rect x="8" y="8" width="764" height="376" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <defs>
 <linearGradient id="pigpk" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="var(--pigment-2)"/><stop offset="0.5" stop-color="#A9754C"/><stop offset="1" stop-color="var(--pigment-5)"/>
+<stop offset="0" stop-color="var(--pigment-2)"/><stop offset="0.5" stop-color="var(--pigment-3)"/><stop offset="1" stop-color="var(--pigment-5)"/>
 </linearGradient>
 </defs>
-<text x="40" y="42" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">Built to vanish, engineered to linger</text>
-<text x="40" y="64" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">One dose, stretched across four timescales &#8212; from a signal meant to last minutes to a tan that lasts weeks.</text>
-<line x1="230" y1="96" x2="230" y2="336" stroke="#EDE7DE" stroke-width="1"/>
-<line x1="339" y1="96" x2="339" y2="336" stroke="#EDE7DE" stroke-width="1"/>
-<line x1="466" y1="96" x2="466" y2="336" stroke="#EDE7DE" stroke-width="1"/>
-<line x1="533" y1="96" x2="533" y2="336" stroke="#EDE7DE" stroke-width="1"/>
-<line x1="651" y1="96" x2="651" y2="336" stroke="#EDE7DE" stroke-width="1"/>
-<text x="112" y="110" font-family="'Archivo',sans-serif" font-size="11.5" fill="#17130E">Native &#945;-MSH in the blood &#8212; the body&#8217;s own signal</text>
-<rect x="92" y="116" width="138" height="15" rx="2" fill="#C9BEB0"/>
-<text x="112" y="158" font-family="'Archivo',sans-serif" font-size="11.5" fill="#17130E">Melanotan II in the blood &#8212; engineered for stability</text>
+<text x="40" y="42" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">Built to vanish, engineered to linger</text>
+<text x="40" y="64" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">One dose, stretched across four timescales &#8212; from a signal meant to last minutes to a tan that lasts weeks.</text>
+<line x1="230" y1="96" x2="230" y2="336" stroke="var(--pigment-1)" stroke-width="1"/>
+<line x1="339" y1="96" x2="339" y2="336" stroke="var(--pigment-1)" stroke-width="1"/>
+<line x1="466" y1="96" x2="466" y2="336" stroke="var(--pigment-1)" stroke-width="1"/>
+<line x1="533" y1="96" x2="533" y2="336" stroke="var(--pigment-1)" stroke-width="1"/>
+<line x1="651" y1="96" x2="651" y2="336" stroke="var(--pigment-1)" stroke-width="1"/>
+<text x="112" y="110" font-family="var(--font-body)" font-size="11.5" fill="var(--brand-ink)">Native &#945;-MSH in the blood &#8212; the body&#8217;s own signal</text>
+<rect x="92" y="116" width="138" height="15" rx="2" fill="var(--pigment-2)"/>
+<text x="112" y="158" font-family="var(--font-body)" font-size="11.5" fill="var(--brand-ink)">Melanotan II in the blood &#8212; engineered for stability</text>
 <rect x="92" y="164" width="314" height="15" rx="2" fill="var(--brand-mission)"/>
-<text x="112" y="206" font-family="'Archivo',sans-serif" font-size="11.5" fill="#17130E">The acute effects &#8212; nausea, flushing, arousal</text>
+<text x="112" y="206" font-family="var(--font-body)" font-size="11.5" fill="var(--brand-ink)">The acute effects &#8212; nausea, flushing, arousal</text>
 <rect x="92" y="212" width="387" height="15" rx="2" fill="var(--brand-market)"/>
-<text x="112" y="248" font-family="'Archivo',sans-serif" font-size="11.5" fill="#17130E">The tan &#8212; melanin, once it has been made</text>
+<text x="112" y="248" font-family="var(--font-body)" font-size="11.5" fill="var(--brand-ink)">The tan &#8212; melanin, once it has been made</text>
 <rect x="92" y="254" width="643" height="15" rx="2" fill="url(#pigpk)"/>
-<line x1="90" y1="336" x2="740" y2="336" stroke="#17130E" stroke-width="1.2"/>
-<g font-family="'Archivo',sans-serif" font-size="10" fill="#6E665A">
+<line x1="90" y1="336" x2="740" y2="336" stroke="var(--pigment-6)" stroke-width="1.2"/>
+<g font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">
 <text x="230" y="352" text-anchor="middle">10 min</text>
 <text x="339" y="352" text-anchor="middle">1 hour</text>
 <text x="466" y="352" text-anchor="middle">8 hours</text>
 <text x="533" y="352" text-anchor="middle">1 day</text>
 <text x="651" y="352" text-anchor="middle">1 week</text>
 </g>
-<text x="740" y="372" text-anchor="end" font-family="'Archivo',sans-serif" font-size="10" font-style="italic" fill="#6E665A">time after one dose &#183; logarithmic scale</text>
+<text x="740" y="372" text-anchor="end" font-family="var(--font-body)" font-size="10" font-style="italic" fill="var(--brand-soft)">time after one dose &#183; logarithmic scale</text>
 </svg>
 </div>
 <figcaption>The body keeps its own melanocortin signal on a leash of minutes. Melanotan II was engineered to slip that leash &mdash; and the pigment it triggers outlives the drug in the blood by weeks. Durations are approximate and drawn on a log scale to fit minutes and weeks on one axis.</figcaption>

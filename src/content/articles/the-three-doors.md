@@ -50,47 +50,47 @@ for the people who needed it most. Elsewhere this site covers afamelanotide as
 Here it is something else: the proof that the front door opens.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="tc3">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tc3">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="tc3 dc3">
 <title id="tc3">The three doors</title>
 <desc id="dc3">Three routes a melanocortin sun drug can take to reach Americans: FDA approval (open), compounding (restricted for Melanotan II), and the gray market (illegal). Only FDA approval yields a trusted medicine.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="46" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">The three doors</text>
-<text x="40" y="70" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Three ways a melanocortin sun drug reaches Americans &#8212; only one is a real medicine.</text>
-<rect x="60" y="100" width="200" height="230" rx="14" fill="#FFFFFF" stroke="var(--brand-approval)" stroke-width="1.5"/>
-<text x="160" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" font-weight="700" letter-spacing="0.04em" fill="var(--brand-approval)">FDA APPROVAL</text>
-<text x="160" y="150" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#6E665A">NDA / orphan drug</text>
+<rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">The three doors</text>
+<text x="40" y="70" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">Three ways a melanocortin sun drug reaches Americans &#8212; only one is a real medicine.</text>
+<rect x="60" y="100" width="200" height="230" rx="14" fill="var(--brand-paper)" stroke="var(--brand-approval)" stroke-width="1.5"/>
+<text x="160" y="132" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="700" letter-spacing="0.04em" fill="var(--brand-approval)">FDA APPROVAL</text>
+<text x="160" y="150" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">NDA / orphan drug</text>
 <rect x="122" y="166" width="76" height="22" rx="11" fill="var(--brand-approval)"/>
-<text x="160" y="181" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-paper)">OPEN</text>
-<text x="160" y="216" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">The evidence-heavy</text>
-<text x="160" y="233" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">route that ends in</text>
-<text x="160" y="250" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">a real medicine.</text>
-<line x1="84" y1="272" x2="236" y2="272" stroke="#E4DFD6" stroke-width="1"/>
-<text x="160" y="294" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="600" fill="var(--brand-approval)">SCENESSE walked</text>
-<text x="160" y="309" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="600" fill="var(--brand-approval)">through it in 2019</text>
-<rect x="290" y="100" width="200" height="230" rx="14" fill="#FFFFFF" stroke="var(--brand-mission)" stroke-width="1.5"/>
-<text x="390" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" font-weight="700" letter-spacing="0.04em" fill="var(--brand-mission)">COMPOUNDING</text>
-<text x="390" y="150" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#6E665A">503A / 503B pharmacy</text>
+<text x="160" y="181" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-paper)">OPEN</text>
+<text x="160" y="216" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">The evidence-heavy</text>
+<text x="160" y="233" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">route that ends in</text>
+<text x="160" y="250" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">a real medicine.</text>
+<line x1="84" y1="272" x2="236" y2="272" stroke="var(--pigment-1)" stroke-width="1"/>
+<text x="160" y="294" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--brand-approval)">SCENESSE walked</text>
+<text x="160" y="309" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--brand-approval)">through it in 2019</text>
+<rect x="290" y="100" width="200" height="230" rx="14" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.5"/>
+<text x="390" y="132" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="700" letter-spacing="0.04em" fill="var(--brand-mission)">COMPOUNDING</text>
+<text x="390" y="150" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">503A / 503B pharmacy</text>
 <rect x="326" y="166" width="128" height="22" rx="11" fill="var(--brand-mission)"/>
-<text x="390" y="181" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11.5" font-weight="700" fill="var(--brand-paper)">RESTRICTED</text>
-<text x="390" y="216" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Category 2 &#8212; &#8220;serious</text>
-<text x="390" y="233" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">safety risks.&#8221; Not on</text>
-<text x="390" y="250" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">the bulks list.</text>
-<line x1="314" y1="272" x2="466" y2="272" stroke="#E4DFD6" stroke-width="1"/>
-<text x="390" y="294" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="600" fill="var(--brand-mission)">Under FDA review</text>
-<text x="390" y="309" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="600" fill="var(--brand-mission)">&#8212; 2027</text>
-<rect x="520" y="100" width="200" height="230" rx="14" fill="#FFFFFF" stroke="var(--brand-market)" stroke-width="1.5"/>
-<text x="620" y="132" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="13" font-weight="700" letter-spacing="0.04em" fill="var(--brand-market)">GRAY MARKET</text>
-<text x="620" y="150" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" fill="#6E665A">&#8220;research chemical&#8221;</text>
+<text x="390" y="181" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="700" fill="var(--brand-paper)">RESTRICTED</text>
+<text x="390" y="216" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Category 2 &#8212; &#8220;serious</text>
+<text x="390" y="233" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">safety risks.&#8221; Not on</text>
+<text x="390" y="250" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">the bulks list.</text>
+<line x1="314" y1="272" x2="466" y2="272" stroke="var(--pigment-1)" stroke-width="1"/>
+<text x="390" y="294" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--brand-mission)">Under FDA review</text>
+<text x="390" y="309" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--brand-mission)">&#8212; 2027</text>
+<rect x="520" y="100" width="200" height="230" rx="14" fill="var(--brand-paper)" stroke="var(--brand-market)" stroke-width="1.5"/>
+<text x="620" y="132" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="700" letter-spacing="0.04em" fill="var(--brand-market)">GRAY MARKET</text>
+<text x="620" y="150" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">&#8220;research chemical&#8221;</text>
 <rect x="580" y="166" width="80" height="22" rx="11" fill="var(--brand-market)"/>
-<text x="620" y="181" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-paper)">ILLEGAL</text>
-<text x="620" y="216" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Unregulated. Where</text>
-<text x="620" y="233" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Melanotan II</text>
-<text x="620" y="250" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">actually flows today.</text>
-<line x1="544" y1="272" x2="696" y2="272" stroke="#E4DFD6" stroke-width="1"/>
-<text x="620" y="294" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="600" fill="var(--brand-market)">A side alley,</text>
-<text x="620" y="309" text-anchor="middle" font-family="'Archivo',sans-serif" font-size="11" font-weight="600" fill="var(--brand-market)">not a pathway.</text>
+<text x="620" y="181" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-paper)">ILLEGAL</text>
+<text x="620" y="216" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Unregulated. Where</text>
+<text x="620" y="233" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Melanotan II</text>
+<text x="620" y="250" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">actually flows today.</text>
+<line x1="544" y1="272" x2="696" y2="272" stroke="var(--pigment-1)" stroke-width="1"/>
+<text x="620" y="294" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--brand-market)">A side alley,</text>
+<text x="620" y="309" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--brand-market)">not a pathway.</text>
 </svg>
 </div>
 <figcaption>The map, in three doors. A melanocortin sun drug can reach Americans through FDA approval, through compounding, or through the gray market, but only the first yields a medicine anyone can trust, and afamelanotide (SCENESSE) has already proved that door opens. Melanotan II is stuck in the third.</figcaption>

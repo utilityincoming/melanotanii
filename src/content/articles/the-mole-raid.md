@@ -30,16 +30,16 @@ compared to an accurate past self. Melanotan II raids the map: it darkens
 the landmarks, plants new ones, and redraws the territory mid-survey.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="mr-t1">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="mr-t1">
 <svg class="mole-plate" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 550" role="img" aria-labelledby="mr-t1 mr-d1">
 <title id="mr-t1">The melanotan mole case corpus, 1996 to 2026</title>
 <desc id="mr-d1">A timeline. Above the axis: fourteen clinical case reports and commentaries from 2009 to 2026, coloured by type — orange for published melanomas, brown for eruptive or atypical nevi, purple for dermoscopy and commentary. Below the axis: the monitoring science, from the 1996 pilot study through the total-body photography review of 2021.</desc>
 <rect x="0" y="0" width="780" height="550" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="534" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="44" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">The corpus, in order</text>
-<text x="40" y="66" font-family="'Archivo',sans-serif" font-size="12.5" fill="#5A4F44">Every verified peer-reviewed melanotan mole report &#8212; against the science of watching moles.</text>
-<line x1="60" y1="366" x2="720" y2="366" stroke="#5A4F44" stroke-width="1.4"/>
-<g font-family="'Archivo',sans-serif" font-size="10" fill="var(--brand-soft)">
+<rect x="8" y="8" width="764" height="534" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="44" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">The corpus, in order</text>
+<text x="40" y="66" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-soft)">Every verified peer-reviewed melanotan mole report &#8212; against the science of watching moles.</text>
+<line x1="60" y1="366" x2="720" y2="366" stroke="var(--brand-soft)" stroke-width="1.4"/>
+<g font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">
 <text x="60" y="382" text-anchor="middle">1996</text>
 <text x="148" y="382" text-anchor="middle">2000</text>
 <text x="258" y="382" text-anchor="middle">2005</text>
@@ -49,40 +49,40 @@ the landmarks, plants new ones, and redraws the territory mid-survey.
 <text x="720" y="382" text-anchor="middle">2026</text>
 </g>
 <g stroke-width="0.8">
-<line x1="346" y1="362" x2="346" y2="342" stroke="#5A3A22"/>
-<line x1="352" y1="362" x2="352" y2="325" stroke="#5A3A22"/>
+<line x1="346" y1="362" x2="346" y2="342" stroke="var(--pigment-5)"/>
+<line x1="352" y1="362" x2="352" y2="325" stroke="var(--pigment-5)"/>
 <line x1="368" y1="362" x2="368" y2="308" stroke="var(--brand-mission)"/>
 <line x1="390" y1="362" x2="390" y2="291" stroke="var(--brand-market)"/>
 <line x1="404" y1="362" x2="404" y2="274" stroke="var(--brand-market)"/>
-<line x1="412" y1="362" x2="412" y2="257" stroke="#5A3A22"/>
-<line x1="420" y1="362" x2="420" y2="240" stroke="#5A3A22"/>
+<line x1="412" y1="362" x2="412" y2="257" stroke="var(--pigment-5)"/>
+<line x1="420" y1="362" x2="420" y2="240" stroke="var(--pigment-5)"/>
 <line x1="428" y1="362" x2="428" y2="223" stroke="var(--brand-mission)"/>
-<line x1="430" y1="362" x2="430" y2="206" stroke="#5A3A22"/>
-<line x1="438" y1="362" x2="438" y2="189" stroke="#5A3A22"/>
-<line x1="450" y1="362" x2="450" y2="172" stroke="#5A3A22"/>
+<line x1="430" y1="362" x2="430" y2="206" stroke="var(--pigment-5)"/>
+<line x1="438" y1="362" x2="438" y2="189" stroke="var(--pigment-5)"/>
+<line x1="450" y1="362" x2="450" y2="172" stroke="var(--pigment-5)"/>
 <line x1="462" y1="362" x2="462" y2="155" stroke="var(--brand-market)"/>
 <line x1="698" y1="362" x2="698" y2="138" stroke="var(--brand-market)"/>
 <line x1="712" y1="362" x2="712" y2="121" stroke="var(--brand-market)"/>
 <line x1="720" y1="362" x2="720" y2="104" stroke="var(--brand-mission)"/>
 </g>
-<g font-family="'Archivo',sans-serif" font-size="10">
-<text x="341" y="345" text-anchor="end" fill="#5A3A22">2009 · BJD eruptive naevi</text>
-<text x="347" y="328" text-anchor="end" fill="#5A3A22">2009 · Arch Derm &#945;-MSH nevi</text>
+<g font-family="var(--font-body)" font-size="10">
+<text x="341" y="345" text-anchor="end" fill="var(--brand-soft)">2009 · BJD eruptive naevi</text>
+<text x="347" y="328" text-anchor="end" fill="var(--brand-soft)">2009 · Arch Derm &#945;-MSH nevi</text>
 <text x="363" y="311" text-anchor="end" fill="var(--brand-mission)">2010 · 'Barbie drugs' (BJD)</text>
 <text x="385" y="294" text-anchor="end" fill="var(--brand-market)">2011 · melanoma (BJD)</text>
 <text x="399" y="277" text-anchor="end" fill="var(--brand-market)">2012 · melanoma in situ (AJD)</text>
-<text x="407" y="260" text-anchor="end" fill="#5A3A22">2012 · dysplastic (Actas)</text>
-<text x="415" y="243" text-anchor="end" fill="#5A3A22">2012 · FAMMM teen (DPC)</text>
+<text x="407" y="260" text-anchor="end" fill="var(--brand-soft)">2012 · dysplastic (Actas)</text>
+<text x="415" y="243" text-anchor="end" fill="var(--brand-soft)">2012 · FAMMM teen (DPC)</text>
 <text x="423" y="226" text-anchor="end" fill="var(--brand-mission)">2012 · dermoscopy (Hautarzt)</text>
-<text x="425" y="209" text-anchor="end" fill="#5A3A22">2013 · Sweden &#215;2 (L&#228;kartidn.)</text>
-<text x="433" y="192" text-anchor="end" fill="#5A3A22">2013 · atypical (Ir Med J)</text>
-<text x="445" y="175" text-anchor="end" fill="#5A3A22">2014 · one dose, 24 h (EJD)</text>
+<text x="425" y="209" text-anchor="end" fill="var(--brand-soft)">2013 · Sweden &#215;2 (L&#228;kartidn.)</text>
+<text x="433" y="192" text-anchor="end" fill="var(--brand-soft)">2013 · atypical (Ir Med J)</text>
+<text x="445" y="175" text-anchor="end" fill="var(--brand-soft)">2014 · one dose, 24 h (EJD)</text>
 <text x="457" y="158" text-anchor="end" fill="var(--brand-market)">2014 · melanoma (Dermatology)</text>
 <text x="693" y="141" text-anchor="end" fill="var(--brand-market)">2025 · oral melanoma? (IJOMS)</text>
 <text x="707" y="124" text-anchor="end" fill="var(--brand-market)">2026 · 5 melanomas in situ (JAAD CR)</text>
 <text x="715" y="107" text-anchor="end" fill="var(--brand-mission)">2026 · social-media case (JAAD CR)</text>
 </g>
-<g font-family="'Archivo',sans-serif" font-size="10" fill="#6E665A">
+<g font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">
 <text x="60" y="420">1996 · Dorr pilot (Life Sci)</text>
 <text x="324" y="468">2008 · ugly duckling (Arch Derm)</text>
 <text x="456" y="420">2014 · JAAD tanning update</text>
@@ -90,17 +90,17 @@ the landmarks, plants new ones, and redraws the territory mid-survey.
 <text x="566" y="440">2019 · eruptive nevi review</text>
 <text x="610" y="488">2021 · body-photography review</text>
 </g>
-<g fill="#6E665A">
+<g fill="var(--brand-soft)">
 <circle cx="60" cy="366" r="3.6"/><circle cx="324" cy="366" r="3.6"/><circle cx="456" cy="366" r="3.6"/><circle cx="522" cy="366" r="3.6"/><circle cx="566" cy="366" r="3.6"/><circle cx="610" cy="366" r="3.6"/>
 </g>
 <g>
-<circle cx="346" cy="366" r="4" fill="#5A3A22"/><circle cx="352" cy="366" r="4" fill="#5A3A22"/><circle cx="368" cy="366" r="4" fill="var(--brand-mission)"/><circle cx="390" cy="366" r="4" fill="var(--brand-market)"/><circle cx="404" cy="366" r="4" fill="var(--brand-market)"/><circle cx="412" cy="366" r="4" fill="#5A3A22"/><circle cx="420" cy="366" r="4" fill="#5A3A22"/><circle cx="428" cy="366" r="4" fill="var(--brand-mission)"/><circle cx="430" cy="366" r="4" fill="#5A3A22"/><circle cx="438" cy="366" r="4" fill="#5A3A22"/><circle cx="450" cy="366" r="4" fill="#5A3A22"/><circle cx="462" cy="366" r="4" fill="var(--brand-market)"/><circle cx="698" cy="366" r="4" fill="var(--brand-market)"/><circle cx="712" cy="366" r="4" fill="var(--brand-market)"/><circle cx="720" cy="366" r="4" fill="var(--brand-mission)"/>
+<circle cx="346" cy="366" r="4" fill="var(--pigment-5)"/><circle cx="352" cy="366" r="4" fill="var(--pigment-5)"/><circle cx="368" cy="366" r="4" fill="var(--brand-mission)"/><circle cx="390" cy="366" r="4" fill="var(--brand-market)"/><circle cx="404" cy="366" r="4" fill="var(--brand-market)"/><circle cx="412" cy="366" r="4" fill="var(--pigment-5)"/><circle cx="420" cy="366" r="4" fill="var(--pigment-5)"/><circle cx="428" cy="366" r="4" fill="var(--brand-mission)"/><circle cx="430" cy="366" r="4" fill="var(--pigment-5)"/><circle cx="438" cy="366" r="4" fill="var(--pigment-5)"/><circle cx="450" cy="366" r="4" fill="var(--pigment-5)"/><circle cx="462" cy="366" r="4" fill="var(--brand-market)"/><circle cx="698" cy="366" r="4" fill="var(--brand-market)"/><circle cx="712" cy="366" r="4" fill="var(--brand-market)"/><circle cx="720" cy="366" r="4" fill="var(--brand-mission)"/>
 </g>
-<g font-family="'Archivo',sans-serif" font-size="10" fill="#6E665A">
+<g font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">
 <circle cx="112" cy="514" r="4" fill="var(--brand-market)"/><text x="122" y="517.5">published melanoma</text>
-<circle cx="238" cy="514" r="4" fill="#5A3A22"/><text x="248" y="517.5">eruptive / atypical naevi</text>
+<circle cx="238" cy="514" r="4" fill="var(--pigment-5)"/><text x="248" y="517.5">eruptive / atypical naevi</text>
 <circle cx="392" cy="514" r="4" fill="var(--brand-mission)"/><text x="402" y="517.5">dermoscopy &amp; commentary</text>
-<circle cx="556" cy="514" r="4" fill="#6E665A"/><text x="566" y="517.5">the monitoring science</text>
+<circle cx="556" cy="514" r="4" fill="var(--brand-soft)"/><text x="566" y="517.5">the monitoring science</text>
 </g>
 </svg>
 </div>
@@ -222,81 +222,81 @@ unregulated α-MSH analogues carry a published risk literature of their own
 ([PMID 28266027](https://pubmed.ncbi.nlm.nih.gov/28266027/)).
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="mr-t2">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="mr-t2">
 <svg class="mole-plate" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" role="img" aria-labelledby="mr-t2 mr-d2">
 <title id="mr-t2">Four mole-surveillance tools and what melanotan does to each</title>
 <desc id="mr-d2">A matrix. Four rows — the ugly duckling sign, the E in ABCDE, serial mole mapping, and total-body photography. Each row lists what the tool assumes and how melanotan interference attacks that assumption.</desc>
 <rect x="0" y="0" width="780" height="470" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="454" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="24" y="44" font-family="'Spectral',Georgia,serif" font-size="22" font-weight="600" fill="#17130E">The raid, tool by tool</text>
-<text x="24" y="66" font-family="'Archivo',sans-serif" font-size="12.5" fill="#5A4F44">Four instruments carry melanoma surveillance. All four assume a stable baseline.</text>
-<g font-family="'Archivo',sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.05em">
-<text x="24" y="98" fill="#6E665A">THE TOOL</text>
+<rect x="8" y="8" width="764" height="454" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="24" y="44" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">The raid, tool by tool</text>
+<text x="24" y="66" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-soft)">Four instruments carry melanoma surveillance. All four assume a stable baseline.</text>
+<g font-family="var(--font-body)" font-size="10.5" font-weight="700" letter-spacing="0.05em">
+<text x="24" y="98" fill="var(--brand-soft)">THE TOOL</text>
 <text x="196" y="98" fill="var(--brand-mission)">WHAT IT ASSUMES</text>
 <text x="486" y="98" fill="var(--brand-market)">WHAT MELANOTAN DOES TO IT</text>
 </g>
-<line x1="24" y1="108" x2="756" y2="108" stroke="#5A4F44" stroke-width="1.2"/>
-<g font-family="'Archivo',sans-serif">
-<text x="24" y="140" font-size="12.5" font-weight="700" fill="#17130E">Ugly duckling</text>
+<line x1="24" y1="108" x2="756" y2="108" stroke="var(--brand-soft)" stroke-width="1.2"/>
+<g font-family="var(--font-body)">
+<text x="24" y="140" font-size="12.5" font-weight="700" fill="var(--brand-ink)">Ugly duckling</text>
 <text x="24" y="157" font-size="10" fill="var(--brand-soft)">the outlier flags itself</text>
-<g font-size="10.5" fill="#5A4F44">
+<g font-size="10.5" fill="var(--brand-soft)">
 <text x="196" y="134">One lesion that differs from stable</text>
 <text x="196" y="151">neighbours marks itself out; observer</text>
 <text x="196" y="168">agreement rests on that contrast</text>
 <text x="196" y="185">(Arch Dermatol 2008).</text>
 </g>
-<g font-size="10.5" fill="#8A3A1A">
+<g font-size="10.5" fill="var(--brand-soft)">
 <text x="486" y="134">Every mole can darken; new ones erupt</text>
 <text x="486" y="151">in crops. The outlier stops being an</text>
 <text x="486" y="168">outlier when the whole field moves &#8212;</text>
 <text x="486" y="185">the sign's input disappears.</text>
 </g>
-<line x1="24" y1="196" x2="756" y2="196" stroke="#E4DFD6" stroke-width="1"/>
-<text x="24" y="228" font-size="12.5" font-weight="700" fill="#17130E">The E in ABCDE</text>
+<line x1="24" y1="196" x2="756" y2="196" stroke="var(--pigment-1)" stroke-width="1"/>
+<text x="24" y="228" font-size="12.5" font-weight="700" fill="var(--brand-ink)">The E in ABCDE</text>
 <text x="24" y="245" font-size="10" fill="var(--brand-soft)">evolution is the signal</text>
-<g font-size="10.5" fill="#5A4F44">
+<g font-size="10.5" fill="var(--brand-soft)">
 <text x="196" y="222">Change is exceptional, so a changing</text>
 <text x="196" y="239">mole is a reason to look &#8212; the one</text>
 <text x="196" y="256">warning sign every screening</text>
 <text x="196" y="273">campaign teaches.</text>
 </g>
-<g font-size="10.5" fill="#8A3A1A">
+<g font-size="10.5" fill="var(--brand-soft)">
 <text x="486" y="222">Drug-induced change is general &#8212;</text>
 <text x="486" y="239">within 24 h of a single dose in one</text>
 <text x="486" y="256">report. E fires everywhere and</text>
 <text x="486" y="273">points nowhere.</text>
 </g>
-<line x1="24" y1="284" x2="756" y2="284" stroke="#E4DFD6" stroke-width="1"/>
-<text x="24" y="316" font-size="12.5" font-weight="700" fill="#17130E">Serial mole mapping</text>
+<line x1="24" y1="284" x2="756" y2="284" stroke="var(--pigment-1)" stroke-width="1"/>
+<text x="24" y="316" font-size="12.5" font-weight="700" fill="var(--brand-ink)">Serial mole mapping</text>
 <text x="24" y="333" font-size="10" fill="var(--brand-soft)">compare to the last visit</text>
-<g font-size="10.5" fill="#5A4F44">
+<g font-size="10.5" fill="var(--brand-soft)">
 <text x="196" y="310">Digital dermoscopy manages risk by</text>
 <text x="196" y="327">comparison against a baseline that</text>
 <text x="196" y="344">holds between appointments</text>
 <text x="196" y="361">(Dermatologic Clinics 2017).</text>
 </g>
-<g font-size="10.5" fill="#8A3A1A">
+<g font-size="10.5" fill="var(--brand-soft)">
 <text x="486" y="310">The baseline moves mid-study. The</text>
 <text x="486" y="327">2012 videodermoscopy report found</text>
 <text x="486" y="344">changes during use that made naevus</text>
 <text x="486" y="361">vs melanoma hard to separate.</text>
 </g>
-<line x1="24" y1="372" x2="756" y2="372" stroke="#E4DFD6" stroke-width="1"/>
-<text x="24" y="404" font-size="12.5" font-weight="700" fill="#17130E">Total-body photography</text>
+<line x1="24" y1="372" x2="756" y2="372" stroke="var(--pigment-1)" stroke-width="1"/>
+<text x="24" y="404" font-size="12.5" font-weight="700" fill="var(--brand-ink)">Total-body photography</text>
 <text x="24" y="421" font-size="10" fill="var(--brand-soft)">the archived past self</text>
-<g font-size="10.5" fill="#5A4F44">
+<g font-size="10.5" fill="var(--brand-soft)">
 <text x="196" y="398">The photograph is an accurate past;</text>
 <text x="196" y="415">new or changed lesions are read</text>
 <text x="196" y="432">against it (IJERPH 2021 review).</text>
 </g>
-<g font-size="10.5" fill="#8A3A1A">
+<g font-size="10.5" fill="var(--brand-soft)">
 <text x="486" y="398">The photo predates a drug that</text>
 <text x="486" y="415">redraws the map: every new naevus</text>
 <text x="486" y="432">is 'change', and none is informative</text>
 <text x="486" y="449">on its own.</text>
 </g>
 </g>
-<text x="24" y="456" font-family="'Archivo',sans-serif" font-size="10" fill="var(--brand-soft)">Anchors: PMID 18209169 · 28886799 · 23052015 · 24334249 · 33578996 · case corpus above.</text>
+<text x="24" y="456" font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">Anchors: PMID 18209169 · 28886799 · 23052015 · 24334249 · 33578996 · case corpus above.</text>
 </svg>
 </div>
 <figcaption>The interference is structural, not additive. Melanotan does not add noise to one tool — it attacks the shared premise of all four: that your moles are, by default, staying put.</figcaption>

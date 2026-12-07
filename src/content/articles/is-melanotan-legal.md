@@ -36,22 +36,22 @@ what it does not do is criminalise possession the way a
 prohibited-substance listing would.
 
 <figure class="figure">
-<div class="figure-scroll" role="group" tabindex="0" aria-labelledby="lgtt">
+<div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="lgtt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-labelledby="lgtt lgtd">
 <title id="lgtt">The status by jurisdiction</title>
 <desc id="lgtd">Five jurisdictions. Selling is illegal in all five. Australia lists melanotan prescription-only with no approved product; possession is treated inconsistently everywhere. Approved nowhere.</desc>
 <rect x="0" y="0" width="780" height="300" fill="var(--brand-paper)"/>
-<rect x="8" y="8" width="764" height="284" rx="10" fill="none" stroke="#E4DFD6"/>
-<text x="40" y="44" font-family="'Spectral',Georgia,serif" font-size="23" font-weight="600" fill="#17130E">Approved nowhere. Illegal to sell everywhere.</text>
-<text x="40" y="68" font-family="'Archivo',sans-serif" font-size="13" fill="#5A4F44">Five jurisdictions, one verdict — the verbs differ, the verdict doesn't.</text>
-<text x="40" y="112" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#5A4F44">UNITED STATES</text>
-<text x="40" y="132" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Unapproved new drug · sale unlawful · import controls</text>
-<text x="40" y="160" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#5A4F44">UNITED KINGDOM &amp; IRELAND</text>
-<text x="40" y="180" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Unauthorised product · supply and advertising illegal · sites suspended, ads removed</text>
-<text x="40" y="208" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="#5A4F44">AUSTRALIA</text>
-<text x="40" y="228" font-family="'Archivo',sans-serif" font-size="12" fill="#17130E">Schedule 4 · prescription-only · no approved product · six-figure supplier fines, paid 2026</text>
-<rect x="40" y="252" width="700" height="1" fill="#E4DFD6"/>
-<text x="40" y="276" font-family="'Archivo',sans-serif" font-size="12" font-weight="700" fill="var(--brand-market)">EU · CANADA · DENMARK — not authorised. Where it is sold, it is sold outside the law.</text>
+<rect x="8" y="8" width="764" height="284" rx="10" fill="none" stroke="var(--pigment-1)"/>
+<text x="40" y="44" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">Approved nowhere. Illegal to sell everywhere.</text>
+<text x="40" y="68" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">Five jurisdictions, one verdict — the verbs differ, the verdict doesn't.</text>
+<text x="40" y="112" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-soft)">UNITED STATES</text>
+<text x="40" y="132" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Unapproved new drug · sale unlawful · import controls</text>
+<text x="40" y="160" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-soft)">UNITED KINGDOM &amp; IRELAND</text>
+<text x="40" y="180" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Unauthorised product · supply and advertising illegal · sites suspended, ads removed</text>
+<text x="40" y="208" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-soft)">AUSTRALIA</text>
+<text x="40" y="228" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Schedule 4 · prescription-only · no approved product · six-figure supplier fines, paid 2026</text>
+<rect x="40" y="252" width="700" height="1" fill="var(--pigment-1)"/>
+<text x="40" y="276" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-market)">EU · CANADA · DENMARK — not authorised. Where it is sold, it is sold outside the law.</text>
 </svg>
 </div>
 <figcaption>Jurisdiction changes the verb, not the verdict. The map and the full dated file live on the <a href="/regulatory">regulatory tracker</a>.</figcaption>

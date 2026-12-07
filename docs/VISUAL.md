@@ -30,3 +30,7 @@ Commission an illustration when the document describes a physical subject and th
 Draw the contour first. Use fill sparingly for material, shadow or a distinguishing feature of the object. Keep the ground light. Stock imagery and photorealistic reconstructions fall outside this register.
 
 The caption names and links the source document, identifies the observed detail and discloses any material omission in the drawing. Alt text describes visible objects, their arrangement and any relevant markings. Keep the editorial interpretation in the caption. The [FDA label illustration](../src/pages/index.astro) and [TGA alert illustration](../src/content/records/2026-08-17-tga-dosing-alert.md) are the reference pair.
+
+## Publication mark
+
+Daybook pairs a sun disc with two open pages. Together they also draw a reader. Use the shared silhouette from [daybook.ts](../src/lib/daybook.ts) beside the Spectral masthead and in the share-card signature. The browser and app icons use paper on ink. Keep the central fold open at tab size and both page tips inside the safe circle on maskable surfaces.

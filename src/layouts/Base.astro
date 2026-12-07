@@ -2,6 +2,7 @@
 import '../styles/editorial.css';
 import { palette, visualProperties } from '../data/visual';
 import Analytics from '@vercel/analytics/astro';
+import { daybookPath } from '../lib/daybook';
 import { publication, tagline, organizationLd, websiteLd } from '../data/brand';
 interface Props {
   title: string;
@@ -73,7 +74,7 @@ const siteLd = websiteLd(Astro.site);
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/">
-        <span class="brand-name">{publication}</span>
+        <span class="brand-name"><svg width="26" height="26" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d={daybookPath}/></svg>{publication}</span>
         <span class="brand-tag">{tagline}</span>
       </a>
       <nav aria-label="Main">

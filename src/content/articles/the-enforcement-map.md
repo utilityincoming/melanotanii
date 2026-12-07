@@ -151,7 +151,7 @@ closed rather than open: there is no lawful compounding channel, the
 peptide's nomination having been withdrawn from the FDA's Category 2
 list in April 2026
 ([the record](/record/2026-04-15-category-2/)), with the agency's own
-advisory committee scheduled to revisit the peptide in February 2027.
+[advisory committee expected to revisit the peptide by the end of February 2027](/record/2027-02-28-pcac-melanotan/).
 
 **Australia.** The documented channel is direct-to-consumer online
 selling — CHOICE's investigation found multiple sites selling melanotan

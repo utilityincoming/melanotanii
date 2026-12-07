@@ -30,7 +30,7 @@ illegal?* Yes, in every major market: unapproved new drug in the US,
 unauthorised medicinal product in the UK and Ireland and across the EU,
 and prohibited supply under Australia's Therapeutic Goods Act. *Is having
 it illegal?* Grey almost everywhere, Australia included: melanotan sits in
-Schedule 4 of the Poisons Standard — prescription-only, with no approved
+[Schedule 4 of the Poisons Standard](/record/2018-04-10-tga-schedule-4/) — prescription-only, with no approved
 product on the register. That closes off every lawful route to a vial;
 what it does not do is criminalise possession the way a
 prohibited-substance listing would.

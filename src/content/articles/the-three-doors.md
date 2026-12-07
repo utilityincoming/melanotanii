@@ -27,7 +27,7 @@ This page is only the American map.
 
 ## The door marked "approved" is already open
 
-On October 8, 2019, the FDA approved a drug called SCENESSE. Its active
+On October 8, 2019, the [FDA approved a drug called SCENESSE](/record/2019-10-08-fda-scenesse/). Its active
 ingredient, afamelanotide, is a selective agonist of the melanocortin-1
 receptor, the same receptor at the center of
 [how the tanning signal works](/articles/one-hormone-five-receptors/), the same

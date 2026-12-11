@@ -1,4 +1,6 @@
 ---
+import StrandDiagram from '../components/StrandDiagram.astro';
+import EditorialFigure from '../components/EditorialFigure.astro';
 import Base from '../layouts/Base.astro';
 import { Picture } from 'astro:assets';
 import recordStudy from '../assets/editorial/record-study.webp';
@@ -43,7 +45,7 @@ function articlesForStrand(key: Strand) {
         <a class="cta-secondary" href="/articles/">Browse all articles</a>
       </p>
     </div>
-    <figure class="hero-plate">
+    <EditorialFigure label="Interpretive illustration" description="Pigment in the upper skin layers">
       <Picture
         src={pigmentStudy}
         formats={['avif', 'webp']}
@@ -58,9 +60,11 @@ function articlesForStrand(key: Strand) {
         decoding="async"
         alt="An illustrated cross-section of upper skin layers with rust-colored pigment granules among the cells."
       />
-      <figcaption>Skin and pigment · Interpretive illustration</figcaption>
-    </figure>
+      <span slot="note">The drawing shows pigment distribution. It cannot establish protection from UV damage.</span>
+    </EditorialFigure>
   </section>
+
+  <StrandDiagram />
 
   <section class="record-intro" aria-labelledby="home-record">
     <div class="section-head">
@@ -71,39 +75,13 @@ function articlesForStrand(key: Strand) {
         <a href="/skin-record/">Explore the skin record &rarr;</a>
       </p>
     </div>
-    <figure class="record-plate">
+    <EditorialFigure label="Record illustration" description="A single pale implant inside an amber vial">
       <Picture src={recordStudy} formats={['avif', 'webp']} fallbackFormat="webp"
         widths={[360, 540, 720, 1080]} sizes="(min-width: 80rem) 34rem, (min-width: 42rem) 43vw, 92vw"
         width={1080} height={720} loading="lazy" decoding="async"
         alt="A stoppered amber vial tilts on its side. A thin, pale rod rests against the base." />
-      <figcaption>Illustration after the <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">FDA’s 2019 Scenesse label</a>, section 16.</figcaption>
-    </figure>
-  </section>
-
-  <section class="thesis" aria-label="One origin, three strands">
-    <figure class="strand-figure">
-      <svg viewBox="0 0 320 174" role="img" aria-labelledby="strand-title strand-desc">
-        <title id="strand-title">One origin, three strands</title>
-        <desc id="strand-desc">Three lines branch from a shared origin. The upper line ends in an open circle for the unfinished mission, the middle tracks the gray market, and the lower line tracks approved spinoffs.</desc>
-        <path class="grid" d="M90 20v134m56-134v134m56-134v134m56-134v134M21 36h278M21 87h278M21 138h278" />
-        <path class="strand-path s-mission" d="M30 87C123 87 144 36 286 36" />
-        <path class="strand-path s-market" d="M30 87H286" />
-        <path class="strand-path s-approval" d="M30 87C123 87 144 138 286 138" />
-        <circle class="origin-ring" cx="30" cy="87" r="10" />
-        <circle class="origin-dot" cx="30" cy="87" r="4" />
-        <circle class="open s-mission" cx="286" cy="36" r="5.5" />
-        <circle class="f-market" cx="286" cy="87" r="5.5" />
-        <circle class="f-approval" cx="286" cy="138" r="5.5" />
-      </svg>
-    </figure>
-    <ul class="strand-legend">
-      {strandOrder.map((key) => (
-        <li class={`strand-${key}`}>
-          <span class="swatch" aria-hidden="true"></span>
-          <a href={strandPaths[key]}>{strands[key].label}</a>
-        </li>
-      ))}
-    </ul>
+      <span slot="note">Drawn from the <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">FDA’s 2019 Scenesse label</a>, section 16.</span>
+    </EditorialFigure>
   </section>
 
   <section class="threads" aria-label="Browse by strand">
@@ -155,15 +133,6 @@ function articlesForStrand(key: Strand) {
 
   <style>
     .hero { display: grid; align-items: center; gap: clamp(1.75rem, 4vw, 4rem); padding-block: var(--space-section); }
-    .hero-plate {
-      margin: 0;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-    .hero-plate :global(img) { display: block; width: 100%; height: auto; }
-    .hero-plate figcaption { padding: 0.7rem 1rem; color: var(--ink-soft); font-size: 0.8rem; }
     .hero .eyebrow { margin: 0; }
     .hero h1 { font-size: clamp(2.55rem, 5.2vw, 4.75rem); line-height: 1.02; margin: 0.65rem 0 1.2rem; text-wrap: pretty; }
     .lede { max-width: 57ch; margin: 0; color: var(--ink-soft); }
@@ -182,46 +151,10 @@ function articlesForStrand(key: Strand) {
     .cta-secondary { font-weight: 500; color: var(--uv); text-decoration: none; }
     .cta-secondary:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-    .thesis {
-      display: grid;
-      grid-template-columns: minmax(8rem, 18rem) minmax(0, 1fr);
-      align-items: center;
-      gap: clamp(0.65rem, 3vw, 2rem);
-      padding: clamp(0.7rem, 2vw, 1.25rem);
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      margin-bottom: var(--space-section);
-    }
-    .strand-figure { margin: 0; }
-    .strand-figure svg { width: 100%; height: auto; display: block; }
-    .grid { fill: none; stroke: var(--line); stroke-width: 0.75; }
-    .strand-path { fill: none; stroke-width: 2.5; stroke-linecap: round; }
-    .s-mission { stroke: var(--strand-mission); }
-    .s-market { stroke: var(--caution); }
-    .s-approval { stroke: var(--approved); }
-    .origin-dot { fill: var(--ink); }
-    .origin-ring { fill: var(--surface); stroke: var(--ink-soft); stroke-width: 1; }
-    .open { fill: var(--surface); stroke-width: 2.5; }
-    .f-market { fill: var(--caution); }
-    .f-approval { fill: var(--approved); }
-    .strand-legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
-    .strand-legend li { display: flex; gap: 0.55rem; align-items: baseline; font-size: 0.9rem; }
-    .strand-legend a { text-decoration-color: var(--dot); color: var(--ink); }
-    .strand-legend a:hover { color: var(--dot); }
-    .swatch { flex: none; width: 0.42rem; height: 0.42rem; border-radius: 50%; background: var(--dot); }
-    .strand-mission { --dot: var(--strand-mission); }
-    .strand-market { --dot: var(--caution); }
-    .strand-approval { --dot: var(--approved); }
-
     /* Threads */
     .record-intro { display: grid; grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); align-items: center; gap: clamp(1.75rem, 4vw, 4rem); margin: 0 0 clamp(1.5rem, 3vw, 3rem); border-block: 1px solid var(--line); padding-block: 2rem; }
     .record-intro .section-head { margin: 0; }
-    .record-plate { margin: 0; }
-    .record-plate figcaption { margin-top: .5rem; font: .82rem/1.5 var(--font-body); color: var(--ink-soft); }
-    .record-intro :global(img) { display: block; width: 100%; height: auto; }
     @media (max-width: 41.99rem) {
-      .thesis { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
       .record-intro { grid-template-columns: 1fr; gap: 1.5rem; }
     }
     .section-head { max-width: 46rem; margin: 0 0 1.75rem; }

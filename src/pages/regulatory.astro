@@ -134,39 +134,39 @@ const settled = catalysts
   .sort((a, b) => b.sort.localeCompare(a.sort)); // most recent first
 
 const strandLegend: { key: Strand; label: string; blurb: string }[] = [
-  { key: 'approved', label: 'Approved / advancing', blurb: 'A legitimate melanocortin drug moving forward.' },
+  { key: 'approved', label: 'Medicines and trials', blurb: 'An approval, application or clinical study.' },
   { key: 'caution', label: 'Restricted', blurb: 'Melanotan II being walled off further.' },
   { key: 'mission', label: 'Open question', blurb: 'A pending decision worth watching.' },
 ];
 
-interface Jurisdiction { place: string; status: string; tone: 'danger' | 'caution'; note: string; }
+interface Jurisdiction { place: string; status: string; note: string; }
 const jurisdictions: Jurisdiction[] = [
   {
-    place: 'United States', status: 'Unapproved · not compoundable', tone: 'caution',
+    place: 'United States', status: 'Unapproved · not compoundable',
     note: 'No approved indication; removed from the restricted Category 2 list in April 2026 but on no compounding list — the October 2026 interim policy excludes it; illegal to market for human use. The FDA has sent warning letters to distributors. The advisory committee returns to it by the end of February 2027.',
   },
   {
-    place: 'United Kingdom', status: 'Illegal to sell · legal to possess', tone: 'caution',
+    place: 'United Kingdom', status: 'Illegal to sell · legal to possess',
     note: 'An unlicensed medicine the MHRA bars from sale — it warned the public in 2008 and later helped suspend over 100 trading websites. Sold instead as a “cosmetic” nasal spray through a gap between the rulebooks that the DHSC confirmed to Parliament in Dec 2025. Selling is illegal; using is not.',
   },
   {
-    place: 'Australia', status: 'Schedule 4 · prescription-only', tone: 'caution',
+    place: 'Australia', status: 'Schedule 4 · prescription-only',
     note: 'Listed in Schedule 4 of the Poisons Standard since the April 2018 scheduling decision — prescription-only, with no product on the ARTG, so no lawful supply channel exists. Suppliers have been fined six figures ($101,412, paid May 2026) and seized bottles have been lab-tested. The toughest enforcement file in the world for MT-II — without a prohibition-grade schedule.',
   },
   {
-    place: 'EU & Nordics', status: 'Unapproved · banned as cosmetic', tone: 'caution',
+    place: 'EU & Nordics', status: 'Unapproved · banned as cosmetic',
     note: 'No approved indication anywhere in the EU; banned as a cosmetic in Denmark and others. Ireland’s HPRA warns it is not authorised to treat anything and ordered more than 500 online ads removed between 2020 and 2022. Country by country: The enforcement map.',
   },
 ];
 
-interface ApprovedDrug { drug: string; kind: string; where: string; }
-const approved: ApprovedDrug[] = [
+interface TrackedDrug { status: 'Approved for EPP' | 'Under FDA review'; drug: string; kind: string; where: string; }
+const drugs: TrackedDrug[] = [
   {
-    drug: 'Afamelanotide (SCENESSE)', kind: 'MC1R agonist · subcutaneous implant',
+    status: 'Approved for EPP', drug: 'Afamelanotide (SCENESSE)', kind: 'MC1R agonist · subcutaneous implant',
     where: 'Approved for EPP in the EU (2014), U.S. (2019), Australia (2020), Israel, and Canada (2026). Now in Phase III for vitiligo, with a readout due Dec 2026.',
   },
   {
-    drug: 'Dersimelagon (MT-7117)', kind: 'MC1R agonist · once-daily oral pill',
+    status: 'Under FDA review', drug: 'Dersimelagon (MT-7117)', kind: 'MC1R agonist · once-daily oral pill',
     where: 'Positive Phase 3 (INSPIRE) in EPP and X-linked protoporphyria (Jan 2026). LEO Pharma closed the acquisition of worldwide rights from Tanabe on 18 September 2026; NDA accepted under priority review, decision expected by the end of Feb 2027. Not approved. Not a tan.',
   },
 ];
@@ -191,7 +191,7 @@ const jsonLd = {
   <section class="head">
     <p class="eyebrow">The Record</p>
     <h1>On the docket.</h1>
-    <p class="direct-answer">Melanotan II is approved nowhere. This page is the dated file of filings, warnings, and trial dates, each one tied to a record entry.</p>
+    <p class="direct-answer">Melanotan II is approved nowhere. This tracker follows regulatory filings, warnings, and trial dates. Linked record entries identify the underlying documents.</p>
     <p class="lede">
       The question this site is watching, with dates on it: does a legitimate
       photoprotective drug arrive before the gray market sells another vial.
@@ -209,6 +209,11 @@ const jsonLd = {
     </p>
   </section>
 
+  <nav class="summary" aria-label="Tracker sections">
+    <a href="#calendar"><strong>{upcoming.length}</strong> Expected decisions and readouts</a>
+    <a href="#settled"><strong>{settled.length}</strong> Recorded milestones</a>
+    <a href="#jurisdictions"><strong>{jurisdictions.length}</strong> Jurisdiction summaries</a>
+  </nav>
   <ul class="legend" aria-label="What the colours mean">
     {strandLegend.map((s) => (
       <li class={`strand-${s.key}`}>
@@ -219,12 +224,13 @@ const jsonLd = {
   </ul>
 
   <section class="block">
-    <h2>On the calendar</h2>
+    <h2 id="calendar">On the calendar</h2>
     <p class="sub">Dated decisions and readouts still ahead, soonest first.</p>
     <div class="board">
       {upcoming.map((c) => (
         <article class={`catalyst strand-${c.strand}`}>
           <div class="top">
+            <span class="status-tag">Expected</span>
             <span class="when">{c.when}</span>
             <span class="org">{c.org}</span>
           </div>
@@ -236,12 +242,13 @@ const jsonLd = {
   </section>
 
   <section class="block settled">
-    <h2>Already settled</h2>
+    <h2 id="settled">Already settled</h2>
     <p class="sub">The milestones that shaped the picture above, most recent first.</p>
     <div class="board">
       {settled.map((c) => (
         <article class={`catalyst strand-${c.strand}`}>
           <div class="top">
+            <span class="status-tag">Recorded</span>
             <span class="when">{c.when}</span>
             <span class="org">{c.org}</span>
           </div>
@@ -253,13 +260,13 @@ const jsonLd = {
   </section>
 
   <section class="block">
-    <h2>Where Melanotan II stands</h2>
+    <h2 id="jurisdictions">Where Melanotan II stands</h2>
     <p class="sub">The unapproved compound, jurisdiction by jurisdiction. The short answer is <a href="/articles/is-melanotan-legal/">Is Melanotan legal?</a></p>
     <div class="grid2">
       {jurisdictions.map((j) => (
         <div class="card j">
           <p class="place">{j.place}</p>
-          <span class={`badge ${j.tone}`}>{j.status}</span>
+          <span class="status-tag">{j.status}</span>
           <p class="note">{j.note}</p>
         </div>
       ))}
@@ -267,15 +274,15 @@ const jsonLd = {
   </section>
 
   <section class="block">
-    <h2>The approved side</h2>
+    <h2>Medicines and applications</h2>
     <p class="sub">
-      The counterweight to all that restriction: the legitimate melanocortin
-      agonists that reached patients the right way — and the pipeline behind them.
+      Regulatory status depends on the drug and the indication.
     </p>
     <div class="grid2">
-      {approved.map((d) => (
-        <div class="card drug">
+      {drugs.map((d) => (
+        <div class:list={['card drug', { approved: d.status === 'Approved for EPP' }]}>
           <p class="place">{d.drug}</p>
+          <span class="status-tag">{d.status}</span>
           <p class="kind">{d.kind}</p>
           <p class="note">{d.where}</p>
         </div>
@@ -317,6 +324,9 @@ const jsonLd = {
     .meta-line { margin-top: 1.2rem; font-size: 0.82rem; color: var(--ink-soft); line-height: 1.6; }
     .meta-line strong { color: var(--ink); }
 
+    .summary { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); max-width: 48rem; border-block: 1px solid var(--line); }
+    .summary a { padding: .8rem; font-size: .9rem; }
+    .summary strong { display: block; color: var(--ink); font: 600 1.8rem var(--font-display); }
     .legend {
       list-style: none;
       margin: 2rem 0 0;
@@ -365,7 +375,7 @@ const jsonLd = {
     .strand-caution { --accent: var(--caution); }
     .strand-mission { --accent: var(--strand-mission); }
 
-    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1rem; }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
     .card {
       border: 1px solid var(--line);
       border-radius: 8px;
@@ -373,19 +383,14 @@ const jsonLd = {
       padding: 1.1rem 1.2rem;
     }
     .card.j { border-left: 4px solid var(--caution); }
-    .card.drug { border-left: 4px solid var(--approved); }
+    .card.drug { --accent: var(--uv); border-left: 4px solid var(--accent); }
+    .card.drug.approved { --accent: var(--approved); }
     .card .place { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; margin: 0 0 0.5rem; }
-    .card.drug .place { color: var(--approved); }
+    .card.drug .place { color: var(--ink); }
     .card .note { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
     .card .kind { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 0.5rem; }
-    .badge {
-      display: inline-block; font-size: 0.68rem; font-weight: 700;
-      letter-spacing: 0.05em; text-transform: uppercase;
-      padding: 0.22rem 0.55rem; border-radius: 999px; margin-bottom: 0.6rem;
-    }
-    .badge.caution { color: var(--caution); border: 1px solid var(--caution); }
-    .badge.danger { color: var(--paper); background: var(--caution); }
-
+    .card .status-tag { margin-bottom: .6rem; }
+    .card.j { --accent: var(--caution); }
     .closer {
       margin: 3.5rem 0 1rem;
       padding-top: 2rem;

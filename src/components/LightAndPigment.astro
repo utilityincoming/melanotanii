@@ -1,4 +1,7 @@
-<figure>
+---
+import EditorialFigure from './EditorialFigure.astro';
+---
+<EditorialFigure label="Mechanism diagram" description="Two routes can increase eumelanin.">
   <svg viewBox="0 0 600 350" width="600" height="350" role="img" aria-labelledby="pigment-path-title pigment-path-desc">
     <title id="pigment-path-title">Two routes to a pigment response</title>
     <desc id="pigment-path-desc">UV exposure can damage skin and initiate pigment signaling. Afamelanotide acts at the MC1R receptor. Both routes can lead to more eumelanin, but a pigment response does not establish protection against UV damage.</desc>
@@ -23,10 +26,11 @@
       <text x="300" y="313">Eumelanin response</text>
     </g>
   </svg>
-  <figcaption>Two routes can increase eumelanin. Whether either changes a specific UV-related health outcome requires separate evidence.</figcaption>
-</figure>
+  <span slot="note">Whether either changes a specific UV-related health outcome requires separate evidence.</span>
+</EditorialFigure>
 
 <style>
+  .lanes > * { vector-effect: non-scaling-stroke; }
   .lanes { stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .uv-lane { fill: var(--pigment-1); stroke: var(--pigment-3); }
   .receptor-lane { fill: var(--brand-paper); stroke: var(--pigment-3); }

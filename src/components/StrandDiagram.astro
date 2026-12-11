@@ -1,0 +1,52 @@
+---
+import { strandOrder, strands } from '../data/clusters';
+import { strandPaths } from '../data/strands-pages';
+
+const descriptions = {
+  mission: 'General-purpose photoprotection remains an open research question.',
+  market: 'Unapproved Melanotan II spread through a market for cosmetic tanning.',
+  approval: 'Related drugs won approval for specific conditions. Others are still under study.',
+};
+---
+<nav class="diagram" aria-labelledby="diagram-heading">
+  <header>
+    <h2 id="diagram-heading">One origin, three strands</h2>
+    <p class="origin">Arizona melanocortin research · 1980s</p>
+  </header>
+  <ul>
+    {strandOrder.map((key) => (
+      <li style={`--accent: ${strands[key].colorVar}`}>
+        <a href={strandPaths[key]}>
+          <svg viewBox="0 0 100 28" width="100" height="28" aria-hidden="true">
+            {key === 'mission' && <><path d="M1 14C36 14 41 7 78 7" /><circle cx="84" cy="7" r="5" /></>}
+            {key === 'market' && <><path d="M1 14h80M32 14c16 0 17-10 39-10M44 14c16 0 18 10 36 10" /><g fill="currentColor"><circle cx="82" cy="14" r="2"/><circle cx="73" cy="4" r="2"/><circle cx="82" cy="24" r="2"/></g></>}
+            {key === 'approval' && <><path d="M1 14c34 0 37 7 76 7M28 16q12-1 24-9h6" /><path stroke-dasharray="3 4" d="M58 7h31"/><rect x="77" y="17" width="8" height="8" fill="currentColor"/></>}
+          </svg>
+          <span class="title">{strands[key].label}<span aria-hidden="true">→</span></span>
+          <span class="description">{descriptions[key]}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>
+<style>
+  .diagram { display: grid; grid-template-columns: 1fr 2fr; gap: clamp(1rem,4vw,4rem); padding: clamp(1rem,3vw,2rem); background: var(--surface); border-block: 1px solid var(--line); margin-bottom: var(--space-section); }
+  h2 { margin: 0; font-size: clamp(1.4rem,3vw,2.25rem); }
+  .origin { margin: .4rem 0 0; font-size: .9rem; color: var(--ink-soft); }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li { position: relative; }
+  li::before { content: ''; position: absolute; left: 0; inset-block: 0; border-left: 2px solid var(--ink-soft); pointer-events: none; }
+  li:first-child::before { top: 50%; }
+  li:last-child::before { bottom: 50%; }
+  li:nth-child(2)::after { content: ''; position: absolute; left: 1px; top: 50%; width: .65rem; height: .65rem; background: var(--ink); border-radius: 50%; transform: translate(-50%,-50%); pointer-events: none; }
+  a { display: grid; grid-template-columns: clamp(3.25rem,8vw,6.25rem) 1fr; align-items: center; gap: 0 .5rem; padding-block: .8rem; color: var(--ink); text-decoration: none; }
+  a:is(:hover,:focus-visible) { background: var(--surface-raised); }
+  svg { width: 100%; height: auto; grid-row: span 2; color: var(--accent); fill: none; stroke: currentColor; stroke-width: 2; }
+  svg :is(path,circle,rect) { vector-effect: non-scaling-stroke; }
+  .title { display: flex; justify-content: space-between; gap: .5rem; font: 600 1.35rem/1.25 var(--font-display); }
+  .title span { color: var(--accent); font: 1rem var(--font-body); }
+  .description { grid-column: 2; color: var(--ink-soft); font-size: .94rem; line-height: 1.5; }
+  @media (max-width: 42rem) {
+    .diagram { grid-template-columns: 1fr; }
+  }
+</style>

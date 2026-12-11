@@ -1,4 +1,5 @@
 ---
+import EditorialFigure from '../components/EditorialFigure.astro';
 import Base from '../layouts/Base.astro';
 import { skinRecord, recordKinds } from '../data/skin-record';
 
@@ -34,22 +35,27 @@ const jsonLd = {
       who published it, and what it is not allowed to prove. The entries below
       are that list. The pixels of identifiable patients stay with the journals.
     </p>
+    <nav class="record-summary" aria-label="Skin record sections">
+      {groups.map((group) => <a href={`#group-${group.id}`}>{group.label}</a>)}
+    </nav>
     <p class="reviewed">Last reviewed {lastReviewed}.</p>
 
-    <h2>What a pair has to carry</h2>
-    <p><a href="/skin-record/how-to-read-a-skin-photo/">How to read a skin photograph</a> explains what to look for in a baseline, a figure caption, and a biopsy report.</p>
-    <ul>
-      <li>The same person, the same site, and two dates.</li>
-      <li>Lighting and distance close enough that a darker pixel is the skin, not the room.</li>
-      <li>A citation, a license note, and one sentence on the claim the picture supports.</li>
-      <li>For a mole: whether anyone biopsied it, and what the slide said.</li>
-    </ul>
-    <p>
-      A forum “after” with no interval and a product name in the caption fails
-      every line. Those images are not collected.
-    </p>
+    <aside class="method" aria-labelledby="pair-heading">
+      <h2 id="pair-heading">What a pair has to carry</h2>
+      <p><a href="/skin-record/how-to-read-a-skin-photo/">How to read a skin photograph</a> explains what to look for in a baseline, a figure caption, and a biopsy report.</p>
+      <ul>
+        <li>The same person, the same site, and two dates.</li>
+        <li>Lighting and distance close enough that a darker pixel is the skin, not the room.</li>
+        <li>A citation, a license note, and one sentence on the claim the picture supports.</li>
+        <li>For a mole: whether anyone biopsied it, and what the slide said.</li>
+      </ul>
+      <p>
+        A forum “after” with no interval and a product name in the caption fails
+        every line. Those images are not collected.
+      </p>
+    </aside>
 
-    <figure>
+    <EditorialFigure label="Reference diagram" description="Fitzpatrick skin types I–VI">
       <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tfit">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 168" role="img" aria-labelledby="tfit dfit">
         <title id="tfit">Fitzpatrick types I through VI as a schematic scale</title>
@@ -73,15 +79,15 @@ const jsonLd = {
         </g>
       </svg>
 </div>
-      <figcaption>
+      <span slot="note">
         A reference scale, not a result. Type I burns and does not tan; type VI
         rarely burns. The original melanocortin photoprotection brief was written
         for the light end of this scale. These chips are not spectrophotometry
         and they are not anyone’s skin.
-      </figcaption>
-    </figure>
+      </span>
+    </EditorialFigure>
 
-    <figure>
+    <EditorialFigure label="Interpretive diagram" description="Sites of Addisonian pigmentation">
       <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tadd">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" role="img" aria-labelledby="tadd dadd">
         <title id="tadd">Sites of Addisonian pigmentation, as a diagram</title>
@@ -102,16 +108,16 @@ const jsonLd = {
         </g>
       </svg>
 </div>
-      <figcaption>
+      <span slot="note">
         Pigment from an unopposed melanocortin signal, in a disease. See
         <a href="/articles/too-much-too-little/">Too much, too little</a>.
         Teaching photographs of patients are not hosted.
-      </figcaption>
-    </figure>
+      </span>
+    </EditorialFigure>
 
     {groups.map((group) => (
       <section>
-        <h2>{group.label}</h2>
+        <h2 id={`group-${group.id}`}>{group.label}</h2>
         {group.id === 'mole-change' && (
           <p><a href="/skin-record/mole-changes/">Compare three published reports of mole changes</a>.</p>
         )}
@@ -124,13 +130,17 @@ const jsonLd = {
         <ul class="entries">
           {group.entries.map((entry) => (
             <li id={entry.id}>
+              <span class="status-tag">Citation only</span>
               <h3>{entry.title}</h3>
               <p>{entry.claim}</p>
               <p><strong>Not a claim.</strong> {entry.notAClaim}</p>
-              <p class="cite">
-                {entry.href ? <a href={entry.href}>{entry.citation}</a> : entry.citation}
-              </p>
-              <p class="host">{entry.hosting}</p>
+              <footer class="source-note">
+                <p class="cite">
+                  <strong>Citation.</strong>
+                  {entry.href ? <a href={entry.href}>{entry.citation}</a> : entry.citation}
+                </p>
+                <p class="host">{entry.hosting}</p>
+              </footer>
             </li>
           ))}
         </ul>
@@ -155,16 +165,24 @@ const jsonLd = {
 </Base>
 
 <style>
-  .record { max-width: 46rem; }
+  .record { max-width: var(--measure); padding-top: var(--space-section); }
+  .record-summary { display: flex; flex-wrap: wrap; gap: .45rem 1.1rem; border-block: 1px solid var(--line); padding-block: .8rem; font-size: .92rem; }
+  .method { background: var(--surface-raised); border-inline-start: 3px solid var(--uv); padding: 1rem clamp(1rem,3vw,2rem); }
+  .method h2 { margin-top: 0; }
+  .method > :last-child { margin-bottom: 0; }
+  .source-note { border-top: 1px solid var(--line); padding-top: .65rem; }
+  .source-note p { margin: .25rem 0; }
+  .record .reviewed, .record .host { color: var(--ink-soft); }
   .reviewed {
-    font-family: var(--font-sans, 'Archivo', sans-serif);
+    font-family: var(--font-body);
     font-size: 0.85rem;
     color: var(--ink-soft);
   }
   .entries { list-style: none; padding: 0; }
   .entries li {
     margin: 0 0 1.5rem;
-    padding: 1rem 0 0;
+    background: var(--surface);
+    padding: clamp(1rem, 3vw, 1.75rem);
     border-top: 1px solid var(--line, #E4DFD6);
   }
   .entries h3 {

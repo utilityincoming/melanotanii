@@ -13,22 +13,26 @@ const dateLabel = date
   : '';
 ---
 <article class="article-card" style={`--accent: ${accent}`}>
-  {strand && <p class="card-kicker">{strand}</p>}
+  {(strand || date) && <div class="metadata">
+    {strand && <span class="card-kicker">{strand}</span>}
+    {date && <time datetime={date.toISOString().slice(0, 10)}>{dateLabel}</time>}
+  </div>}
   <h3><a href={href}>{title}</a></h3>
   <p class="card-desc">{description}</p>
-  {date && <time datetime={date.toISOString().slice(0, 10)}>{dateLabel}</time>}
 </article>
 
 <style>
   .article-card {
     border-top: 1px solid var(--line);
-    padding: 0.95rem 0 0.2rem;
+    padding: 1rem .75rem;
   }
+  .article-card:is(:hover,:focus-within) { background: var(--surface-raised); }
+  .metadata { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem .75rem; }
   .card-kicker {
     margin: 0;
-    font-size: 0.68rem;
+    font-size: var(--metadata-size);
     font-weight: 700;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--accent);
   }
@@ -36,5 +40,5 @@ const dateLabel = date
   h3 a { text-decoration: none; color: var(--ink); }
   h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .card-desc { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
-  time { display: block; margin-top: 0.35rem; color: var(--ink-soft); font-size: 0.8rem; }
+  time { font-variant-numeric: tabular-nums; color: var(--ink-soft); font-size: var(--metadata-size); }
 </style>

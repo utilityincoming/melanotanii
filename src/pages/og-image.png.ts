@@ -7,5 +7,5 @@ export const GET: APIRoute = async () => {
     threadLabel: 'Science, history and regulation',
     strand: 'mission',
   });
-  return new Response(png, { headers: { 'Content-Type': 'image/png' } });
+  return new Response(png, { headers: { 'Content-Type': 'image/png', 'Cache-Control': 'no-store' } });
 };

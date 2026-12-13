@@ -57,7 +57,7 @@ async function packLines(words: string[], size: number, lineHeight: number) {
     letterSpacing: -0.8, lineHeight: `${lineHeight}px`, whiteSpace: 'nowrap',
     flexShrink: 0,
   };
-  const row = (text: string) => ({ type: 'div', props: { style, children: text } });
+  const row = (text: string) => ({ type: 'div', props: { 'data-headline-line': true, style, children: text } });
   const column = {
     display: 'flex', flexDirection: 'column', alignItems: 'flex-start', width: headlineWidth,
   };
@@ -148,16 +148,30 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
       ],
     },
   };
+  // Astro prerenders every card during the CI build. Check the final layout,
+  // not the packer's intended positions or the word measurement pass.
+  const rows: { top: number; height: number }[] = [];
   let headlineBottom = Infinity;
   let footerTop = 0;
   const svg = await satori(tree as Parameters<typeof satori>[0], {
     width: 1200, height: 630,
     fonts,
     onNodeDetected(node) {
+      if (node.props['data-headline-line']) rows.push(node);
       if (node.props.id === 'headline') headlineBottom = node.top + node.height;
       if (node.props.id === 'footer') footerTop = node.top;
     },
   });
-  if (headlineBottom >= footerTop) throw new Error(`Share-card footer collision: ${title}`);
+  if (rows.length !== headline.props.children.length) {
+    throw new Error(`Missing share-card headline row: ${title}`);
+  }
+  for (const [index, row] of rows.entries()) {
+    const previous = rows[index - 1];
+    if (previous && (row.top <= previous.top || row.top < previous.top + previous.height)) {
+      throw new Error(`Overlapping share-card rows at ${previous.top} and ${row.top}: ${title}`);
+    }
+    headlineBottom = Math.max(headlineBottom, row.top + row.height);
+  }
+  if (!(headlineBottom < footerTop)) throw new Error(`Share-card footer collision: ${title}`);
   return Buffer.from(new Resvg(svg).render().asPng());
 }

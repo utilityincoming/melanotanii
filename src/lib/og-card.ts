@@ -51,30 +51,34 @@ const headlineHeight = 300;
 
 // Measure a column of natural-width words in one Satori pass. A pair of
 // reference glyphs preserves the space that Satori trims in isolation.
-async function packLines(words: string[], size: number, lineHeight: number) {
+async function packLines(words: string[], size: number) {
   const style = {
     fontFamily: families.display, fontSize: size, fontWeight: 600,
-    letterSpacing: -0.8, lineHeight: `${lineHeight}px`, whiteSpace: 'nowrap',
+    letterSpacing: -0.8, whiteSpace: 'nowrap',
     flexShrink: 0,
   };
-  const row = (text: string) => ({ type: 'div', props: { 'data-headline-line': true, style, children: text } });
+  const probeRow = (text: string) => ({ type: 'div', props: { style, children: text } });
   const column = {
     display: 'flex', flexDirection: 'column', alignItems: 'flex-start', width: headlineWidth,
   };
   async function measure(texts: string[]) {
     const probe = {
-      type: 'div', props: { id: 'probe', style: column, children: texts.map(row) },
+      type: 'div', props: { id: 'probe', style: column, children: texts.map(probeRow) },
     };
-    const widths: number[] = [];
+    const boxes: { width: number; height: number }[] = [];
     await satori(probe as Parameters<typeof satori>[0], {
       fonts, width: headlineWidth, embedFont: false,
       onNodeDetected(node) {
-        if (node.props.id !== 'probe') widths.push(node.width);
+        if (node.props.id !== 'probe') boxes.push(node);
       },
     });
-    return widths;
+    return boxes;
   }
-  const widths = await measure(['M', 'M M', ...words]);
+  // Read Spectral's natural line box before applying any height overrides.
+  const boxes = await measure(['M', 'M M', ...words]);
+  const lineHeight = Math.ceil(boxes[0].height) + 6;
+  const rowStyle = { ...style, height: lineHeight, lineHeight: `${lineHeight}px` };
+  const widths = boxes.map(box => box.width);
   const space = widths[1] - 2 * widths[0];
   const lines: string[] = [];
   let used = 0;
@@ -86,7 +90,7 @@ async function packLines(words: string[], size: number, lineHeight: number) {
     // Satori rounds each box to pixels. Check a close call as one line
     // so accumulated rounding cannot move a word across the measure.
     if (count && Math.abs(candidate - headlineWidth) <= 3 * count) {
-      [candidate] = await measure([lines[lines.length - 1] + ' ' + word]);
+      candidate = (await measure([lines[lines.length - 1] + ' ' + word]))[0].width;
     }
     if (!count || candidate > headlineWidth) {
       count = 1;
@@ -103,7 +107,10 @@ async function packLines(words: string[], size: number, lineHeight: number) {
   return {
     type: 'div',
     props: {
-      id: 'headline', children: lines.map(row),
+      id: 'headline',
+      children: lines.map(text => ({
+        type: 'div', props: { 'data-headline-line': true, style: rowStyle, children: text },
+      })),
       style: { ...column, height, flexShrink: 0, marginTop: 38, marginLeft: 4 },
     },
   };
@@ -113,7 +120,7 @@ async function fitHeadline(title: string) {
   let headline = cardHeadline(title);
   let size = titleSize(headline);
   while (headline) {
-    const block = await packLines(headline.split(' '), size, Math.ceil(size * 1.2));
+    const block = await packLines(headline.split(' '), size);
     if (block) return block;
     if (size > 50) size -= 8;
     else headline = cardHeadline(title, headline.length - 1);

@@ -54,7 +54,7 @@ prohibited-substance listing would.
 <text x="40" y="276" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-market)">EU · CANADA · DENMARK — not authorised. Where it is sold, it is sold outside the law.</text>
 </svg>
 </div>
-<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">The five jurisdictions use different legal instruments to restrict sales.</strong>The map and the full dated file live on the <a href="/regulatory">regulatory tracker</a>.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">The five jurisdictions use different legal instruments to restrict sales.</strong>The comparison covers sales and leaves possession laws outside its scope.<br/>The map and the full dated file live on the <a href="/regulatory">regulatory tracker</a>.</figcaption>
 </figure>
 
 ## The one approved exception — and why it isn't one

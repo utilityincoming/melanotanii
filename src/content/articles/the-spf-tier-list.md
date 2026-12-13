@@ -51,7 +51,7 @@ The narrow pink strip beside a swimsuit strap is an unusually good witness. The 
   <text x="214" y="230" text-anchor="middle">Mean hours per day</text>
 </g>
 </svg>
-<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">Holiday diaries recorded 2.6 hours of daily sunbathing with SPF 10 and 3.1 with SPF 30, with similar total sunscreen weight in both groups.</strong>The diaries cannot establish why the groups spent different amounts of time in the sun.<br/>Source: <a href="https://pubmed.ncbi.nlm.nih.gov/10433619/">Autier et al., <i>Journal of the National Cancer Institute</i>, 1999</a>.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">Holiday diaries recorded 2.6 hours of daily sunbathing with SPF 10 and 3.1 with SPF 30, with similar total sunscreen weight in both groups.</strong>The diaries cannot tell us why one group stayed in the sun longer.<br/>Source: <a href="https://pubmed.ncbi.nlm.nih.gov/10433619/">Autier et al., <i>Journal of the National Cancer Institute</i>, 1999</a>.</figcaption>
 </figure>
 
 ## C tier · SPF 50, the second afternoon

@@ -28,9 +28,9 @@ function titleSize(title: string): number {
 function strandRule(strand: Strand) {
   const accent = palette[strand];
   const marks = {
-    mission: `<path d="M1 24H152C220 24 247 5 333 5H378" fill="none" stroke="${accent}" stroke-width="3"/><circle cx="384" cy="5" r="4" fill="${palette.paper}" stroke="${accent}" stroke-width="2.5"/>`,
-    market: pigments.map((fill, index) => `<rect x="${index * 64}" y="13" width="64" height="9" fill="${fill}"/>`).join(''),
-    approval: `<path d="M6 5H105C160 5 179 17 238 17H384M6 29H105C160 29 179 17 238 17" fill="none" stroke="${accent}" stroke-width="3"/><g fill="${accent}"><circle cx="6" cy="5" r="4"/><circle cx="6" cy="29" r="4"/></g>`,
+    mission: `<path d="M1 25H152C220 25 247 9 333 9H376" fill="none" stroke="${accent}" stroke-width="5"/><circle cx="382" cy="9" r="6" fill="${palette.paper}" stroke="${accent}" stroke-width="3.5"/>`,
+    market: pigments.map((fill, index) => `<rect x="${index * 64}" y="14" width="64" height="7" fill="${fill}"/>`).join(''),
+    approval: `<path d="M6 5H105C160 5 179 17 238 17H384M6 29H105C160 29 179 17 238 17" fill="none" stroke="${accent}" stroke-width="3.5"/><g fill="${accent}"><circle cx="6" cy="5" r="4"/><circle cx="6" cy="29" r="4"/></g>`,
   };
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 34">${marks[strand]}</svg>`;
   return `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`;
@@ -54,7 +54,7 @@ const headlineHeight = 300;
 async function packLines(words: string[], size: number) {
   const style = {
     fontFamily: families.display, fontSize: size, fontWeight: 600,
-    letterSpacing: -0.8, whiteSpace: 'nowrap',
+    letterSpacing: -1.2, whiteSpace: 'nowrap',
     flexShrink: 0,
   };
   const probeRow = (text: string) => ({ type: 'div', props: { style, children: text } });
@@ -146,6 +146,13 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
           display: 'flex', position: 'absolute', bottom: 58, left: 58, right: 58,
           paddingTop: 18, borderTop: `2px solid ${accent}`, alignItems: 'baseline', justifyContent: 'space-between',
         }, children: [
+          { type: 'div', props: {
+            id: 'pigment-rule',
+            style: { display: 'flex', position: 'absolute', left: 0, right: 0, top: -14, height: 4 },
+            children: pigments.map(backgroundColor => ({
+              type: 'div', props: { style: { flex: 1, backgroundColor } },
+            })),
+          } },
           { type: 'div', props: { style: { display: 'flex', alignItems: 'center', fontSize: 36 }, children: [
             { type: 'img', props: { src: daybook, width: 34, height: 34, style: { marginRight: 8 } } },
             { type: 'span', props: { children: 'Tan Lines' } },
@@ -160,12 +167,14 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
   const rows: { top: number; height: number }[] = [];
   let headlineBottom = Infinity;
   let footerTop = 0;
+  let pigmentTop = 0;
   const svg = await satori(tree as Parameters<typeof satori>[0], {
     width: 1200, height: 630,
     fonts,
     onNodeDetected(node) {
       if (node.props['data-headline-line']) rows.push(node);
       if (node.props.id === 'headline') headlineBottom = node.top + node.height;
+      if (node.props.id === 'pigment-rule') pigmentTop = node.top;
       if (node.props.id === 'footer') footerTop = node.top;
     },
   });
@@ -180,5 +189,6 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
     headlineBottom = Math.max(headlineBottom, row.top + row.height);
   }
   if (!(headlineBottom < footerTop)) throw new Error(`Share-card footer collision: ${title}`);
+  if (!(headlineBottom < pigmentTop)) throw new Error(`Share-card rule collision: ${title}`);
   return Buffer.from(new Resvg(svg).render().asPng());
 }

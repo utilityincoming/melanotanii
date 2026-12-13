@@ -48,7 +48,7 @@ export const GET: APIRoute = async ({ props }) => {
   return new Response(png, {
     headers: {
       'Content-Type': 'image/png',
-      'Cache-Control': 'public, max-age=3600',
+      'Cache-Control': 'no-store',
     },
   });
 };

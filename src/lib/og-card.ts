@@ -49,38 +49,72 @@ const fonts: Font[] = [
 const headlineWidth = 1006;
 const headlineHeight = 300;
 
-// Measure whole words with the same fonts and layout engine as the final PNG.
-// A flex item stays intact even when Satori would break at punctuation.
+// Measure a column of natural-width words in one Satori pass. A pair of
+// reference glyphs preserves the space that Satori trims in isolation.
+async function packLines(words: string[], size: number, lineHeight: number) {
+  const style = {
+    fontFamily: families.display, fontSize: size, fontWeight: 600,
+    letterSpacing: -0.8, lineHeight: `${lineHeight}px`, whiteSpace: 'nowrap',
+    flexShrink: 0,
+  };
+  const row = (text: string) => ({ type: 'div', props: { style, children: text } });
+  const column = {
+    display: 'flex', flexDirection: 'column', alignItems: 'flex-start', width: headlineWidth,
+  };
+  async function measure(texts: string[]) {
+    const probe = {
+      type: 'div', props: { id: 'probe', style: column, children: texts.map(row) },
+    };
+    const widths: number[] = [];
+    await satori(probe as Parameters<typeof satori>[0], {
+      fonts, width: headlineWidth, embedFont: false,
+      onNodeDetected(node) {
+        if (node.props.id !== 'probe') widths.push(node.width);
+      },
+    });
+    return widths;
+  }
+  const widths = await measure(['M', 'M M', ...words]);
+  const space = widths[1] - 2 * widths[0];
+  const lines: string[] = [];
+  let used = 0;
+  let count = 0;
+  for (const [index, word] of words.entries()) {
+    const width = widths[index + 2];
+    if (width > headlineWidth) return;
+    let candidate = used + space + width;
+    // Satori rounds each box to pixels. Check a close call as one line
+    // so accumulated rounding cannot move a word across the measure.
+    if (count && Math.abs(candidate - headlineWidth) <= 3 * count) {
+      [candidate] = await measure([lines[lines.length - 1] + ' ' + word]);
+    }
+    if (!count || candidate > headlineWidth) {
+      count = 1;
+      lines.push(word);
+      used = width;
+    } else {
+      lines[lines.length - 1] += ' ' + word;
+      used = candidate;
+      count++;
+    }
+  }
+  const height = lines.length * lineHeight;
+  if (height > headlineHeight) return;
+  return {
+    type: 'div',
+    props: {
+      id: 'headline', children: lines.map(row),
+      style: { ...column, height, flexShrink: 0, marginTop: 38, marginLeft: 4 },
+    },
+  };
+}
+
 async function fitHeadline(title: string) {
   let headline = cardHeadline(title);
   let size = titleSize(headline);
   while (headline) {
-    const style = {
-      display: 'flex', flexWrap: 'wrap', width: headlineWidth,
-      fontFamily: families.display, fontSize: size, lineHeight: 1.1, fontWeight: 600,
-      letterSpacing: -0.8, columnGap: size * 0.24,
-      wordBreak: 'normal', overflowWrap: 'break-word',
-    };
-    const children = headline.split(/\s+/u).map(word => ({
-      type: 'div', props: { style: { whiteSpace: 'nowrap', flexShrink: 0 }, children: word },
-    }));
-    const block = { type: 'div', props: { style, children } };
-    let fits = true;
-    await satori(block as Parameters<typeof satori>[0], {
-      fonts, width: headlineWidth, embedFont: false,
-      onNodeDetected(node) {
-        if (node.height > headlineHeight || node.width > headlineWidth) fits = false;
-      },
-    });
-    if (fits) {
-      return {
-        type: 'div',
-        props: {
-          children,
-          style: { ...style, marginTop: 38, marginLeft: 4, maxHeight: headlineHeight },
-        },
-      };
-    }
+    const block = await packLines(headline.split(' '), size, Math.ceil(size * 1.2));
+    if (block) return block;
     if (size > 50) size -= 8;
     else headline = cardHeadline(title, headline.length - 1);
   }
@@ -101,7 +135,7 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
         { type: 'div', props: { style: { fontFamily: families.body, fontSize: 24, letterSpacing: 3, color: accent, textTransform: 'uppercase' }, children: threadLabel } },
         { type: 'img', props: { src: strandRule(strand), width: 392, height: 34, style: { marginTop: 20 } } },
         headline,
-        { type: 'div', props: { style: {
+        { type: 'div', props: { id: 'footer', style: {
           display: 'flex', position: 'absolute', bottom: 58, left: 58, right: 58,
           paddingTop: 18, borderTop: `2px solid ${accent}`, alignItems: 'baseline', justifyContent: 'space-between',
         }, children: [
@@ -114,9 +148,16 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
       ],
     },
   };
+  let headlineBottom = Infinity;
+  let footerTop = 0;
   const svg = await satori(tree as Parameters<typeof satori>[0], {
     width: 1200, height: 630,
     fonts,
+    onNodeDetected(node) {
+      if (node.props.id === 'headline') headlineBottom = node.top + node.height;
+      if (node.props.id === 'footer') footerTop = node.top;
+    },
   });
+  if (headlineBottom >= footerTop) throw new Error(`Share-card footer collision: ${title}`);
   return Buffer.from(new Resvg(svg).render().asPng());
 }

@@ -61,7 +61,7 @@ pigment made only after the harm that called for it.
 <div class="figure-scroll" style="--plate-width: 820px" role="group" tabindex="0" aria-labelledby="mht">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 452" role="img" aria-labelledby="mht mhd">
 <title id="mht">The natural life of α-MSH: a local, short-lived signal</title>
-<desc id="mhd">A left-to-right diagram of the body's own α-MSH signal. UV light damages a keratinocyte's DNA, stabilising p53, which switches on the POMC gene; POMC is cut into α-MSH, which crosses a few microns to a neighbouring melanocyte, binds MC1R, raises cAMP and MITF, and drives eumelanin. A clock marks that plasma enzymes clear α-MSH within minutes. The whole signal is local and brief.</desc>
+<desc id="mhd">Arrows connect p53 and POMC in a skin cell to a nearby melanocyte and a clock.</desc>
 <rect x="0" y="0" width="820" height="452" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="436" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="36" y="44" font-family="var(--font-display)" font-size="21" font-weight="600" fill="var(--brand-ink)">What the body actually does with α-MSH</text>
@@ -113,7 +113,7 @@ pigment made only after the harm that called for it.
 <text x="784" y="424" text-anchor="end" font-family="var(--font-body)" font-size="10" font-style="italic" fill="var(--brand-soft)">violet = the lab&#8217;s frame &#183; warm = the body&#8217;s</text>
 </svg>
 </div>
-<figcaption>The body makes α-MSH at the site of the damage, sends it a few microns to the cell next door, and destroys it within minutes. Two design features — made locally, cleared fast — are the whole control system, and the two things an injected analog is built to defeat.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Skin cells release α-MSH locally and the signal clears within minutes.</strong>The pathway cannot predict how long an injected analogue will act.</figcaption>
 </figure>
 
 ## The two things the name hides

@@ -86,7 +86,7 @@ among Melanotan II users, because the number exposed is unknown.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tc6">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" role="img" aria-labelledby="tc6 dc6">
 <title id="tc6">What twenty years of uncounted use produced</title>
-<desc id="dc6">A flow: a quarter-century of use entering an attribution machine that was never built, yielding four outputs — no user count, selected Australian reports of suspected reactions, scattered case reports, and one inquest that could not assess the drug's role.</desc>
+<desc id="dc6">A market box leads to an attribution box beside four rows for user counts, reports, cases and an inquest.</desc>
 <rect x="0" y="0" width="780" height="390" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="374" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">What twenty years produced</text>
@@ -94,16 +94,16 @@ among Melanotan II users, because the number exposed is unknown.
 <rect x="40" y="118" width="176" height="88" rx="12" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.5"/>
 <text x="128" y="152" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--brand-mission)">The market</text>
 <text x="128" y="176" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">20+ years of</text>
-<text x="128" y="192" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">gray-market use</text>
+<text x="128" y="196" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">gray-market use</text>
 <line x1="216" y1="162" x2="266" y2="162" stroke="var(--brand-market)" stroke-width="1.6" marker-end="url(#as6)"/>
 <defs>
 <marker id="as6" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--brand-market)"/></marker>
 </defs>
 <rect x="270" y="112" width="196" height="100" rx="10" fill="var(--brand-paper)" stroke="var(--brand-market)" stroke-width="1.2" stroke-dasharray="5 4"/>
 <text x="368" y="146" text-anchor="middle" font-family="var(--font-display)" font-size="14.5" font-weight="600" fill="var(--brand-market)">Attribution system</text>
-<text x="368" y="170" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">for a licensed</text>
+<text x="368" y="166" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">for a licensed</text>
 <text x="368" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">medicine: never built.</text>
-<text x="368" y="202" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">For this product: none.</text>
+<text x="368" y="206" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">For this product: none.</text>
 <line x1="466" y1="162" x2="514" y2="162" stroke="var(--brand-market)" stroke-width="1.6" marker-end="url(#as6)"/>
 <rect x="518" y="96" width="222" height="44" rx="8" fill="var(--brand-paper)" stroke="var(--pigment-1)"/>
 <text x="532" y="114" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--brand-ink)" letter-spacing="0.06em">USER COUNT</text>
@@ -122,7 +122,7 @@ among Melanotan II users, because the number exposed is unknown.
 <text x="40" y="366" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">&#8220;Millions of users, no deaths&#8221; — both halves are artifacts of not looking.</text>
 </svg>
 </div>
-<figcaption>The Australian disclosure records suspected reactions. Published case reports document individual patients, and the Bolton inquest considered one death. None supplies a count of people exposed.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">An Australian disclosure, published cases and a Bolton inquest into one death describe different kinds of evidence.</strong>None supplies a count of people exposed.</figcaption>
 </figure>
 
 ## The inquest: what the system does when harm is undeniable

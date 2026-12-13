@@ -42,7 +42,7 @@ sleep supplement it otherwise has nothing to do with.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t5">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" role="img" aria-labelledby="t5 d5">
 <title id="t5">Melanotan I versus Melanotan II</title>
-<desc id="d5">Melanotan I is a linear peptide analog that became the approved drug SCENESSE. Melanotan II is a cyclic lactam, more potent and non-selective, that went to the gray market.</desc>
+<desc id="d5">A linear chain beside a closed ring, each above a drug name.</desc>
 <rect x="0" y="0" width="780" height="320" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="304" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">One number apart</text>
@@ -73,7 +73,7 @@ sleep supplement it otherwise has nothing to do with.
 <text x="585" y="293" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--brand-market)">went to the gray market</text>
 </svg>
 </div>
-<figcaption>One number apart. Melanotan I stayed close to a linear &#945;-MSH analog and became the approved drug SCENESSE. The cyclic lactam of Melanotan II made it more potent but non-selective &#8212; and sent it to the gray market.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Linear Melanotan I became the approved implant SCENESSE.</strong>The approval does not extend to cyclic Melanotan II.</figcaption>
 </figure>
 
 ## The same idea, built twice

@@ -102,7 +102,7 @@ sells you the fifth.
 <div class="figure-scroll" style="--plate-width: 820px" role="group" tabindex="0" aria-labelledby="nft">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 486" role="img" aria-labelledby="nft nfd">
 <title id="nft">Which parts of Melanotan II are natural and which are engineered</title>
-<desc id="nfd">A five-row ledger comparing the body's own alpha-MSH signal with Melanotan II. Only the first row, the signal the molecule is copied from, is shared and natural. The other four rows (the molecule itself, where it acts, how long it lasts, and what it reaches) are all deliberately engineered away from the natural signal. The market's "it's natural" claim describes only the one shared row.</desc>
+<desc id="nfd">Five rows compare the native hormone and the engineered analogue.</desc>
 <rect x="0" y="0" width="820" height="486" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="470" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="36" y="44" font-family="var(--font-display)" font-size="21" font-weight="600" fill="var(--brand-ink)">The one true thing, and the four engineered ones</text>
@@ -153,7 +153,7 @@ sells you the fifth.
 <text x="784" y="470" text-anchor="end" font-family="var(--font-body)" font-size="10" font-style="italic" fill="var(--brand-soft)">warm = the body&#8217;s design &#183; purple = the lab&#8217;s</text>
 </svg>
 </div>
-<figcaption>Five things decide what the molecule does in a body; only the first &mdash; the hormone it is patterned on &mdash; is natural. The molecule, the route, the duration, and the reach were each engineered away from the signal the market says it merely supplements.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Of five features compared, only the parent hormone provides a natural template.</strong>The analogy tells us little about the engineered molecule’s safety.</figcaption>
 </figure>
 
 ## "Natural" has never meant safe

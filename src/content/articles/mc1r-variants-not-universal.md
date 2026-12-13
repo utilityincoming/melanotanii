@@ -27,7 +27,7 @@ dream of a tanning drug for the people who burn.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tv1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" role="img" aria-labelledby="tv1 dv1">
 <title id="tv1">MC1R is a spectrum, not a switch</title>
-<desc id="dv1">Four genotypes from wild-type through weak r alleles and mixed R/r to strong R/R. Red hair concentrates at the far end; melanoma risk and poor tanning start earlier.</desc>
+<desc id="dv1">Four panels run from wild-type MC1R to strong R/R variants.</desc>
 <rect x="0" y="0" width="780" height="420" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="404" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">A dimmer, not a switch</text>
@@ -66,7 +66,7 @@ dream of a tanning drug for the people who burn.
 <text x="390" y="392" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">the people whose receptor answers it least. That is not a rounding error.</text>
 </svg>
 </div>
-<figcaption>Four stops on one gene. Wild-type skin can tan and needs the drug least. Strong R/R genotypes burn and may not answer an agonist at all, because the protein is missing from the cell surface or cannot couple. Between them: the quiet majority a future trial would actually enroll.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The four genotype groups differ in their ability to pass on a pigment signal.</strong>An individual response cannot be read from genotype alone.</figcaption>
 </figure>
 
 ## R and r are not the same brokenness

@@ -27,7 +27,7 @@ For melanocortin drugs, EPP and vitiligo are the first two rungs.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t7">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="t7 d7">
 <title id="t7">The beachhead ladder</title>
-<desc id="d7">Rising steps of indications for a melanocortin drug: EPP approved, vitiligo in Phase III now, transplant and high-risk groups as a logical next rung, general-population photoprotection not yet.</desc>
+<desc id="d7">Steps labelled EPP, vitiligo, transplant and high risk, and general public rise from left to right.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">The beachhead ladder</text>
@@ -49,7 +49,7 @@ For melanocortin drugs, EPP and vitiligo are the first two rungs.
 <text x="582" y="146" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">not yet &#8212; labeled hope</text>
 </svg>
 </div>
-<figcaption>The beachhead ladder. Each approved narrow indication builds the safety record and delivery experience the next step needs. Two rungs (EPP, and now vitiligo in Phase III) are already real; the general-public drug remains labeled hope.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The first two steps distinguish an approved EPP use from Phase III vitiligo research.</strong>Neither establishes general-purpose photoprotection.</figcaption>
 </figure>
 
 ## The rungs that already exist

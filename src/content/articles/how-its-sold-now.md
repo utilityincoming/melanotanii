@@ -30,7 +30,7 @@ stays and the costume changes.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="ts1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 520" role="img" aria-labelledby="ts1 ds1">
 <title id="ts1">The Melanotan II supply stack and its costume changes</title>
-<desc id="ds1">Five layers of the modern supply machine (storefront, shop window, salesforce, counter, checkout) each paired with the pressure applied to it and the costume change that answers the pressure.</desc>
+<desc id="ds1">Five rows link sales channels to pressures and responses.</desc>
 <rect x="0" y="0" width="780" height="520" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="504" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">The costume rack</text>
@@ -90,7 +90,7 @@ stays and the costume changes.
 </g>
 </svg>
 </div>
-<figcaption>Five layers, one reflex. Each layer of the modern supply machine has absorbed its own form of pressure (takedowns, hashtag bans, ad policy, medicines law, merchant monitoring) and answered with the same move: keep the molecule, change the costume. The checkout layer is the newest front, and the least visible.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Across five sales channels, sellers changed how they presented the same product.</strong>The diagram gives no estimate of sales.</figcaption>
 </figure>
 
 ## The storefront wears a lab coat

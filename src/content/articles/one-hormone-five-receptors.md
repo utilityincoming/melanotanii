@@ -25,7 +25,7 @@ molecule entirely, with nothing to do with pigment.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" role="img" aria-labelledby="t1 d1">
 <title id="t1">One agonist, the whole melanocortin receptor family</title>
-<desc id="d1">Melanotan II fans out to five melanocortin receptors: MC1R (pigment), MC3R, MC4R, MC5R, and MC2R which it largely spares.</desc>
+<desc id="d1">Lines fan from Melanotan II to five receptor labels, with a faint branch to MC2R.</desc>
 <defs>
 <linearGradient id="pigment" x1="0" y1="0" x2="1" y2="0">
 <stop offset="0" stop-color="var(--pigment-1)"/>
@@ -76,7 +76,7 @@ molecule entirely, with nothing to do with pigment.
 <text x="462" y="454" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">largely spared</text>
 </svg>
 </div>
-<figcaption>One agonist, the whole family. Melanotan II activates MC1R (pigment), MC3R, MC4R and MC5R with real potency, and largely spares MC2R &mdash; the tan was only ever one output among several.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Melanotan II activates MC1R, MC3R, MC4R and MC5R and largely spares MC2R.</strong>The five branches do not measure the strength of each effect.</figcaption>
 </figure>
 
 ## The receptor family

@@ -53,7 +53,7 @@ Here it is something else: the proof that the front door opens.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tc3">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="tc3 dc3">
 <title id="tc3">The three doors</title>
-<desc id="dc3">Three routes a melanocortin sun drug can take to reach Americans: FDA approval (open), compounding (restricted for Melanotan II), and the gray market (illegal). Only FDA approval yields a trusted medicine.</desc>
+<desc id="dc3">Three columns show FDA approval, compounding and the gray market.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">The three doors</text>
@@ -93,7 +93,7 @@ Here it is something else: the proof that the front door opens.
 <text x="620" y="309" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--brand-market)">not a pathway.</text>
 </svg>
 </div>
-<figcaption>The map, in three doors. A melanocortin sun drug can reach Americans through FDA approval, through compounding, or through the gray market, but only the first yields a medicine anyone can trust, and afamelanotide (SCENESSE) has already proved that door opens. Melanotan II is stuck in the third.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Of the three routes, FDA approval gives afamelanotide (SCENESSE) a reviewed indication.</strong>Compounding and gray-market sale confer no such approval.</figcaption>
 </figure>
 
 ## Reading the map

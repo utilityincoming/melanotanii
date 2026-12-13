@@ -31,7 +31,7 @@ The code **PT-141** appears in the development history of Vyleesi and on researc
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="ptt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 280" role="img" aria-labelledby="ptt ptd">
 <title id="ptt">PT-141 and Melanotan II, separated by approval</title>
-<desc id="ptd">Left: Vyleesi, an FDA-approved prescription for one sexual-desire disorder. Right: Melanotan II, approved for nothing. The research-chemical code PT-141 does not make a vial into the prescription.</desc>
+<desc id="ptd">Two columns headed Vyleesi and Melanotan II, with an FDA date on the left.</desc>
 <rect x="0" y="0" width="780" height="280" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="264" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">One origin. Two legal objects.</text>
@@ -50,7 +50,7 @@ The code **PT-141** appears in the development history of Vyleesi and on researc
 <text x="575" y="236" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">marketed under a research code</text>
 </svg>
 </div>
-<figcaption>Vyleesi is a prescription with one indication. Melanotan II has none. A website using the old code PT-141 has not become the prescription by changing the name.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Vyleesi has one approved indication for a sexual-desire disorder.</strong>That approval covers neither Melanotan II nor a product sold under the PT-141 name.</figcaption>
 </figure>
 
 ## What PT-141 actually is

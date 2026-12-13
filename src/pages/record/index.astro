@@ -90,7 +90,7 @@ const scheduled = entries.filter((e) => e.data.status === 'scheduled');
     .eyebrow {
       font-family: var(--font-mono, ui-monospace, monospace);
       font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--accent, #a6431f); margin: 0;
+      color: var(--accent, var(--caution)); margin: 0;
     }
     h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0.35rem 0 0.75rem; }
     .lede { font-size: 1.05rem; color: var(--ink); margin: 0 0 1rem; line-height: 1.6; }
@@ -113,11 +113,11 @@ const scheduled = entries.filter((e) => e.data.status === 'scheduled');
       border: 1px solid var(--line); border-radius: 6px;
       text-decoration: none; color: inherit; background: var(--card, transparent);
     }
-    .entry-link:hover { border-color: var(--accent, #a6431f); }
+    .entry-link:hover { border-color: var(--accent, var(--caution)); }
     .when {
       grid-area: when; align-self: center;
       font-family: var(--font-mono, ui-monospace, monospace);
-      font-size: 12px; letter-spacing: 0.04em; color: var(--accent, #a6431f);
+      font-size: 12px; letter-spacing: 0.04em; color: var(--accent, var(--caution));
       white-space: nowrap;
     }
     .entry-title { grid-area: title; font-weight: 600; color: var(--ink); font-size: 15px; line-height: 1.4; }

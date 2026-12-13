@@ -27,26 +27,31 @@ The narrow pink strip beside a swimsuit strap is an unusually good witness. The 
 <figure class="figure">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 250" role="img" aria-labelledby="spf-hours-title spf-hours-desc">
 <title id="spf-hours-title">Time spent sunbathing</title>
-<desc id="spf-hours-desc">Two horizontal bars share a zero baseline. SPF 10 reaches 2.6 hours per day and SPF 30 reaches 3.1.</desc>
+<desc id="spf-hours-desc">Two bars start at zero and end at 2.6 and 3.1 hours per day.</desc>
 <rect width="410" height="250" fill="var(--brand-paper)"/>
-<text x="20" y="40" font-family="var(--font-display)" font-size="25" font-weight="600" fill="var(--brand-ink)">Time spent sunbathing</text>
-<g font-family="var(--font-body)" fill="var(--brand-ink)" font-size="16">
-<text x="20" y="93">SPF 10</text>
-<text x="20" y="141">SPF 30</text>
-<g fill="var(--brand-mission)">
-<rect x="89" y="76" width="200.2" height="23"/>
-<rect x="89" y="124" width="238.7" height="23"/>
-</g>
-<text x="301" y="93">2.6</text>
-<text x="340" y="141">3.1</text>
-<path d="M89 70V173H351 M166 173v5 M243 173v5 M320 173v5 M89 173v5" stroke="var(--brand-soft)" fill="none"/>
-<g text-anchor="middle" font-size="14" fill="var(--brand-soft)">
-<text x="89" y="196">0</text><text x="166" y="196">1</text><text x="243" y="196">2</text><text x="320" y="196">3</text>
-</g>
-<text x="89" y="226" font-size="15">Mean hours per day</text>
+<text x="18" y="36" font-family="var(--font-display)" font-size="24" font-weight="600" fill="var(--brand-ink)">Time spent sunbathing</text>
+<g font-family="var(--font-body)" fill="var(--brand-ink)" font-size="17">
+  <g text-anchor="end">
+    <text x="76" y="86">SPF 10</text>
+    <text x="76" y="138">SPF 30</text>
+  </g>
+  <g fill="var(--brand-mission)">
+    <rect x="94" y="66" width="208" height="26"/>
+    <rect x="94" y="118" width="248" height="26"/>
+  </g>
+  <text x="316" y="86">2.6</text>
+  <text x="356" y="138">3.1</text>
+  <path d="M94 54V168H362 M94 168v6 M174 168v6 M254 168v6 M334 168v6" stroke="var(--brand-soft)" fill="none"/>
+  <g text-anchor="middle" font-size="15" fill="var(--brand-soft)">
+    <text x="94" y="196">0</text>
+    <text x="174" y="196">1</text>
+    <text x="254" y="196">2</text>
+    <text x="334" y="196">3</text>
+  </g>
+  <text x="214" y="230" text-anchor="middle">Mean hours per day</text>
 </g>
 </svg>
-<figcaption>The holiday diaries put a duration on the habit. The two groups used about the same total weight of sunscreen.<br/>Source: <a href="https://pubmed.ncbi.nlm.nih.gov/10433619/">Autier et al., <i>Journal of the National Cancer Institute</i>, 1999</a>.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">Holiday diaries recorded 2.6 hours of daily sunbathing with SPF 10 and 3.1 with SPF 30, with similar total sunscreen weight in both groups.</strong>The diaries cannot establish why the groups spent different amounts of time in the sun.<br/>Source: <a href="https://pubmed.ncbi.nlm.nih.gov/10433619/">Autier et al., <i>Journal of the National Cancer Institute</i>, 1999</a>.</figcaption>
 </figure>
 
 ## C tier · SPF 50, the second afternoon

@@ -29,7 +29,7 @@ changing costume.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="te1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" aria-labelledby="te1 de1">
 <title id="te1">What Melanotan II enforcement can reach</title>
-<desc id="de1">Four rungs of enforcement — listings, parcels, named sellers, and the strictest ban — with the form-factor change sitting underneath, out of reach.</desc>
+<desc id="de1">Four boxes for listings, parcels, sellers and supply sit above a nasal-spray row.</desc>
 <rect x="0" y="0" width="780" height="430" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="414" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">What enforcement can reach</text>
@@ -68,7 +68,7 @@ changing costume.
 <text x="390" y="394" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">That is why the 2010s playbook stopped working on the 2020s product.</text>
 </svg>
 </div>
-<figcaption>Four things a regulator can actually do. Listings and parcels are cheap to replace. Named sellers can be fined or, once, imprisoned. Australia walled off lawful supply. Underneath all of it: a spray that no longer counts as a medicine.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The four interventions target different stages of supply, from listing removal to restrictions on sale.</strong>A single imprisonment or fine cannot measure the remaining market.</figcaption>
 </figure>
 
 ## The 2010s playbook worked on websites

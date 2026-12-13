@@ -37,7 +37,7 @@ tan is the visible product. The endorphin is the hidden one.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tc1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="tc1 dc1">
 <title id="tc1">The reward loop the sun runs</title>
-<desc id="dc1">UV light drives skin cells to make POMC, which splits into alpha-MSH (the tan) and beta-endorphin (an opioid). The opioid reward creates a pull to seek more sun, closing a loop.</desc>
+<desc id="dc1">Arrows split from POMC into an α-MSH branch and a β-endorphin branch.</desc>
 <defs>
 <marker id="ac1" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--pigment-6)"/></marker>
 <marker id="ac1r" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--brand-market)"/></marker>
@@ -69,7 +69,7 @@ tan is the visible product. The endorphin is the hidden one.
 <text x="360" y="345" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--brand-market)">the pull to do it again</text>
 </svg>
 </div>
-<figcaption>The pathway behind the pull. UV light drives skin cells to make POMC, which is cut into two products at once: α-MSH, which triggers the tan, and β-endorphin, an endogenous opioid. In animals, blocking that opioid produces genuine withdrawal — the sun runs a small reward loop, and the tan is only its visible half.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">UV exposure can trigger production of two POMC products, α-MSH and β-endorphin.</strong>Animal studies of the opioid pathway cannot establish dependence in a person.</figcaption>
 </figure>
 
 ## The mice that got hooked

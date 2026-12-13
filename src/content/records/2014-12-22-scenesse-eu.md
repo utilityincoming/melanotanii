@@ -23,7 +23,7 @@ authorised under exceptional circumstances.
   <p>Average hours per participant over six months</p>
   <div class="trial-row"><span>Scenesse</span><span class="trial-track" aria-hidden="true"><i style="--hours:116"></i></span><strong>116 h</strong></div>
   <div class="trial-row"><span>Placebo</span><span class="trial-track" aria-hidden="true"><i style="--hours:61"></i></span><strong>61 h</strong></div>
-  <figcaption>The EMA describes one study of 93 people with EPP who kept daily exposure records. <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse">EMA study summary</a></figcaption>
+  <figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">In one EMA study, 93 people with EPP kept daily records of pain-free sunlight exposure.</strong>The diaries measure time outdoors without pain, leaving long-term UV damage unmeasured.<br/><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse">EMA study summary</a></figcaption>
 </figure>
 
 Afamelanotide is a melanocortin-1 receptor agonist — the same receptor

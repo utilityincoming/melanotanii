@@ -50,7 +50,7 @@ done so little.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tc4">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="tc4 dc4">
 <title id="tc4">How Melanotan II sells in the open</title>
-<desc id="dc4">Two non-overlapping domains, medicines law and cosmetics law, with the product falling in the gap between them. Below, a split: illegal to sell but legal to use.</desc>
+<desc id="dc4">A small vial sits between boxes labelled medicines law and cosmetics law.</desc>
 <defs>
 <marker id="ac4" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--brand-market)"/></marker>
 </defs>
@@ -82,7 +82,7 @@ done so little.
 <text x="596" y="364" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">(the buyer breaks no law)</text>
 </svg>
 </div>
-<figcaption>Between two rulebooks. Melanotan II is illegal to sell as a medicine, so it is marketed as a cosmetic, but cosmetics law doesn't cover it either, so it escapes the scrutiny genuine beauty products face. And while selling is illegal, using is not, so the buyer breaks no law. The product lives in the gap, which is why it can be advertised in daylight.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">In the UK, sellers describe Melanotan II as a cosmetic to exploit the gap between medicines law and cosmetics law.</strong>A cosmetic label gives no assurance of safety.</figcaption>
 </figure>
 
 It is illegal to sell Melanotan II as a *medicine* — it is an unlicensed drug.

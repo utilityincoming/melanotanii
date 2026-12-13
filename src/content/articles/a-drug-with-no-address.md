@@ -58,7 +58,7 @@ targeting has a cost, and that cost is the rest of this story.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="pkt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 392" role="img" aria-labelledby="pkt pkd">
 <title id="pkt">How long each part of a Melanotan II dose lasts</title>
-<desc id="pkd">A logarithmic time scale from ten minutes to a month. The body's own alpha-MSH signal in the blood lasts only minutes. Melanotan II, engineered for stability, persists in the blood for hours. The acute effects it triggers (nausea, flushing, arousal) last hours. The tan it produces, once melanin is made, lasts weeks.</desc>
+<desc id="pkd">A logarithmic axis with horizontal bands running from minutes to weeks.</desc>
 <rect x="0" y="0" width="780" height="392" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="376" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <defs>
@@ -92,7 +92,7 @@ targeting has a cost, and that cost is the rest of this story.
 <text x="740" y="372" text-anchor="end" font-family="var(--font-body)" font-size="10" font-style="italic" fill="var(--brand-soft)">time after one dose &#183; logarithmic scale</text>
 </svg>
 </div>
-<figcaption>The body keeps its own melanocortin signal on a leash of minutes. Melanotan II was engineered to slip that leash &mdash; and the pigment it triggers outlives the drug in the blood by weeks. Durations are approximate and drawn on a log scale to fit minutes and weeks on one axis.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Pigmentation can outlast circulating Melanotan II by weeks.</strong>The logarithmic scale shows approximate durations.</figcaption>
 </figure>
 
 ## Injected into the skin, delivered to everything

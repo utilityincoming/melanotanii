@@ -26,7 +26,7 @@ in the order they appeared, are on [Mole cases](/mole-cases/).
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t6">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="t6 d6">
 <title id="t6">A warning sign buried in noise</title>
-<desc id="d6">On normal skin one changing mole stands out against uniform ones. On a mole-darkening drug every mole changes, so the suspicious one is camouflaged.</desc>
+<desc id="d6">Two grids of spots show a single dark mark on the left and many dark marks on the right.</desc>
 <defs>
 <marker id="a6" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--brand-mission)"/></marker>
 </defs>
@@ -66,7 +66,7 @@ in the order they appeared, are on [Mole cases](/mole-cases/).
 <text x="551" y="318" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-market)">the same mole &#8212; now hidden</text>
 </svg>
 </div>
-<figcaption>Signal versus noise. On normal skin one changing mole stands out &#8212; the warning sign melanoma screening depends on. A drug that darkens and changes every mole raises the noise floor until the one that matters disappears into it.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">A changing mole is harder to distinguish when surrounding moles also darken.</strong>The pattern cannot diagnose melanoma.</figcaption>
 </figure>
 
 ## What's documented

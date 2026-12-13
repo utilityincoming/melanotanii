@@ -18,7 +18,7 @@ up *after* the damage has already been done.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t2">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" role="img" aria-labelledby="t2 d2">
 <title id="t2">The tan without the sun</title>
-<desc id="d2">A UV tan is a damage response: UV to DNA damage to p53 to alpha-MSH to MC1R to eumelanin. Melanotan II activates MC1R directly, producing the same pigment without the DNA damage.</desc>
+<desc id="d2">Two paths converge at MC1R and lead to a brown pigment swatch.</desc>
 <defs>
 <linearGradient id="pigmentV" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="var(--pigment-2)"/>
@@ -74,7 +74,7 @@ up *after* the damage has already been done.
 <text x="390" y="404" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-ink)">Same pigment, same receptor &#8212; one path pays for it in DNA damage, the other doesn&#8217;t.</text>
 </svg>
 </div>
-<figcaption>Two routes to the same pigment. A UV tan appears only after ultraviolet damages DNA and trips the p53 alarm; Melanotan II reaches MC1R directly, installing eumelanin without the injury that normally pays for it.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">UV exposure activates the p53 damage response, while Melanotan II can reach MC1R directly.</strong>Shared pigment production cannot establish protection against cancer.</figcaption>
 </figure>
 
 ## A tan is a damage response

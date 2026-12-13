@@ -7,14 +7,16 @@ const examples = [
     title: 'Lighting and exposure',
     first: 'Brighter lighting',
     second: 'Dimmer lighting',
-    explanation: 'The same mark can look darker when lighting or exposure changes. Check the figure caption before drawing conclusions about color.',
+    explanation: 'The same mark can look darker when lighting or exposure changes.',
+    limit: 'The pair alone cannot establish a change in pigmentation.',
   },
   {
     type: 'distance',
     title: 'Distance and crop',
     first: 'Wider view',
     second: 'Closer view',
-    explanation: 'The same mark fills more of a close-up. Look for a scale or a documented measurement before inferring that it grew.',
+    explanation: 'The same mark fills more of a close-up.',
+    limit: 'Growth requires a scale or a documented measurement.',
   },
 ];
 ---
@@ -37,7 +39,7 @@ const examples = [
     <p>In the Cardones and Grichnik case, clinic photographs from a year earlier helped the authors confirm that new moles had appeared. The authors said differences in how the photographs were taken prevented them from judging changes in overall skin color. <a href="https://jamanetwork.com/journals/jamadermatology/fullarticle/711987">Read the original case report</a>.</p>
 
     <h2>Check how the images were taken</h2>
-    {examples.map(({ type, title, first, second, explanation }) => (
+    {examples.map(({ type, title, first, second, explanation, limit }) => (
       <figure class={type}>
         <h3>{title}</h3>
         <div class="pair">
@@ -50,7 +52,11 @@ const examples = [
             <p>{second}</p>
           </div>
         </div>
-        <figcaption>{explanation}</figcaption>
+        <figcaption>
+          <span class="figure-label">Interpretive illustration</span>
+          <strong class="figure-claim">{explanation}</strong>
+          {limit}
+        </figcaption>
       </figure>
     ))}
 

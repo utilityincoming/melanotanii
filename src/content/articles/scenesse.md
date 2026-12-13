@@ -23,7 +23,7 @@ The Scenesse implant gives adults with a rare light-pain disease more time in da
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="sct">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 280" role="img" aria-labelledby="sct scd">
 <title id="sct">The clinic implant and the gray-market vial</title>
-<desc id="scd">Left: an approved clinic implant locked to a rare-disease label. Right: an unapproved vial with no label that holds. A shared pigment pathway does not make them the same product.</desc>
+<desc id="scd">Two columns compare a clinic implant and a gray-market vial.</desc>
 <rect x="0" y="0" width="780" height="280" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="264" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">Two products from the Arizona research</text>
@@ -42,7 +42,7 @@ The Scenesse implant gives adults with a rare light-pain disease more time in da
 <text x="575" y="234" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">outside the approved supply chain</text>
 </svg>
 </div>
-<figcaption>Scenesse is the approved implant for a rare light-pain disease. A gray-market vial sold as Melanotan is a different compound, with no approval and no one standing behind the label.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Scenesse is an approved implant for a rare light-pain disease.</strong>Its label gives no approval to Melanotan II.</figcaption>
 </figure>
 
 ## What the approvals actually say

@@ -20,7 +20,7 @@ of biology.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t3">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="t3 d3">
 <title id="t3">How melanin shields DNA</title>
-<desc id="d3">Eumelanin is the protective brown-black pigment; pheomelanin is a weak red-yellow shield. Melanosomes stack over the sun-facing side of the nucleus like a parasol, blocking UV.</desc>
+<desc id="d3">Two pigment swatches beside a cell with a dark cap above its nucleus.</desc>
 <defs>
 <linearGradient id="pig3" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="var(--pigment-2)"/><stop offset="0.5" stop-color="var(--pigment-4)"/><stop offset="1" stop-color="var(--pigment-6)"/>
@@ -52,7 +52,7 @@ of biology.
 <text x="576" y="352" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">melanosomes cap the sun-facing side of the nucleus</text>
 </svg>
 </div>
-<figcaption>Two pigments, one shield. Eumelanin (the protective brown&#8211;black pigment) is packed into melanosomes that stack over the sun-facing side of each cell&#8217;s nucleus, a built-in parasol. Pheomelanin, the red-yellow pigment of fair skin, barely shields at all.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Eumelanin collects above the nucleus and shields DNA more effectively than pheomelanin.</strong>The drawing cannot quantify protection in an individual.</figcaption>
 </figure>
 
 ## Two pigments, not one

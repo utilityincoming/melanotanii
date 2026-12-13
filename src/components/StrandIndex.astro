@@ -74,6 +74,6 @@ const clusterKeys = [...new Set(items.map((item) => item.cluster))];
   .strand-index:has(input[id$='-date']:checked) .sub { display: contents; }
   .strand-index:has(input[id$='-date']:checked) .sub > h3 { display: none; }
   .strand-index:has(input[id$='-date']:checked) .entry { order: var(--date-order); }
-  .strand-index:has(input[id$='-sub']:checked) :global(.card-kicker) { display: none; }
+  .strand-index:has(input[id$='-sub']:checked) .sub > h3 + .entry :global(.card-kicker) { display: none; }
   .sub h3 { font-size: 1.02rem; margin: 1rem 0 0; }
 </style>

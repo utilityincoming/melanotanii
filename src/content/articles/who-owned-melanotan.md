@@ -66,7 +66,7 @@ exactly how it split in two.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tpt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" role="img" aria-labelledby="tpt tpd">
 <title id="tpt">One patent portfolio, three destinations</title>
-<desc id="tpd">The University of Arizona's melanocortin patents were licensed along two paths that each produced an FDA-approved drug in 2019 — afamelanotide via EpiTan and Clinuvel, bremelanotide via Palatin — while the Melanotan II molecule itself, its patents expired and its structure long published, fell into the public domain and the gray market.</desc>
+<desc id="tpd">A patent tree branches into two licensed paths and a separate unlicensed path.</desc>
 <rect x="0" y="0" width="780" height="420" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="404" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="42" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">One portfolio, three destinations</text>
@@ -124,7 +124,7 @@ exactly how it split in two.
 <text x="610" y="378" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">illegal to sell for human use</text>
 </svg>
 </div>
-<figcaption>The paper trail in one view: every licensed path led to an approved, owned drug; only the unlicensed molecule reached the public. Patent numbers and dates are in the text above.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">Two licensed patent paths led to FDA approvals in 2019, while Melanotan II circulated without a licence.</strong>Patent numbers and dates appear above.</figcaption>
 </figure>
 
 ## The tan fork: a sunscreen idea becomes a rare-disease drug

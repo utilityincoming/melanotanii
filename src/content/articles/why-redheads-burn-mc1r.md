@@ -22,7 +22,7 @@ Melanotan story.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="t4">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" role="img" aria-labelledby="t4 d4">
 <title id="t4">The MC1R pigment switch</title>
-<desc id="d4">Alpha-MSH activating MC1R strongly makes protective eumelanin (tanning); weak red-hair MC1R variants default to pheomelanin (burning).</desc>
+<desc id="d4">An MC1R branch ends in a brown swatch and another in a red-yellow swatch.</desc>
 <defs>
 <linearGradient id="pig4" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="var(--pigment-2)"/><stop offset="0.5" stop-color="var(--pigment-4)"/><stop offset="1" stop-color="var(--pigment-6)"/>
@@ -50,7 +50,7 @@ Melanotan story.
 <text x="548" y="270" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-ink)">Pheomelanin &#8212; burns, freckles</text>
 </svg>
 </div>
-<figcaption>The pigment switch. Strong &#945;-MSH signalling through MC1R makes protective eumelanin and the skin tans. Weak &#8216;red-hair&#8217; MC1R variants can&#8217;t throw the switch, so the cell defaults to pheomelanin &#8212; and the skin burns.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Stronger α-MSH signalling through MC1R favours eumelanin, while weaker variants favour pheomelanin.</strong>The two branches simplify a range of pigment responses.</figcaption>
 </figure>
 
 ## The switch

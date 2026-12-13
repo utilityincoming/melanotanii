@@ -62,7 +62,7 @@ shifts from one application to the next.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="nst">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" role="img" aria-labelledby="nst nsd">
 <title id="nst">What each route actually delivers</title>
-<desc id="nsd">Two routes for the same Melanotan II dose. An injection delivers a known, measurable amount to the bloodstream — the fraction that reaches circulation is consistent enough to study. A nasal spray delivers an unknown fraction: some crosses the nasal lining, but a variable and unmeasured amount drips away, is swallowed, or is cleared, so the delivered dose changes from one application to the next.</desc>
+<desc id="nsd">Two paths end in a solid band and a segmented band with a dotted outline.</desc>
 <rect x="0" y="0" width="780" height="340" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="324" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="48" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">Needle-free removes the one honest number</text>
@@ -80,8 +80,7 @@ shifts from one application to the next.
 <text x="492" y="270" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-market)">unknown, dose to dose</text>
 </svg>
 </div>
-<figcaption>Same compound, same harms, same unapproved status. The route
-that feels gentlest is the one that erases the measurement.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The nasal route adds uncertainty about how much Melanotan II reaches the bloodstream.</strong>Neither route has approval.</figcaption>
 </figure>
 
 A different question follows a mouth change: "if it came from a spray, was it

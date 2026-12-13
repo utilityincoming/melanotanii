@@ -60,7 +60,7 @@ can't finish it.
 <figure class="comparison-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 211" role="img" aria-labelledby="the-prevention-trial-problem-title the-prevention-trial-problem-desc">
 <title id="the-prevention-trial-problem-title">Three endpoints, three claims</title>
-<desc id="the-prevention-trial-problem-desc">Two columns labelled Observation and Question answered. Pain-free light exposure paired with Does light cause less pain?. UV-induced DNA damage paired with Does the proxy change?. Cancer incidence paired with Do fewer cancers occur?.</desc>
+<desc id="the-prevention-trial-problem-desc">Three rows pair light exposure, DNA damage and cancer incidence with research questions.</desc>
 <text x="12" y="32" font-family="var(--font-display)" font-size="22" fill="var(--brand-ink)">Three endpoints, three claims</text>
 <g font-family="var(--font-body)" fill="var(--brand-ink)">
 <g font-size="14" fill="var(--brand-mission)"><text x="12" y="62">Observation</text><text x="185" y="62">Question answered</text></g>
@@ -68,7 +68,7 @@ can't finish it.
 <path d="M12 116H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="141">UV-induced DNA damage</text><text x="185" y="141">Does the proxy change?</text></g>
 <path d="M12 158H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="183">Cancer incidence</text><text x="185" y="183">Do fewer cancers occur?</text></g>
 </g></svg>
-<figcaption>A change in a proxy leaves the prevention question open.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Pain-free exposure, DNA damage and cancer incidence answer three separate questions.</strong>A change in a proxy leaves prevention unresolved.</figcaption>
 </figure>
 
 ## Why it isn't hopeless

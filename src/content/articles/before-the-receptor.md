@@ -70,7 +70,7 @@ to the enzymes that had made the natural hormone a non-starter.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="bb1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="bb1 bd1">
 <title id="bb1">α-MSH, edited twice</title>
-<desc id="bd1">The 13-amino-acid α-MSH sequence with the two substitutions that produced NDP-MSH: methionine replaced by norleucine at position 4, and L-phenylalanine replaced by D-phenylalanine at position 7, flanking the His-Phe-Arg-Trp message core.</desc>
+<desc id="bd1">A chain of 13 circles with positions 4 and 7 highlighted.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="52" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">&#945;-MSH, edited twice</text>
@@ -107,7 +107,7 @@ to the enzymes that had made the natural hormone a non-starter.
 <text x="334" y="356" font-family="var(--font-body)" font-size="11" fill="var(--brand-soft)">the two swaps &#183; Nle&#8308; at 4, D-Phe&#8311; at 7</text>
 </svg>
 </div>
-<figcaption>Thirteen residues, two edits. Replace the methionine at position 4 with norleucine and the L-phenylalanine at position 7 with its D-form, and a hormone that dissolves in minutes becomes a long-acting, superpotent melanotropin. The message core, His-Phe-Arg-Trp, is what the two edits are built around.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Two substitutions in the thirteen residues of α-MSH distinguish NDP-MSH, norleucine at position 4 and D-phenylalanine at position 7.</strong>The sequence alone cannot predict clinical benefit.</figcaption>
 </figure>
 
 ## From the linear analog to the cyclic one

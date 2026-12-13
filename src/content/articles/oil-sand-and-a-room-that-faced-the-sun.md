@@ -32,7 +32,7 @@ The distinction matters again with the red-light panel sold as indoor sunshine. 
 <div class="figure-scroll" style="--plate-width: 660px" role="group" tabindex="0" aria-labelledby="oil-objects-title">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 238" role="img" aria-labelledby="oil-objects-title oil-objects-desc">
 <title id="oil-objects-title">Three objects, three different jobs</title>
-<desc id="oil-objects-desc">A curved Greek scraper lifts oil away. A Roman window admits winter light. A brown stain in the outer layer of skin shows where a sunless tanner acts.</desc>
+<desc id="oil-objects-desc">A curved scraper, a window with diagonal rays and a brown stain on a strip.</desc>
 <rect width="660" height="238" fill="var(--brand-paper)"/>
 <g stroke="var(--pigment-1)" fill="none"><path d="M220 24v184m220-184v184"/></g>
 <g stroke="var(--pigment-4)" stroke-width="4" stroke-linejoin="round" fill="none">
@@ -47,7 +47,7 @@ The distinction matters again with the red-light panel sold as indoor sunshine. 
 <g fill="var(--brand-soft)" text-anchor="middle" style="font-family:var(--font-body)" font-size="16"><text x="110" y="190">Oil comes off</text><text x="330" y="190">Light comes in</text><text x="550" y="190">Surface turns brown</text></g>
 </svg>
 </div>
-<figcaption>What each object actually does. None measures how much ultraviolet reaches the skin.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The scraper removes oil, the window admits light and the stain colours the surface.</strong>None measures ultraviolet exposure.</figcaption>
 </figure>
 
 ## The tan line on the billboard

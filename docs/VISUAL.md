@@ -34,3 +34,11 @@ The caption names and links the source document, identifies the observed detail 
 ## Publication mark
 
 Daybook pairs a sun disc with two open pages. Together they also draw a reader. Use the shared silhouette from [daybook.ts](../src/lib/daybook.ts) beside the Spectral masthead and in the share-card signature. The browser and app icons use paper on ink. Keep the central fold open at tab size and both page tips inside the safe circle on maskable surfaces.
+
+## Figure captions
+
+1. **Kicker.** Use “Interpretive illustration” for a schematic, “Record illustration” for an object drawn from a document, or “Evidence figure” for published observations and data.
+2. **Claim.** Write one sentence in plain nouns naming what the plate shows. Give a measured result its unit and population.
+3. **Limit.** Add one sentence when the material could invite a stronger inference than the evidence supports. A mechanism needs a boundary on clinical inference. A dated catalogue of papers can stand alone.
+
+Keep source lines and links below the claim and limit. Alt text and SVG descriptions describe visible objects, labels and spatial relationships. Put interpretation in the caption. Use EditorialFigure in Astro and the matching figure-label and figure-claim elements in Markdown.

@@ -22,7 +22,7 @@ The FDA application for **dersimelagon** covers two rare diseases in which sunli
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="dst">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-labelledby="dst dsd">
 <title id="dst">What dersimelagon has cleared, and what it has not</title>
-<desc id="dsd">Three rungs. The oral pill exists and is under FDA review. The label, if it comes, is for two rare light-pain diseases. The cosmetic-tan rung is empty.</desc>
+<desc id="dsd">Three boxes for the pill, EPP and XLP, and cosmetic tanning.</desc>
 <rect x="0" y="0" width="780" height="300" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="284" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">Three rungs. Two occupied.</text>
@@ -44,7 +44,7 @@ The FDA application for **dersimelagon** covers two rare diseases in which sunli
 <text x="630" y="214" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">no cosmetic application</text>
 </svg>
 </div>
-<figcaption>The pill and its proposed indication occupy two rungs. The cosmetic rung is empty.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The application for oral dersimelagon concerns EPP and XLP.</strong>It provides no indication for cosmetic tanning.</figcaption>
 </figure>
 
 ## What is actually in front of the FDA

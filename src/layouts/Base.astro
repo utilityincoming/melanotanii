@@ -1,6 +1,6 @@
 ---
 import '../styles/editorial.css';
-import { palette, visualProperties } from '../data/visual';
+import { palette, tones, visualProperties } from '../data/visual';
 import Analytics from '@vercel/analytics/astro';
 import { daybookPath } from '../lib/daybook';
 import { publication, tagline, organizationLd, websiteLd } from '../data/brand';
@@ -46,7 +46,7 @@ const siteLd = websiteLd(Astro.site);
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content={palette.paper} media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#191823" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content={tones.darkPaper} media="(prefers-color-scheme: dark)" />
   <!-- Open Graph / social share -->
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />

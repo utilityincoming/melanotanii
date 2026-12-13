@@ -7,11 +7,32 @@ export const palette = {
   approval: '#2f6256',
 } as const;
 
+export const tones = {
+  surface: '#fff',
+  raised: '#efeae2',
+  line: '#d1c9be',
+  figureRule: '#dcd5cc',
+  darkPaper: '#191823',
+  darkSurface: '#232230',
+  darkRaised: '#2d2b3b',
+  darkInk: '#f6f1e8',
+  darkSoft: '#c4bcc8',
+  darkLine: '#474352',
+  darkMission: '#c4bafa',
+  darkMarket: '#f2a98c',
+  darkApproval: '#9bd4c1',
+} as const;
+
 export const pigments = ['#F3DCC8', '#E4B98F', '#C08A5A', '#8A5A34', '#55351D', '#241A12'] as const;
 
-export const typefaces = { display: "'Spectral', Georgia, serif", body: "'Archivo', system-ui, sans-serif" } as const;
+export const families = { display: 'Spectral', body: 'Archivo', alpha: 'SerifAlpha' } as const;
+export const typefaces = {
+  display: `'${families.display}', Georgia, serif`,
+  body: `'${families.body}', system-ui, sans-serif`,
+} as const;
 
 export const visualProperties = [
+  ...Object.entries(tones).map(([name, value]) => `--tone-${name}:${value}`),
   ...Object.entries(typefaces).map(([name, value]) => `--font-${name}:${value}`),
   ...Object.entries(palette).map(([name, value]) => `--brand-${name}:${value}`),
   ...pigments.map((value, index) => `--pigment-${index + 1}:${value}`),

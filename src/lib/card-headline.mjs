@@ -1,12 +1,7 @@
-// Reserve the last character for an ellipsis and keep only complete words.
+// The limit includes the ellipsis. Keep the last complete word that fits.
 export function cardHeadline(title, limit = 115) {
-  if (title.length < limit) return title;
-  const words = title.match(/\S+/gu) ?? [];
-  let visible = '';
-  for (const word of words) {
-    const next = visible ? visible + ' ' + word : word;
-    if (next.length >= limit) break;
-    visible = next;
-  }
-  return visible + '…';
+  const text = title.trim().replace(/\s+/gu, ' ');
+  if (text.length <= limit) return text;
+  const boundary = text.lastIndexOf(' ', limit - 1);
+  return boundary < 0 ? '…' : text.slice(0, boundary) + '…';
 }

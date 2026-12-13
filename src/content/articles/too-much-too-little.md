@@ -77,7 +77,7 @@ occupies the lock so the hormone cannot. The dial has two hands.
 <div class="figure-scroll" style="--plate-width: 820px" role="group" tabindex="0" aria-labelledby="tmt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 280" role="img" aria-labelledby="tmt tmd">
 <title id="tmt">The melanocortin dial: accelerator, brake, and the stuck positions</title>
-<desc id="tmd">A horizontal dial. The left end is labelled POMC deficiency: no α-MSH, pale skin and red hair. The centre is labelled tuned: local α-MSH opposed by agouti signalling protein. The right end is labelled Addison's: high ACTH, skin darkens. A note under the right end says a relentless agonist pushes past the tuned position and leaves the brake behind.</desc>
+<desc id="tmd">A horizontal dial places POMC deficiency and Addison’s disease on opposite sides of a central marker.</desc>
 <rect x="0" y="0" width="820" height="280" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="264" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="36" y="44" font-family="var(--font-display)" font-size="21" font-weight="600" fill="var(--brand-ink)">Stuck low, tuned, stuck high</text>
@@ -98,7 +98,7 @@ occupies the lock so the hormone cannot. The dial has two hands.
 <text x="410" y="252" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" fill="var(--brand-market)">A relentless agonist does not sit at the middle. It holds the right-hand position and ignores the brake.</text>
 </svg>
 </div>
-<figcaption>The natural experiments sit at the ends of a dial the body normally holds in the middle: α-MSH as the accelerator, agouti signalling protein as the brake. Both stuck positions are diseases.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The two diseases illustrate opposite extremes of melanocortin signalling.</strong>The dial gives no numerical measure of hormone levels.</figcaption>
 </figure>
 
 A gray-market compound built to be more agonist for longer throws that pair

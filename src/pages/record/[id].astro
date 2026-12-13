@@ -90,7 +90,10 @@ const breadcrumbLd = {
           <Picture src={entry.data.illustration.src} alt={entry.data.illustration.alt}
             formats={['avif', 'webp']} fallbackFormat="webp" widths={[360, 640, 1080]}
             sizes="(min-width: 44rem) 40rem, 90vw" width={1080} height={720} />
-          <a slot="note" href={entry.data.sourceUrl}>{entry.data.sourceLabel}</a>
+          <span slot="note">
+            {entry.data.illustration.limit && <>{entry.data.illustration.limit}<br /></>}
+            <a href={entry.data.sourceUrl}>{entry.data.sourceLabel}</a>
+          </span>
         </EditorialFigure>
       )}
       <div class="prose entry-body">

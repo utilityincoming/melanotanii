@@ -85,7 +85,7 @@ an accident of history. Selectivity is what got them approved.
 <div class="figure-scroll" style="--plate-width: 820px" role="group" tabindex="0" aria-labelledby="wmt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" role="img" aria-labelledby="wmt wmd">
 <title id="wmt">Three approved melanocortin drugs versus the wellness-menu vial</title>
-<desc id="wmd">Three cards show the approved melanocortin medicines — afamelanotide (Scenesse), bremelanotide (Vyleesi), and setmelanotide (Imcivree) — each targeting one receptor selectively, approved for one narrow indication, and carrying mandated monitoring. A contrasting band below shows the wellness-menu Melanotan II vial: non-selective across all five receptor families, approved nowhere, and with no dermatologist in the loop. The point: selectivity and monitoring are what got the real drugs approved, and the vial has neither.</desc>
+<desc id="wmd">Three medicine panels sit above a separate row for the wellness-menu vial.</desc>
 <rect x="0" y="0" width="820" height="460" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="444" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="36" y="44" font-family="var(--font-display)" font-size="21" font-weight="600" fill="var(--brand-ink)">Three real melanocortin drugs. And the one on the menu.</text>
@@ -98,9 +98,9 @@ an accident of history. Selectivity is what got them approved.
 <line x1="54" y1="132" x2="256" y2="132" stroke="var(--pigment-1)"/>
 <text x="54" y="150" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">TARGET</text>
 <text x="54" y="165" font-family="var(--font-body)" font-size="11" fill="var(--brand-ink)">MC1R-selective</text>
-<text x="54" y="187" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">APPROVED FOR</text>
-<text x="54" y="202" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">A rare light-pain disease</text>
-<text x="54" y="215" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">(EPP) &#183; EU 2014, FDA 2019</text>
+<text x="54" y="183" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">APPROVED FOR</text>
+<text x="54" y="200" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">A rare light-pain disease</text>
+<text x="54" y="218" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">(EPP) &#183; EU 2014, FDA 2019</text>
 <rect x="48" y="228" width="214" height="30" rx="5" fill="var(--pigment-4)" fill-opacity="0.10"/>
 <path d="M60 243 l4 5 l9 -12" fill="none" stroke="var(--pigment-4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="80" y="247" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-soft)">Baseline + periodic skin exams</text>
@@ -112,9 +112,9 @@ an accident of history. Selectivity is what got them approved.
 <line x1="308" y1="132" x2="510" y2="132" stroke="var(--pigment-1)"/>
 <text x="308" y="150" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">TARGET</text>
 <text x="308" y="165" font-family="var(--font-body)" font-size="11" fill="var(--brand-ink)">MC4R &#183; sexual desire</text>
-<text x="308" y="187" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">APPROVED FOR</text>
-<text x="308" y="202" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">Low desire in premenopausal</text>
-<text x="308" y="215" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">women (HSDD) &#183; FDA 2019</text>
+<text x="308" y="183" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">APPROVED FOR</text>
+<text x="308" y="200" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">Low desire in premenopausal</text>
+<text x="308" y="218" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">women (HSDD) &#183; FDA 2019</text>
 <rect x="302" y="228" width="214" height="30" rx="5" fill="var(--pigment-4)" fill-opacity="0.10"/>
 <path d="M314 243 l4 5 l9 -12" fill="none" stroke="var(--pigment-4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="334" y="247" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-soft)">684 patients watched for pigment</text>
@@ -126,9 +126,9 @@ an accident of history. Selectivity is what got them approved.
 <line x1="562" y1="132" x2="764" y2="132" stroke="var(--pigment-1)"/>
 <text x="562" y="150" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">TARGET</text>
 <text x="562" y="165" font-family="var(--font-body)" font-size="11" fill="var(--brand-ink)">MC4R &#183; 20&#215; over MC1R</text>
-<text x="562" y="187" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">APPROVED FOR</text>
-<text x="562" y="202" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">Three ultra-rare obesity</text>
-<text x="562" y="215" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">genes &#183; FDA 2020</text>
+<text x="562" y="183" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="0.5" fill="var(--brand-soft)">APPROVED FOR</text>
+<text x="562" y="200" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">Three ultra-rare obesity</text>
+<text x="562" y="218" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-ink)">genes &#183; FDA 2020</text>
 <rect x="556" y="228" width="214" height="30" rx="5" fill="var(--pigment-4)" fill-opacity="0.10"/>
 <path d="M568 243 l4 5 l9 -12" fill="none" stroke="var(--pigment-4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="588" y="247" font-family="var(--font-body)" font-size="10.5" fill="var(--brand-soft)">Mandated derm surveillance</text>
@@ -153,7 +153,7 @@ an accident of history. Selectivity is what got them approved.
 <text x="410" y="428" text-anchor="middle" font-family="var(--font-display)" font-size="14" font-weight="600" fill="var(--brand-ink)">Selectivity and monitoring are what got the real drugs approved. The vial keeps the claim and drops both.</text>
 </svg>
 </div>
-<figcaption>The melanocortin target has three approved medicines &mdash; each one selective, narrowly indicated, and sold with mandated surveillance. The wellness-menu vial borrows their vocabulary while supplying none of the selectivity, none of the approval, and none of the monitoring that made them drugs.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">Three approved melanocortin medicines have specific indications and surveillance requirements.</strong>Their approvals do not cover the gray-market vial.</figcaption>
 </figure>
 
 ## What approval actually buys

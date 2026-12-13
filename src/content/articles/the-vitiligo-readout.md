@@ -68,7 +68,7 @@ depends entirely on this result and the one after it.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="tvit">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" aria-labelledby="tvit dvit">
 <title id="tvit">One pigment pathway, three different questions</title>
-<desc id="dvit">Three columns. Left: can the drug repigment skin lost to vitiligo? — the T-VASI50 endpoint CUV105 actually measures, in diagnosed patients. Middle: can it prevent sun damage? — no endpoint, no trial, the general public. Right: can it tan healthy skin cosmetically? — never a clinical endpoint, the gray market's customers. A result on the left answers only the left.</desc>
+<desc id="dvit">Three columns show the T-VASI50 repigmentation endpoint, sun damage and cosmetic tanning.</desc>
 <rect x="0" y="0" width="780" height="430" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="414" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="44" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">One pathway, three different questions</text>
@@ -113,7 +113,7 @@ depends entirely on this result and the one after it.
 <text x="40" y="402" font-family="var(--font-body)" font-size="11.5" font-style="italic" fill="var(--brand-soft)">A result in the left column is not an answer to the middle or the right one.</text>
 </svg>
 </div>
-<figcaption>CUV105 measures repigmentation of diseased skin. That is a different question from sun-damage prevention, and a different question again from cosmetic tanning — which was never a clinical endpoint anywhere.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">CUV105 measures repigmentation in vitiligo.</strong>The endpoint answers neither the prevention question nor the cosmetic one.</figcaption>
 </figure>
 
 [[READOUT: on ship, state the actual result here — whether the T-VASI50 primary

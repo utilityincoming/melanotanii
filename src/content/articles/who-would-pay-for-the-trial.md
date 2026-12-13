@@ -32,7 +32,7 @@ needed one. An approved general-public agonist cannot exist without one.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="ts1">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="ts1 ds1">
 <title id="ts1">The molecule and the checkbook</title>
-<desc id="ds1">Two non-overlapping boxes: Clinuvel has the approved photoprotective and a rare-disease P&amp;L; GLP-1 sponsors have outcomes-trial budgets. The general-public sun drug sits in the gap. A third empty chair is public prevention funding.</desc>
+<desc id="ds1">Two boxes labelled Clinuvel and GLP-1 companies flank a trial funding gap.</desc>
 <rect x="0" y="0" width="780" height="400" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="384" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="22" font-weight="600" fill="var(--brand-ink)">The molecule and the checkbook</text>
@@ -61,7 +61,7 @@ needed one. An approved general-public agonist cannot exist without one.
 <text x="390" y="370" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-soft)">The empty chair is also an answer.</text>
 </svg>
 </div>
-<figcaption>Two balance sheets, no overlap. The company that owns the approved photoprotective peptide cannot fund a general-public outcomes trial. The companies that can fund one do not own the peptide. Public prevention money has done this job before, for other drugs. Not this one.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The two balance sheets separate ownership of the peptide from the resources for a prevention trial.</strong>The comparison cannot predict a public funding decision.</figcaption>
 </figure>
 
 ## The incumbent already answered

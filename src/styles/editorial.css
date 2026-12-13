@@ -2,18 +2,18 @@
 :root {
   color-scheme: light dark;
   --paper: var(--brand-paper);
-  --surface: #fff;
-  --surface-raised: #efeae2;
+  --surface: var(--tone-surface);
+  --surface-raised: var(--tone-raised);
   --ink: var(--brand-ink);
   --ink-soft: var(--brand-soft);
   --body: var(--ink-soft);
-  --line: #d1c9be;
+  --line: var(--tone-line);
   --uv: var(--brand-mission);
   --strand-mission: var(--uv);
   --caution: var(--brand-market);
   --approved: var(--brand-approval);
   --figure-paper: var(--brand-paper);
-  --figure-rule: #dcd5cc;
+  --figure-rule: var(--tone-figureRule);
   --pigment-scale: linear-gradient(90deg, var(--pigment-1), var(--pigment-2), var(--pigment-3), var(--pigment-4), var(--pigment-5), var(--pigment-6));
   --space-section: clamp(2.25rem, 5vw, 4.5rem);
   --gutter: clamp(1rem, 3.5vw, 2.75rem);
@@ -24,15 +24,15 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #191823;
-    --surface: #232230;
-    --surface-raised: #2d2b3b;
-    --ink: #f6f1e8;
-    --ink-soft: #c4bcc8;
-    --line: #474352;
-    --uv: #c4bafa;
-    --caution: #f2a98c;
-    --approved: #9bd4c1;
+    --paper: var(--tone-darkPaper);
+    --surface: var(--tone-darkSurface);
+    --surface-raised: var(--tone-darkRaised);
+    --ink: var(--tone-darkInk);
+    --ink-soft: var(--tone-darkSoft);
+    --line: var(--tone-darkLine);
+    --uv: var(--tone-darkMission);
+    --caution: var(--tone-darkMarket);
+    --approved: var(--tone-darkApproval);
   }
 }
 
@@ -240,19 +240,12 @@ h1, h2, h3 {
 
 .editorial-figure { min-width: 0; margin: 0; }
 .editorial-figure figcaption { display: grid; gap: .25rem; }
-.editorial-figure figcaption strong { color: var(--ink); font: 600 1.08rem/1.4 var(--font-display); }
+.figure-claim { display: block; color: var(--ink); font: 600 1.08rem/1.4 var(--font-display); }
 .figure-label, .status-tag {
   width: fit-content; font: 600 var(--metadata-size)/1.45 var(--font-body);
   color: var(--ink-soft);
 }
 .figure-label { letter-spacing: .08em; text-transform: uppercase; }
 .status-tag { display: inline-block; padding: .2em .55em; border: 1px solid currentColor; border-radius: .2rem; color: var(--accent, var(--ink-soft)); }
-/* Markdown articles retain their authored captions and source links. */
-.article-body { counter-reset: plate; }
-.article-body figure { counter-increment: plate; }
-.article-body figcaption::before {
-  content: "Figure " counter(plate, decimal-leading-zero);
-  display: block; margin-bottom: .3rem;
-  font: 600 var(--metadata-size)/1.45 var(--font-body);
-  letter-spacing: .08em; text-transform: uppercase;
-}
+.prose figcaption .figure-label { display: block; margin-bottom: .35rem; }
+.prose figcaption .figure-claim { margin-bottom: .25rem; }

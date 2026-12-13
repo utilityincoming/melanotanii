@@ -164,7 +164,7 @@ research into the present tense of fact. What remains is the caption.
 <div class="figure-scroll" style="--plate-width: 820px" role="group" tabindex="0" aria-labelledby="pct">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 484" role="img" aria-labelledby="pct pcd">
 <title id="pct">How a qualified finding becomes a skin-cancer prevention caption</title>
-<desc id="pcd">A three-stage diagram. At the top, the careful 2024 Böhm review finding: melanocortin photoprotection may reduce melanoma risk but does not prevent melanoma, shown only in the lab and never tested in people for this purpose — with those four qualifiers highlighted. In the middle, the four qualifiers are struck out. At the bottom, once the hedges are deleted and the tense shifted from research to fact, what remains is the caption: Melanotan prevents skin cancer.</desc>
+<desc id="pcd">Three panels connect a review excerpt, highlighted qualifiers and a promotional claim.</desc>
 <rect x="0" y="0" width="820" height="484" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="468" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="36" y="44" font-family="var(--font-display)" font-size="21" font-weight="600" fill="var(--brand-ink)">How a qualified finding becomes a caption</text>
@@ -205,7 +205,7 @@ research into the present tense of fact. What remains is the caption.
 <text x="36" y="470" font-family="var(--font-body)" font-size="10" font-style="italic" fill="var(--brand-soft)">Every deleted phrase is a real finding of the literature. The caption keeps none of them.</text>
 </svg>
 </div>
-<figcaption>The prevention claim is the 2024 evidence with its qualifiers stripped and its tense changed. Each hedge the caption drops &mdash; <em>may reduce</em>, <em>does not prevent</em>, <em>only in the lab</em>, <em>never tested in people</em> &mdash; is the part that was actually established.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The 2024 review loses essential qualifications in the prevention claim.</strong>The distinctions are <em>may reduce</em>, <em>does not prevent</em>, <em>only in the lab</em> and <em>never tested in people</em>.</figcaption>
 </figure>
 
 A legitimate photoprotective agonist remains the open question this

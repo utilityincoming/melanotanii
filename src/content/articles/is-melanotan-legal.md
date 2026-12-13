@@ -39,7 +39,7 @@ prohibited-substance listing would.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="lgtt">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-labelledby="lgtt lgtd">
 <title id="lgtt">The status by jurisdiction</title>
-<desc id="lgtd">Five jurisdictions. Selling is illegal in all five. Australia lists melanotan prescription-only with no approved product; possession is treated inconsistently everywhere. Approved nowhere.</desc>
+<desc id="lgtd">Five jurisdiction rows compare restrictions on sale and supply.</desc>
 <rect x="0" y="0" width="780" height="300" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="284" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="44" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">Approved nowhere. Illegal to sell everywhere.</text>
@@ -54,7 +54,7 @@ prohibited-substance listing would.
 <text x="40" y="276" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-market)">EU · CANADA · DENMARK — not authorised. Where it is sold, it is sold outside the law.</text>
 </svg>
 </div>
-<figcaption>Jurisdiction changes the verb, not the verdict. The map and the full dated file live on the <a href="/regulatory">regulatory tracker</a>.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">The five jurisdictions use different legal instruments to restrict sales.</strong>The map and the full dated file live on the <a href="/regulatory">regulatory tracker</a>.</figcaption>
 </figure>
 
 ## The one approved exception — and why it isn't one

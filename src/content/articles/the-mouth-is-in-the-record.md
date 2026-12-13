@@ -87,7 +87,7 @@ cannot turn the appearance of a particular patch into an answer for you.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="mouthtimeline">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" role="img" aria-labelledby="mouthtimeline mouthdesc">
 <title id="mouthtimeline">A three-month oral-pigmentation follow-up after Melanotan II</title>
-<desc id="mouthdesc">A case-report timeline: brown pigmentation of the gums and inner cheeks was documented during use. The cheeks had started improving after 28 days without it. Three months after stopping, the gums were reduced but still pigmented. One patient's course does not predict anyone else's.</desc>
+<desc id="mouthdesc">Three points mark pigmentation during use, improving cheek colour after 28 days and residual gum colour after three months.</desc>
 <rect x="0" y="0" width="780" height="340" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="324" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="48" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">The colour did not leave on the drug's schedule</text>
@@ -108,7 +108,7 @@ cannot turn the appearance of a particular patch into an answer for you.
 <text x="40" y="294" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">One patient with prior gum pigment, tobacco use and sunbed exposure. Clinical course is individual.</text>
 </svg>
 </div>
-<figcaption>A case report, not a clearance calendar. The patient stopped during the reported follow-up; nobody should use these dates to defer a dental or medical review.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">The case report tracks gum and cheek pigmentation after the patient stopped using Melanotan II.</strong>One patient’s course cannot set a waiting period for dental or medical review.</figcaption>
 </figure>
 
 ## The colour can outlast the container

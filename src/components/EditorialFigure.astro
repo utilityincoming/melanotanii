@@ -1,6 +1,6 @@
 ---
 interface Props {
-  label: string;
+  label: 'Interpretive illustration' | 'Record illustration' | 'Evidence figure';
   description: string;
 }
 const { label, description } = Astro.props;
@@ -9,7 +9,7 @@ const { label, description } = Astro.props;
   <slot />
   <figcaption>
     <span class="figure-label">{label}</span>
-    <strong>{description}</strong>
-    <span class="figure-note"><slot name="note" /></span>
+    <strong class="figure-claim">{description}</strong>
+    {Astro.slots.has('note') && <span class="figure-note"><slot name="note" /></span>}
   </figcaption>
 </figure>

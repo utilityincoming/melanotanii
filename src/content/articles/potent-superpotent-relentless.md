@@ -68,7 +68,7 @@ a ring so the shape cannot unfold.
 <div class="figure-scroll" style="--plate-width: 820px" role="group" tabindex="0" aria-labelledby="pst">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" role="img" aria-labelledby="pst psd">
 <title id="pst">Three levers, and the one a real drug still needs</title>
-<desc id="psd">Three stacked bars labelled potency, super-potency, and duration, each filled, and a fourth bar labelled selectivity left empty. The point is that Melanotan II turns up the first three and does not supply the fourth.</desc>
+<desc id="psd">Three filled bands above an outlined band for selectivity.</desc>
 <rect x="0" y="0" width="820" height="300" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="284" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="36" y="44" font-family="var(--font-display)" font-size="21" font-weight="600" fill="var(--brand-ink)">What “strong” actually separates into</text>
@@ -87,7 +87,7 @@ a ring so the shape cannot unfold.
 <text x="216" y="248" font-family="var(--font-body)" font-size="12" fill="var(--brand-market)">not supplied — MC1R and the other four receptors alike</text>
 </svg>
 </div>
-<figcaption>Potency, super-potency, and duration are three different claims. Melanotan II was built to maximise them. Selectivity — hitting the pigment receptor and not the others — is the property it does not have.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The three filled rows distinguish potency, super-potency and duration.</strong>Their lengths convey no measured effect size or receptor selectivity.</figcaption>
 </figure>
 
 Read the 26-times figure as what it is: one assay, one paper, amphibian and

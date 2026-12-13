@@ -83,7 +83,7 @@ spreadsheet can be neat. The product can still be wrong.
 <figure class="comparison-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 211" role="img" aria-labelledby="whats-in-the-vial-title whats-in-the-vial-desc">
 <title id="whats-in-the-vial-title">What the assay can establish</title>
-<desc id="whats-in-the-vial-desc">Two columns labelled Question and Evidence needed. Identity and purity paired with An assay of the sample. Sterility paired with Evidence of sterile manufacture. Strength paired with Measured content of the vial.</desc>
+<desc id="whats-in-the-vial-desc">Three rows pair purity, sterility and strength with different tests.</desc>
 <text x="12" y="32" font-family="var(--font-display)" font-size="22" fill="var(--brand-ink)">What the assay can establish</text>
 <g font-family="var(--font-body)" fill="var(--brand-ink)">
 <g font-size="14" fill="var(--brand-mission)"><text x="12" y="62">Question</text><text x="185" y="62">Evidence needed</text></g>
@@ -91,7 +91,7 @@ spreadsheet can be neat. The product can still be wrong.
 <path d="M12 116H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="141">Sterility</text><text x="185" y="141">Evidence of sterile manufacture</text></g>
 <path d="M12 158H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="183">Strength</text><text x="185" y="183">Measured content of the vial</text></g>
 </g></svg>
-<figcaption>A purity result on the submitted sample answers only the first question.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">A purity assay answers the first of three questions about a vial.</strong>Sterility and strength require separate evidence.</figcaption>
 </figure>
 
 ## Why this is the trump card

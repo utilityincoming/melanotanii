@@ -44,6 +44,7 @@ const records = defineCollection({
       src: image(),
       alt: z.string(),
       caption: z.string(),
+      limit: z.string().optional(),
     }).optional(),
     title: z.string(),
     // Human date phrasing ("by end of February 2027"); eventDate drives sorting.

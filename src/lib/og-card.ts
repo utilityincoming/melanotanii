@@ -49,8 +49,6 @@ const fonts: Font[] = [
 const headlineWidth = 1006;
 const headlineHeight = 300;
 
-// Measure a column of natural-width words in one Satori pass. A pair of
-// reference glyphs preserves the space that Satori trims in isolation.
 async function packLines(words: string[], size: number) {
   const style = {
     fontFamily: families.display, fontSize: size, fontWeight: 600,
@@ -74,36 +72,54 @@ async function packLines(words: string[], size: number) {
     });
     return boxes;
   }
-  // Read Spectral's natural line box before applying any height overrides.
-  const boxes = await measure(['M', 'M M', ...words]);
-  const lineHeight = Math.ceil(boxes[0].height) + 6;
-  const rowStyle = { ...style, height: lineHeight, lineHeight: `${lineHeight}px` };
-  const widths = boxes.map(box => box.width);
-  const space = widths[1] - 2 * widths[0];
-  const lines: string[] = [];
-  let used = 0;
-  let count = 0;
-  for (const [index, word] of words.entries()) {
-    const width = widths[index + 2];
-    if (width > headlineWidth) return;
-    let candidate = used + space + width;
-    // Satori rounds each box to pixels. Check a close call as one line
-    // so accumulated rounding cannot move a word across the measure.
-    if (count && Math.abs(candidate - headlineWidth) <= 3 * count) {
-      candidate = (await measure([lines[lines.length - 1] + ' ' + word]))[0].width;
-    }
-    if (!count || candidate > headlineWidth) {
-      count = 1;
-      lines.push(word);
-      used = width;
-    } else {
-      lines[lines.length - 1] += ' ' + word;
-      used = candidate;
-      count++;
+  // Measure complete phrases together so kerning and rounding match the PNG.
+  const phrases: { start: number; end: number; text: string }[] = [];
+  for (let start = 0; start < words.length; start++) {
+    for (let end = start + 1; end <= words.length; end++) {
+      phrases.push({ start, end, text: words.slice(start, end).join(' ') });
     }
   }
+  const boxes = await measure(phrases.map(phrase => phrase.text));
+  const lineHeight = Math.ceil(boxes[0].height) + 6;
+  const rowStyle = { ...style, height: lineHeight, lineHeight: `${lineHeight}px` };
+
+  // Prefer keeping a numbered name or a quantity and its unit together.
+  // These are soft penalties, so they never force another line or smaller type.
+  function breakCost(end: number) {
+    if (end === words.length) return 0;
+    const last = words[end - 1];
+    const next = words[end];
+    const numberedName = /^[A-Z]/.test(last) && /^(?:I{1,3}|\d+)\b/.test(next);
+    const quantity = /\d$/.test(last) && /^(?:mg|g|ml)\b/i.test(next);
+    if (numberedName || quantity || /^[—–]$/.test(next)) return headlineWidth ** 2;
+    // Allow roughly three em of extra space to avoid dangling short words.
+    if (/^(?:a|an|the|its|your|their|and|or)$/i.test(last)) return (3 * size) ** 2;
+    return 0;
+  }
+
+  // Each prefix keeps its shortest layout. Within that line count, avoid
+  // single-word endings, then minimise the sum of squared unused widths.
+  type Layout = { lines: string[]; orphan: boolean; cost: number };
+  const best: (Layout | undefined)[] = [{ lines: [], orphan: false, cost: 0 }];
+  for (const [i, { start, end, text }] of phrases.entries()) {
+    const prefix = best[start];
+    const width = boxes[i].width;
+    if (!prefix || width > headlineWidth) continue;
+    const count = prefix.lines.length + 1;
+    if (count * lineHeight > headlineHeight) continue;
+    const orphan = end === words.length && start > 0 && end === start + 1;
+    const cost = prefix.cost + (headlineWidth - width) ** 2 + breakCost(end);
+    const current = best[end];
+    if (current && current.lines.length < count) continue;
+    if (current && current.lines.length === count) {
+      if (orphan && !current.orphan) continue;
+      if (orphan === current.orphan && cost >= current.cost) continue;
+    }
+    best[end] = { lines: [...prefix.lines, text], orphan, cost };
+  }
+  const lines = best[words.length]?.lines;
+  if (!lines) return;
   const height = lines.length * lineHeight;
-  if (height > headlineHeight) return;
   return {
     type: 'div',
     props: {

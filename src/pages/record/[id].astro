@@ -82,7 +82,7 @@ const breadcrumbLd = {
       </p>
       <h1>{entry.data.title}</h1>
       <p class="meta-line">
-        <strong>{entry.data.when}</strong> &middot; {entry.data.authority}
+        <strong>{entry.data.when}</strong>{'\u00a0· '}{entry.data.authority}
       </p>
 
       {entry.data.illustration && (

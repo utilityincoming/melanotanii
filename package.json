@@ -15,16 +15,25 @@
     "voice:check": "node scripts/voice-lint.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "@astrojs/vercel": "^11.0.22",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/vercel": "^12.0.1",
     "@resvg/resvg-js": "^2.6.2",
     "@vercel/analytics": "^2.0.1",
-    "astro": "^7.4.13",
-    "satori": "^0.63.2"
+    "astro": "^7.5.1",
+    "satori": "^0.65.0"
   },
   "overrides": {
-    "fflate": "0.7.5"
+    "fflate": "0.7.5",
+    "@vercel/routing-utils": {
+      "path-to-regexp": "6.3.0"
+    },
+    "svgo": {
+      "css-what": "8.1.0"
+    },
+    "@mapbox/node-pre-gyp": {
+      "tar": "8.1.8"
+    }
   },
   "devDependencies": {
     "github-slugger": "^2.0.0",

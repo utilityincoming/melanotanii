@@ -1,6 +1,8 @@
 # Article figures
 
-52 article sources, including the unpublished vitiligo draft. Sizes are SVG text in CSS pixels at 390px viewport width and 1×, rounded to one decimal. Wide plates scroll inside the figure. Multiple figures are listed in reading order.
+Of 51 published articles, 40 contain 41 figures and 11 are text only. *The mole raid* has two figures. The unpublished vitiligo draft adds one article and one figure, bringing the source inventory to 52 articles and 42 figures.
+
+Each title links to its source. A zero marks a text-only article. Label sizes are SVG text in CSS pixels at a 390 px viewport and 1×, rounded to one decimal. Wide plates scroll inside the figure. Multiple figures are listed in reading order.
 
 | Article | Figures | What the figure shows | Label sizes (px) |
 | --- | ---: | --- | --- |
@@ -32,7 +34,7 @@
 | [The influencer era: how the Barbie drug got re-sold](../src/content/articles/the-influencer-era.md) | 1 | In the UK, sellers describe Melanotan II as a cosmetic to exploit the gap between medicines law and cosmetics law. | 10.5, 11, 12, 13, 15, 16, 23 |
 | [The misnamed hormone: what α-MSH actually is](../src/content/articles/the-misnamed-hormone.md) | 1 | Skin cells release α-MSH locally and the signal clears within minutes. | 10, 10.5, 11, 12, 12.5, 13, 16, 21 |
 | [The mole problem: what dermatologists actually fear about Melanotan II](../src/content/articles/the-mole-problem.md) | 1 | A changing mole is harder to distinguish when surrounding moles also darken. | 11, 13, 23 |
-| [The mole raid: every published melanotan mole case, read in order](../src/content/articles/the-mole-raid.md) | 2 | Thirty years of research include the 1996 pilot and fourteen reports and commentaries from 2009–2026. / All four surveillance tools depend on comparing moles against a relatively stable background. | 10, 12.5, 22 / 10, 10.5, 12.5, 22 |
+| [The mole raid: every published melanotan mole case, read in order](../src/content/articles/the-mole-raid.md) | 2 | Timeline of the 1996 pilot and fourteen reports and commentaries from 2009–2026. / Comparison of four surveillance tools that rely on a stable background. | 10, 12.5, 22 / 10, 10.5, 12.5, 22 |
 | [When the tan reaches your mouth: the side effect no mirror warned you about](../src/content/articles/the-mouth-is-in-the-record.md) | 1 | The case report tracks gum and cheek pigmentation after the patient stopped using Melanotan II. | 12, 13, 23 |
 | [The nasal-spray myth: an unmeasured dose](../src/content/articles/the-nasal-spray-myth.md) | 1 | The nasal route adds uncertainty about how much Melanotan II reaches the bloodstream. | 11.5, 12, 13, 23 |
 | [The natural fallacy: what your body actually does with α-MSH](../src/content/articles/the-natural-fallacy.md) | 1 | Of five features compared, only the parent hormone provides a natural template. | 10, 10.5, 11, 12, 12.5, 13, 21 |
@@ -40,12 +42,12 @@
 | [The class is moving: the melanocortin sun drugs actually in trials now](../src/content/articles/the-pipeline-right-now.md) | 0 | Text only | — |
 | [The prevention claim, misread: what the trials showed, what the captions say](../src/content/articles/the-prevention-claim-misread.md) | 1 | The 2024 review loses essential qualifications in the prevention claim. | 10, 11, 11.5, 12.5, 14.5, 21, 26 |
 | [The prevention-trial problem: why 'stops skin cancer' is so hard to prove](../src/content/articles/the-prevention-trial-problem.md) | 1 | Pain-free exposure, DNA damage and cancer incidence answer three separate questions. | 12.5, 19.6 |
-| [The dose on paper and the contents of the vial](../src/content/articles/the-protocol-illusion.md) | 1 | A regulated protocol depends on three checks that a gray-market guide cannot supply. | 10.5, 11.5, 12.5, 16, 21 |
+| [The dose on paper and the contents of the vial](../src/content/articles/the-protocol-illusion.md) | 1 | Compares safeguards, clinical requirements and gray-market claims in a three-column model of a contract. | 10.5, 11.5, 12.5, 16, 21 |
 | [The side-effect ledger: what Melanotan II is actually documented to do](../src/content/articles/the-side-effect-ledger.md) | 0 | Text only | — |
 | [The SPF tier list, ranked by how fast people betray them](../src/content/articles/the-spf-tier-list.md) | 1 | Holiday diaries recorded 2.6 hours of daily sunbathing with SPF 10 and 3.1 with SPF 30, with similar total sunscreen weight in both groups. | 13, 14.8, 20.8 |
 | [The tan without the sun: what a peptide short-circuits that UV does the hard way](../src/content/articles/the-tan-without-the-sun.md) | 1 | UV exposure activates the p53 damage response, while Melanotan II can reach MC1R directly. | 11, 12, 13, 15, 23 |
 | [The three doors: the U.S. regulatory map for a melanocortin sun drug](../src/content/articles/the-three-doors.md) | 1 | Of the three routes, FDA approval gives afamelanotide (SCENESSE) a reviewed indication. | 11, 11.5, 12, 13, 23 |
-| [The vitiligo readout: what CUV105 settles, and what it doesn't](../src/content/articles/the-vitiligo-readout.md) | 1 | CUV105 measures repigmentation in vitiligo. | 10, 10.5, 11.5, 13, 16, 23 |
+| [The vitiligo readout: what CUV105 settles, and what it doesn't](../src/content/articles/the-vitiligo-readout.md) **(draft)** | 1 | Separates the CUV105 repigmentation endpoint from sun damage and cosmetic tanning. | 10, 10.5, 11.5, 13, 16, 23 |
 | [The third rebrand: a gray-market tan on the wellness menu](../src/content/articles/the-wellness-menu.md) | 1 | Three approved melanocortin medicines have specific indications and surveillance requirements. | 10, 10.5, 11, 12.5, 14, 14.5, 21 |
 | [Too much, too little: what α-MSH does when the dial is stuck](../src/content/articles/too-much-too-little.md) | 1 | The two diseases illustrate opposite extremes of melanocortin signalling. | 12, 12.5, 21 |
 | [What a safe tanning drug would actually have to be](../src/content/articles/what-a-safe-tanning-drug-requires.md) | 0 | Text only | — |

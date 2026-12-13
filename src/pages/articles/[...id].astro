@@ -157,12 +157,12 @@ const faqLd = faq && faq.length > 0
       <h1>{article.data.title}</h1>
       <p class="meta">
         By <a class="byline" href="/about/">{publication}</a>
-        <span aria-hidden="true">&middot;</span>
+        <span aria-hidden="true">{'\u00a0· '}</span>
         Published {article.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
-        <span aria-hidden="true">&middot;</span>
-        {readingMinutes} min read
+        <span aria-hidden="true">{'\u00a0· '}</span>
+        {readingMinutes}&nbsp;min&nbsp;read
         {article.data.updatedDate && (
-          <> <span aria-hidden="true">&middot;</span> Updated {article.data.updatedDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</>
+          <><span aria-hidden="true">{'\u00a0· '}</span>Updated {article.data.updatedDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</>
         )}
       </p>
 

@@ -14,7 +14,7 @@ const dateLabel = date
 ---
 <article class="article-card" style={`--accent: ${accent}`}>
   {(strand || date) && <div class="metadata">
-    {strand && <span class="card-kicker">{strand}{date && <span aria-hidden="true"> · </span>}</span>}
+    {strand && <span class="card-kicker">{strand}{date && <span aria-hidden="true">{'\u00a0· '}</span>}</span>}
     {date && <time datetime={date.toISOString().slice(0, 10)}>{dateLabel}</time>}
   </div>}
   <h3><a href={href}>{title}</a></h3>

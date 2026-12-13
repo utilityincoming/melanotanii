@@ -77,7 +77,7 @@ For the older story the beach borrowed, see [the Greek scraper and the Roman sun
 </g>
 </svg>
 </div>
-<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">In the 1920s a tan shifted from a sign of outdoor labour to a sign of leisure.</strong></figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">In the 1920s a tan shifted from a sign of outdoor labour to a sign of leisure.</strong>The timeline cannot tell us how widely that preference spread.</figcaption>
 </figure>
 
 ## The decade it inverted

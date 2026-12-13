@@ -48,7 +48,7 @@ spelling, nothing else.
 <path d="M12 74H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="99">Melatonin</text><text x="185" y="99">MT1 and MT2</text></g>
 <path d="M12 116H388" stroke="var(--brand-soft)" opacity=".35"/><g font-size="14"><text x="12" y="141">Melanotan II</text><text x="185" y="141">MC1R through MC5R</text></g>
 </g></svg>
-<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">MT2 names a melatonin receptor, while MT-II refers to a peptide.</strong></figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">MT2 names a melatonin receptor, while MT-II refers to a peptide.</strong>The similar names tell us nothing about which receptors a molecule activates.</figcaption>
 </figure>
 
 ## The abbreviation trap

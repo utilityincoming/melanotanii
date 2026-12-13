@@ -124,7 +124,7 @@ exactly how it split in two.
 <text x="610" y="378" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--brand-soft)">illegal to sell for human use</text>
 </svg>
 </div>
-<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">Two licensed patent paths led to FDA approvals in 2019, while Melanotan II circulated without a licence.</strong>Patent numbers and dates appear above.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">Two licensed patent paths led to FDA approvals in 2019, while Melanotan II circulated without a licence.</strong>A patent alone grants no permission to market a medicine.</figcaption>
 </figure>
 
 ## The tan fork: a sunscreen idea becomes a rare-disease drug

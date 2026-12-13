@@ -37,8 +37,8 @@ Daybook pairs a sun disc with two open pages. Together they also draw a reader. 
 
 ## Figure captions
 
-1. **Kicker.** Use “Interpretive illustration” for a schematic, “Record illustration” for an object drawn from a document, or “Evidence figure” for published observations and data.
+1. **Kicker.** Use “Interpretive illustration” for a schematic, “Record illustration” for an object drawn from a document, or “Evidence figure” for published observations, data or a comparison of documented requirements.
 2. **Claim.** Write one sentence in plain nouns naming what the plate shows. Give a measured result its unit and population.
-3. **Limit.** Add one sentence when the material could invite a stronger inference than the evidence supports. A mechanism needs a boundary on clinical inference. A dated catalogue of papers can stand alone.
+3. **Limit.** Add one sentence when the material could invite a stronger inference than the evidence supports. A mechanism needs a boundary on clinical inference. For a comparison, state what the columns cannot measure. A dated catalogue of papers can stand alone. A source line gives provenance and cannot substitute for a needed limit.
 
 Keep source lines and links below the claim and limit. Alt text and SVG descriptions describe visible objects, labels and spatial relationships. Put interpretation in the caption. Use EditorialFigure in Astro and the matching figure-label and figure-claim elements in Markdown.

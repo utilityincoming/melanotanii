@@ -205,7 +205,7 @@ research into the present tense of fact. What remains is the caption.
 <text x="36" y="470" font-family="var(--font-body)" font-size="10" font-style="italic" fill="var(--brand-soft)">Every deleted phrase is a real finding of the literature. The caption keeps none of them.</text>
 </svg>
 </div>
-<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The 2024 review loses essential qualifications in the prevention claim.</strong>The distinctions are <em>may reduce</em>, <em>does not prevent</em>, <em>only in the lab</em> and <em>never tested in people</em>.</figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The 2024 review loses essential qualifications in the prevention claim.</strong>The phrases <em>may reduce</em>, <em>does not prevent</em>, <em>only in the lab</em> and <em>never tested in people</em> rule out a claim of proven prevention in humans.</figcaption>
 </figure>
 
 A legitimate photoprotective agonist remains the open question this

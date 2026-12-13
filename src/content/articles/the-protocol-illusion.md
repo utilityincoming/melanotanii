@@ -66,8 +66,8 @@ guess.
 <figure class="figure">
 <div class="figure-scroll" style="--plate-width: 820px" role="group" tabindex="0" aria-labelledby="pit">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 462" role="img" aria-labelledby="pit pid">
-<title id="pit">Why a gray-market dosing protocol cannot work</title>
-<desc id="pid">Three rows compare a verified label, measured pharmacology and a prescriber with a gray-market guide.</desc>
+<title id="pit">A three-column comparison of protocols and guides</title>
+<desc id="pid">Rows labelled “The label”, “The pharmacology” and “The prescriber” run beside columns of ticks and crosses.</desc>
 <rect x="0" y="0" width="820" height="462" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="804" height="446" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="36" y="44" font-family="var(--font-display)" font-size="21" font-weight="600" fill="var(--brand-ink)">A protocol is a contract with three parties</text>
@@ -116,7 +116,7 @@ guess.
 <text x="410" y="420" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" font-style="italic" fill="var(--brand-soft)">When a regulator tested five labelled bottles, the real content varied by more than double. &#8212; TGA, Aug 2026</text>
 </svg>
 </div>
-<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">A regulated protocol depends on three checks that a gray-market guide cannot supply.</strong>Copying the format establishes none of them.</figcaption>
+<figcaption><span class="figure-label">Evidence figure</span><strong class="figure-claim">The three columns identify each safeguard, what a clinical protocol requires and what a gray-market guide supplies in its place.</strong>The diagram models a contract and provides no measurement of vial contents or patient response.</figcaption>
 </figure>
 
 ## The label is a suggestion — measured, in milligrams

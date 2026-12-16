@@ -25,11 +25,11 @@ The [holiday diary chart](../src/content/articles/the-spf-tier-list.md) shows tw
 
 ## Illustration register
 
-Use the [homepage skin section and amber vial](../src/pages/index.astro) as the visual references. Draw the contours first. The outlines should distinguish the cells, glass and implant even before colour is added. Keep the ground light in both themes. Use thin washes of fill for pigment, material or shadow. Avoid stock imagery and photorealism.
+Use the [homepage frog and amber vial](../src/pages/index.astro) as the visual references. Draw the contours first. The outlines should distinguish each subject even before colour is added. Keep the ground light in both themes. Use thin washes of fill for pigment, material or shadow. Avoid stock imagery and photorealism.
 
 Commission a drawing when the reader needs to see an object or a spatial relationship. Use a chart for measured trial outcomes. For each new illustration, name and link the source document in the caption, including the relevant section when available. Describe the drawn objects, their positions and visible markings in the alt text.
 
-- **Interpretive illustration.** The skin section places pigment granules among cells. Its caption states the limit of that interpretation. The drawing cannot establish protection from UV damage.
+- **Interpretive illustration.** The frog faces a human profile across twelve years of research. The caption identifies the experiment and states why the result cannot establish sun protection in humans. The [companion studies](proposals/home-graphics.md#companion-illustrations) show how to pair a scene with a specific claim.
 - **Record illustration.** The vial caption links section 16 of the FDA’s 2019 Scenesse label. Draw only details supported by the document and disclose material omissions, as in the [TGA alert illustration](../src/content/records/2026-08-17-tga-dosing-alert.md).
 
 ## Publication mark

@@ -7,7 +7,7 @@ import { Picture } from 'astro:assets';
 import { serializeJsonLd } from '../../lib/json-ld';
 import Base from '../../layouts/Base.astro';
 import { authorLd, orgRef, recordRef } from '../../data/brand';
-import { titleMax, descriptionMin, descriptionMax } from '../../lib/seo-bounds.mjs';
+import { recordPageTitle, descriptionMin, descriptionMax } from '../../lib/seo-bounds.mjs';
 import { recordArticleResolver } from '../../lib/record-articles';
 import { strandLabel } from '../../data/clusters';
 import { jurisdictionLabel } from '../../data/jurisdictions';
@@ -24,8 +24,7 @@ const articles = await getCollection('articles', ({ data }) => !data.draft);
 const resolveRelated = recordArticleResolver(articles);
 const { relatedArticles, cardStrand } = resolveRelated(entry.data.related);
 
-const fullTitle = `${entry.data.title} — Tan Lines`;
-const pageTitle = fullTitle.length <= titleMax ? fullTitle : `${entry.data.title.slice(0, titleMax - 14).replace(/\s+\S*$/, '')}… — Tan Lines`;
+const pageTitle = recordPageTitle(entry.data.title);
 
 const rawDesc = `${entry.data.when} — ${entry.data.authority} (${jurisdictionLabel(entry.data.jurisdiction)}). ${entry.data.title}.`;
 const baseDesc = rawDesc.length < descriptionMin

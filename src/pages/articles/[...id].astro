@@ -1,6 +1,6 @@
 ---
 import { recordArticleResolver } from '../../lib/record-articles';
-import { articleTitleMax } from '../../lib/seo-bounds.mjs';
+import { articlePageTitle } from '../../lib/seo-bounds.mjs';
 import { serializeJsonLd } from '../../lib/json-ld';
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
@@ -91,9 +91,7 @@ const pageUrl = new URL(`/articles/${article.id}/`, Astro.site).href;
 const ogImage = new URL(`/og/${article.id}.png`, Astro.site).href;
 
 // Query-shaped <title> when a serpTitle exists; the H1 stays the magazine line.
-const title = article.data.serpTitle ?? article.data.title;
-const brandedTitle = `${title} — ${publication}`;
-const pageTitle = brandedTitle.length <= articleTitleMax ? brandedTitle : title;
+const pageTitle = articlePageTitle(article.data);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',

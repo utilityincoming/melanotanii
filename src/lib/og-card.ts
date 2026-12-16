@@ -1,10 +1,10 @@
-import { daybookPath } from './daybook';
+import { daybookPath } from './daybook.ts';
 import { cardHeadline } from './card-headline.mjs';
 import satori, { type Font } from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { families, palette, pigments } from '../data/visual';
+import { families, palette, pigments } from '../data/visual.ts';
 import type { Strand } from '../data/clusters';
 
 const font = (file: string) => readFileSync(join(process.cwd(), 'src/assets/fonts', file));
@@ -209,10 +209,11 @@ async function renderCard(input: OgCardInput, retrySize?: number): Promise<Buffe
     }
     headlineBottom = Math.max(headlineBottom, row.top + row.height);
   }
-  if (!(headlineBottom < footerTop)) {
+  // The pigment rule sits above the footer text. Both need clearance.
+  if (headlineBottom >= Math.min(footerTop, pigmentTop)) {
     if (retrySize === undefined) return renderCard(input, size - 8);
-    throw new Error(`Share-card footer collision: ${title}`);
+    const obstacle = headlineBottom >= footerTop ? 'footer' : 'rule';
+    throw new Error(`Share-card ${obstacle} collision: ${title}`);
   }
-  if (!(headlineBottom < pigmentTop)) throw new Error(`Share-card rule collision: ${title}`);
   return Buffer.from(new Resvg(svg).render().asPng());
 }

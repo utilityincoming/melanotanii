@@ -19,4 +19,4 @@ jobs:
       - run: npm run voice:check
       - run: npm run build
       - run: npm run seo:check
-      - run: node --test tests/record-pages.test.mjs
+      - run: node --test tests/*.test.mjs

@@ -1,14 +1,17 @@
 import { defineCollection, z } from 'astro:content';
+import { articleTitleMax, descriptionMax } from './lib/seo-bounds.mjs';
 import { glob } from 'astro/loaders';
 
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string(),
+    slug: z.string().optional(),
     // Optional query-shaped SERP title. The H1 keeps the magazine line;
     // <title> uses this when present so search and answer engines get the query.
-    serpTitle: z.string().max(70).optional(),
-    description: z.string().max(160),
+    serpTitle: z.string().max(articleTitleMax).optional(),
+    // The audit enforces the 100-character floor on rendered descriptions.
+    description: z.string().max(descriptionMax),
     // One-sentence answer shown above the essay on high-intent pages.
     answer: z.string().max(320).optional(),
     pubDate: z.coerce.date(),

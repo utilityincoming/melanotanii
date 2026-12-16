@@ -4,9 +4,12 @@
 import { getCollection, render } from 'astro:content';
 import EditorialFigure from '../../components/EditorialFigure.astro';
 import { Picture } from 'astro:assets';
+import { serializeJsonLd } from '../../lib/json-ld';
 import Base from '../../layouts/Base.astro';
 import { authorLd, orgRef, recordRef } from '../../data/brand';
-import { clusterStrand, strandLabel } from '../../data/clusters';
+import { titleMax, descriptionMin, descriptionMax } from '../../lib/seo-bounds.mjs';
+import { recordArticleResolver } from '../../lib/record-articles';
+import { strandLabel } from '../../data/clusters';
 import { jurisdictionLabel } from '../../data/jurisdictions';
 
 export async function getStaticPaths() {
@@ -17,25 +20,20 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 
-const relatedIds: string[] = entry.data.related ?? [];
-const related = relatedIds.length
-  ? (await getCollection('articles')).filter((a) => relatedIds.includes(a.id))
-  : [];
-
-const relatedArticles = related.filter((article) => !article.data.draft);
-const firstRelated = related.find((article) => article.id === relatedIds[0]);
-const cardStrand = firstRelated ? clusterStrand(firstRelated.data.cluster) : 'mission';
+const articles = await getCollection('articles', ({ data }) => !data.draft);
+const resolveRelated = recordArticleResolver(articles);
+const { relatedArticles, cardStrand } = resolveRelated(entry.data.related);
 
 const fullTitle = `${entry.data.title} — Tan Lines`;
-const pageTitle = fullTitle.length <= 70 ? fullTitle : `${entry.data.title.slice(0, 56).replace(/\s+\S*$/, '')}… — Tan Lines`;
+const pageTitle = fullTitle.length <= titleMax ? fullTitle : `${entry.data.title.slice(0, titleMax - 14).replace(/\s+\S*$/, '')}… — Tan Lines`;
 
 const rawDesc = `${entry.data.when} — ${entry.data.authority} (${jurisdictionLabel(entry.data.jurisdiction)}). ${entry.data.title}.`;
-const baseDesc = rawDesc.length < 100
+const baseDesc = rawDesc.length < descriptionMin
   ? `${rawDesc} Source: ${entry.data.sourceLabel}.`
   : rawDesc;
-const description = baseDesc.length <= 160
+const description = baseDesc.length <= descriptionMax
   ? baseDesc
-  : `${baseDesc.slice(0, 157).replace(/\s+\S*$/, '')}…`;
+  : `${baseDesc.slice(0, descriptionMax - 3).replace(/\s+\S*$/, '')}…`;
 
 const pageUrl = new URL(`/record/${entry.id}/`, Astro.site).href;
 const recordLd = {
@@ -65,8 +63,8 @@ const breadcrumbLd = {
 ---
 
 <Base title={pageTitle} description={description} ogImage={`/og/record-${entry.id}.png`} ogType="article" ogImageAlt={`${entry.data.title} · ${strandLabel(cardStrand)}`}>
-  <script type="application/ld+json" set:html={JSON.stringify(recordLd)} is:inline />
-  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(recordLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(breadcrumbLd)} is:inline />
   <article class="entry-page">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb">

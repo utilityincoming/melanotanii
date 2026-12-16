@@ -1,0 +1,32 @@
+---
+import type { Strand } from '../data/clusters';
+
+interface Props { strand: Strand }
+const { strand } = Astro.props;
+
+// A hollow terminal keeps the mission open. The other strands have observed endpoints.
+const glyphs = {
+  mission: { path: 'M0 14C40 14 40 5 84 5', ends: [5] },
+  market: { path: 'M0 14H84M26 14C50 14 48 4 84 4M26 14C50 14 48 24 84 24', ends: [4, 14, 24] },
+  approval: { path: 'M0 14H35C58 14 55 6 84 6M35 14C58 14 55 22 84 22', ends: [6, 22] },
+};
+---
+<svg viewBox="0 0 100 28" width="100" height="28" aria-hidden="true">
+  <path d={glyphs[strand].path} />
+  {glyphs[strand].ends.map((y) => (
+    <circle cx="87" cy={y} r="3" fill={strand === 'mission' ? 'none' : 'currentColor'} />
+  ))}
+</svg>
+
+<style>
+  svg {
+    width: var(--glyph-width, 100%);
+    height: auto;
+    grid-row: span 2;
+    color: var(--accent);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+  }
+  path, circle { vector-effect: non-scaling-stroke; }
+</style>

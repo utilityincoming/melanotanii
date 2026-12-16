@@ -1,13 +1,7 @@
 ---
 import { strandOrder, strands } from '../data/clusters';
 import { strandPaths } from '../data/strands-pages';
-
-// A hollow terminal keeps the mission open. The other strands have observed endpoints.
-const glyphs = {
-  mission: { path: 'M0 14C40 14 40 5 84 5', ends: [5] },
-  market: { path: 'M0 14H84M26 14C50 14 48 4 84 4M26 14C50 14 48 24 84 24', ends: [4, 14, 24] },
-  approval: { path: 'M0 14H35C58 14 55 6 84 6M35 14C58 14 55 22 84 22', ends: [6, 22] },
-};
+import StrandGlyph from './StrandGlyph.astro';
 
 const descriptions = {
   mission: 'General-purpose photoprotection remains an open research question.',
@@ -24,12 +18,7 @@ const descriptions = {
     {strandOrder.map((key) => (
       <li style={`--accent: ${strands[key].colorVar}`}>
         <a href={strandPaths[key]}>
-          <svg viewBox="0 0 100 28" width="100" height="28" aria-hidden="true">
-            <path d={glyphs[key].path} />
-            {glyphs[key].ends.map((y) => (
-              <circle cx="87" cy={y} r="3" fill={key === 'mission' ? 'none' : 'currentColor'} />
-            ))}
-          </svg>
+          <StrandGlyph strand={key} />
           <span class="title">{strands[key].label}<span aria-hidden="true">→</span></span>
           <span class="description">{descriptions[key]}</span>
         </a>
@@ -49,8 +38,6 @@ const descriptions = {
   li:nth-child(2)::after { content: ''; position: absolute; left: 1px; top: 50%; width: .5rem; height: .5rem; background: var(--ink); transform: translate(-50%,-50%); pointer-events: none; }
   a { display: grid; grid-template-columns: clamp(4.5rem,9vw,7rem) minmax(0,1fr); align-items: center; gap: 0 .5rem; padding-block: .8rem; color: var(--ink); text-decoration: none; }
   a:is(:hover,:focus-visible) { background: var(--surface-raised); }
-  svg { width: 100%; height: auto; grid-row: span 2; color: var(--accent); fill: none; stroke: currentColor; stroke-width: 1.5; }
-  svg :is(path,circle) { vector-effect: non-scaling-stroke; }
   .title { display: flex; justify-content: space-between; gap: .5rem; font: 600 clamp(1.125rem,3vw,1.35rem)/1.25 var(--font-display); }
   .title span { color: var(--accent); font: 1rem var(--font-body); }
   .description { grid-column: 2; color: var(--ink-soft); font-size: .94rem; line-height: 1.5; }

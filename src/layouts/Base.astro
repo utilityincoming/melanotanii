@@ -4,8 +4,9 @@ import displayFace from '../assets/fonts/Spectral-SemiBold.woff2?url';
 import PigmentScale from '../components/PigmentScale.astro';
 import { palette, tones, visualProperties } from '../data/visual';
 import Analytics from '@vercel/analytics/astro';
-import { daybookPath } from '../lib/daybook';
-import { publication, tagline, organizationLd, websiteLd } from '../data/brand';
+import Wordmark from '../components/Wordmark.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { publication, organizationLd, websiteLd } from '../data/brand';
 interface Props {
   title: string;
   description: string;
@@ -70,12 +71,9 @@ const siteLd = websiteLd(Astro.site);
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header" id="top" tabindex="-1">
     <div class="wrap">
-      <a class="brand" href="/">
-        <span class="brand-name"><svg width="26" height="26" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d={daybookPath}/></svg>{publication}</span>
-        <span class="brand-tag">{tagline}</span>
-      </a>
+      <Wordmark />
       <nav aria-label="Main">
         {nav.filter(({ href }) => path !== '/' || href !== '/skin-record/').map((item) => (
           <a
@@ -92,52 +90,7 @@ const siteLd = websiteLd(Astro.site);
     <PigmentScale />
     {Astro.slots.has('closer') && <div class="wrap"><slot name="closer" /></div>}
   </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <nav class="foot-links" aria-label="Footer">
-        <section>
-          <h2>The Record</h2>
-          <ul>
-            <li><a href="/record/">Entries</a></li>
-            <li><a href="/timeline/">Timeline</a></li>
-            <li><a href="/regulatory/">Regulatory watch</a></li>
-            <li><a href="/countries/">By country</a></li>
-          </ul>
-        </section>
-        <section>
-          <h2>Coverage</h2>
-          <ul>
-            <li><a href="/articles/">Articles</a></li>
-            <li><a href="/history/">History</a></li>
-            <li><a href="/skin-record/">Skin record</a></li>
-            <li><a href="/mole-cases/">Mole cases</a></li>
-          </ul>
-        </section>
-        <section>
-          <h2>Strands</h2>
-          <ul>
-            <li><a href="/strands/mission/">The mission</a></li>
-            <li><a href="/strands/gray-market/">The gray market</a></li>
-            <li><a href="/strands/spinoffs/">The spinoffs</a></li>
-          </ul>
-        </section>
-        <section>
-          <h2>The desk</h2>
-          <ul>
-            <li><a href="/sources/">Sources</a></li>
-            <li><a href="/standards/">Standards</a></li>
-            <li><a href="/about/">About</a></li>
-          </ul>
-        </section>
-      </nav>
-      <p>
-        {publication} covers Melanotan II and the melanocortin class from the
-        primary record. Nothing here is medical advice, and Melanotan II is not
-        approved for any use.
-      </p>
-      <p>&copy; {new Date().getFullYear()} MelanotanII.com</p>
-    </div>
-  </footer>
+  <SiteFooter />
   <Analytics />
 </body>
 </html>

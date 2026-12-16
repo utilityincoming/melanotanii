@@ -1,0 +1,102 @@
+---
+import Wordmark from './Wordmark.astro';
+import StrandGlyph from './StrandGlyph.astro';
+import { publication } from '../data/brand';
+import { strandOrder, strands } from '../data/clusters';
+import { strandPaths } from '../data/strands-pages';
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="directory">
+      <div class="identity">
+        <Wordmark />
+        <p>
+          {publication} covers Melanotan II and the melanocortin class from the
+          primary record. Nothing here is medical advice, and Melanotan II is not
+          approved for any use.
+        </p>
+      </div>
+      <nav class="sections" aria-label="Footer">
+        <section>
+          <h2>The Record</h2>
+          <ul>
+            <li><a href="/record/">Entries</a></li>
+            <li><a href="/timeline/">Timeline</a></li>
+            <li><a href="/regulatory/">Regulatory watch</a></li>
+            <li><a href="/countries/">By country</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Coverage</h2>
+          <ul>
+            <li><a href="/articles/">Articles</a></li>
+            <li><a href="/history/">History</a></li>
+            <li><a href="/skin-record/">Skin record</a></li>
+            <li><a href="/mole-cases/">Mole cases</a></li>
+          </ul>
+        </section>
+      </nav>
+    </div>
+    <nav class="strands" aria-label="Strands">
+      {strandOrder.map((key) => (
+        <a href={strandPaths[key]} style={`--accent: ${strands[key].colorVar}`}>
+          <StrandGlyph strand={key} />
+          {strands[key].label}
+        </a>
+      ))}
+    </nav>
+    <div class="utilities">
+      <nav aria-label="The desk">
+        <a href="/sources/">Sources</a>
+        <a href="/standards/">Standards</a>
+        <a href="/about/">About</a>
+        <a href="/rss.xml" type="application/rss+xml">RSS</a>
+      </nav>
+      <small>&copy; {new Date().getFullYear()} MelanotanII.com</small>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    margin-top: 2rem;
+    background: var(--surface-raised);
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: .875rem;
+  }
+  .directory, .sections, .strands { display: grid; gap: 1rem; }
+  .directory { padding-block: clamp(1.5rem, 3vw, 2.5rem); }
+  .identity p { max-width: 49ch; margin: 1rem 0 0; line-height: 1.55; }
+  .sections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  h2 { margin: 0 0 .35rem; font-size: 1.125rem; color: var(--ink); }
+  ul { list-style: none; padding: 0; margin: 0; }
+  a { display: inline-block; color: inherit; text-decoration: none; padding-block: .25rem; }
+  a:is(:hover, :focus-visible) { color: var(--ink); text-decoration: underline; }
+  .strands {
+    --glyph-width: 4.5rem;
+    border-block: 1px solid var(--line);
+    padding-block: .75rem;
+    row-gap: 0;
+  }
+  .strands a {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    min-height: 2.75rem;
+    font: 600 1.125rem/1.3 var(--font-display);
+    color: var(--ink);
+  }
+  .utilities, .utilities nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+  .utilities { justify-content: space-between; padding-block: 1rem 1.25rem; }
+  .utilities nav { width: 100%; }
+  .utilities a { color: var(--ink); font-weight: 500; }
+  .utilities span { margin-inline-start: .3rem; }
+  small { font-size: var(--metadata-size); }
+  @media (min-width: 44rem) {
+    .directory { grid-template-columns: 1fr 1fr; gap: 5vw; }
+    .strands { grid-template-columns: repeat(3, auto); justify-content: space-between; }
+    .utilities nav { width: auto; margin-inline-end: auto; }
+  }
+</style>

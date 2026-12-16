@@ -196,7 +196,7 @@ const jsonLd = {
     ))}
   </ol>
 
-  <section class="closer prose">
+  <section slot="closer" class="closer prose">
     <p>
       The strand that started it all is the one still waiting. For why a safe,
       approved, general-public photoprotective drug hasn't arrived — and what it
@@ -217,7 +217,6 @@ const jsonLd = {
       margin: 0 0 3rem;
       padding: 1.4rem 1.5rem;
       border: 1px solid var(--line);
-      border-radius: 8px;
       display: grid;
       gap: 0.9rem;
       max-width: 46rem;
@@ -228,7 +227,6 @@ const jsonLd = {
     .swatch {
       flex: none;
       width: 0.85rem; height: 0.85rem;
-      border-radius: 50%;
       margin-top: 0.2rem;
       background: var(--dot, var(--uv));
     }
@@ -263,7 +261,6 @@ const jsonLd = {
       left: 0.5rem;
       top: 0.35rem;
       width: 0.85rem; height: 0.85rem;
-      border-radius: 50%;
       background: var(--dot, var(--uv));
       transform: translateX(-50%);
       box-shadow: 0 0 0 4px var(--paper);
@@ -283,7 +280,6 @@ const jsonLd = {
       text-transform: uppercase;
       color: var(--dot, var(--uv));
       margin: 0.25rem 0 0.4rem;
-      opacity: 0.85;
     }
     .event h3 { font-size: clamp(1.35rem, 2.5vw, 1.65rem); margin: 0 0 0.4rem; }
     .event .body { margin: 0; color: var(--ink); max-width: 40rem; }
@@ -298,9 +294,8 @@ const jsonLd = {
       gap: 1rem;
     }
     .diverge-col {
-      border-top: 3px solid var(--dot);
+      border-inline-start: 2px solid var(--dot);
       background: var(--surface);
-      border-radius: 8px;
       padding: 0.9rem 1rem 1rem;
     }
     .diverge-col h3 { margin: 0 0 0.6rem; font-size: 1.05rem; color: var(--dot); }
@@ -309,9 +304,7 @@ const jsonLd = {
     .diverge-col span { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; color: var(--dot); }
 
     .closer {
-      margin: 3.5rem 0 1rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--line);
+      margin-block: 2rem var(--space-section);
       color: var(--ink-soft);
     }
 

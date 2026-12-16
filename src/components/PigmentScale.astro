@@ -1,0 +1,39 @@
+---
+import { pigments, darkPigments } from '../data/visual';
+---
+<ol class="pigment-scale" aria-label="Pigment swatches, light to dark" role="list">
+  {pigments.map((_, i) => (
+    <li style={`--swatch: var(--pigment-${i + 1}); --night-swatch: ${darkPigments[i]}`}>
+      {String(i + 1).padStart(2, '0')}
+    </li>
+  ))}
+</ol>
+
+<style>
+  .pigment-scale {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(3ch, 1fr);
+    overflow-x: auto;
+    list-style: none;
+    margin: var(--space-section) 0 0;
+    padding: 0;
+    color: var(--ink-soft);
+    font: 500 var(--metadata-size)/1.5 var(--font-body);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .08em;
+    text-align: center;
+  }
+  li { border-top: clamp(1rem, 2vw, 2rem) solid var(--swatch); }
+  li::before {
+    content: '';
+    display: block;
+    margin: 0 auto .25rem;
+    width: 1px;
+    height: .625rem;
+    background: currentColor;
+  }
+  @media (prefers-color-scheme: dark) {
+    li { border-top-color: var(--night-swatch); }
+  }
+</style>

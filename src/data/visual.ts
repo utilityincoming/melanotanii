@@ -25,6 +25,9 @@ export const tones = {
 
 export const pigments = ['#F3DCC8', '#E4B98F', '#C08A5A', '#8A5A34', '#55351D', '#241A12'] as const;
 
+// Raised floor for the closing scale only. Plates always sit on light paper.
+export const darkPigments = ['#F3DCC8', '#EAC39E', '#DAAA7E', '#C79263', '#B47C50', '#99673F'] as const;
+
 export const families = { display: 'Spectral', body: 'Archivo', alpha: 'SerifAlpha' } as const;
 export const typefaces = {
   display: `'${families.display}', Georgia, serif`,

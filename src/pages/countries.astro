@@ -2,10 +2,12 @@
 import Base from '../layouts/Base.astro';
 import RecordEntry from '../components/RecordEntry.astro';
 import { getCollection } from 'astro:content';
+import { recordArticleResolver } from '../lib/record-articles';
 import { jurisdictions } from '../data/jurisdictions';
 import type { Jurisdiction } from '../data/jurisdictions';
 
 const order: Jurisdiction[] = ['au', 'us', 'uk', 'eu', 'ca', 'global'];
+const resolveRelated = recordArticleResolver(await getCollection('articles'));
 const entries = (await getCollection('records', ({ data }) => !data.draft)).sort(
   (a, b) => a.data.eventDate.valueOf() - b.data.eventDate.valueOf(),
 );
@@ -50,6 +52,7 @@ const breadcrumbLd = {
         {group.entries.map((entry) => (
           <li>
             <RecordEntry
+              strand={resolveRelated(entry.data.related).cardStrand}
               href={`/record/${entry.id}/`}
               title={entry.data.title}
               when={entry.data.when}
@@ -69,6 +72,6 @@ const breadcrumbLd = {
     .page-sub { color: var(--ink-soft); margin: 0; }
     .group { max-width: 46rem; margin-top: 2rem; }
     h2 { font-size: 1.35rem; margin: 0; }
-    ol { list-style: none; margin: 0.6rem 0 0; padding: 0; }
+    ol { display: grid; gap: .5rem; list-style: none; margin: 0.6rem 0 0; padding: 0; }
   </style>
 </Base>

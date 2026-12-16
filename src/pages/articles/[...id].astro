@@ -256,7 +256,6 @@ const faqLd = faq && faq.length > 0
     .crumbs a { color: var(--ink-soft); text-decoration: none; }
     .crumbs a:hover { color: var(--uv); text-decoration: underline; text-underline-offset: 3px; }
     .crumbs .crumb-thread { color: var(--accent); font-weight: 600; }
-    .crumbs span { opacity: 0.6; }
     .accent { color: var(--accent); }
 
     /* Table of contents — long reads only; no JS, collapsed by default */
@@ -264,7 +263,6 @@ const faqLd = faq && faq.length > 0
       margin: 0 0 2rem;
       padding: 0.6rem 1rem;
       border: 1px solid var(--line);
-      border-radius: 8px;
       background: var(--surface);
       font-size: 0.92rem;
     }
@@ -288,11 +286,11 @@ const faqLd = faq && faq.length > 0
     .toc a { color: var(--ink); text-decoration: none; }
     .toc a:hover { color: var(--uv); text-decoration: underline; text-underline-offset: 3px; }
     .article-body { line-height: 1.78; }
-    .article-head { border-top: 2px solid var(--accent); padding-top: 1.25rem; margin-bottom: 1.4rem; }
+    .article-head { border-top: 1px solid var(--accent); padding-top: 1.25rem; margin-bottom: 1.4rem; }
     .direct-answer {
       margin: 0 0 2rem;
       padding: 0.9rem 1rem;
-      border-left: 3px solid var(--accent);
+      border-inline-start: 2px solid var(--accent);
       background: var(--surface);
       font-family: var(--font-display);
       font-size: 1.2rem;
@@ -308,7 +306,7 @@ const faqLd = faq && faq.length > 0
     .continue {
       margin-top: 3.5rem;
       padding-top: 1.6rem;
-      border-top: 3px solid var(--accent);
+      border-top: 1px solid var(--accent);
     }
     .continue-head { margin: 0 0 1.1rem; }
     .continue-eyebrow {
@@ -329,7 +327,7 @@ const faqLd = faq && faq.length > 0
     .faq {
       margin-top: 3.25rem;
       padding-top: 1.6rem;
-      border-top: 3px solid var(--accent);
+      border-top: 1px solid var(--accent);
     }
     .faq-lead {
       margin-top: 0;
@@ -337,7 +335,7 @@ const faqLd = faq && faq.length > 0
       padding-top: 0;
       border-top: 0;
       padding-bottom: 1.4rem;
-      border-bottom: 3px solid var(--accent);
+      border-bottom: 1px solid var(--accent);
     }
     .faq h2 { font-size: 1.35rem; margin: 0 0 1rem; }
     .faq-item {

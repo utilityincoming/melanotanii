@@ -290,7 +290,7 @@ const jsonLd = {
     </div>
   </section>
 
-  <section class="closer prose">
+  <section slot="closer" class="closer prose">
     <p>
       The through-line: as the legitimate technology keeps advancing —
       approvals, new indications, an oral entrant — Melanotan II keeps getting
@@ -314,7 +314,7 @@ const jsonLd = {
     .direct-answer {
       margin: 0 0 1rem;
       padding: 0.85rem 1rem;
-      border-left: 3px solid var(--caution);
+      border-inline-start: 2px solid var(--caution);
       background: var(--surface);
       font-family: var(--font-display);
       font-size: 1.15rem;
@@ -332,7 +332,6 @@ const jsonLd = {
       margin: 2rem 0 0;
       padding: 1.1rem 1.3rem;
       border: 1px solid var(--line);
-      border-radius: 8px;
       display: grid;
       gap: 0.7rem;
       max-width: 48rem;
@@ -342,7 +341,7 @@ const jsonLd = {
     .legend strong { color: var(--ink); font-weight: 600; }
     .legend .swatch {
       flex: none; width: 0.8rem; height: 0.8rem;
-      border-radius: 50%; margin-top: 0.2rem;
+      margin-top: 0.2rem;
       background: var(--accent, var(--uv));
     }
 
@@ -353,8 +352,7 @@ const jsonLd = {
     .board { display: grid; gap: 1rem; }
     .catalyst {
       border: 1px solid var(--line);
-      border-left: 4px solid var(--accent, var(--uv));
-      border-radius: 8px;
+      border-inline-start: 2px solid var(--accent, var(--uv));
       background: var(--surface);
       padding: 1.05rem 1.2rem;
     }
@@ -378,12 +376,11 @@ const jsonLd = {
     .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
     .card {
       border: 1px solid var(--line);
-      border-radius: 8px;
+      border-inline-start: 2px solid var(--accent);
       background: var(--surface);
       padding: 1.1rem 1.2rem;
     }
-    .card.j { border-left: 4px solid var(--caution); }
-    .card.drug { --accent: var(--uv); border-left: 4px solid var(--accent); }
+    .card.drug { --accent: var(--uv); }
     .card.drug.approved { --accent: var(--approved); }
     .card .place { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; margin: 0 0 0.5rem; }
     .card.drug .place { color: var(--ink); }
@@ -392,9 +389,7 @@ const jsonLd = {
     .card .status-tag { margin-bottom: .6rem; }
     .card.j { --accent: var(--caution); }
     .closer {
-      margin: 3.5rem 0 1rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--line);
+      margin-block: 2rem var(--space-section);
       color: var(--ink-soft);
       max-width: 48rem;
     }

@@ -9,7 +9,7 @@ import Base from '../../layouts/Base.astro';
 import { authorLd, orgRef, recordRef } from '../../data/brand';
 import { recordPageTitle, descriptionMin, descriptionMax } from '../../lib/seo-bounds.mjs';
 import { recordArticleResolver } from '../../lib/record-articles';
-import { strandLabel } from '../../data/clusters';
+import { strandLabel, strands } from '../../data/clusters';
 import { jurisdictionLabel } from '../../data/jurisdictions';
 
 export async function getStaticPaths() {
@@ -64,7 +64,7 @@ const breadcrumbLd = {
 <Base title={pageTitle} description={description} ogImage={`/og/record-${entry.id}.png`} ogType="article" ogImageAlt={`${entry.data.title} · ${strandLabel(cardStrand)}`}>
   <script type="application/ld+json" set:html={serializeJsonLd(recordLd)} is:inline />
   <script type="application/ld+json" set:html={serializeJsonLd(breadcrumbLd)} is:inline />
-  <article class="entry-page">
+  <article class="entry-page" style={`--accent: ${strands[cardStrand].colorVar}`}>
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href="/">Home</a>
@@ -124,19 +124,19 @@ const breadcrumbLd = {
   </article>
 
   <style>
-    .wrap { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+    .wrap { max-width: 42rem; margin: 0 auto; padding: 2.5rem 0 0; }
     .crumbs {
-      font-family: var(--font-mono, ui-monospace, monospace);
-      font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+      font-variant-numeric: tabular-nums;
+      font-size: .75rem; letter-spacing: 0.08em; text-transform: uppercase;
       color: var(--body); display: flex; gap: 0.4rem; flex-wrap: wrap;
       margin-bottom: 1.5rem;
     }
     .crumbs a { color: inherit; text-decoration: none; }
     .crumbs a:hover { color: var(--ink); text-decoration: underline; }
     .eyebrow {
-      font-family: var(--font-mono, ui-monospace, monospace);
-      font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--caution); margin: 0;
+      font-variant-numeric: tabular-nums;
+      font-size: .75rem; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--accent); margin: 0;
     }
     h1 { font-size: clamp(1.6rem, 3.6vw, 2.1rem); margin: 0.4rem 0 0.6rem; line-height: 1.25; }
     .meta-line {
@@ -146,22 +146,21 @@ const breadcrumbLd = {
     .meta-line strong { color: var(--ink); font-weight: 600; }
     .entry-body { font-size: 1.02rem; line-height: 1.7; }
     .entry-body :global(p) { margin: 0 0 1.1rem; }
-    .entry-body :global(a) { color: inherit; text-decoration: underline; text-decoration-color: rgba(166, 67, 31, 0.4); text-underline-offset: 3px; }
+    .entry-body :global(a) { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
     .entry-body :global(em) { color: var(--body); }
     .source-box {
       margin-top: 1.75rem; padding: 1rem 1.25rem;
-      border: 1px solid var(--line); border-left: 3px solid var(--caution);
-      border-radius: 6px;
+      border: 1px solid var(--line); border-inline-start: 2px solid var(--accent);
     }
     .box-label {
-      font-family: var(--font-mono, ui-monospace, monospace);
-      font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase;
+      font-variant-numeric: tabular-nums;
+      font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
       color: var(--body); margin: 0 0 0.5rem;
     }
     .source-box > a { font-size: 14px; color: var(--ink); word-break: break-word; }
     .related-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; }
     .related-list a { font-size: 14px; color: var(--ink); text-decoration: none; }
-    .related-list a:hover { text-decoration: underline; text-decoration-color: rgba(166, 67, 31, 0.4); }
+    .related-list a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
     .back { margin-top: 2rem; font-size: 13.5px; }
     .back a { color: var(--body); text-decoration: none; }
     .back a:hover { color: var(--ink); text-decoration: underline; }

@@ -127,9 +127,10 @@ for (const file of walk(distDir)) {
   const titleMatch = head.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
   const title = titleMatch ? decodeEntities(titleMatch[1]).trim() : '';
   if (!title) errors.push(`${urlPath}: missing <title>`);
-  else if (title.length > titleMax) errors.push(`${urlPath}: <title> ${title.length} chars (>${titleMax}): ${title}`);
-  if (urlPath.startsWith('/articles/') && urlPath !== '/articles/' && title.length > articleTitleMax) {
-    errors.push(`${urlPath}: article <title> ${title.length} chars (>${articleTitleMax}): ${title}`);
+  const limit = isArticle ? articleTitleMax : titleMax;
+  if (title.length > limit) {
+    const source = isArticle ? entry.filePath : urlPath;
+    errors.push(`${source}: <title> ${title.length} chars (>${limit}): ${title}`);
   }
 
   const metas = head.match(/<meta\b[^>]*>/gi) ?? [];

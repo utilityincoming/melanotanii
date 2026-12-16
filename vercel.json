@@ -1,5 +1,4 @@
 {
-  "trailingSlash": true,
   "headers": [
     {
       "source": "/og/:path*",
@@ -50,6 +49,8 @@
     { "source": "/product/melatropin/", "destination": "/articles/whats-in-the-vial/", "permanent": true },
     { "source": "/product/melanotropin", "destination": "/articles/whats-in-the-vial/", "permanent": true },
     { "source": "/product/melanotropin/", "destination": "/articles/whats-in-the-vial/", "permanent": true },
+    { "source": "/product/melatropin-bundle", "destination": "/articles/the-protocol-illusion/", "statusCode": 301 },
+    { "source": "/product/melatropin-bundle/", "destination": "/articles/the-protocol-illusion/", "statusCode": 301 },
     { "source": "/product/:path*", "destination": "/about/", "permanent": true },
     { "source": "/products", "destination": "/about/", "permanent": true },
     { "source": "/products/", "destination": "/about/", "permanent": true },

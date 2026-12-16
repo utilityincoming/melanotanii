@@ -92,9 +92,14 @@ related: ${JSON.stringify(refs)}
 `);
   }
 
-  write('articles/fixture/original.md', article(63));
-  assert.match(run('build', 1), /serpTitle.*62/);
-  write('articles/fixture/original.md', article(62));
+  write('articles/fixture/original.md', article(53));
+  assert.match(run('titles:check', 1), /src\/content\/articles\/fixture\/original\.md: serpTitle 53 chars \(>52\)/);
+  assert.match(run('build', 1), /serpTitle.*52/);
+  const longHeadline = article(52).replace('Fixture article', 'B'.repeat(72));
+  write('articles/fixture/original.md', longHeadline.replace(/^serpTitle:.*$/m, ''));
+  assert.match(run('titles:check', 1), /original\.md: title 72 chars \(>62\)/);
+  write('articles/fixture/original.md', longHeadline);
+  run('titles:check');
   run('build');
   const draft = read('record/fixture-draft/index.html');
   assert.match(draft, /Fixture record draft · The mission/);
@@ -110,7 +115,7 @@ related: ${JSON.stringify(refs)}
   assert.ok(existsSync(join(cwd, 'dist/og/fixture/canonical.png')));
   assert.ok(!existsSync(join(cwd, 'dist/og/fixture/private.png')));
   const html = read('articles/fixture/canonical/index.html');
-  assert.ok(html.includes(`<title>${'A'.repeat(62)}</title>`));
+  assert.ok(html.includes(`<title>${'A'.repeat(52)}</title>`));
   const llms = read('llms.txt');
   const inline = [...llms.matchAll(/\]\(https:\/\/melanotanii\.com\/record\/([^/]+)\/\)/g)];
   assert.equal(inline.length, 15);
@@ -120,6 +125,8 @@ related: ${JSON.stringify(refs)}
   run('seo:check');
 
   // Corrupt only the disposable output to prove the audit detects regressions.
+  writeFileSync(join(cwd, 'dist/articles/fixture/canonical/index.html'),
+    html.replace(/<title>.*?<\/title>/, `<title>${'C'.repeat(71)}</title>`));
   const extraLinks = '<li><a href="/articles/fixture/canonical/">Duplicate</a></li>' +
     '<li><a href="/articles/fixture/private/">Draft</a></li>';
   writeFileSync(join(cwd, 'dist/record/fixture-live/index.html'),
@@ -133,6 +140,8 @@ related: ${JSON.stringify(refs)}
   writeFileSync(join(cwd, 'dist/llms.txt'),
     llms.replace(inline[0][0], inline[1][0]).replace('[All record entries]', '[Wrong label]'));
   const failures = run('seo:check', 1);
+  assert.match(failures, /src\/content\/articles\/fixture\/original\.md: <title> 71 chars \(>62\)/);
+  assert.doesNotMatch(failures, /fixture\/canonical\/: .*<title>/);
   assert.match(failures, /fixture-mixed\/: unexpected related article/);
   assert.match(failures, /fixture-mixed\/: missing related article/);
   assert.match(failures, /llms.txt: expected the latest 15/);

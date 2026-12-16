@@ -4,7 +4,7 @@ import ReaderGuide from '../layouts/ReaderGuide.astro';
 const sections = [
   { id: 'compounds', label: 'Names and approvals' },
   { id: 'evidence', label: 'Safety and evidence' },
-  { id: 'next-steps', label: 'After a purchase or exposure' },
+  { id: 'next-steps', label: 'After exposure' },
 ];
 
 const pageUrl = new URL('/faqs/', Astro.site).href;
@@ -56,28 +56,28 @@ const faqLd = {
     },
     {
       '@type': 'Question',
-      name: 'What if I already ordered or used a product?',
+      name: 'What should I do after exposure to Melanotan?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Severe symptoms warrant emergency care. For other symptoms or exposure questions, a healthcare professional or local poison center can assess the circumstances. The package or a label photo helps identify the product.',
+        text: 'Severe symptoms warrant emergency care. For other symptoms or exposure questions, a healthcare professional or local poison center can assess the circumstances.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Who can help with a missing order or a refund?',
+      name: 'What information will help a clinician or poison center?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Tan Lines is an independent publication and has no checkout. A receipt or payment statement can help identify the merchant that took payment for an order dispute.',
+        text: 'Keep the package or a photo of the label if available. Note when the exposure happened and when any symptoms began.',
       },
     },
   ],
 };
 ---
 <ReaderGuide
-  title="Melanotan FAQs: safety, approvals and online orders | Tan Lines"
-  description="Answers about Melanotan I and II, Scenesse, UV protection, online peptide claims, adverse reactions and refunds."
+  title="Melanotan FAQs: names, approvals, evidence — Tan Lines"
+  description="What Melanotan I and II mean, what Scenesse is approved for, and when to call a poison center or seek emergency care after exposure."
   heading="Melanotan FAQs"
-  intro="What the names mean, what the evidence supports, and reporting channels after an order or exposure."
+  intro="How the two peptides differ, what the evidence supports and where to get help after exposure."
   {sections}
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqLd)} is:inline />
@@ -93,15 +93,15 @@ const faqLd = {
   <p>Visible pigment cannot measure the UV damage skin has sustained. Evidence that a compound changes pigmentation cannot establish that it prevents skin cancer. Established UV protection includes shade, protective clothing and broad-spectrum sunscreen. <a href="/articles/the-prevention-claim-misread/">Read how the prevention claim arose</a>.</p>
 
   <h3>Does a nasal spray or a lab report resolve the safety questions?</h3>
-  <p>A nasal product still raises questions about identity, concentration, contamination and absorption. A lab report addresses the particular sample and tests it describes. It cannot establish the contents or clinical effects of a particular shipment. <a href="/articles/the-nasal-spray-myth/">Read about nasal sprays</a> and <a href="/articles/lab-tested-is-not-safe/">what lab testing can establish</a>.</p>
+  <p>A nasal product still raises questions about identity, concentration, contamination and absorption. A lab report addresses the particular sample and tests it describes. It cannot establish the contents or clinical effects of an untested sample. <a href="/articles/the-nasal-spray-myth/">Read about nasal sprays</a> and <a href="/articles/lab-tested-is-not-safe/">what lab testing can establish</a>.</p>
 
   <h3>Does a case report prove that Melanotan II caused a health problem?</h3>
   <p>Case reports can bring a pattern to a clinician’s attention. They usually cannot establish cause or estimate how often an event happens because the number of people exposed and the contents of the products are often unknown. A new or changing mole warrants assessment by a healthcare professional. <a href="/skin-record/mole-changes/">Compare the published reports of mole changes</a>.</p>
 
-  <h2 id="next-steps">After a purchase or exposure</h2>
-  <h3>What if I already ordered or used a product?</h3>
-  <p>Severe symptoms warrant emergency care. For other symptoms or exposure questions, a healthcare professional or local poison center can assess the circumstances. The package or a label photo helps identify the product. The <a href="/peptide-stewardship/#after">stewardship guide</a> covers what to record, where to report a suspected reaction and how to handle leftovers.</p>
+  <h2 id="next-steps">After exposure</h2>
+  <h3>What should I do after exposure to Melanotan?</h3>
+  <p>Severe symptoms warrant emergency care. For other symptoms or exposure questions, a healthcare professional or local poison center can assess the circumstances.</p>
 
-  <h3>Who can help with a missing order or a refund?</h3>
-  <p>Tan Lines is an independent publication and has no checkout. A receipt or statement can help identify the merchant that took payment. <a href="/refund-policy/">Find the merchant and document a dispute</a>.</p>
+  <h3>What information will help a clinician or poison center?</h3>
+  <p>Keep the package or a photo of the label if available. Note when the exposure happened and when any symptoms began. The <a href="/peptide-stewardship/#after">stewardship guide</a> covers what to record and where to report a suspected reaction.</p>
 </ReaderGuide>

@@ -20,6 +20,10 @@ Read the headline, direct answer, FAQ, figure and body together. Each has an aud
 
 Cut “It's worth noting”, “delve”, “landscape”, “in today's world”, “the world of”, “unpack”, “at the end of the day” and “not just X but Y”. Cut a tricolon whose third item exists for rhythm alone. Cut any sentence whose sole job is to announce the next one. Reviewers judge aphorisms, scenes, empty lists and throat-clearing in context.
 
+## Article titles
+
+Use `serpTitle` for a search query that reads differently from the H1. The HTML `<title>`, `og:title` and `twitter:title` use that line when present and otherwise use `title`. Add “ — Tan Lines” only when the result fits 62 characters. The OG card artwork and its alt text, JSON-LD `headline` and RSS item `<title>` keep the H1 from `title` so readers recognise the same story when they open it. JSON-LD also carries the query as `alternativeHeadline`. Run `npm run titles:check` before building to check the 52-character query limit and the rendered title budgets.
+
 ## Reporting and service copy
 
 Name the source of every number. Describe harms plainly and keep the limits of the evidence beside the finding. Label opinion where the argument begins. Describe editorial checks as desk practice. Attribute clinical guidance to its issuer. No affiliate arrangements, named or linked vendors, purchase recommendations or house dosing advice. Only new reporting that changes the substance earns a new update date.

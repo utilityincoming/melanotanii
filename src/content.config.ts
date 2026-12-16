@@ -1,5 +1,5 @@
 import { defineCollection, z } from 'astro:content';
-import { articleTitleMax, descriptionMax } from './lib/seo-bounds.mjs';
+import { serpTitleMax, descriptionMax } from './lib/seo-bounds.mjs';
 import { glob } from 'astro/loaders';
 
 const articles = defineCollection({
@@ -7,9 +7,9 @@ const articles = defineCollection({
   schema: z.object({
     title: z.string(),
     slug: z.string().optional(),
-    // Optional query-shaped SERP title. The H1 keeps the magazine line;
-    // <title> uses this when present so search and answer engines get the query.
-    serpTitle: z.string().max(articleTitleMax).optional(),
+    // Cap the query line at 52. “ — Tan Lines” adds 12 characters, so only
+    // lines up to 50 get the suffix within the 62-character article budget.
+    serpTitle: z.string().max(serpTitleMax).optional(),
     // The audit enforces the 100-character floor on rendered descriptions.
     description: z.string().max(descriptionMax),
     // One-sentence answer shown above the essay on high-intent pages.

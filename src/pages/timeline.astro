@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import EditorialFigure from '../components/EditorialFigure.astro';
+import arizonaStars from '../assets/editorial/arizona-stars.svg?raw';
 
 type Strand = 'mission' | 'market' | 'approval';
 
@@ -8,6 +10,7 @@ interface Event {
   strand: Strand;
   title: string;
   body: string;
+  illustration?: 'arizona-stars';
 }
 
 const strands: Record<Strand, { label: string; blurb: string }> = {
@@ -46,6 +49,7 @@ const events: Event[] = [
     year: 'late 1980s',
     strand: 'mission',
     title: 'Two peptides, one number apart',
+    illustration: 'arizona-stars',
     body:
       'The stabilized linear analog [Nle⁴-D-Phe⁷]-α-MSH becomes Melanotan I (later named afamelanotide). A smaller, more potent cyclic cousin — active across more of the receptor family — becomes Melanotan II. Both are patented; both structures enter the public literature.',
   },
@@ -176,6 +180,18 @@ const jsonLd = {
         <p class="strand-tag">{strands[e.strand].label}</p>
         <h3>{e.title}</h3>
         <p class="body">{e.body}</p>
+        {e.illustration === 'arizona-stars' && (
+          <div class="peptide-plate">
+            <EditorialFigure label="Interpretive illustration" description="Melanotan I has thirteen amino acids in a chain. In Melanotan II, six of the seven form a ring.">
+              <div class="figure-scroll" role="group" tabindex="0" aria-labelledby="mesa-title" set:html={arizonaStars} />
+              <span slot="note">
+                Each connected star represents one amino acid. The shapes cannot establish potency or safety.<br />
+                <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">Scenesse label, §11</a> ·
+                <a href="https://pubmed.ncbi.nlm.nih.gov/8637402/">Dorr (1996)</a>
+              </span>
+            </EditorialFigure>
+          </div>
+        )}
       </li>
     ))}
   </ol>
@@ -271,6 +287,8 @@ const jsonLd = {
     }
     .event h3 { font-size: clamp(1.35rem, 2.5vw, 1.65rem); margin: 0 0 0.4rem; }
     .event .body { margin: 0; color: var(--ink); max-width: 40rem; }
+
+    .peptide-plate { max-width: 40rem; margin-top: 1.25rem; }
 
     .diverge { margin: 0 0 3rem; }
     .diverge h2 { font-size: 1.4rem; margin: 0 0 1rem; }

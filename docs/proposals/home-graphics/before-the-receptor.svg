@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="478" viewBox="0 0 600 478"
+     role="img" aria-labelledby="pond-title" aria-describedby="pond-desc"
+     style="display:block;width:100%;min-width:272px;height:auto">
+  <title id="pond-title">The frog and the sun — Melanotan I before the cloning of MC1R</title>
+  <desc id="pond-desc">A spotted frog on a lily pad faces a human profile across a pool of light. In 1980, researchers reported that Melanotan I darkened frog skin. Twelve years later, in 1992, scientists reported cloning the human pigment receptor gene, MC1R.</desc>
+  <metadata>Sawyer et al., PNAS, 1980 (PMID 6777774). Mountjoy et al., Science, 1992 (PMID 1325670).</metadata>
+  <defs>
+    <radialGradient id="pond-corona">
+      <stop offset=".4" stop-color="var(--pigment-1,#F3DCC8)"/><stop offset=".56" stop-color="var(--pigment-2,#E4B98F)" stop-opacity=".64"/>
+      <stop offset=".83" stop-color="var(--pigment-3,#C08A5A)" stop-opacity=".16"/><stop offset="1" stop-color="var(--pigment-3,#C08A5A)" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pond-day" x2="0" y2="1">
+      <stop stop-color="var(--brand-paper,#FBFAF7)"/><stop offset=".52" stop-color="var(--pigment-1,#F3DCC8)"/><stop offset="1" stop-color="var(--pigment-2,#E4B98F)"/>
+    </linearGradient>
+    <linearGradient id="pond-shadow" x1="0" y1="1" x2=".45" y2=".24">
+      <stop stop-color="var(--brand-market,#8e472f)"/><stop offset=".61" stop-color="var(--brand-mission,#414077)"/><stop offset="1" stop-color="var(--brand-ink,#201d29)"/>
+    </linearGradient>
+    <path id="pond-star" d="M0-13Q1-1 10 0 1 1 0 13-1 1-10 0-1-1 0-13" fill="var(--pigment-1,#F3DCC8)"/>
+    <path id="pond-rays" d="M0-129v-39M5-129l1-11M10-129l2-21M15-128l1-11M20-128l4-28M25-127l2-11M30-126l5-20M35-125l3-10M40-124l11-33M45-122l4-10M50-120l9-22M54-118l5-11M59-116l14-27" fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1"/>
+    <pattern id="pond-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <path d="M0 0V5" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.2"/>
+    </pattern>
+    <linearGradient id="pond-bank" x2=".15" y2="1">
+      <stop stop-color="var(--tone-darkPaper,#191823)"/><stop offset=".64" stop-color="var(--brand-approval,#2f6256)"/>
+      <stop offset="1" stop-color="var(--pigment-3,#C08A5A)"/>
+    </linearGradient>
+    <linearGradient id="pond-frog" x2="0" y2="1">
+      <stop stop-color="var(--tone-darkApproval,#9bd4c1)"/><stop offset=".42" stop-color="var(--brand-approval,#2f6256)"/><stop offset="1" stop-color="var(--brand-ink,#201d29)"/>
+    </linearGradient>
+    <linearGradient id="pond-pool" x2=".08" y2="1">
+      <stop stop-color="var(--pigment-2,#E4B98F)"/><stop offset=".3" stop-color="var(--brand-market,#8e472f)"/>
+      <stop offset=".82" stop-color="var(--brand-ink,#201d29)"/><stop offset="1" stop-color="var(--tone-darkPaper,#191823)"/>
+    </linearGradient>
+    <path id="pond-reed" d="M0 0Q15-75-31-124Q2-79 0 0" fill="var(--brand-ink,#201d29)"/>
+    <g id="pond-leaf">
+      <path d="M0 0Q26-66 114-52Q91-46 62-20 38-1 0 0Z" fill="var(--brand-approval,#2f6256)" stroke="var(--pigment-3,#C08A5A)" stroke-width="1.2"/>
+      <path d="M0 0Q49-42 112-52M12-10Q28-32 31-37M25-19Q40-35 47-43M37-26L65-49M52-33L77-50M68-40L92-51M21-15L46-17M37-25L58-26M56-35L74-34" fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1"/>
+    </g>
+    <g id="pond-bud">
+      <path fill="var(--pigment-1,#F3DCC8)" d="M0 0Q-17-14-1-39Q12-15 0 0"/>
+      <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-19-1-18-32Q-1-16 0 0M0 0Q16-7 16-27Q1-18 0 0Z"/>
+      <path fill="var(--brand-market,#8e472f)" d="M0 0Q-15 0-23-22Q-4-14 0 0M0 0Q14-17 23-17Q19 0 0 0"/>
+    </g>
+    <g id="pond-bloom">
+      <path d="M0 1Q-54 1-63-23Q-33-19 0 1Q29-25 64-24Q36 2 0 1Z" fill="var(--brand-market,#8e472f)" stroke="var(--pigment-2,#E4B98F)"/>
+      <path d="M0 0Q-29-16-8-71Q16-40 0 0M0 0Q-44-25-52-57Q-8-48 0 0M0 0Q35-10 49-57Q10-44 0 0" fill="var(--pigment-2,#E4B98F)" stroke="var(--brand-market,#8e472f)"/>
+      <path d="M0 0Q-31-22-29-65Q9-35 0 0M0 0Q-10-39 23-66Q28-23 0 0M0 0Q-43-1-68-40Q-20-36 0 0M0 0Q49-3 66-39Q19-30 0 0Z" fill="var(--pigment-1,#F3DCC8)" stroke="var(--pigment-3,#C08A5A)"/>
+      <path d="M0 0Q-23-9-4-52Q17-19 0 0M0 0Q-28-4-39-43Q-11-33 0 0M0 0Q29-6 39-43Q13-37 0 0" fill="var(--brand-paper,#FBFAF7)" stroke="var(--pigment-3,#C08A5A)"/>
+      <path d="M-6-29Q-6-15 0 0M-22-24L0 0 19-26M-30-17L0 0 31-18" stroke="var(--pigment-3,#C08A5A)" fill="none"/>
+      <path d="M-6-29h.1M-22-24h.1M19-26h.1M-30-17h.1M31-18h.1" stroke="var(--brand-market,#8e472f)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0 1Q-31 3-55-17Q-30-18 0 1Q32-19 53-17Q27 3 0 1Z" fill="var(--pigment-2,#E4B98F)" stroke="var(--brand-market,#8e472f)"/>
+    </g>
+  </defs>
+  <g aria-hidden="true">
+    <rect width="600" height="478" fill="var(--brand-paper,#FBFAF7)"/>
+    <rect width="600" height="294" fill="url(#pond-bank)"/>
+    <circle cx="308" cy="174" r="241" fill="url(#pond-corona)"/>
+    <path fill="var(--brand-ink,#201d29)" d="M0 0H264C143 37 168 153 55 163L0 209Z"/>
+    <path fill="none" stroke="var(--pigment-3,#C08A5A)" stroke-width="1.25" d="M0 95C122 117 128 46 141 0M4 150C126 169 122 12 217-6M0 160Q94 176 138 66T277-12"/>
+    <use href="#pond-leaf" transform="translate(-26 158) rotate(-18) scale(1.42)"/>
+    <use href="#pond-leaf" transform="translate(-27 102) rotate(-24) scale(1.37)"/>
+    <use href="#pond-leaf" transform="translate(16 21) rotate(26) scale(1.18)"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.1" d="M137-2Q79-2 44 30T22 91M160-16Q94-8 93 63M49 0Q5 34 9 88"/>
+    <use href="#pond-bud" transform="translate(93 62) rotate(181) scale(.77)"/>
+    <use href="#pond-bud" transform="translate(22 85) rotate(166) scale(1.27)"/>
+    <path fill="var(--brand-ink,#201d29)" d="M0 142Q58 193 33 287L0 293Z"/>
+    <use href="#pond-reed" transform="translate(65 254) scale(1.22)"/>
+    <use href="#pond-reed" transform="translate(81 294) scale(0.91)"/>
+    <use href="#pond-reed" transform="translate(138 283) scale(0.78)"/>
+    <use href="#pond-reed" transform="translate(160 293) scale(0.68)"/>
+    <use href="#pond-reed" transform="translate(105 246) scale(0.8)"/>
+    <use href="#pond-leaf" transform="translate(8 260) rotate(-44) scale(.88)"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M0 207C117 181 151 134 171 39M16 224C125 197 158 127 184 77"/>
+    <circle cx="150" cy="105" r="4" fill="var(--pigment-2,#E4B98F)"/>
+    <circle cx="164" cy="66" r="2.5" fill="var(--pigment-2,#E4B98F)"/>
+    <circle cx="130" cy="139" r="2.5" fill="var(--pigment-2,#E4B98F)"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M109 172Q125 172 130 157Q113 160 109 172M119 174Q136 164 145 176Q131 180 119 174M111 179Q92 168 92 153Q111 155 111 179"/>
+    <path fill="none" stroke="var(--pigment-3,#C08A5A)" stroke-width="1.2" d="M56 260Q36 206 83 155M73 264Q83 219 76 190M130 219Q118 188 115 157"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M65 227Q80 199 72 181Q61 198 65 227M130 227Q115 218 114 194Q129 205 130 227Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M68 202l-3 25M119 207l10 19"/>
+  </g>
+  <g aria-hidden="true">
+    <g transform="translate(308 174)">
+      <circle r="171" stroke="var(--pigment-2,#E4B98F)" stroke-width=".9" fill="none"/>
+      <circle r="177" stroke="var(--pigment-2,#E4B98F)" stroke-dasharray="1 6" stroke-width="1.4" fill="none"/>
+      <circle r="124" stroke="var(--pigment-1,#F3DCC8)" stroke-width="1.5" fill="none"/>
+      <circle r="117" fill="url(#pond-day)"/>
+      <use href="#pond-rays" transform="rotate(-210)"/>
+      <use href="#pond-rays" transform="rotate(-180)"/>
+      <use href="#pond-rays" transform="rotate(-150)"/>
+      <use href="#pond-rays" transform="rotate(-120)"/>
+      <use href="#pond-rays" transform="rotate(-90)"/>
+      <use href="#pond-rays" transform="rotate(-60)"/>
+      <use href="#pond-rays" transform="rotate(-30)"/>
+      <use href="#pond-rays" transform="rotate(0)"/>
+      <use href="#pond-rays" transform="rotate(30)"/>
+    </g>
+  </g>
+  <g aria-hidden="true">
+    <path fill="url(#pond-shadow)" d="M419-12C442 43 382 43 352 82C337 100 340 114 333 127Q328 135 332 140C329 151 320 157 304 167Q297 174 308 178L317 181Q320 183 315 191Q313 195 324 198Q316 202 321 207L328 211Q331 215 329 224C326 245 358 228 374 229Q397 229 402 269L600 290V-12Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.5" d="M419-12C442 43 382 43 352 82C337 100 340 114 333 127Q328 135 332 140C329 151 320 157 304 167Q297 174 308 178L317 181Q320 183 315 191Q313 195 324 198Q316 202 321 207L328 211Q331 215 329 224C326 245 358 228 374 229Q397 229 402 269"/>
+    <path fill="var(--brand-ink,#201d29)" d="M341 122Q362 112 396 141Q377 129 365 129T341 122 M327 191Q336 186 341 191L332 190Z"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M331 140Q345 153 377 150Q350 160 331 140 M332 142l-11-7 11 3 M334 142l-12-2 14 5 M339 145l-12-1 16 5 M337 179q-8-6-16 0 5-8 16 0 M316 195Q327 199 340 194Q329 202 316 195"/>
+    <path fill="none" stroke="var(--pigment-3,#C08A5A)" stroke-width="1.2" d="M343 118Q367 112 389 131M341 141Q353 149 372 148M343 221q9 3 18-2M350 227Q376 216 392 200M336 203l-9 2M372 157v11"/>
+    <use href="#pond-star" transform="translate(372 174) scale(0.57)"/>
+    <path fill="var(--brand-ink,#201d29)" d="M351 83Q369 71 397 84C439 102 389 161 426 198S555 200 626 256L636-12H411Q445 22 370 63Z"/>
+    <path fill="var(--brand-mission,#414077)" d="M350 83C390 24 502 93 524 12Q537 50 505 73C466 103 387 45 350 83M409 117C418 159 492 153 539 134Q575 118 620 138V154C569 129 536 163 487 165S409 157 409 117"/>
+    <path fill="none" stroke="var(--pigment-3,#C08A5A)" stroke-width="1" d="M336 119C347 21 484 74 502-6M347 99C394 25 499 119 540 12M361 87C431 53 482 146 570-4M367 81C433 53 432 112 531 74T615 61M393 83C443 116 464 124 547 97T625 96M412 105Q413 174 523 151T614 162M414 111C395 206 514 159 618 219M424 178Q442 212 532 207T602 223"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="0.8" d="M371 65C428 32 463 62 483-7M355 81C433 36 501 162 610 1M396 84Q464 142 536 113T607 110M412 131Q399 187 526 186T611 226M537 0Q538 19 521 43"/>
+    <path fill="url(#pond-hatch)" d="M350 84C386 39 474 77 496 26Q481 65 416 65 375 62 350 84 M407 165Q440 214 496 208Q444 214 429 200Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M396 109q-22-24-48-7M397 113q-21-21-52-8M367 96v12M377 98v6"/>
+    <use href="#pond-star" transform="translate(367 110) scale(0.53)"/>
+    <use href="#pond-leaf" transform="translate(584 20) rotate(145) scale(1.16)"/>
+    <use href="#pond-leaf" transform="translate(598 26) rotate(106) scale(.95)"/>
+    <use href="#pond-bloom" transform="translate(569 18) rotate(225) scale(.9)"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.4" d="M588 21Q533 127 444 119Q422 117 411 130M585 24Q582 109 527 133T502 203Q516 222 543 208"/>
+    <use href="#pond-bud" transform="translate(443 115) rotate(110) scale(.84)"/>
+    <use href="#pond-bud" transform="translate(531 101) rotate(196) scale(.68)"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M402 136Q440 169 412 201T439 259M577 172Q512 170 486 214T493 286"/>
+    <use href="#pond-leaf" transform="translate(615 154) rotate(167) scale(1.04)"/>
+    <use href="#pond-leaf" transform="translate(602 167) rotate(126) scale(.68)"/>
+    <use href="#pond-leaf" transform="translate(598 280) rotate(221) scale(.94)"/>
+    <use href="#pond-bud" transform="translate(478 278) rotate(16) scale(1.86)"/>
+    <circle cx="400" cy="144" r="5" fill="var(--pigment-2,#E4B98F)"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="1" d="M400 143v38"/>
+    <path fill="var(--pigment-2,#E4B98F)" d="M400 166q-12 15 0 25 12-10 0-25Z"/>
+    <path fill="url(#pond-hatch)" d="M386 187Q372 215 342 225Q369 222 386 187M351 158Q363 157 374 153Q361 165 351 158M382 232Q400 235 399 252Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="0.8" d="M391 156Q386 145 394 138M407 140Q414 151 406 161M349 78Q373 43 429 39T481-12"/>
+  </g>
+  <g aria-hidden="true">
+    <path fill="url(#pond-pool)" d="M0 256Q305 261 600 254V375H0Z"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M164 258H452l-172 9 90 5-99 8 102 6-87 8 47 5-66 5 89 11-67 10 40 2-58 4 26 3-37 5-48-15 38-4-67-11 47-46Z"/>
+    <path fill="var(--pigment-2,#E4B98F)" d="M435 273H281l102 6-115 3 100 7-32 9 115 3V277M256 300l67 7-72 8 44 10-109-4V288L303 285Z"/>
+    <path fill="none" stroke="var(--pigment-3,#C08A5A)" stroke-width="1.4" d="M0 267h179M274 271h140M195 283h119M250 289h96M335 284h69M228 310h62M269 316h51M301 308h129M293 322h64M390 296h112"/>
+    <path fill="var(--brand-ink,#201d29)" d="M0 251l54 21 169-2-100 9 65 12-37 13-151-2ZM448 278l152-8v43l-157-5 80-5-141-8 96-3-87-4Z"/>
+    <ellipse cx="162" cy="305" rx="155" ry="17" fill="var(--brand-approval,#2f6256)"/>
+    <ellipse cx="162" cy="305" rx="155" ry="17" fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.6"/>
+    <path fill="var(--brand-market,#8e472f)" d="M187 305l132 0-42 14Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M190 305l111-7M190 305l-23 13M190 305l-75 10M190 305l55 11M193 307l25 10M97 301l76 4"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1" d="M268 297Q297 296 307 291M278 299h71M246 280h33"/>
+    <ellipse cx="461" cy="295" rx="88" ry="14" fill="var(--brand-approval,#2f6256)"/>
+    <ellipse cx="486" cy="306" rx="43" ry="8" fill="var(--brand-mission,#414077)"/>
+    <path fill="var(--brand-ink,#201d29)" d="M200 194Q205 170 225 185Q235 190 234 204Z"/>
+    <path fill="url(#pond-frog)" d="M97 271Q107 237 140 221T191 195Q203 174 222 190Q247 195 256 205C245 230 228 231 214 239L218 269L196 280L136 284L99 289Z"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M151 271C179 252 175 216 202 215Q236 214 255 205Q245 226 220 235C205 252 211 276 191 282L152 285Z"/>
+    <path fill="var(--pigment-2,#E4B98F)" d="M197 237Q220 229 244 220Q206 233 205 254T191 283H156Q190 255 197 237Z"/>
+    <path fill="var(--brand-ink,#201d29)" d="M137 244C148 227 178 225 192 212Q207 205 231 212Q208 208 200 201L174 207Q146 220 137 244Z"/>
+    <path fill="none" stroke="var(--brand-ink,#201d29)" stroke-width="2" d="M256 205Q224 218 199 215T170 229M240 204l5-2"/>
+    <path fill="var(--brand-ink,#201d29)" d="M205 233Q213 235 216 259L230 285L245 289Q260 292 258 296L232 295Q214 291 207 273L193 253Z"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M212 260Q220 281 238 289L227 288 208 273Z"/>
+    <path fill="var(--brand-ink,#201d29)" d="M176 274Q190 296 145 300L82 304Q62 298 80 273L109 243Q155 219 164 253Z"/>
+    <path fill="url(#pond-frog)" d="M147 274Q120 256 77 292Q96 252 117 242T156 252L153 280Z"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M75 294Q117 256 151 277L143 284Q107 279 84 298Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.6" d="M79 293Q116 261 148 277M91 299Q125 297 155 288M240 195Q253 199 256 205M130 227Q157 212 187 197"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M177 224Q165 235 181 262L199 286Q207 294 226 293Q232 293 232 297L212 298 228 305 222 308 193 298 177 296Q167 286 157 269T159 235Z"/>
+    <path fill="var(--brand-ink,#201d29)" d="M167 241Q159 247 170 268T193 292L215 298 197 296 184 300 172 295 153 272Q140 243 167 241"/>
+    <path fill="var(--pigment-2,#E4B98F)" d="M177 224Q173 238 182 252L200 283Q205 289 218 291L205 293Q187 278 173 248T177 224Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.8" d="M163 247Q161 260 185 287L201 293M198 297l23 8M187 298l18 9M215 296l16 1M215 242l8 29 12 12"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M123 246q10-10 23 1t-2 11q-12-7-21-12M99 265q4-11 12-11t3 9ZM149 226q4-7 12-8t-3 6ZM182 207l7-6 2 4-10 6Z"/>
+    <circle cx="133" cy="249" r="6" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="147" cy="258" r="4" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="117" cy="256" r="5" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="93" cy="286" r="4" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="112" cy="280" r="4" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="130" cy="277" r="4" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="155" cy="222" r="4" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="170" cy="214" r="3" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="170" cy="255" r="3" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="178" cy="270" r="4" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="183" cy="279" r="3" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="208" cy="307" r="2" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="224" cy="306" r="3" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="232" cy="296" r="3" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="258" cy="295" r="3" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="208" cy="197" r="17" fill="var(--brand-ink,#201d29)"/>
+    <circle cx="208" cy="197" r="14" fill="var(--pigment-2,#E4B98F)"/>
+    <circle cx="208" cy="197" r="11" fill="var(--pigment-3,#C08A5A)"/>
+    <ellipse cx="209" cy="197" rx="10" ry="6" fill="var(--tone-darkPaper,#191823)"/>
+    <circle cx="214" cy="193" r="3.6" fill="var(--brand-paper,#FBFAF7)"/>
+    <circle cx="203" cy="200" r="1.7" fill="var(--brand-paper,#FBFAF7)"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="1.6" d="M190 196Q194 172 217 181T232 198M232 205l9-4M81 304h59"/>
+    <path fill="var(--brand-ink,#201d29)" d="M103 297Q86 312 138 306L156 306Q163 304 158 302L131 301 138 298Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M-1 337C94 322 157 333 237 340Q331 351 397 326Q502 311 601 310V479H-1Z"/>
+    <path fill="none" stroke="var(--brand-ink,#201d29)" stroke-width="3" d="M234 327q39 2 64 0M264 336q19-2 42 0M150 320h78M216 332l52-1"/>
+    <use href="#pond-leaf" transform="translate(-21 343) rotate(18) scale(1.55)"/>
+    <use href="#pond-leaf" transform="translate(5 312) rotate(-56) scale(1.45)"/>
+    <use href="#pond-leaf" transform="translate(35 321) rotate(-60) scale(.85)"/>
+    <use href="#pond-bloom" transform="translate(52 330) rotate(-14) scale(.87)"/>
+    <use href="#pond-leaf" transform="translate(608 285) rotate(188) scale(1.04)"/>
+    <use href="#pond-leaf" transform="translate(621 286) rotate(152) scale(.76)"/>
+    <use href="#pond-bloom" transform="translate(430 295) rotate(9) scale(.94)"/>
+    <use href="#pond-bloom" transform="translate(352 321) rotate(-7) scale(.52)"/>
+    <use href="#pond-bud" transform="translate(541 312) rotate(19) scale(1.2)"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.1" d="M399 300q32 6 60 1M378 303q50 10 105-1M316 323q25 7 55 1M339 329h19M207 320Q287 330 318 310M27 332q28 9 68-3"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M223 267l43-3 46 1-36 2Z M328 275l68-2-31 3Z M257 291l37 1-23 2Z M410 296l21 2 14-1-11 3Z M304 307h30l-22 2Z"/>
+  </g>
+  <g aria-hidden="true" text-anchor="middle">
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M203 389H397"/>
+    <circle cx="203.0" cy="389" r="4" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="219.2" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="235.3" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="251.5" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="267.7" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="283.8" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <path fill="var(--pigment-4,#8A5A34)" d="M300 381Q301 388 307 389Q301 390 300 397Q299 390 293 389Q299 388 300 381"/>
+    <circle cx="316.2" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="332.3" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="348.5" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="364.7" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="380.8" cy="389" r="2.3" fill="var(--pigment-4,#8A5A34)"/>
+    <circle cx="397.0" cy="389" r="4" fill="var(--pigment-4,#8A5A34)"/>
+    <g fill="var(--brand-soft,#57525d)" font-family="var(--font-display,'Spectral',Georgia,serif)" font-weight="600" font-size="47">
+      <text x="131" y="401">1980</text>
+      <text x="469" y="401">1992</text>
+    </g>
+    <g fill="var(--brand-ink,#201d29)" font-family="var(--font-body,'Archivo',system-ui,sans-serif)" font-size="25">
+      <text x="300" y="376" fill="var(--brand-soft,#57525d)">12 years</text>
+      <text x="131" y="431">Melanotan I<tspan x="131" dy="29">darkens frog skin</tspan></text>
+      <text x="469" y="431">Human pigment<tspan x="469" dy="29">receptor cloned</tspan></text>
+    </g>
+  </g>
+</svg>

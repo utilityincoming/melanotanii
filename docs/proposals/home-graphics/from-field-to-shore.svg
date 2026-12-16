@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="394" viewBox="0 0 740 394"
+     role="img" aria-labelledby="coast-title" aria-describedby="coast-desc"
+     style="display:block;width:100%;height:auto">
+  <title id="coast-title">From field to shore</title>
+  <desc id="coast-desc">A broad straw hat spans a wheat field and a seaside resort. Wheat stalks fill the left foreground. The wearer looks toward sailboats, villas and striped parasols on the right.</desc>
+  <metadata>Interpretive illustration for A suntan goes from fieldwork to the Riviera. An imagined figure and landscape.</metadata>
+  <defs>
+    <path id="coast-rays" d="M0-129v-39M5-129l1-11M10-129l2-21M15-128l1-11M20-128l4-28M25-127l2-11M30-126l5-20M35-125l3-10M40-124l11-33M45-122l4-10M50-120l9-22M54-118l5-11M59-116l14-27" fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1"/>
+    <g id="coast-bud">
+      <path fill="var(--pigment-1,#F3DCC8)" d="M0 0Q-17-14-1-39Q12-15 0 0"/>
+      <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-19-1-18-32Q-1-16 0 0M0 0Q16-7 16-27Q1-18 0 0Z"/>
+      <path fill="var(--brand-market,#8e472f)" d="M0 0Q-15 0-23-22Q-4-14 0 0M0 0Q14-17 23-17Q19 0 0 0"/>
+    </g>
+    <g id="coast-bloom">
+      <path d="M0 1Q-54 1-63-23Q-33-19 0 1Q29-25 64-24Q36 2 0 1Z" fill="var(--brand-market,#8e472f)" stroke="var(--pigment-2,#E4B98F)"/>
+      <path d="M0 0Q-29-16-8-71Q16-40 0 0M0 0Q-44-25-52-57Q-8-48 0 0M0 0Q35-10 49-57Q10-44 0 0" fill="var(--pigment-2,#E4B98F)" stroke="var(--brand-market,#8e472f)"/>
+      <path d="M0 0Q-31-22-29-65Q9-35 0 0M0 0Q-10-39 23-66Q28-23 0 0M0 0Q-43-1-68-40Q-20-36 0 0M0 0Q49-3 66-39Q19-30 0 0Z" fill="var(--pigment-1,#F3DCC8)" stroke="var(--pigment-3,#C08A5A)"/>
+      <path d="M0 0Q-23-9-4-52Q17-19 0 0M0 0Q-28-4-39-43Q-11-33 0 0M0 0Q29-6 39-43Q13-37 0 0" fill="var(--brand-paper,#FBFAF7)" stroke="var(--pigment-3,#C08A5A)"/>
+      <path d="M-6-29Q-6-15 0 0M-22-24L0 0 19-26M-30-17L0 0 31-18" stroke="var(--pigment-3,#C08A5A)" fill="none"/>
+      <path d="M-6-29h.1M-22-24h.1M19-26h.1M-30-17h.1M31-18h.1" stroke="var(--brand-market,#8e472f)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0 1Q-31 3-55-17Q-30-18 0 1Q32-19 53-17Q27 3 0 1Z" fill="var(--pigment-2,#E4B98F)" stroke="var(--brand-market,#8e472f)"/>
+    </g>
+      <linearGradient id="coast-air" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--pigment-2,#E4B98F)"/>
+      <stop offset="0.5" stop-color="var(--pigment-1,#F3DCC8)"/>
+      <stop offset="1" stop-color="var(--brand-paper,#FBFAF7)"/>
+    </linearGradient>
+    <linearGradient id="coast-ocean" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--brand-approval,#2f6256)"/>
+      <stop offset="0.5" stop-color="var(--tone-darkApproval,#9bd4c1)"/>
+      <stop offset="1" stop-color="var(--brand-approval,#2f6256)"/>
+    </linearGradient>
+    <linearGradient id="coast-terra" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--pigment-3,#C08A5A)"/>
+      <stop offset="0.5" stop-color="var(--brand-market,#8e472f)"/>
+      <stop offset="1" stop-color="var(--brand-ink,#201d29)"/>
+    </linearGradient>
+    <linearGradient id="coast-skin" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--brand-market,#8e472f)"/>
+      <stop offset="0.5" stop-color="var(--pigment-3,#C08A5A)"/>
+      <stop offset="1" stop-color="var(--brand-market,#8e472f)"/>
+    </linearGradient>
+    <g id="coast-wheat">
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="2" d="M0 15Q-2-81 0-145"/>
+    <g transform="translate(0 -64) scale(-1 1)">
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-18-10-13-25Q0-17 0 0"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="0.9" d="M-2-4L-17-39"/>
+    </g>
+    <g transform="translate(0 -73) scale(1 1)">
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-18-10-13-25Q0-17 0 0"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="0.9" d="M-2-4L-17-39"/>
+    </g>
+    <g transform="translate(0 -82) scale(-1 1)">
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-18-10-13-25Q0-17 0 0"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="0.9" d="M-2-4L-17-39"/>
+    </g>
+    <g transform="translate(0 -91) scale(1 1)">
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-18-10-13-25Q0-17 0 0"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="0.9" d="M-2-4L-17-39"/>
+    </g>
+    <g transform="translate(0 -100) scale(-1 1)">
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-18-10-13-25Q0-17 0 0"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="0.9" d="M-2-4L-17-39"/>
+    </g>
+    <g transform="translate(0 -109) scale(1 1)">
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-18-10-13-25Q0-17 0 0"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="0.9" d="M-2-4L-17-39"/>
+    </g>
+    <g transform="translate(0 -118) scale(-1 1)">
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-18-10-13-25Q0-17 0 0"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="0.9" d="M-2-4L-17-39"/>
+    </g>
+    <g transform="translate(0 -127) scale(1 1)">
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 0Q-18-10-13-25Q0-17 0 0"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="0.9" d="M-2-4L-17-39"/>
+    </g>
+    <path fill="var(--pigment-2,#E4B98F)" d="M0-137Q-11-146 0-170Q8-147 0-137M-1-23Q-23-44-29-77Q-6-51-1-23M0-5Q8-48 29-67Q17-23 0-5"/>
+    </g>
+    <g id="coast-sailboat">
+    <path fill="var(--brand-ink,#201d29)" d="M-24 0H24L14 6H-14ZM0 0V-75H2V0Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M-31-4L-3-68V-5ZM6-58L26-9H5Z"/>
+    <path fill="var(--brand-market,#8e472f)" d="M-6-60L-10-51H-3V-60ZM0-76l-16 3 16 3"/>
+    </g>
+    <g id="coast-parasol">
+    <path fill="none" stroke="var(--brand-ink,#201d29)" stroke-width="4" d="M0-13V153"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M-99 27Q-70-20 0-19Q61-17 99 27Z"/>
+    <path fill="var(--brand-market,#8e472f)" d="M-99 27Q-60-19 0-19Q-52-11-63 27ZM-22 27Q-17-9 0-19Q21-5 22 27ZM64 27Q49-12 0-19Q69-14 99 27Z"/>
+    <path fill="var(--brand-ink,#201d29)" d="M-99 27Q-74 38-63 27Q-44 41-22 27Q0 41 22 27Q44 39 64 27Q84 39 99 27Z"/>
+    <circle cx="0" cy="-19" r="4" fill="var(--brand-ink,#201d29)"/>
+    </g>
+  </defs>
+  <g aria-hidden="true">
+    <rect x="0" y="0" width="740" height="394" fill="url(#coast-air)"/>
+    <circle cx="511" cy="143" r="99" fill="var(--brand-paper,#FBFAF7)"/>
+    <circle cx="511" cy="143" r="105" fill="none" stroke="var(--pigment-3,#C08A5A)" stroke-width="1"/>
+    <g transform="translate(511 143) scale(.86)">
+    <use href="#coast-rays" transform="rotate(-90)"/>
+    <use href="#coast-rays" transform="rotate(-60)"/>
+    <use href="#coast-rays" transform="rotate(-30)"/>
+    <use href="#coast-rays" transform="rotate(0)"/>
+    <use href="#coast-rays" transform="rotate(30)"/>
+    <use href="#coast-rays" transform="rotate(60)"/>
+    </g>
+    <path fill="var(--tone-darkApproval,#9bd4c1)" d="M240 157L321 130 348 149 408 143 520 169 589 135 621 139 708 82 740 83V206H243Z"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M517 187L612 163 651 133 680 138 718 98 740 93V194Z"/>
+    <path fill="var(--brand-ink,#201d29)" d="M592 185L647 168 678 158 699 159 740 133V204Z"/>
+    <rect x="648" y="149" width="17" height="14" fill="var(--brand-paper,#FBFAF7)"/>
+    <path fill="var(--brand-market,#8e472f)" d="M645 149l6-6h12l5 6Z"/>
+    <rect x="652" y="153" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="659" y="153" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="663" y="139" width="17" height="14" fill="var(--brand-paper,#FBFAF7)"/>
+    <path fill="var(--brand-market,#8e472f)" d="M660 139l6-6h12l5 6Z"/>
+    <rect x="667" y="143" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="674" y="143" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="693" y="132" width="17" height="14" fill="var(--brand-paper,#FBFAF7)"/>
+    <path fill="var(--brand-market,#8e472f)" d="M690 132l6-6h12l5 6Z"/>
+    <rect x="697" y="136" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="704" y="136" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="709" y="128" width="17" height="14" fill="var(--brand-paper,#FBFAF7)"/>
+    <path fill="var(--brand-market,#8e472f)" d="M706 128l6-6h12l5 6Z"/>
+    <rect x="713" y="132" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="720" y="132" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="729" y="137" width="17" height="14" fill="var(--brand-paper,#FBFAF7)"/>
+    <path fill="var(--brand-market,#8e472f)" d="M726 137l6-6h12l5 6Z"/>
+    <rect x="733" y="141" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="740" y="141" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="681" y="151" width="17" height="14" fill="var(--brand-paper,#FBFAF7)"/>
+    <path fill="var(--brand-market,#8e472f)" d="M678 151l6-6h12l5 6Z"/>
+    <rect x="685" y="155" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="692" y="155" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="613" y="165" width="17" height="14" fill="var(--brand-paper,#FBFAF7)"/>
+    <path fill="var(--brand-market,#8e472f)" d="M610 165l6-6h12l5 6Z"/>
+    <rect x="617" y="169" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <rect x="624" y="169" width="3" height="6" fill="var(--brand-ink,#201d29)"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M644 159q-7-16 0-43q7 29 0 43"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M685 146q-7-16 0-43q7 29 0 43"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M707 151q-7-16 0-43q7 29 0 43"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M721 137q-7-16 0-43q7 29 0 43"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M637 162q-7-16 0-43q7 29 0 43"/>
+    <rect x="293" y="184" width="447" height="212" fill="url(#coast-ocean)"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M477 184H544L498 192 552 194 478 199 538 203 491 208 536 212 481 219 509 222 479 228 530 231 495 238 517 244 455 262 519 275 474 306 478 322 430 338 419 316Z"/>
+    <path fill="var(--pigment-2,#E4B98F)" d="M740 211Q651 289 566 299T389 393H740Z"/>
+    <path fill="none" stroke="var(--brand-paper,#FBFAF7)" stroke-width="3" d="M740 215Q667 272 599 286T493 321T404 395M740 234Q670 282 593 299"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M423 188l20 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M480 207l27 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M537 226l34 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M594 245l41 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M651 264l48 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M464 192l20 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M521 211l27 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M578 230l34 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M635 249l41 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M448 268l48 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M505 196l20 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M562 215l27 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M619 234l34 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M432 253l41 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M489 272l48 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M546 200l20 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M603 219l27 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M660 238l34 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M473 257l41 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M530 276l48 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M587 204l20 -1 -26 2Z"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M644 223l27 -1 -26 2Z"/>
+    <use href="#coast-sailboat" transform="translate(560 225) scale(1.07)"/>
+    <use href="#coast-sailboat" transform="translate(628 210) scale(.46)"/>
+  </g>
+  <g aria-hidden="true">
+    <path fill="var(--brand-approval,#2f6256)" d="M0 146Q122 98 278 166L333 278H0Z"/>
+    <path fill="var(--pigment-3,#C08A5A)" d="M0 171Q125 136 368 235L323 394H0Z"/>
+    <path fill="var(--pigment-2,#E4B98F)" d="M0 167Q133 140 328 227Q89 177 0 235Z"/>
+    <path fill="var(--brand-market,#8e472f)" d="M25 145V113H93V135L120 139V152Z"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M22 145V116H65V140L123 137V153Z"/>
+    <path fill="var(--brand-ink,#201d29)" d="M14 117L31 102H86L103 117Z M34 146V127H45V145M54 126H60V132H54ZM86 118H92V130H86Z"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M12 154q-10-23 0-61q9 32 0 61"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M105 141q-10-23 0-61q9 32 0 61"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M123 136q-10-23 0-61q9 32 0 61"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M138 140q-10-23 0-61q9 32 0 61"/>
+    <path fill="var(--brand-approval,#2f6256)" d="M162 141q-10-23 0-61q9 32 0 61"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M-185 289Q-64 196 94 154"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M-155 289Q-42 196 110 158"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M-125 289Q-20 196 126 162"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M-95 289Q2 196 142 166"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M-65 289Q24 196 158 170"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M-35 289Q46 196 174 174"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M-5 289Q68 196 190 178"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M25 289Q90 196 206 182"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M55 289Q112 196 222 186"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M85 289Q134 196 238 190"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.4" d="M115 289Q156 196 254 194"/>
+    <path fill="url(#coast-terra)" d="M0 234Q189 189 322 333L326 398H0Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M-3 242Q133 201 288 336"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M-3 254Q133 215 288 343"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M-3 266Q133 229 288 350"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M-3 278Q133 243 288 357"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M-3 290Q133 257 288 364"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M-3 302Q133 271 288 371"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M-3 314Q133 285 288 378"/>
+  </g>
+  <g aria-hidden="true">
+    <path fill="url(#coast-skin)" d="M245 132L392 105Q420 134 419 164L443 196Q444 203 425 204L425 210 421 216Q429 222 416 227Q418 250 395 244L358 232Q349 288 404 316L502 394H151L213 349Q280 330 293 243Z"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="2" d="M407 132L419 164 443 196Q444 203 425 204L425 210 421 216Q429 222 416 227Q418 250 395 244L358 232"/>
+    <path fill="var(--brand-ink,#201d29)" d="M368 170Q363 165 353 188L343 166ZM375 153Q401 139 413 156Q399 147 375 153M409 198Q415 190 420 200Q417 196 409 198M399 213Q409 214 420 209L425 211 419 216 401 215Z"/>
+    <path fill="var(--brand-market,#8e472f)" d="M401 215L421 216Q416 228 401 215Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1" d="M409 217l9 2M356 227Q373 236 380 236"/>
+    <path fill="var(--brand-ink,#201d29)" d="M224 133Q163 158 203 220Q162 267 224 278Q233 331 292 298Q342 268 334 210Q302 165 340 169L352 188 376 139 404 131V87L225 123Z"/>
+    <path fill="var(--brand-mission,#414077)" d="M200 188Q195 248 243 238T320 204Q304 250 248 253T200 188M203 265Q251 311 318 239Q305 290 250 291Q221 290 203 265"/>
+    <path fill="none" stroke="var(--pigment-3,#C08A5A)" stroke-width="1.4" d="M204 205Q234 250 288 208T326 168M202 212Q262 286 317 177M202 221Q202 284 286 246M207 246Q244 279 291 252T329 216M224 275Q261 307 321 246M238 290Q293 293 311 263M249 305Q303 306 324 250"/>
+    <path fill="var(--tone-darkPaper,#191823)" d="M365 160L425 151Q422 194 394 193Q374 193 365 160M420 152L431 150 428 176Z"/>
+    <path fill="none" stroke="var(--pigment-1,#F3DCC8)" stroke-width="2" d="M334 168L424 152Q417 195 391 192Q373 190 366 162"/>
+    <path fill="var(--brand-mission,#414077)" d="M376 165L417 158Q414 170 409 177Z"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.8" d="M386 164L398 177M391 163L402 174"/>
+    <circle cx="329" cy="191" r="7" fill="var(--brand-paper,#FBFAF7)"/>
+    <circle cx="329" cy="211" r="15" fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="3"/>
+    <circle cx="329" cy="232" r="6" fill="var(--pigment-1,#F3DCC8)"/>
+    <path fill="var(--brand-ink,#201d29)" d="M146 394Q183 313 307 300L396 307Q487 331 515 394Z"/>
+    <path fill="var(--brand-market,#8e472f)" d="M288 282Q364 308 393 274L416 295Q403 319 344 328Q296 364 242 335Q171 294 105 336Q103 282 191 282Q264 293 288 282"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M284 287Q345 311 398 285L404 293Q330 321 284 287M326 316Q235 280 143 306Q228 276 326 316M333 323Q285 361 218 312Q275 337 333 323"/>
+    <path fill="none" stroke="var(--pigment-2,#E4B98F)" stroke-width="1.4" d="M109 329Q165 282 261 336M131 306Q183 267 295 304M317 320Q369 326 409 295"/>
+    <path fill="var(--brand-paper,#FBFAF7)" d="M174 393Q239 323 304 346L273 361Q246 347 205 394ZM339 330Q401 306 446 350L433 357Q388 330 339 330M360 394Q407 352 488 379L500 395Z"/>
+  </g>
+  <g aria-hidden="true">
+    <path fill="var(--brand-ink,#201d29)" d="M90 240C72 124 430 18 551 70Q575 92 409 132T90 240Z"/>
+    <path fill="var(--pigment-3,#C08A5A)" d="M166 152Q146 44 260 21Q354-1 383 83Z"/>
+    <path fill="var(--pigment-2,#E4B98F)" d="M196 112Q211 30 321 26Q239 0 190 75Z"/>
+    <path fill="var(--brand-ink,#201d29)" d="M167 120Q218 64 363 48L389 87 165 175Z"/>
+    <path fill="var(--pigment-1,#F3DCC8)" d="M169 132Q253 63 370 59L372 64Q237 78 168 138Z"/>
+    <path fill="var(--pigment-2,#E4B98F)" d="M90 240Q66 180 241 103C355 53 496 35 551 70Q460 67 301 137Q116 218 90 240Z"/>
+    <path fill="none" stroke="var(--pigment-4,#8A5A34)" stroke-width="1.2" d="M95 230Q134 142 334 83Q456 47 531 66M91 227Q101 173 266 102Q427 39 543 68M104 222Q183 140 405 75M107 228Q250 115 467 68M174 99Q229 35 347 40M178 91Q216 41 337 32M240 88L200 46M262 81L231 32"/>
+    <use href="#coast-bloom" transform="translate(212 127) rotate(-38) scale(.94)"/>
+    <use href="#coast-bud" transform="translate(206 129) rotate(-89) scale(1.02)"/>
+  </g>
+  <g aria-hidden="true">
+    <use href="#coast-parasol" transform="translate(633 294) rotate(12) scale(.74)"/>
+    <use href="#coast-parasol" transform="translate(721 333) rotate(-16) scale(1.13)"/>
+    <use href="#coast-wheat" transform="translate(11 404) rotate(7) scale(0.91)"/>
+    <use href="#coast-wheat" transform="translate(70 404) rotate(14) scale(1.04)"/>
+    <use href="#coast-wheat" transform="translate(79 404) rotate(-18) scale(1.2)"/>
+    <use href="#coast-wheat" transform="translate(117 404) rotate(4) scale(0.57)"/>
+    <use href="#coast-wheat" transform="translate(129 404) rotate(23) scale(0.76)"/>
+    <use href="#coast-wheat" transform="translate(182 404) rotate(9) scale(0.51)"/>
+  </g>
+</svg>

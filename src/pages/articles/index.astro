@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { clustersByStrand, strands, strandOrder } from '../../data/clusters';
+import { clusterColorVar, clustersByStrand, strands, strandOrder } from '../../data/clusters';
 import StrandIndex from '../../components/StrandIndex.astro';
 
 const all = (await getCollection('articles', ({ data }) => !data.draft))
@@ -29,7 +29,7 @@ function articlesForStrand(strand: (typeof strandOrder)[number]) {
       <p class="answers-blurb">The question in the title, answered on the page. The essays below keep the history and the economics.</p>
       <ul class="list">
         {answers.map((a) => (
-          <li>
+          <li style={`--accent: ${clusterColorVar(a.data.cluster)}`}>
             <a href={`/articles/${a.id}/`}>{a.data.serpTitle ?? a.data.title}</a>
             <p>{a.data.description}</p>
           </li>
@@ -70,16 +70,16 @@ function articlesForStrand(strand: (typeof strandOrder)[number]) {
     .answers {
       max-width: 46rem;
       margin-top: 2.75rem;
-      border-top: 3px solid var(--uv);
+      border-top: 1px solid var(--ink);
       padding-top: 1rem;
       scroll-margin-top: 1.5rem;
     }
-    .answers-label { font-size: 1.2rem; margin: 0; color: var(--uv); }
+    .answers-label { font-size: 1.2rem; margin: 0; color: var(--ink); }
     .answers-blurb { color: var(--ink-soft); font-size: 0.9rem; margin: 0.35rem 0 0.5rem; }
     .strand {
       max-width: 46rem;
       margin-top: 2.75rem;
-      border-top: 3px solid var(--accent);
+      border-top: 1px solid var(--accent);
       padding-top: 1rem;
       scroll-margin-top: 1.5rem;
     }
@@ -89,8 +89,7 @@ function articlesForStrand(strand: (typeof strandOrder)[number]) {
     .thread-label { font-size: 1.05rem; margin: 0; color: var(--ink); }
     .thread-blurb { color: var(--ink-soft); font-size: 0.88rem; margin: 0.25rem 0 0.4rem; }
     .list { list-style: none; padding: 0; margin: 0; }
-    .list li { border-top: 1px solid var(--line); padding: 1.1rem clamp(0.7rem, 2vw, 1.25rem); background: var(--surface); }
-    .list li:first-child { border-top: 0; }
+    .list li { border-top: 1px solid var(--line); border-inline-start: 2px solid var(--accent); margin-block: .75rem; padding: 1.1rem clamp(0.7rem, 2vw, 1.25rem); background: var(--surface); }
     .list li:focus-within, .list li:hover { background: var(--surface-raised); }
     .list a { font: 600 1.2rem/1.3 var(--font-display); display: inline-block; }
     .list p { margin: 0.3rem 0 0; color: var(--ink-soft); }

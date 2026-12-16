@@ -1,4 +1,7 @@
 ---
+import { recordArticleResolver } from '../../lib/record-articles';
+import { articleTitleMax } from '../../lib/seo-bounds.mjs';
+import { serializeJsonLd } from '../../lib/json-ld';
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { clusterColorVar, clusterStrand, strandLabel } from '../../data/clusters';
@@ -78,22 +81,26 @@ const onIntentPage = intents.some((item) => item.id === article.id);
 const intentLinks = onIntentPage ? otherIntents(article.id) : [];
 
 // Reciprocal links to dated Record entries that cite this article.
-const relatedRecords = (await getCollection('records', ({ data }) => !data.draft))
-  .filter((r) => r.data.related?.includes(article.id))
+const resolveRelated = recordArticleResolver(allLive);
+const relatedRecords = recordEntries
+  .filter((r) => resolveRelated(r.data.related).relatedArticles.some(a => a.id === article.id))
   .sort((a, b) => b.data.eventDate.valueOf() - a.data.eventDate.valueOf());
 
 const pageUrl = new URL(`/articles/${article.id}/`, Astro.site).href;
-// Per-article social card generated at /og/<id>.png (see src/pages/og/[id].png.ts).
+// Per-article social card generated at /og/<id>.png (see src/pages/og/[...id].png.ts).
 const ogImage = new URL(`/og/${article.id}.png`, Astro.site).href;
 
 // Query-shaped <title> when a serpTitle exists; the H1 stays the magazine line.
-const pageTitle = `${article.data.serpTitle ?? article.data.title} — ${publication}`;
+const title = article.data.serpTitle ?? article.data.title;
+const brandedTitle = `${title} — ${publication}`;
+const pageTitle = brandedTitle.length <= articleTitleMax ? brandedTitle : title;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: article.data.title,
   alternativeHeadline: article.data.serpTitle,
   description: article.data.description,
+  abstract: directAnswer,
   datePublished: article.data.pubDate.toISOString(),
   ...(article.data.updatedDate && { dateModified: article.data.updatedDate.toISOString() }),
   image: ogImage,
@@ -105,7 +112,10 @@ const jsonLd = {
   mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
   isPartOf: recordRef(Astro.site),
   author: authorLd(Astro.site),
-  reviewedBy: orgRef(Astro.site),
+  reviewedBy: {
+    ...orgRef(Astro.site),
+    '@id': new URL('/standards/#review', Astro.site).href,
+  },
   publisher: {
     ...orgRef(Astro.site),
     publishingPrinciples: new URL('/standards/', Astro.site).href,
@@ -141,9 +151,9 @@ const faqLd = faq && faq.length > 0
   : null;
 ---
 <Base title={pageTitle} description={article.data.description} ogImage={`/og/${article.id}.png`} ogType="article" ogImageAlt={`${article.data.title} · ${strand}`}>
-  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
-  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} is:inline />
-  {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} is:inline />}
+  <script type="application/ld+json" set:html={serializeJsonLd(jsonLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(breadcrumbLd)} is:inline />
+  {faqLd && <script type="application/ld+json" set:html={serializeJsonLd(faqLd)} is:inline />}
   <article class="prose" style={`--accent: ${accent}`}>
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/">Home</a>

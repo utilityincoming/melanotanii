@@ -132,20 +132,25 @@ async function packLines(words: string[], size: number) {
   };
 }
 
-async function fitHeadline(title: string) {
+async function fitHeadline(title: string, initialSize?: number) {
   let headline = cardHeadline(title);
-  let size = titleSize(headline);
+  let size = initialSize ?? titleSize(headline);
   while (headline) {
     const block = await packLines(headline.split(' '), size);
-    if (block) return block;
+    if (block) return { headline: block, size };
     if (size > 50) size -= 8;
     else headline = cardHeadline(title, headline.length - 1);
   }
   throw new Error('A share card needs a headline');
 }
 
-export async function renderOgCard({ title, threadLabel, strand }: OgCardInput): Promise<Buffer> {
-  const headline = await fitHeadline(title);
+export async function renderOgCard(input: OgCardInput): Promise<Buffer> {
+  return renderCard(input);
+}
+
+async function renderCard(input: OgCardInput, retrySize?: number): Promise<Buffer> {
+  const { title, threadLabel, strand } = input;
+  const { headline, size } = await fitHeadline(title, retrySize);
   const accent = palette[strand];
   const tree = {
     type: 'div',
@@ -204,7 +209,10 @@ export async function renderOgCard({ title, threadLabel, strand }: OgCardInput):
     }
     headlineBottom = Math.max(headlineBottom, row.top + row.height);
   }
-  if (!(headlineBottom < footerTop)) throw new Error(`Share-card footer collision: ${title}`);
+  if (!(headlineBottom < footerTop)) {
+    if (retrySize === undefined) return renderCard(input, size - 8);
+    throw new Error(`Share-card footer collision: ${title}`);
+  }
   if (!(headlineBottom < pigmentTop)) throw new Error(`Share-card rule collision: ${title}`);
   return Buffer.from(new Resvg(svg).render().asPng());
 }

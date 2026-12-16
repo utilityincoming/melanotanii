@@ -2,6 +2,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { clusterLabel, clusterStrand } from '../../data/clusters';
+import { recordArticleResolver } from '../../lib/record-articles';
 import { renderOgCard } from '../../lib/og-card';
 
 const pageCards = [
@@ -18,11 +19,11 @@ const strandCards = [
 ];
 
 export async function getStaticPaths() {
-  const articles = await getCollection('articles');
-  const articleStrands = new Map(articles.map((article) => [article.id, clusterStrand(article.data.cluster)]));
+  const articles = await getCollection('articles', ({ data }) => !data.draft);
+  const resolveRelated = recordArticleResolver(articles);
   const records = await getCollection('records', ({ data }) => !data.draft);
   return [
-    ...articles.filter((article) => !article.data.draft).map((a) => ({
+    ...articles.map((a) => ({
       params: { id: a.id },
       props: {
         title: a.data.title,
@@ -35,7 +36,7 @@ export async function getStaticPaths() {
       props: {
         title: entry.data.title,
         threadLabel: entry.data.status === 'filed' ? 'The Record' : 'Scheduled',
-        strand: articleStrands.get(entry.data.related?.[0] ?? '') ?? 'mission',
+        strand: resolveRelated(entry.data.related).cardStrand,
       },
     })),
     ...strandCards.map((card) => ({ params: { id: card.id }, props: card })),

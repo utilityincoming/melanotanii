@@ -14,7 +14,11 @@ export function collectionPages() {
       const id = data.slug ?? file.slice(0, -3).split(sep).map(part => slug(part)).join('/').replace(/\/index$/, '');
       const date = collection === 'articles' ? data.updatedDate ?? data.pubDate : data.eventDate;
       pages.set(new URL(`/${prefix}/${id}/`, 'https://melanotanii.com').pathname, {
+        id,
+        filePath: `src/content/${collection}/${file}`,
+        related: data.related,
         draft: data.draft === true,
+        answer: data.answer,
         scheduled: collection === 'records' && data.status === 'scheduled',
         lastmod: new Date(date).toISOString(),
       });

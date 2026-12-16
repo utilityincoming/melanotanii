@@ -1,0 +1,149 @@
+---
+import Wordmark from './Wordmark.astro';
+import StrandGlyph from './StrandGlyph.astro';
+import { strandOrder, strands } from '../data/clusters';
+import { strandPaths } from '../data/strands-pages';
+import { primary, sections, desk } from '../data/navigation';
+
+const path = Astro.url.pathname;
+const current = (href: string) =>
+  path === href ? 'page' : path.startsWith(href) ? 'location' : undefined;
+---
+<header class="site-header" id="top" tabindex="-1">
+  <div class="wrap">
+    <Wordmark />
+    <nav class="primary" aria-label="Main">
+      {primary.map(({ href, label }) => (
+        <a href={href} aria-current={current(href)}>{label}</a>
+      ))}
+    </nav>
+    <details>
+      <summary>
+        <span class="open-label">Menu</span><span class="close-label">Close</span>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" stroke-width="1.5">
+          <path class="open-label" d="M1 5h18M1 10h18M1 15h18" />
+          <path class="close-label" d="M3 3l14 14M17 3L3 17" />
+        </svg>
+      </summary>
+      <nav class="index" aria-label="Publication index">
+        {sections.map(({ title, links }, i) => (
+          <section>
+            <h2><span aria-hidden="true">0{i + 1}</span>{title}</h2>
+            {links.map(({ href, label }) => (
+              <a href={href} aria-current={current(href)}>{label}</a>
+            ))}
+          </section>
+        ))}
+        <section class="strands">
+          <h2><span aria-hidden="true">03</span>Strands</h2>
+          {strandOrder.map((key) => (
+            <a href={strandPaths[key]} aria-current={current(strandPaths[key])} style={`--accent: ${strands[key].colorVar}`}>
+              <StrandGlyph strand={key} />{strands[key].label}
+            </a>
+          ))}
+        </section>
+        <section class="desk">
+          <h2><span aria-hidden="true">04</span>The desk</h2>
+          {desk.map(({ href, label }) => (
+            <a href={href} aria-current={current(href)}>{label}</a>
+          ))}
+          <a href="/faqs/" aria-current={current('/faqs/')}>FAQs</a>
+        </section>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    --inset: .625rem;
+    border-bottom: 1px solid var(--ink);
+    font-size: .9375rem;
+  }
+  .wrap { position: relative; }
+  .site-header :global(.brand) {
+    min-height: 44px;
+    justify-content: center;
+    margin-block: var(--inset);
+    vertical-align: middle;
+  }
+  a, summary {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+    text-decoration: none;
+  }
+  a:is(:hover, :focus-visible, [aria-current]), summary:hover { text-decoration: underline; }
+  .primary {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    font-weight: 500;
+  }
+  .primary a { justify-content: center; }
+  .primary a[aria-current] { text-decoration-thickness: 2px; text-underline-offset: .4em; }
+
+  /* Only the switch sits beside the wordmark. The index opens in the page flow. */
+  summary {
+    position: absolute;
+    inset-block-start: var(--inset);
+    inset-inline-end: var(--gutter);
+    gap: .625rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  details:not([open]) .close-label, details[open] .open-label { display: none; }
+  .index {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem 1rem;
+    padding-bottom: 1rem;
+    overflow-wrap: anywhere;
+  }
+  h2 {
+    display: flex;
+    align-items: baseline;
+    gap: .6rem;
+    margin: 0;
+    padding-block: 1rem .35rem;
+    border-top: 1px solid var(--line);
+    font-size: 1.125rem;
+  }
+  h2 span {
+    color: var(--ink-soft);
+    font: 500 var(--metadata-size)/1 var(--font-body);
+    font-variant-numeric: tabular-nums;
+  }
+  .index a { width: fit-content; max-width: 100%; }
+  .strands { --glyph-width: 4rem; grid-column: 1 / -1; }
+  .strands a { gap: .5rem; }
+  .desk { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; }
+  .desk h2 { width: 100%; }
+
+  /* Keep the disclosure clear of the wordmark with enlarged default fonts. */
+  @media (max-width: 18rem) {
+    summary { position: static; }
+    .primary { flex-wrap: wrap; gap: 0 .75rem; }
+    .index { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (min-width: 44rem) {
+    .site-header { --inset: 1rem; }
+    .wrap {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      justify-items: start;
+    }
+    .primary { gap: clamp(1.25rem, 3vw, 2.5rem); margin-inline-end: 8rem; border: 0; }
+    details { grid-column: 1 / -1; width: 100%; }
+    .index { padding-block: .5rem 1.5rem; }
+    .strands, .desk { grid-column: auto; }
+    .desk { display: block; }
+  }
+  @media (min-width: 54rem) {
+    .index { grid-template-columns: 1fr 1fr 1.25fr 1fr; gap: 2rem; }
+  }
+</style>

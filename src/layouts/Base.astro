@@ -4,7 +4,7 @@ import displayFace from '../assets/fonts/Spectral-SemiBold.woff2?url';
 import PigmentScale from '../components/PigmentScale.astro';
 import { palette, tones, visualProperties } from '../data/visual';
 import Analytics from '@vercel/analytics/astro';
-import Wordmark from '../components/Wordmark.astro';
+import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { publication, organizationLd, websiteLd } from '../data/brand';
 interface Props {
@@ -19,17 +19,6 @@ const { title, description, ogImage: ogImageProp, ogImageAlt, ogType = 'website'
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(ogImageProp ?? '/og-image.png', Astro.site).href;
 const cardAlt = ogImageAlt ?? (ogImageProp ? title.split(' | ')[0] : `${title} · ${publication}`);
-const path = Astro.url.pathname;
-const nav = [
-  { href: '/timeline/', label: 'Timeline' },
-  { href: '/regulatory/', label: 'Regulatory' },
-  { href: '/record/', label: 'Record entries' },
-  { href: '/skin-record/', label: 'Skin record' },
-  { href: '/articles/', label: 'Articles' },
-  { href: '/faqs/', label: 'FAQs' },
-  { href: '/about/', label: 'About' },
-];
-const isActive = (href: string) => path === href || path.startsWith(href);
 const orgLd = organizationLd(Astro.site);
 const siteLd = websiteLd(Astro.site);
 ---
@@ -71,20 +60,7 @@ const siteLd = websiteLd(Astro.site);
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header" id="top" tabindex="-1">
-    <div class="wrap">
-      <Wordmark />
-      <nav aria-label="Main">
-        {nav.filter(({ href }) => path !== '/' || href !== '/skin-record/').map((item) => (
-          <a
-            href={item.href}
-            class={isActive(item.href) ? 'is-active' : undefined}
-            aria-current={isActive(item.href) ? 'page' : undefined}
-          >{item.label}</a>
-        ))}
-      </nav>
-    </div>
-  </header>
+  <SiteHeader />
   <main id="main-content" tabindex="-1">
     <div class="wrap"><slot /></div>
     <PigmentScale />

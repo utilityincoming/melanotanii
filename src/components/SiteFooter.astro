@@ -1,6 +1,7 @@
 ---
 import Wordmark from './Wordmark.astro';
 import StrandGlyph from './StrandGlyph.astro';
+import { desk, sections } from '../data/navigation';
 import { publication } from '../data/brand';
 import { strandOrder, strands } from '../data/clusters';
 import { strandPaths } from '../data/strands-pages';
@@ -17,24 +18,14 @@ import { strandPaths } from '../data/strands-pages';
         </p>
       </div>
       <nav class="sections" aria-label="Footer">
-        <section>
-          <h2>The Record</h2>
-          <ul>
-            <li><a href="/record/">Entries</a></li>
-            <li><a href="/timeline/">Timeline</a></li>
-            <li><a href="/regulatory/">Regulatory watch</a></li>
-            <li><a href="/countries/">By country</a></li>
-          </ul>
-        </section>
-        <section>
-          <h2>Coverage</h2>
-          <ul>
-            <li><a href="/articles/">Articles</a></li>
-            <li><a href="/history/">History</a></li>
-            <li><a href="/skin-record/">Skin record</a></li>
-            <li><a href="/mole-cases/">Mole cases</a></li>
-          </ul>
-        </section>
+        {sections.map(({ title, links }) => (
+          <section>
+            <h2>{title}</h2>
+            <ul>
+              {links.map(({ href, label }) => <li><a href={href}>{label}</a></li>)}
+            </ul>
+          </section>
+        ))}
       </nav>
     </div>
     <nav class="strands" aria-label="Strands">
@@ -47,9 +38,7 @@ import { strandPaths } from '../data/strands-pages';
     </nav>
     <div class="utilities">
       <nav aria-label="The desk">
-        <a href="/sources/">Sources</a>
-        <a href="/standards/">Standards</a>
-        <a href="/about/">About</a>
+        {desk.map(({ href, label }) => <a href={href}>{label}</a>)}
         <a href="/rss.xml" type="application/rss+xml">RSS</a>
       </nav>
       <small>&copy; {new Date().getFullYear()} MelanotanII.com</small>

@@ -168,6 +168,9 @@ for (const file of walk(distDir)) {
       if (isArticle && obj['@type'] === 'Article') {
         articleCount++;
         if (obj.abstract !== entry.answer) errors.push(`${urlPath}: Article abstract differs from answer`);
+      }
+      if (obj.reviewedBy !== undefined) {
+        errors.push(`${urlPath}: ${obj['@type']} JSON-LD includes reviewedBy; the desk has no separate reviewer`);
         // A single masthead writes and checks every piece. Claiming a separate
         // reviewer would misstate that, so the markup must not carry one.
         if (obj.reviewedBy) errors.push(`${urlPath}: Article claims a reviewedBy the standards page does not describe`);

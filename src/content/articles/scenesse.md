@@ -75,7 +75,7 @@ not a chemistry problem. That argument is the [middle-ground essay](/articles/mi
 Afamelanotide is the developed form of Melanotan I, the linear peptide from
 the Arizona program. Melanotan II — the cyclic peptide in the unlabeled
 vials — was the sibling that was not developed into a medicine.
-([One number, two fates](/articles/melanotan-1-vs-melanotan-2/).)
+([One number, two fates](/articles/melanotan-1-vs-melanotan-2/); [the Melanotan I profile](/melanotan-i/).)
 The clinic implant has a named manufacturer. The supply chain for [a vial nobody tested](/articles/whats-in-the-vial/) offers no comparable assurance.
 
 Clinuvel is studying the same molecule in other diseases, including

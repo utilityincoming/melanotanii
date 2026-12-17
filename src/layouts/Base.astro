@@ -1,4 +1,5 @@
 ---
+import { serializeJsonLd } from '../lib/json-ld';
 import '../styles/editorial.css';
 import displayFace from '../assets/fonts/Spectral-SemiBold.woff2?url';
 import PigmentScale from '../components/PigmentScale.astro';
@@ -57,8 +58,8 @@ const siteLd = websiteLd(Astro.site);
   <meta name="twitter:image:alt" content={cardAlt} />
   <meta name="twitter:image" content={ogImage} />
   <link rel="preload" href={displayFace} as="font" type="font/woff2" crossorigin />
-  <script type="application/ld+json" set:html={JSON.stringify(orgLd)} is:inline />
-  <script type="application/ld+json" set:html={JSON.stringify(siteLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(orgLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(siteLd)} is:inline />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>

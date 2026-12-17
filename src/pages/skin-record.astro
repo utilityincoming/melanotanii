@@ -1,4 +1,5 @@
 ---
+import { serializeJsonLd } from '../lib/json-ld';
 import EditorialFigure from '../components/EditorialFigure.astro';
 import Base from '../layouts/Base.astro';
 import { skinRecord, recordKinds } from '../data/skin-record';
@@ -26,7 +27,7 @@ const jsonLd = {
   title="The skin visual record — Tan Lines"
   description="Citations for published skin photographs in the record: mole change, Addisonian pigment, approved-drug endpoints, and Fitzpatrick reference."
 >
-  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <script type="application/ld+json" set:html={serializeJsonLd(jsonLd)} is:inline />
   <article class="prose record">
     <p class="eyebrow">The Record</p>
     <h1>The skin visual record</h1>

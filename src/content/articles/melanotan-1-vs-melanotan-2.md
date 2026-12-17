@@ -86,7 +86,8 @@ exercise was engineering durability into it.
 **Melanotan I** was the more faithful copy: a stabilized linear peptide
 ([Nle⁴-D-Phe⁷]-α-MSH) that kept α-MSH's shape and, importantly, much of its
 focus on the pigment receptor. It was later given the generic name
-afamelanotide.
+afamelanotide ([the Melanotan I profile](/melanotan-i/) sets out what its
+approval covers).
 
 **Melanotan II** was the redesign: a smaller, cyclic molecule engineered for
 greater potency and metabolic staying power. Those gains came with a cost in

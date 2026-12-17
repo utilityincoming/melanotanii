@@ -1,5 +1,7 @@
 # Specimen sheet · theme review
 
+> The images below were removed from the working tree. Restore them from commit `0053fce`; see [docs/review/README.md](../README.md).
+
 The headline leads. Moving the existing eyebrow below it keeps all three editorial labels together and gives them a rule between the thesis and the introduction. The hero reaches 4rem at 1280px. The single column becomes two at 768px.
 
 The six pigment swatches run across the viewport just before the closing passage on the homepage, timeline and regulatory page. Elsewhere they end the reading column above the footer. Numbers identify positions in the palette. They carry no clinical meaning. Labels sit on paper, clear of the colour.

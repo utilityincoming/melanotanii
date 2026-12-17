@@ -163,6 +163,8 @@ for (const file of walk(distDir)) {
   for (const m of ldScripts) {
     try {
       const obj = JSON.parse(m[1]);
+      // The site publishes articles and record entries, not data files.
+      if (m[1].includes('"@type":"Dataset"')) errors.push(`${urlPath}: JSON-LD declares a Dataset`);
       if (isArticle && obj['@type'] === 'Article') {
         articleCount++;
         if (obj.abstract !== entry.answer) errors.push(`${urlPath}: Article abstract differs from answer`);

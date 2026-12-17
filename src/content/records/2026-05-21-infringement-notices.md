@@ -2,6 +2,7 @@
 title: "27 infringement notices and $101,412: Australia's melanotan enforcement number"
 when: "21 May 2026"
 eventDate: 2026-05-21
+filedDate: 2026-11-22
 status: filed
 authority: "TGA"
 jurisdiction: au

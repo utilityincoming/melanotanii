@@ -2,6 +2,7 @@
 title: "FDA decision on oral dersimelagon for EPP/XLP (PDUFA date)"
 when: "By end of Feb 2027"
 eventDate: 2027-02-28
+filedDate: 2026-11-22
 status: scheduled
 authority: "US FDA"
 jurisdiction: us

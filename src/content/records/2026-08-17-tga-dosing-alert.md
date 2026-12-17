@@ -2,6 +2,7 @@
 title: "TGA testing finds melanotan nasal sprays inconsistently dosed — '30 MG' bottles contain 22 mg to 54 mg"
 when: "17 Aug 2026"
 eventDate: 2026-08-17
+filedDate: 2026-11-22
 status: filed
 authority: "TGA"
 jurisdiction: au

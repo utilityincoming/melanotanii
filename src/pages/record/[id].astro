@@ -40,8 +40,17 @@ const recordLd = {
   '@type': 'NewsArticle',
   headline: entry.data.title,
   description,
-  datePublished: entry.data.eventDate.toISOString(),
-  dateModified: entry.data.eventDate.toISOString(),
+  // Publication dates are when Tan Lines filed the entry; the event it records
+  // is described separately, so a 2013 finding or a 2027 decision never
+  // appears as a 2013 or 2027 publication.
+  datePublished: entry.data.filedDate.toISOString(),
+  ...(entry.data.updatedDate && { dateModified: entry.data.updatedDate.toISOString() }),
+  about: {
+    '@type': 'Event',
+    name: entry.data.title,
+    startDate: entry.data.eventDate.toISOString().slice(0, 10),
+    ...(entry.data.status === 'scheduled' && { eventStatus: 'https://schema.org/EventScheduled' }),
+  },
   inLanguage: 'en',
   isAccessibleForFree: true,
   mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },

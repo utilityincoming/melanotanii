@@ -2,6 +2,7 @@
 title: "LegitScript observed 308% more ads for problematic peptides in 2024 than in 2023"
 when: "9 Dec 2025"
 eventDate: 2025-12-09
+filedDate: 2026-11-22
 status: filed
 authority: "LegitScript"
 jurisdiction: global

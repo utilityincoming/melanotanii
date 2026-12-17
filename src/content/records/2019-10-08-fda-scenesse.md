@@ -2,6 +2,7 @@
 title: "FDA approves SCENESSE for erythropoietic protoporphyria"
 when: "8 Oct 2019"
 eventDate: 2019-10-08
+filedDate: 2026-11-22
 status: filed
 authority: "US FDA (CDER, NDA 210797)"
 jurisdiction: us

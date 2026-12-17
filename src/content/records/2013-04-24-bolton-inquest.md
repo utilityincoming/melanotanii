@@ -2,6 +2,7 @@
 title: "Bolton inquest: a death in a tanning salon, not linked to Melanotan II"
 when: "24 Apr 2013"
 eventDate: 2013-04-24
+filedDate: 2026-11-22
 status: filed
 authority: "Bolton Coroner's Court"
 jurisdiction: uk

@@ -83,6 +83,7 @@ draft: true
 title: "Fixture record ${key}"
 when: "January 1, 2026"
 eventDate: ${key === 'mixed' ? '2099-01-01' : '2026-01-01'}
+filedDate: 2026-01-01
 authority: "Temporary test authority"
 jurisdiction: us
 sourceUrl: "https://example.org/"

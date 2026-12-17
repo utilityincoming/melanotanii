@@ -4,7 +4,7 @@ import vercel from '@astrojs/vercel';
 import { collectionPages } from './scripts/collection-pages.mjs';
 
 const entries = collectionPages();
-const commercial = /\/(product|products|cart|shop|checkout|privacy-policy|about-us|contact-us|shipping-policy|category|melatropin|my-account)(\/|$)/i;
+const commercial = /\/(product|products|cart|shop|checkout|privacy-policy|refund-policy|lander|about-us|contact-us|shipping-policy|category|melatropin|my-account)(\/|$)/i;
 
 export default defineConfig({
   site: 'https://melanotanii.com',

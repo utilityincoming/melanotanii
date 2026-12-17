@@ -11,6 +11,7 @@ faq:
   - q: "Why can't a careful titration schedule make Melanotan II safe?"
     a: "Because a real dosing protocol is a contract between three parties: a verified label, pharmacology measured in patients, and a licensed prescriber. The gray-market guide borrows the vocabulary of all three and supplies none — the label is a disclaimer, the pharmacology is forum anecdote, the prescriber is a stranger in a thread."
   - q: "What dose do people actually take?"
+    noSchema: true
     a: "The formal record is clinical: 0.025 mg/kg per day subcutaneously, recommended by the 1996 Arizona pilot and used in the 20-man study that followed, where 12.9 percent of subjects had severe nausea at that dose. The gray market's 1 mg baseline exists in the literature only through a case report — a 6 mg overdose described as \"six times the recommended starting dose per the patient.\" No regulator has ever set a dose, and assayed vials have never matched their labels: 4.32–8.84 mg in vials sold as 10 mg, 22–54 mg in bottles sold as 30 mg."
 ---
 

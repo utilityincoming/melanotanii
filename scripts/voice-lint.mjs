@@ -24,6 +24,8 @@ for (const file of globSync('src/content/articles/**/*.md').sort()) {
   const turns = count(prose, /\b(?:here is|is the point)\b/gi);
   const negatives = count(prose, tan);
   const bannedTerms = [...prose.matchAll(banned)].map(([match]) => match);
+  // A per-kilogram trial figure converted into one person's amount is a dose.
+  bannedTerms.push(...[...prose.matchAll(/\bfor an? \d+[- ]?(?:kg|kilogram)\b/gi)].map(([match]) => match));
   // Editors identify aphorisms in context. A marker belongs beside the sentence.
   const sections = content.split(/^#{1,6}\s/m).map(section => count(section, /<!--\s*aphorism\s*-->/gi));
   const [headline, faq = ''] = rawFrontmatter.split(/^faq:/m);

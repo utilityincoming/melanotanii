@@ -2,6 +2,7 @@
 title: "Melanotan II listed in Schedule 4 of Australia's Poisons Standard"
 when: "10 Apr 2018"
 eventDate: 2018-04-10
+filedDate: 2026-11-22
 status: filed
 authority: "TGA scheduling delegate (Secretary, Department of Health)"
 jurisdiction: au

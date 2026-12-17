@@ -2,6 +2,7 @@
 title: "Health Canada issues Notice of Compliance for SCENESSE"
 when: "9 Jul 2026"
 eventDate: 2026-07-09
+filedDate: 2026-11-22
 status: filed
 authority: "Health Canada"
 jurisdiction: ca

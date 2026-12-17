@@ -2,11 +2,11 @@
   "headers": [
     {
       "source": "/og/:path*",
-      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }]
     },
     {
       "source": "/og-image.png",
-      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }]
     },
     {
       "source": "/(.*)",
@@ -98,6 +98,10 @@
     { "source": "/melanotan-dosage/", "destination": "/articles/the-protocol-illusion/", "permanent": true },
     { "source": "/melanotan-1-vs-melanotan-2", "destination": "/articles/melanotan-1-vs-melanotan-2/", "permanent": true },
     { "source": "/melanotan-1-vs-melanotan-2/", "destination": "/articles/melanotan-1-vs-melanotan-2/", "permanent": true },
+    { "source": "/refund-policy", "destination": "/order-disputes/", "permanent": true },
+    { "source": "/refund-policy/", "destination": "/order-disputes/", "permanent": true },
+    { "source": "/lander", "destination": "/", "permanent": true },
+    { "source": "/lander/", "destination": "/", "permanent": true },
     { "source": "/blog", "destination": "/articles/", "permanent": true },
     { "source": "/blog/", "destination": "/articles/", "permanent": true },
     { "source": "/blog/:path*", "destination": "/articles/", "permanent": true }

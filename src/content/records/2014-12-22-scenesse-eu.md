@@ -2,6 +2,7 @@
 title: "European Commission authorises SCENESSE — the first systemic photoprotectant"
 when: "22 Dec 2014"
 eventDate: 2014-12-22
+filedDate: 2026-11-22
 status: filed
 authority: "European Commission (CHMP opinion 23 Oct 2014)"
 jurisdiction: eu

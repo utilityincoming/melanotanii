@@ -110,10 +110,6 @@ const jsonLd = {
   mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
   isPartOf: recordRef(Astro.site),
   author: authorLd(Astro.site),
-  reviewedBy: {
-    ...orgRef(Astro.site),
-    '@id': new URL('/standards/#review', Astro.site).href,
-  },
   publisher: {
     ...orgRef(Astro.site),
     publishingPrinciples: new URL('/standards/', Astro.site).href,
@@ -134,13 +130,16 @@ const breadcrumbLd = {
 // answer-engine surface (AI Overviews, "People also ask") the name-confusion and
 // myth-correction files are written to capture.
 const faq = article.data.faq;
-const faqLd = faq && faq.length > 0
+// Q&A marked noSchema (dosing figures) stays visible but is not offered as a
+// standalone answer to answer engines, which would strip its context.
+const ldFaq = faq?.filter((item) => !item.noSchema) ?? [];
+const faqLd = ldFaq.length > 0
   ? {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
       '@id': `${pageUrl}#faq`,
       isPartOf: { '@id': pageUrl },
-      mainEntity: faq.map((item) => ({
+      mainEntity: ldFaq.map((item) => ({
         '@type': 'Question',
         name: item.q,
         acceptedAnswer: { '@type': 'Answer', text: item.a },

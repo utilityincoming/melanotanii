@@ -88,6 +88,6 @@ Analytics only; no other client JS.
 - [x] Branded OG image + favicon/PWA icon pack
 - [x] Per-article JSON-LD + SERP-tuned meta descriptions
 - [x] Keep melanotanii.com editorially independent of melanocortin.com — no reciprocal cross-links
-- [x] Author block for E-E-A-T — masthead byline card on every article (`src/components/Byline.astro`) + enriched author/`reviewedBy` JSON-LD; organization, not Person, by design (see `/standards/`: single masthead, no borrowed credentials)
+- [x] Author block — masthead byline on every article (`src/components/Byline.astro`). Article JSON-LD names the publication as author and publisher. No `reviewedBy`: there is no separate reviewer (see `/standards/`)
 - [x] Expand thin clusters toward 6 articles as topics warrant — all five cleared (38 live)
 - [x] Keep melanotanii.com editorially independent of peptidehormone.com — no network cross-links

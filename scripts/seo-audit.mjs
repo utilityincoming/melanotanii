@@ -166,10 +166,9 @@ for (const file of walk(distDir)) {
       if (isArticle && obj['@type'] === 'Article') {
         articleCount++;
         if (obj.abstract !== entry.answer) errors.push(`${urlPath}: Article abstract differs from answer`);
-        const reviewer = obj.reviewedBy?.['@id'];
-        if (reviewer !== site + '/standards/#review' || reviewer === obj.author?.['@id'] || reviewer === obj.publisher?.['@id']) {
-          errors.push(`${urlPath}: expected a distinct Article reviewer at /standards/#review`);
-        }
+      }
+      if (obj.reviewedBy !== undefined) {
+        errors.push(`${urlPath}: ${obj['@type']} JSON-LD includes reviewedBy; the desk has no separate reviewer`);
       }
       if (obj['@type'] === 'BreadcrumbList') {
         for (const el of obj.itemListElement ?? []) {

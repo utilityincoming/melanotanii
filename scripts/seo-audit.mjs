@@ -163,12 +163,17 @@ for (const file of walk(distDir)) {
   for (const m of ldScripts) {
     try {
       const obj = JSON.parse(m[1]);
+      // The site publishes articles and record entries, not data files.
+      if (m[1].includes('"@type":"Dataset"')) errors.push(`${urlPath}: JSON-LD declares a Dataset`);
       if (isArticle && obj['@type'] === 'Article') {
         articleCount++;
         if (obj.abstract !== entry.answer) errors.push(`${urlPath}: Article abstract differs from answer`);
       }
       if (obj.reviewedBy !== undefined) {
         errors.push(`${urlPath}: ${obj['@type']} JSON-LD includes reviewedBy; the desk has no separate reviewer`);
+        // A single masthead writes and checks every piece. Claiming a separate
+        // reviewer would misstate that, so the markup must not carry one.
+        if (obj.reviewedBy) errors.push(`${urlPath}: Article claims a reviewedBy the standards page does not describe`);
       }
       if (obj['@type'] === 'BreadcrumbList') {
         for (const el of obj.itemListElement ?? []) {
@@ -232,7 +237,7 @@ function checkRecordIndex() {
   const text = fs.readFileSync(file, 'utf8');
   const dates = new Map([...entries]
     .filter(([url, entry]) => url.startsWith('/record/') && !entry.draft)
-    .map(([url, entry]) => [site + url, entry.lastmod]));
+    .map(([url, entry]) => [site + url, entry.eventDate]));
   // Compare event dates so records tied on the cutoff date are interchangeable.
   const latest = [...dates.values()].sort().reverse().slice(0, 15);
   const links = [...text.matchAll(/\]\((https:\/\/melanotanii\.com\/record\/[^)]+)\)/g)];

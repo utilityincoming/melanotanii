@@ -1,5 +1,7 @@
 ---
 import Base from './Base.astro';
+import { serializeJsonLd } from '../lib/json-ld';
+import { orgRef } from '../data/brand';
 
 interface Props {
   title: string;
@@ -10,8 +12,34 @@ interface Props {
 }
 
 const { title, description, heading, intro, sections } = Astro.props;
+
+// Each guide has its own share card (/og/page-<path>.png, listed in
+// src/pages/og/[...id].png.ts) and page markup. No dates are claimed: the
+// guides carry no review stamp, so the markup does not invent one.
+const slug = Astro.url.pathname.replace(/^\/|\/$/g, '');
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const origin = new URL('/', Astro.site).href;
+const pageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': pageUrl,
+  url: pageUrl,
+  name: heading,
+  description,
+  inLanguage: 'en',
+  isPartOf: { '@id': `${origin}#website` },
+  publisher: orgRef(Astro.site),
+  breadcrumb: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: origin },
+      { '@type': 'ListItem', position: 2, name: heading, item: pageUrl },
+    ],
+  },
+};
 ---
-<Base {title} {description}>
+<Base {title} {description} ogImage={`/og/page-${slug}.png`} ogImageAlt={heading}>
+  <script type="application/ld+json" set:html={serializeJsonLd(pageLd)} is:inline />
   <header class="guide-header">
     <h1>{heading}</h1>
     <p>{intro}</p>

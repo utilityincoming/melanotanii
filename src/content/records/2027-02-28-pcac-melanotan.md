@@ -2,6 +2,7 @@
 title: "FDA's compounding advisory committee to revisit Melanotan II"
 when: "By end of Feb 2027"
 eventDate: 2027-02-28
+filedDate: 2026-11-22
 status: scheduled
 authority: "US FDA — Pharmacy Compounding Advisory Committee"
 jurisdiction: us

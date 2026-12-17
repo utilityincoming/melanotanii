@@ -13,6 +13,7 @@ faq:
   - q: "Is the nasal spray legal or approved?"
     a: "No. No medicines regulator has approved a Melanotan II product in any form for tanning. In the UK it is illegal to sell medicinal products containing it; sprays sold cosmetically fall outside medicines regulation, as the health department set out in December 2025 — a gap, not an approval."
   - q: "How much Melanotan II is in a nasal spray dose?"
+    noSchema: true
     a: "No one has measured that. No published study has established an intranasal dose or absorption figure for Melanotan II — the human dosing record is entirely subcutaneous, 0.025 mg/kg in the trials. The only assayed spray line, tested by Australia's regulator in 2026, held 22 to 54 mg in bottles labelled 30 mg, so even a per-bottle figure cannot be computed from the label: the label was wrong."
 ---
 
@@ -111,7 +112,7 @@ at all.
 
 | Route | What the record documents | Figure | Source |
 | --- | --- | --- | --- |
-| Subcutaneous | Formal trial dosing — recommended for Phase I work; roughly 1.75 mg for a 70-kg adult | 0.025 mg/kg/day | [Dorr et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8637402/) |
+| Subcutaneous | Formal trial dosing — the figure the 1996 authors proposed for further Phase I study | 0.025 mg/kg/day | [Dorr et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8637402/) |
 | Subcutaneous | Severe nausea at the trial dose, in 12.9% of subjects | 0.025 mg/kg | [Wessells et al. 2000](https://pubmed.ncbi.nlm.nih.gov/11035391/) |
 | Subcutaneous | The gray-market starting baseline — a reported 6 mg overdose was "six times the recommended starting dose per the patient" | 1 mg | [Nelson et al. 2012](https://pubmed.ncbi.nlm.nih.gov/23121206/) |
 | Nasal | No published dose, absorption, or bioavailability figure exists; the human record is entirely subcutaneous | none | [Dorr et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8637402/); [Wessells et al. 2000](https://pubmed.ncbi.nlm.nih.gov/11035391/) |

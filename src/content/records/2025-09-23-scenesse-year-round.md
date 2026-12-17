@@ -2,6 +2,7 @@
 title: "CHMP removes SCENESSE's four-implant annual cap — year-round dosing approved"
 when: "23 Sep 2025"
 eventDate: 2025-09-23
+filedDate: 2026-11-22
 status: filed
 authority: "EMA CHMP"
 jurisdiction: eu

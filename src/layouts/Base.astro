@@ -1,4 +1,5 @@
 ---
+import { serializeJsonLd } from '../lib/json-ld';
 import '../styles/editorial.css';
 import displayFace from '../assets/fonts/Spectral-SemiBold.woff2?url';
 import PigmentScale from '../components/PigmentScale.astro';
@@ -14,8 +15,10 @@ interface Props {
   ogImage?: string;
   ogImageAlt?: string;
   ogType?: 'website' | 'article';
+  /** Keep the page out of the index; drops the canonical and og:url. */
+  noindex?: boolean;
 }
-const { title, description, ogImage: ogImageProp, ogImageAlt, ogType = 'website' } = Astro.props;
+const { title, description, ogImage: ogImageProp, ogImageAlt, ogType = 'website', noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(ogImageProp ?? '/og-image.png', Astro.site).href;
 const cardAlt = ogImageAlt ?? (ogImageProp ? title.split(' | ')[0] : `${title} · ${publication}`);
@@ -29,7 +32,7 @@ const siteLd = websiteLd(Astro.site);
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={description} />
-  <link rel="canonical" href={canonical} />
+  {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
   <link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="alternate" type="application/rss+xml" title={publication} href="/rss.xml" />
   <!-- Brand assets -->
@@ -43,7 +46,7 @@ const siteLd = websiteLd(Astro.site);
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content={ogType} />
-  <meta property="og:url" content={canonical} />
+  {!noindex && <meta property="og:url" content={canonical} />}
   <meta property="og:site_name" content={publication} />
   <meta property="og:image" content={ogImage} />
   <meta property="og:image:width" content="1200" />
@@ -55,8 +58,8 @@ const siteLd = websiteLd(Astro.site);
   <meta name="twitter:image:alt" content={cardAlt} />
   <meta name="twitter:image" content={ogImage} />
   <link rel="preload" href={displayFace} as="font" type="font/woff2" crossorigin />
-  <script type="application/ld+json" set:html={JSON.stringify(orgLd)} is:inline />
-  <script type="application/ld+json" set:html={JSON.stringify(siteLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(orgLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(siteLd)} is:inline />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>

@@ -31,3 +31,10 @@ reports/
 *gsc-sa*.json
 AppData/
 .vercel
+
+# Review screenshots go in PR comments, not the repo (see docs/review/README.md)
+docs/review/**/*.png
+docs/review/**/*.jp*g
+docs/review/**/*.webp
+docs/review/**/*.gif
+docs/review/**/*.zip

@@ -1,4 +1,5 @@
 ---
+import { serializeJsonLd } from '../lib/json-ld';
 import Base from '../layouts/Base.astro';
 import RecordEntry from '../components/RecordEntry.astro';
 import { getCollection } from 'astro:content';
@@ -34,7 +35,7 @@ const breadcrumbLd = {
   description="Record entries grouped by jurisdiction: Australia, the United States, the United Kingdom, the European Union, Canada, and filings that are not one country."
   ogImage="/og/page-countries.png"
 >
-  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(breadcrumbLd)} is:inline />
   <header class="page-head">
     <p class="eyebrow">The Record</p>
     <h1>By country</h1>
@@ -52,7 +53,7 @@ const breadcrumbLd = {
         {group.entries.map((entry) => (
           <li>
             <RecordEntry
-              strand={resolveRelated(entry.data.related).cardStrand}
+              strand={resolveRelated(entry.data.related, entry.data.strand).cardStrand}
               href={`/record/${entry.id}/`}
               title={entry.data.title}
               when={entry.data.when}

@@ -40,7 +40,7 @@ export function organizationLd(site: URL | undefined) {
     '@type': 'NewsMediaOrganization',
     '@id': `${origin}/#org`,
     name: publication,
-    alternateName: 'Melanotan II',
+    alternateName: domain,
     url: `${origin}/`,
     publishingPrinciples: `${origin}/standards/`,
     correctionsPolicy: `${origin}/standards/`,
@@ -48,7 +48,11 @@ export function organizationLd(site: URL | undefined) {
   };
 }
 
-/** Site + the dated file (timeline / regulatory / articles) as a Dataset. */
+/**
+ * Site + the dated file (timeline / regulatory / articles). The Record is a
+ * series of dated pieces, not downloadable data, so it is a CreativeWorkSeries:
+ * a Dataset node would put every page in Google's Dataset results.
+ */
 export function websiteLd(site: URL | undefined) {
   const origin = originOf(site);
   return {
@@ -56,11 +60,11 @@ export function websiteLd(site: URL | undefined) {
     '@type': 'WebSite',
     '@id': `${origin}/#website`,
     name: publication,
-    alternateName: 'Melanotan II',
+    alternateName: domain,
     url: `${origin}/`,
     publisher: { '@id': `${origin}/#org` },
     hasPart: {
-      '@type': 'Dataset',
+      '@type': 'CreativeWorkSeries',
       '@id': `${origin}/#record`,
       name: record,
       description:

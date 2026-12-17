@@ -32,6 +32,17 @@ test('ambiguous source aliases and draft-only references are omitted', () => {
   assert.equal(resolve(['src\\content\\articles\\Old Name.md']).relatedArticles[0].id, 'one');
 });
 
+test('card strand skips unpublished refs and yields to a declared strand', () => {
+  const resolve = recordArticleResolver([
+    { id: 'held', data: { draft: true, cluster: 'history' } },
+    { id: 'live', data: { cluster: 'next-agonist' } },
+  ]);
+  assert.equal(resolve(['held', 'live']).cardStrand, 'approval');
+  assert.equal(resolve(['held']).cardStrand, 'mission');
+  assert.equal(resolve(['held'], 'approval').cardStrand, 'approval');
+  assert.equal(resolve(['live'], 'market').cardStrand, 'market');
+});
+
 // Build a disposable site so fixtures never enter the publication or its dist.
 test('record references, nested cards and article metadata', (t) => {
   const cwd = mkdtempSync(join(tmpdir(), 'record-pages-'));
@@ -83,6 +94,7 @@ draft: true
 title: "Fixture record ${key}"
 when: "January 1, 2026"
 eventDate: ${key === 'mixed' ? '2099-01-01' : '2026-01-01'}
+filedDate: 2026-01-01
 authority: "Temporary test authority"
 jurisdiction: us
 sourceUrl: "https://example.org/"
@@ -105,7 +117,8 @@ related: ${JSON.stringify(refs)}
   assert.match(draft, /Fixture record draft · The mission/);
   assert.doesNotMatch(draft, /fixture\/private|Related reading/);
   const mixed = read('record/fixture-mixed/index.html');
-  assert.match(mixed, /Fixture record mixed · The mission/);
+  // The draft ref comes first; the strand follows the published article.
+  assert.match(mixed, /Fixture record mixed · The gray market/);
   assert.ok(mixed.includes('href="/articles/fixture/canonical/"'));
   assert.doesNotMatch(mixed, /fixture\/private/);
   const live = read('record/fixture-live/index.html');

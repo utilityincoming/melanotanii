@@ -2,6 +2,7 @@
 title: "Oral dersimelagon meets the primary endpoint in INSPIRE Phase 3"
 when: "20 Jan 2026"
 eventDate: 2026-01-20
+filedDate: 2026-11-22
 status: filed
 authority: "Tanabe Pharma America"
 jurisdiction: us

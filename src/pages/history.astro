@@ -1,4 +1,5 @@
 ---
+import { serializeJsonLd } from '../lib/json-ld';
 import Base from '../layouts/Base.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { getCollection } from 'astro:content';
@@ -33,7 +34,7 @@ const breadcrumbLd = {
   description="A short path through the Arizona origin of Melanotan II: the lab, the design, the patents, the accidental side effect, and how the structure left the lab."
   ogImage="/og/page-history.png"
 >
-  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(breadcrumbLd)} is:inline />
   <header class="page-head">
     <p class="eyebrow">The mission</p>
     <h1>History, in order</h1>

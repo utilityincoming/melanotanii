@@ -9,7 +9,11 @@ const pageCards = [
   { id: 'page-countries', title: 'The record by country', threadLabel: 'The Record', strand: 'market' },
   { id: 'page-mole-cases', title: 'Mole cases', threadLabel: 'The cautionary tale', strand: 'market' },
   { id: 'page-history', title: 'The history, in order', threadLabel: 'The mission', strand: 'mission' },
-  { id: 'page-lander', title: 'The old link opens the file', threadLabel: 'Tan Lines', strand: 'mission' },
+  // Reader guides: ReaderGuide.astro points each page at /og/page-<path>.png.
+  { id: 'page-melanotan-i', title: 'What is Melanotan I?', threadLabel: 'Reader guide', strand: 'approval' },
+  { id: 'page-faqs', title: 'Melanotan FAQs', threadLabel: 'Reader guide', strand: 'mission' },
+  { id: 'page-peptide-stewardship', title: 'Online peptide claims, checked', threadLabel: 'Reader guide', strand: 'market' },
+  { id: 'page-order-disputes', title: 'Order disputes', threadLabel: 'Reader guide', strand: 'market' },
 ];
 
 const strandCards = [
@@ -36,7 +40,7 @@ export async function getStaticPaths() {
       props: {
         title: entry.data.title,
         threadLabel: entry.data.status === 'filed' ? 'The Record' : 'Scheduled',
-        strand: resolveRelated(entry.data.related).cardStrand,
+        strand: resolveRelated(entry.data.related, entry.data.strand).cardStrand,
       },
     })),
     ...strandCards.map((card) => ({ params: { id: card.id }, props: card })),

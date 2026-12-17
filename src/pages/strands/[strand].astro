@@ -1,4 +1,5 @@
 ---
+import { serializeJsonLd } from '../../lib/json-ld';
 import Base from '../../layouts/Base.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { getCollection } from 'astro:content';
@@ -33,7 +34,7 @@ const breadcrumbLd = {
 };
 ---
 <Base title={copy.title} description={copy.description} ogImage={`/og/strand-${strand}.png`} ogType="website">
-  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(breadcrumbLd)} is:inline />
   <header class="page-head" style={`--accent: ${meta.colorVar}`}>
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/">Home</a>

@@ -23,9 +23,12 @@ const articles = defineCollection({
     draft: z.boolean().default(false),
     // Direct-answer Q&A for the queries this article captures. Rendered as a
     // visible FAQ block and emitted as FAQPage JSON-LD (AEO / AI Overviews).
-    // Report dosing and sourcing by attribution. Tie numbers to a paper, a regulator,
-    // or explicitly “the forums say”. Never recommend a dose or vendor. State harms plainly.
-    faq: z.array(z.object({ q: z.string(), a: z.string() })).min(2).optional(),
+    // Dosing figures appear only as attributed record (a paper, a regulator, or
+    // explicitly “the forums say”), never as guidance. Never recommend a dose or
+    // vendor. State harms plainly. Set noSchema on any Q&A that quotes dosing
+    // figures: it stays on the page, with its context, but is left out of the
+    // FAQPage markup that answer engines lift without that context.
+    faq: z.array(z.object({ q: z.string(), a: z.string(), noSchema: z.boolean().optional() })).min(2).optional(),
     // Labeled primary sources. When present, they render as the article's source list.
     sources: z.array(z.object({ label: z.string(), url: z.string().url() })).optional(),
   }).refine(
@@ -53,6 +56,11 @@ const records = defineCollection({
     // Human date phrasing ("by end of February 2027"); eventDate drives sorting.
     when: z.string(),
     eventDate: z.coerce.date(),
+    // When Tan Lines published the entry. Drives datePublished, RSS and the
+    // sitemap. Never the event date: that can be decades old or still ahead.
+    filedDate: z.coerce.date(),
+    // Set only when the entry's text changes in substance.
+    updatedDate: z.coerce.date().optional(),
     status: z.enum(['filed', 'scheduled']).default('filed'),
     authority: z.string(),
     jurisdiction: z.enum(['au', 'us', 'uk', 'eu', 'ca', 'global']),
@@ -60,6 +68,9 @@ const records = defineCollection({
     sourceLabel: z.string(),
     // Publication date of the cited document, independent of the scheduled event.
     sourceDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
+    // Card colour and share-card strand. Needed only when no published related
+    // article settles it (for example, the only related piece is a draft).
+    strand: z.enum(['mission', 'market', 'approval']).optional(),
     // Optional cross-links into the article file (article collection ids).
     related: z.array(z.string()).optional(),
     draft: z.boolean().default(false),

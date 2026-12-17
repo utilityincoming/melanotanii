@@ -130,13 +130,16 @@ const breadcrumbLd = {
 // answer-engine surface (AI Overviews, "People also ask") the name-confusion and
 // myth-correction files are written to capture.
 const faq = article.data.faq;
-const faqLd = faq && faq.length > 0
+// Q&A marked noSchema (dosing figures) stays visible but is not offered as a
+// standalone answer to answer engines, which would strip its context.
+const ldFaq = faq?.filter((item) => !item.noSchema) ?? [];
+const faqLd = ldFaq.length > 0
   ? {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
       '@id': `${pageUrl}#faq`,
       isPartOf: { '@id': pageUrl },
-      mainEntity: faq.map((item) => ({
+      mainEntity: ldFaq.map((item) => ({
         '@type': 'Question',
         name: item.q,
         acceptedAnswer: { '@type': 'Answer', text: item.a },
@@ -162,11 +165,11 @@ const faqLd = faq && faq.length > 0
       <p class="meta">
         By <a class="byline" href="/about/">{publication}</a>
         <span aria-hidden="true">{'\u00a0· '}</span>
-        Published {article.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+        Published {article.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
         <span aria-hidden="true">{'\u00a0· '}</span>
         {readingMinutes}&nbsp;min&nbsp;read
         {article.data.updatedDate && (
-          <><span aria-hidden="true">{'\u00a0· '}</span>Updated {article.data.updatedDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</>
+          <><span aria-hidden="true">{'\u00a0· '}</span>Updated {article.data.updatedDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</>
         )}
       </p>
 

@@ -2,6 +2,7 @@
 title: "FDA's interim peptide-compounding policy excludes Melanotan II"
 when: "30 Oct 2026"
 eventDate: 2026-10-30
+filedDate: 2026-11-22
 status: filed
 authority: "US FDA (Federal Register)"
 jurisdiction: us

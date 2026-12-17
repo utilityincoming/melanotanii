@@ -2,7 +2,9 @@
 title: "CUV107 pivotal vitiligo trial: first patient first visit (expected)"
 when: "Feb 2027"
 eventDate: 2027-02-28
+filedDate: 2026-11-22
 status: scheduled
+strand: approval
 authority: "CLINUVEL Pharmaceuticals (ASX: CUV)"
 jurisdiction: global
 sourceUrl: "https://www.clinuvel.com/wp-content/uploads/2026/11/20261106-agm2026-managing-director-address.pdf"

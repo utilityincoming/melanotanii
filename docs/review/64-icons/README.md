@@ -1,5 +1,7 @@
 # Daybook at 16 px
 
+> The images below were removed from the working tree. Restore them from commit `0053fce`; see [docs/review/README.md](../README.md).
+
 Chromium at 1×, from left to right — SVG, ICO, Apple touch, 192 px, 512 px and maskable 512 px. Each strip shows the browser render above a fivefold nearest-neighbour enlargement of the same pixels.
 
 ## Before cropping

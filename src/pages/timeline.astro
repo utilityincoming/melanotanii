@@ -1,5 +1,7 @@
 ---
+import { serializeJsonLd } from '../lib/json-ld';
 import Base from '../layouts/Base.astro';
+import { authorLd, orgRef, recordRef } from '../data/brand';
 import EditorialFigure from '../components/EditorialFigure.astro';
 import arizonaStars from '../assets/editorial/arizona-stars.svg?raw';
 
@@ -125,13 +127,21 @@ const jsonLd = {
   description:
     'A dated history of Melanotan II — from 1980s melanoma-prevention research at the University of Arizona to the gray market and the approved drugs it spawned.',
   datePublished: '2026-08-18',
+  // No dateModified: the page carries no review stamp, so none is claimed.
+  image: new URL('/og-image.png', Astro.site).href,
+  inLanguage: 'en',
+  isAccessibleForFree: true,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': new URL('/timeline/', Astro.site).href },
+  isPartOf: recordRef(Astro.site),
+  author: authorLd(Astro.site),
+  publisher: orgRef(Astro.site),
 };
 ---
 <Base
   title="Melanotan II timeline: forty years in The Record — Tan Lines"
   description="A dated timeline of Melanotan II, from 1980s Arizona photoprotection research to the gray market and the approved drugs spun off from its side effects."
 >
-  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(jsonLd)} is:inline />
 
   <section class="head">
     <p class="eyebrow">The Record</p>

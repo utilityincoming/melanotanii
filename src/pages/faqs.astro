@@ -1,4 +1,5 @@
 ---
+import { serializeJsonLd } from '../lib/json-ld';
 import ReaderGuide from '../layouts/ReaderGuide.astro';
 
 const sections = [
@@ -80,7 +81,7 @@ const faqLd = {
   intro="How the two peptides differ, what the evidence supports and where to get help after exposure."
   {sections}
 >
-  <script type="application/ld+json" set:html={JSON.stringify(faqLd)} is:inline />
+  <script type="application/ld+json" set:html={serializeJsonLd(faqLd)} is:inline />
   <h2 id="compounds">Names and approvals</h2>
   <h3>What are Melanotan I and Melanotan II?</h3>
   <p>Both are synthetic peptides studied for their effects on pigmentation. Melanotan I is the historical name associated with afamelanotide. Melanotan II is a different compound that acts on several melanocortin receptors. The similar names make it easy to apply evidence about one to the other. <a href="/melanotan-i/">Read the Melanotan I profile</a>.</p>

@@ -46,7 +46,7 @@ const scheduled = entries.filter((e) => e.data.status === 'scheduled');
         filed.map((e) => (
           <li>
             <RecordEntry
-              strand={resolveRelated(e.data.related).cardStrand}
+              strand={resolveRelated(e.data.related, e.data.strand).cardStrand}
               href={`/record/${e.id}/`}
               title={e.data.title}
               when={e.data.when}
@@ -68,7 +68,7 @@ const scheduled = entries.filter((e) => e.data.status === 'scheduled');
         scheduled.map((e) => (
           <li class="scheduled">
             <RecordEntry
-              strand={resolveRelated(e.data.related).cardStrand}
+              strand={resolveRelated(e.data.related, e.data.strand).cardStrand}
               href={`/record/${e.id}/`}
               title={e.data.title}
               when={e.data.when}

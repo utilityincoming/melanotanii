@@ -43,13 +43,14 @@ export function recordArticleResolver(articles: Article[]) {
     return canonical.get(short) ?? aliases.get(short);
   }
 
-  return (ids: string[] = []) => {
-    const matches = ids.map(resolve);
-    const first = matches[0];
-    const cardStrand: Strand = first ? clusterStrand(first.data.cluster) : 'mission';
-    return {
-      relatedArticles: [...new Set(matches.filter(article => article !== undefined))],
-      cardStrand,
-    };
+  // The card strand is the record's own strand when it declares one, else the
+  // strand of its first *published* related article. Draft or unknown refs are
+  // skipped, so a record pointing at an unpublished piece is not silently
+  // filed under the mission strand.
+  return (ids: string[] = [], strand?: Strand) => {
+    const relatedArticles = [...new Set(ids.map(resolve).filter(article => article !== undefined))];
+    const first = relatedArticles[0];
+    const cardStrand: Strand = strand ?? (first ? clusterStrand(first.data.cluster) : 'mission');
+    return { relatedArticles, cardStrand };
   };
 }

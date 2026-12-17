@@ -22,7 +22,7 @@ const { Content } = await render(entry);
 
 const articles = await getCollection('articles', ({ data }) => !data.draft);
 const resolveRelated = recordArticleResolver(articles);
-const { relatedArticles, cardStrand } = resolveRelated(entry.data.related);
+const { relatedArticles, cardStrand } = resolveRelated(entry.data.related, entry.data.strand);
 
 const pageTitle = recordPageTitle(entry.data.title);
 

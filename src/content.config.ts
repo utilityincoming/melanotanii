@@ -68,6 +68,9 @@ const records = defineCollection({
     sourceLabel: z.string(),
     // Publication date of the cited document, independent of the scheduled event.
     sourceDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
+    // Card colour and share-card strand. Needed only when no published related
+    // article settles it (for example, the only related piece is a draft).
+    strand: z.enum(['mission', 'market', 'approval']).optional(),
     // Optional cross-links into the article file (article collection ids).
     related: z.array(z.string()).optional(),
     draft: z.boolean().default(false),

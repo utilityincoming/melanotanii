@@ -1,18 +1,32 @@
 ---
 title: "How to put evidence before the FDA’s PCAC"
-description: "How the FDA’s pharmacy compounding committee handles a nomination, where to file a public comment and what a vote on Melanotan II could change."
+description: "The FDA’s compounding committee takes up Melanotan II on 18 February 2027. The docket number, both deadlines and what a vote could change."
 cluster: science
 kind: essay
 pubDate: 2026-12-16
+updatedDate: 2026-12-24
 draft: false
 sources:
+  - label: "Federal Register 2026-26316, notice of the 17–18 February 2027 meeting"
+    url: "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request"
   - label: "FDA, Pharmacy Compounding Advisory Committee meeting"
     url: "https://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/meeting-pharmacy-compounding-advisory-committee"
   - label: "FDA, bulk substances and withdrawn nominations"
     url: "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
 ---
 
-The [FDA meeting entry for Melanotan II](/record/2027-02-28-pcac-melanotan/) has a month and no appointment. That leaves a small administrative problem for someone with something to tell the committee. The date is enough to set a reminder. To file a comment for the meeting, the writer needs the docket number in the notice.
+Melanotan II has an appointment. An [FDA notice](https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request) filed for public inspection on 23 December 2026 puts it before an advisory committee on **18 February 2027**, the second day of a two-day meeting. Someone with something to tell the committee now has a docket number and two deadlines.
+
+| For the Melanotan II session | What the notice says |
+| :--- | :--- |
+| Date | 18 February 2027, 8 a.m. to 2:20 p.m. Eastern Time |
+| Docket for comments | FDA-2026-N-15119 |
+| Request to speak | By 5:00 p.m. Eastern Time on 22 January 2027 |
+| Comments close | 11:59 p.m. Eastern Time on 10 February 2027 |
+| Use the FDA evaluated | Erectile dysfunction |
+| Place | FDA White Oak campus, Silver Spring, Maryland, with an online option |
+
+The fifth row will surprise anyone who knows the peptide as a tanning product. The FDA reviewed Melanotan II for erectile dysfunction. Tanning does not appear in the notice. The [record entry](/record/2027-02-18-pcac-melanotan/) keeps the date and the source together.
 
 The initials to look for on the meeting notice are **PCAC**, the Pharmacy Compounding Advisory Committee. Under its charter the committee gives the US Food and Drug Administration advice on compounding. Among the questions Congress directed the agency to put to it is which bulk drug substances belong on the list used by pharmacies under section 503A of the Federal Food, Drug, and Cosmetic Act.
 
@@ -40,33 +54,35 @@ The person or organisation making the nomination can withdraw the request by not
 <div class="figure-scroll" style="--plate-width: 640px" role="group" tabindex="0" aria-labelledby="docket-title">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" role="img" aria-labelledby="docket-title docket-desc">
 <title id="docket-title">Two places to file</title>
-<desc id="docket-desc">Two document outlines pair a nomination with the substance docket and a comment with the meeting docket.</desc>
+<desc id="docket-desc">Two document outlines pair a nomination with the substance docket and a comment with the meeting docket, FDA-2026-N-15119.</desc>
 <rect width="640" height="256" fill="var(--brand-paper)"/>
 <g font-family="var(--font-body)" font-size="15" fill="var(--brand-ink)">
 <g fill="none" stroke="var(--brand-mission)" stroke-width="2"><path d="M32 32H248L296 80V224H32ZM248 32V80H296"/><path d="M344 32H560L608 80V224H344ZM560 32V80H608"/></g>
 <g font-family="var(--font-display)" font-size="22"><text x="56" y="86">Nomination</text><text x="368" y="86">Comment</text></g>
 <path d="M56 112H272M368 112H584" stroke="var(--pigment-3)"/>
-<text x="56" y="148">Request to list a substance</text><text x="56" y="188" font-weight="700">Nominations docket</text>
-<text x="368" y="148">Evidence for a session</text><text x="368" y="188" font-weight="700">Meeting docket</text>
+<text x="56" y="148">Request to list a substance</text><text x="56" y="180" font-weight="700">Nominations docket</text>
+<text x="368" y="148">Evidence for a session</text><text x="368" y="180" font-weight="700">Meeting docket</text><text x="368" y="204">FDA-2026-N-15119</text>
 </g>
 </svg>
 </div>
-<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The FDA directs meeting comments to the docket identified in the meeting notice.</strong><span class="figure-note">The drawing supplies neither a docket number nor a filing deadline.</span><br>Source: <a href="https://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/meeting-pharmacy-compounding-advisory-committee">FDA, Pharmacy Compounding Advisory Committee meeting</a></figcaption>
+<figcaption><span class="figure-label">Interpretive illustration</span><strong class="figure-claim">The FDA directs meeting comments to the docket identified in the meeting notice.</strong><span class="figure-note">Comments for the February 2027 meeting close at 11:59 p.m. Eastern Time on 10 February.</span><br>Source: <a href="https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request">Federal Register 2026-26316</a></figcaption>
 </figure>
 
 ## Finding the right comment box
 
-Start with the FDA's Pharmacy Compounding Advisory Committee meeting page. Open the notice for the session whose agenda names the substance. Follow any amendment or postponement. Several meetings can have almost identical titles and the general docket for nominating ingredients can remain visible alongside the one set up for a meeting.
+The docket for this meeting is **FDA-2026-N-15119**. Before filing, check the FDA's Pharmacy Compounding Advisory Committee pages for an amendment or a postponement. The notice itself warns that late changes may not reach the Federal Register in time. Several meetings can have almost identical titles and the general docket for nominating ingredients can remain visible alongside the one set up for a meeting.
 
-Copy the docket identifier from the meeting notice into the search field at Regulations.gov. Compare the agency, meeting date and subject on the result with the notice before selecting **Comment**. A search for “melanotan” alone can turn up a document submitted by somebody else, months earlier, for an entirely different purpose.
+Copy the docket number into the search field at Regulations.gov. Compare the agency, meeting date and subject on the result with the notice before selecting **Comment**. A search for “melanotan” alone can turn up a document submitted by somebody else, months earlier, for an entirely different purpose.
 
-Read the dates paragraph before drafting. The FDA can specify a cut-off for getting written material to committee members in advance and a later closing date for the public docket. A submission made between those dates may reach the agency too late for circulation before the discussion. The notice also tells prospective speakers whom to contact to request time at the open public hearing. Filing a written comment does not reserve a turn at the microphone.
+Comments close at **11:59 p.m. Eastern Time on 10 February 2027**. The notice says late comments will not be considered. A comment sent on paper has to arrive by that date. The committee will have access to everything filed on time.
+
+Speaking is a separate request with an earlier deadline, **5:00 p.m. Eastern Time on 22 January 2027**. It goes to the committee's contact address, PCAC@fda.hhs.gov, with a short statement of the evidence or argument, the names of the speakers and the time wanted. The FDA may hold a lottery if too many people ask. It says it will answer requests by 27 January. Filing a written comment does not reserve a turn at the microphone.
 
 An electronic comment and its attachments can become public. Remove identifying patient details, including names in the margins of scans. For material that needs confidential treatment, follow the separate submission instructions in the notice before sending anything. Keep the tracking number after submission. It gives the writer a way to follow up if the document is slow to appear.
 
 ## What to put on the opening line
 
-*Desk practice.* Put the name of the substance and the particular question being addressed above the account. A useful opening for a laboratory submission might be “Melanotan II, identification of the material used in the attached study.” That saves a reviewer looking through the whole study to find out why someone sent it.
+*Desk practice.* Put the name of the substance and the particular question being addressed above the account. For this meeting the FDA's question about Melanotan II concerns erectile dysfunction, so a comment about another use should say so at the top. A useful opening for a laboratory submission might be “Melanotan II, identification of the material used in the attached study.” That saves a reviewer looking through the whole study to find out why someone sent it.
 
 For a clinical account, distinguish the name printed on a product from anything independently established about its contents. Give the order in which events occurred and say which observations a treating clinician documented. If exposure dates come from memory, say so. For a published study, a page or table reference lets the reader check the result against the authors' definition of the outcome.
 
@@ -84,4 +100,4 @@ Look for the precise wording in the FDA's questions to the committee. Members ca
 
 The FDA retains responsibility for the list and the rulemaking that changes it. A recommendation either way leaves the [present position of a dispensing pharmacy](/articles/is-melanotan-compounded/) intact on the afternoon of the meeting. A request for more evidence can leave the question open altogether.
 
-For Melanotan II, leave the comment deadline blank until the FDA publishes it in the meeting notice. The date on the calendar is the agency's target for committee review, **by the end of February 2027**.
+For Melanotan II, a favourable vote on 18 February would be advice to add a bulk ingredient to a pharmacy list, given after a review for erectile dysfunction. It would not approve a Melanotan II product, and it would not approve the peptide for tanning. The FDA intends to publish its background papers no later than two business days before the meeting.

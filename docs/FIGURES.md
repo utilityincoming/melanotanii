@@ -1,6 +1,6 @@
 # Article figures
 
-Of 56 published articles, 45 contain 49 figures and 11 are text only. Four articles have two figures each. The unpublished vitiligo draft adds one article and one figure, bringing the source inventory to 57 articles and 50 figures.
+Of 57 published articles, 46 contain 50 figures and 11 are text only. Four articles have two figures each.
 
 Each title links to its source. A zero marks a text-only article. Label sizes are SVG text in CSS pixels at a 390 px viewport and 1×, rounded to one decimal. Wide plates scroll inside the figure. Multiple figures are listed in reading order.
 
@@ -31,7 +31,7 @@ Each title links to its source. A zero marks a text-only article. Label sizes ar
 | [Scenesse, by the terms of its label](../src/content/articles/scenesse.md) | 1 | Scenesse is an approved implant for a rare light-pain disease. | 12, 13, 18, 23 |
 | [Tanorexia: the opioid your skin makes in the sun](../src/content/articles/tanorexia-the-opioid-your-skin-makes.md) | 1 | UV exposure can trigger production of two POMC products, α-MSH and β-endorphin. | 10, 10.5, 12, 13, 14, 23 |
 | [One injection, eight hours, and a second drug hiding inside Melanotan II](../src/content/articles/the-accident-inside-melanotan.md) | 0 | Text only | — |
-| [The beachhead: the narrow uses that could open the door for everyone](../src/content/articles/the-beachhead-indications.md) | 1 | The first two steps distinguish an approved EPP use from Phase III vitiligo research. | 10, 11, 13, 14, 23 |
+| [The beachhead: the narrow uses that could open the door for everyone](../src/content/articles/the-beachhead-indications.md) | 1 | The first two steps separate an approved EPP use from a vitiligo use that missed in Phase III. | 10, 11, 13, 14, 23 |
 | [A ban with no borders: how each country tried to stop Melanotan II](../src/content/articles/the-enforcement-map.md) | 1 | Website suspensions, paid fines and removed advertisements count different actions. | 12.5, 19.6 |
 | [The headache that comes with a change in sight](../src/content/articles/the-headache.md) | 1 | Raised pressure around the optic nerve can cause swelling at the nerve head. | 15 |
 | [The influencer era: how the Barbie drug got re-sold](../src/content/articles/the-influencer-era.md) | 1 | In the UK, sellers describe Melanotan II as a cosmetic to exploit the gap between medicines law and cosmetics law. | 10.5, 11, 12, 13, 15, 16, 23 |
@@ -50,7 +50,7 @@ Each title links to its source. A zero marks a text-only article. Label sizes ar
 | [The SPF tier list, ranked by how fast people betray them](../src/content/articles/the-spf-tier-list.md) | 1 | Holiday diaries recorded 2.6 hours of daily sunbathing with SPF 10 and 3.1 with SPF 30, with similar total sunscreen weight in both groups. | 13, 14.8, 20.8 |
 | [The tan without the sun: what a peptide short-circuits that UV does the hard way](../src/content/articles/the-tan-without-the-sun.md) | 1 | UV exposure activates the p53 damage response, while Melanotan II can reach MC1R directly. | 11, 12, 13, 15, 23 |
 | [The three doors: the U.S. regulatory map for a melanocortin sun drug](../src/content/articles/the-three-doors.md) | 1 | Of the three routes, FDA approval gives afamelanotide (SCENESSE) a reviewed indication. | 11, 11.5, 12, 13, 23 |
-| [The vitiligo readout: what CUV105 settles, and what it doesn't](../src/content/articles/the-vitiligo-readout.md) **(draft)** | 1 | Separates the CUV105 repigmentation endpoint from sun damage and cosmetic tanning. | 10, 10.5, 11.5, 13, 16, 23 |
+| [CUV105 missed: what the vitiligo trial settles](../src/content/articles/the-vitiligo-readout.md) | 1 | CUV105 measured repigmentation in vitiligo. | 10, 10.5, 11.5, 13, 16, 23 |
 | [The third rebrand: a gray-market tan on the wellness menu](../src/content/articles/the-wellness-menu.md) | 1 | Three approved melanocortin medicines have specific indications and surveillance requirements. | 10, 10.5, 11, 12.5, 14, 14.5, 21 |
 | [Too much, too little: what α-MSH does when the dial is stuck](../src/content/articles/too-much-too-little.md) | 1 | The two diseases illustrate opposite extremes of melanocortin signalling. | 12, 12.5, 21 |
 | [What a safe tanning drug would actually have to be](../src/content/articles/what-a-safe-tanning-drug-requires.md) | 0 | Text only | — |

@@ -43,6 +43,10 @@
     }
   ],
   "redirects": [
+    { "source": "/record/2026-12-31-cuv105-topline", "destination": "/record/2026-12-16-cuv105-topline/", "permanent": true },
+    { "source": "/record/2026-12-31-cuv105-topline/", "destination": "/record/2026-12-16-cuv105-topline/", "permanent": true },
+    { "source": "/record/2027-02-28-pcac-melanotan", "destination": "/record/2027-02-18-pcac-melanotan/", "permanent": true },
+    { "source": "/record/2027-02-28-pcac-melanotan/", "destination": "/record/2027-02-18-pcac-melanotan/", "permanent": true },
     { "source": "/product", "destination": "/about/", "permanent": true },
     { "source": "/product/", "destination": "/about/", "permanent": true },
     { "source": "/product/melatropin", "destination": "/articles/whats-in-the-vial/", "permanent": true },

@@ -20,9 +20,10 @@ interface Catalyst { sort: string; when: string; org: string; strand: Strand; ti
 // Single source of truth for the tracker's freshness. On a restamp, change
 // ONLY this ISO date — it drives the visible "Last reviewed" label and the
 // JSON-LD dateModified below, so the two can never drift. Restamp when a
-// jurisdiction or program actually changes status (next: CUV105 readout Dec 2026,
-// CUV107 first patient Feb 2027, dersimelagon decision ~end Feb 2027).
-const lastReviewedISO = '2026-12-06';
+// jurisdiction or program actually changes status (next: CLINUVEL board
+// decision on vitiligo mid-Jan 2027, PCAC on Melanotan II 18 Feb 2027, CUV107
+// first patient Feb 2027, dersimelagon decision ~end Feb 2027).
+const lastReviewedISO = '2026-12-24';
 const datePublishedISO = '2026-08-26';
 const lastReviewed = new Date(lastReviewedISO).toLocaleDateString('en-US', {
   year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
@@ -32,9 +33,9 @@ const lastReviewed = new Date(lastReviewedISO).toLocaleDateString('en-US', {
 const catalystCopy: CatalystCopy[] = [
   {
     org: 'FDA · PCAC', strand: 'mission',
-    recordId: '2027-02-28-pcac-melanotan',
-    title: 'Advisory committee weighs Melanotan II for the compounding list',
-    note: 'The FDA’s Pharmacy Compounding Advisory Committee is due to reconsider MT-II — deferred in July 2026 for insufficient safety, efficacy and chemical-characterisation data — for the 503A bulk list, alongside GHK-Cu, Dihexa acetate, Cathelicidin LL-37 and PEG-MGF. The first time its U.S. legitimacy is formally on a calendar — and the single most consequential date here.',
+    recordId: '2027-02-18-pcac-melanotan',
+    title: 'Advisory committee weighs Melanotan II for the compounding list, for erectile dysfunction',
+    note: 'The FDA’s Pharmacy Compounding Advisory Committee discusses Melanotan II on 18 February, the second day of a two-day meeting. The use the FDA evaluated is erectile dysfunction, not tanning. Requests to speak are due 22 January and comments close 10 February, docket FDA-2026-N-15119. The other substances are PEG-MGF, GHK-Cu, Dihexa acetate and ropocamptide (cathelicidin LL-37). The committee’s vote is advice. The FDA decides.',
   },
   {
     org: 'FDA · LEO Pharma', strand: 'approved',
@@ -44,15 +45,15 @@ const catalystCopy: CatalystCopy[] = [
   },
   {
     org: 'Clinuvel · CUV105', strand: 'approved',
-    recordId: '2026-12-31-cuv105-topline',
-    title: 'Phase III vitiligo readout for afamelanotide',
-    note: 'CLINUVEL expects initial results in December. The registered endpoint compares the share of patients in each group whose total-body vitiligo score falls by at least half by day 140. CLINUVEL identifies CUV107 as the planned pivotal study.',
+    recordId: '2026-12-16-cuv105-topline',
+    title: 'Vitiligo trial misses: afamelanotide add-on did not beat phototherapy alone',
+    note: 'Sponsor-reported topline: at day 140, 16.88% of patients on the drug plus phototherapy reached T-VASI50, against 13.95% on phototherapy alone. CLINUVEL reported no statistically significant difference at day 140 or day 224, and no serious adverse events related to the drug. Final results are expected in mid-2027.',
   },
   {
     org: 'Clinuvel · CUV107', strand: 'approved',
     recordId: '2027-02-28-cuv107-first-patient',
-    title: 'Pivotal vitiligo trial (CUV107): first patient now expected in February',
-    note: 'On 6 November 2026 the sponsor said protocol validation had taken three extra months. The first patient is now expected in February 2027, not November 2026. The study has not started. The design is unchanged from the April 2026 EMA advice: about 300 patients, Fitzpatrick IV–VI.',
+    title: 'Pivotal vitiligo trial (CUV107): February start, program under review',
+    note: 'On 6 November 2026 the sponsor moved the first patient from November 2026 to February 2027. After CUV105 missed in December, the whole vitiligo program went under review, with a board decision expected in mid-January 2027. CLINUVEL has not given a new date for CUV107. The planned design is about 300 patients, Fitzpatrick IV–VI.',
   },
   {
     org: 'TGA · Australia', strand: 'caution',
@@ -76,7 +77,7 @@ const catalystCopy: CatalystCopy[] = [
     org: 'FDA · HHS', strand: 'caution',
     recordId: '2026-04-15-category-2',
     title: 'Twelve peptides come off the restricted Category 2 list — MT-II among them',
-    note: 'Nominators withdrew their petitions and the FDA confirmed the removals on 15 April 2026. Removal is not permission: coming off Category 2 does not place a substance on the 503A bulk list. That question went to the July advisory committee, which deferred MT-II — and to the October interim policy, which excludes it.',
+    note: 'Nominators withdrew their petitions and the FDA confirmed the removals on 15 April 2026. Removal is not permission: coming off Category 2 does not place a substance on the 503A bulk list. That question goes to the FDA’s advisory committee on 18 February 2027. A draft HHS policy of October 2026 on compounded peptides leaves Melanotan II out.',
   },
   {
     org: 'TGA · Australia', strand: 'caution',
@@ -160,7 +161,7 @@ interface Jurisdiction { place: string; status: string; note: string; }
 const jurisdictions: Jurisdiction[] = [
   {
     place: 'United States', status: 'Unapproved · not compoundable',
-    note: 'No approved indication; removed from the restricted Category 2 list in April 2026 but on no compounding list — the October 2026 interim policy excludes it; illegal to market for human use. The FDA has sent warning letters to distributors. The advisory committee returns to it by the end of February 2027.',
+    note: 'No approved indication; removed from the restricted Category 2 list in April 2026 but on no list that permits compounding. A draft HHS policy of October 2026 leaves it out. Illegal to market for human use. The FDA has sent warning letters to distributors. An advisory committee discusses it on 18 February 2027 for erectile dysfunction, not tanning. Its vote is advice.',
   },
   {
     place: 'United Kingdom', status: 'Illegal to sell · legal to possess',
@@ -180,7 +181,7 @@ interface TrackedDrug { status: 'Approved for EPP' | 'Under FDA review'; drug: s
 const drugs: TrackedDrug[] = [
   {
     status: 'Approved for EPP', drug: 'Afamelanotide (SCENESSE)', kind: 'MC1R agonist · subcutaneous implant',
-    where: 'Approved for EPP in the EU (2014), U.S. (2019), Australia (2020), Israel, and Canada (2026). Now in Phase III for vitiligo, with a readout due Dec 2026.',
+    where: 'Approved for EPP in the EU (2014), U.S. (2019), Australia (2020), Israel, and Canada (2026). Not approved for vitiligo: the Phase III trial CUV105 missed in Dec 2026, and that program is under review.',
   },
   {
     status: 'Under FDA review', drug: 'Dersimelagon (MT-7117)', kind: 'MC1R agonist · once-daily oral pill',

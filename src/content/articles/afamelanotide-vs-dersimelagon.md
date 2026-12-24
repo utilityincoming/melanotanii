@@ -23,7 +23,7 @@ tolerance in rare genetic photodermatoses.
 <div class="figure-scroll" style="--plate-width: 780px" role="group" tabindex="0" aria-labelledby="avd-t">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-labelledby="avd-t avd-d">
 <title id="avd-t">Afamelanotide (Scenesse) versus dersimelagon (MT-7117)</title>
-<desc id="avd-d">The left column lists a 13-amino-acid implant and approval dates. The right lists a once-daily tablet and an FDA decision due at the end of February 2027.</desc>
+<desc id="avd-d">The left column lists a 13-amino-acid implant, approval dates and a Phase 3 vitiligo trial that missed in December 2026. The right lists a once-daily tablet and an FDA decision due at the end of February 2027.</desc>
 <rect x="0" y="0" width="780" height="300" fill="var(--brand-paper)"/>
 <rect x="8" y="8" width="764" height="284" rx="10" fill="none" stroke="var(--pigment-1)"/>
 <text x="40" y="46" font-family="var(--font-display)" font-size="23" font-weight="600" fill="var(--brand-ink)">Same receptor. Different molecule, route, and status.</text>
@@ -33,7 +33,7 @@ tolerance in rare genetic photodermatoses.
 <text x="200" y="156" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-ink)">13-amino-acid α-MSH analogue</text>
 <text x="200" y="182" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Clinic subcutaneous implant (EPP)</text>
 <text x="200" y="206" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">EU 2014 · FDA 2019 · Canada 2026</text>
-<text x="200" y="230" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Phase 3 vitiligo readout expected Dec 2026</text>
+<text x="200" y="230" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Phase 3 vitiligo trial missed (Dec 2026)</text>
 <text x="580" y="102" text-anchor="middle" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--brand-ink)">Dersimelagon (MT-7117)</text>
 <text x="580" y="126" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--brand-mission)">UNDER REVIEW · ORAL SMALL MOLECULE</text>
 <text x="580" y="156" text-anchor="middle" font-family="var(--font-body)" font-size="13" fill="var(--brand-ink)">Non-peptide selective MC1R agonist</text>

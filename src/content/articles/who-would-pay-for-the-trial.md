@@ -3,10 +3,11 @@ title: "Who would pay for the trial: the sponsor problem"
 serpTitle: "Who would pay for a sun-drug trial?"
 description: "Clinuvel profits from a rare-disease implant. Novo funds prevention trials insurers pay for. A general-public sun drug needs both, and has neither."
 pubDate: 2026-08-26
+updatedDate: 2026-12-24
 cluster: next-agonist
 faq:
   - q: "Why won't a drug company fund a general-public sun-protection trial?"
-    a: "Because the molecule and the money live at different addresses. Clinuvel owns the approved photoprotective but runs a rare-disease business — ~$61m a year from EPP implants — and is spending its surplus on a vitiligo trial and a cosmetics line, not a prevention NDA. The firms with outcomes-trial budgets, like the GLP-1 sponsors, don't own the molecule or have a reason to build it."
+    a: "Because the molecule and the money live at different addresses. Clinuvel owns the approved photoprotective but runs a rare-disease business — ~$61m a year from EPP implants — and put its surplus into a vitiligo trial, which missed in December 2026, and a cosmetics line, not a prevention NDA. The firms with outcomes-trial budgets, like the GLP-1 sponsors, don't own the molecule or have a reason to build it."
   - q: "Why doesn't the GLP-1 success story apply here?"
     a: "The analogy holds for beachheads, delivery engineering and the gray market — but it breaks at reimbursement. Obesity became a billable indication, so insurers could be argued into covering the weekly pen. No health system reimburses looking tan: sunscreen is already the cheap standard of care, so a prevention trial has no payer at the far end, which is what funded GLP-1's mountain."
 ---
@@ -42,7 +43,7 @@ needed one. An approved general-public agonist cannot exist without one.
 <text x="180" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--brand-ink)">Clinuvel</text>
 <text x="180" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">~$61m from EPP implants</text>
 <text x="180" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">more than 90% of product sales</text>
-<text x="180" y="222" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">paying for vitiligo + cosmetics</text>
+<text x="180" y="222" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">paid for vitiligo trial + cosmetics</text>
 <text x="180" y="244" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-approval)">not a prevention NDA</text>
 <rect x="460" y="96" width="280" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.5"/>
 <text x="600" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-mission)">HAS THE TRIAL</text>
@@ -81,10 +82,10 @@ every porphyria centre. It is also, by construction, the opposite of a
 plan to dose millions of healthy people for a decade and prove they got
 less skin cancer.
 
-Look at where the cash actually goes. The next pharmaceutical bet is
-[vitiligo](/articles/the-beachhead-indications/) — a 200-patient Phase III,
-a reimbursable dermatology indication, a topline the [regulatory
-tracker](/regulatory/) has on the calendar for December 2026. The
+Look at where the cash actually goes. The next pharmaceutical bet was
+[vitiligo](/articles/the-beachhead-indications/), a reimbursable dermatology
+indication, tested in a 210-patient Phase III. In December 2026 the company
+[reported that the trial missed](/record/2026-12-16-cuv105-topline/). The
 diversification bet, named in the same registration statement, is not a
 prevention NDA. It is a cosmetics line based on melanocortin technology:
 the company that owns the only systemic photoprotective drug on earth
@@ -139,8 +140,8 @@ prevention trial is a philanthropy with a protocol number.
 ## The four chairs, and who is sitting in them
 
 **The incumbent.** Has the approved molecule, the manufacturing, the
-pharmacovigilance, the regulators on speed-dial. Is spending its surplus
-on a 200-person vitiligo trial and a cosmetics line. Rational. Wrong
+pharmacovigilance, the regulators on speed-dial. Spent its surplus
+on a 210-person vitiligo trial that missed, and on a cosmetics line. Rational. Wrong
 shape for "everyone."
 
 **A Novo-scale firm.** Has the balance sheet that funds 804-site outcomes
@@ -174,12 +175,12 @@ the cost of being a named seller. It cannot sign a protocol.
 Three things, none of them chemistry.
 
 A **reimbursable rung** wider than EPP and still narrower than "everyone."
-Vitiligo is the test already running. If CUV105 works, melanocortin
-photoprotection will have a second paid indication and a safety file that
-is no longer only porphyria. If it fails, the beachhead ladder loses a
-rung and the cosmetics strategy looks, in hindsight, like the honest one.
-Either result belongs in [the Record](/regulatory/). Neither is a
-general-public NDA.
+Vitiligo was the test, and [CUV105 missed](/articles/the-vitiligo-readout/).
+Adding the drug to phototherapy did not significantly beat phototherapy alone,
+so there is still no second paid indication. The beachhead ladder has lost a
+rung for now, and the cosmetics strategy looks, in hindsight, like the honest
+one. Clinuvel expects to say in
+mid-January 2027 what its board has decided about the vitiligo program.
 
 A **payer who will cover prevention** in a defined high-risk group —
 transplant, history of melanoma, documented failure to tan — so that the
@@ -203,6 +204,6 @@ waiting on a eureka. It is waiting on an institution whose math looks
 like Novo's and whose asset looks like Scenesse's. Those have never been
 the same institution.
 
-The nearest real test is not a thought experiment. It is a vitiligo
-readout. Watch that. The mountain is still there after it, and so is the
+The nearest real test was not a thought experiment. It was a vitiligo
+trial, and it missed. The mountain is still there after it, and so is the
 invoice.

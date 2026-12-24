@@ -4,17 +4,20 @@ serpTitle: "Is compounded melanotan legal? A telehealth claim"
 description: "A US telehealth offer says the pharmacy compounds Melanotan II. What the FDA removed in April, and what a prescription still cannot do."
 cluster: cautionary-tale
 kind: query
-answer: "The FDA removed Melanotan II from Category 2 after the nomination was withdrawn. That change gave no authority to compound it from bulk. PCAC review is the next step. A US offer of “compounded” Melanotan II relies on a pathway that has yet to open."
+answer: "No US pathway is open. The FDA removed Melanotan II from Category 2 in April 2026 but put it on no list that permits compounding. A committee reviews it on 18 February 2027 for erectile dysfunction. Its vote is advice and would not approve Melanotan II for tanning."
 faq:
   - q: "Can I get melanotan on prescription?"
     a: "There is no FDA-approved Melanotan II to prescribe. Even a prescription written for a named patient leaves the pharmacy without an established US basis for using this bulk ingredient."
   - q: "What did the April 2026 change actually do?"
     a: "The FDA removed Melanotan II from Category 2 after withdrawal of the nomination. It kept its safety assessment on the public record and made no addition to the 503A bulks list."
   - q: "What happens at the PCAC meeting?"
-    a: "The Pharmacy Compounding Advisory Committee considers evidence about the ingredient and advises the FDA on listing it. The agency decides how to proceed. A favourable vote alone changes no pharmacy permissions."
+    a: "The Pharmacy Compounding Advisory Committee discusses Melanotan II on 18 February 2027. The use the FDA evaluated is erectile dysfunction, not tanning. A favourable vote is advice to the FDA. By itself it would change no pharmacy permissions, and it would not approve Melanotan II for tanning."
 pubDate: 2026-12-16
+updatedDate: 2026-12-24
 draft: false
 sources:
+  - label: "Federal Register 2026-26316, notice of the 17–18 February 2027 committee meeting"
+    url: "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request"
   - label: "FDA, bulk substances and withdrawn nominations"
     url: "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
   - label: "FDA, Pharmacy Compounding Advisory Committee meeting"
@@ -76,7 +79,7 @@ The remaining paragraph is remarkably specific. The FDA discusses the possibilit
 
 ## The October check
 
-There is a more recent document to put beside a current offer. The [Federal Register notice of 30 October 2026](/record/2026-10-30-fda-interim-policy/) describes enforcement discretion for certain peptide bulk drug substances under section 503A. The quite consequential word in its title is *certain*. Melanotan II is absent.
+There is a more recent document to put beside a current offer. The [Federal Register notice of 30 October 2026](/record/2026-10-30-fda-interim-policy/) describes enforcement discretion for certain peptide bulk drug substances under section 503A. It comes from the Department of Health and Human Services, which called it a draft and took comments for two weeks. The quite consequential word in its title is *certain*. Melanotan II is absent.
 
 Even for a substance the policy covers, a pharmacist would have to read the conditions. Enforcement discretion describes when the agency intends to refrain from taking action over specified departures from the law. An FDA approval, by contrast, would identify a particular drug product and the terms of its use. There is no such approval to cite for Melanotan II.
 
@@ -90,6 +93,6 @@ An answer about “off-label” prescribing deserves a slightly different readin
 
 The question that survives both replies is quite short. **Which provision covers this pharmacy's use of bulk Melanotan II today?** A citation to the April change can be checked against the withdrawn row. A citation to the October policy can be checked against the substances it covers. A claim about what a committee is expected to do belongs to a later date.
 
-The FDA's [committee calendar](/record/2027-02-28-pcac-melanotan/) puts further consideration before the end of February 2027. The Pharmacy Compounding Advisory Committee can recommend inclusion on the bulks list. The FDA would still have to act. The [public meeting procedure](/articles/what-pcac-is/) gives patients a chance to put evidence before the committee in the meantime.
+The FDA has now [set the committee date](/record/2027-02-18-pcac-melanotan/). The Pharmacy Compounding Advisory Committee discusses Melanotan II on 18 February 2027, and the notice names erectile dysfunction as the use the FDA evaluated. The committee can recommend inclusion on the bulks list. That is advice, and the FDA would still have to act. Neither step would approve Melanotan II for tanning. The [public meeting procedure](/articles/what-pcac-is/) gives patients until 10 February to put evidence before the committee.
 
-For a patient who already has a pharmacy label, the date beside the prescription number matters. The pharmacy has to account for its use of the ingredient under the rules in force when it made the preparation. A favourable decision next February could change the answer for a future prescription.
+For a patient who already has a pharmacy label, the date beside the prescription number matters. The pharmacy has to account for its use of the ingredient under the rules in force when it made the preparation. A favourable vote in February would not change it. Only a later FDA decision could, and only for prescriptions filled after that.

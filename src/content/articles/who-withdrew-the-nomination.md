@@ -71,7 +71,7 @@ The Australian release concerns what happened to people after suspected exposure
 
 ## The missing enclosure
 
-The [committee's expected return to Melanotan II](/record/2027-02-28-pcac-melanotan/) offers another place to look. An FDA briefing history can refer back to an earlier nomination by submission number. A copy of the request, if included as an enclosure, could answer the question more directly than any number of later summaries.
+The [committee meeting on 18 February 2027](/record/2027-02-18-pcac-melanotan/) offers another place to look. An FDA briefing history can refer back to an earlier nomination by submission number. A copy of the request, if included as an enclosure, could answer the question more directly than any number of later summaries.
 
 A request for the underlying US records could be drawn quite narrowly. Ask the FDA for the original Melanotan II nomination under section 503A, any communication withdrawing that nomination received by the April announcement, and the agency's reply. Include the spelling on the FDA table. Ask for the attachments too. A covering email can say little more than “Please see attached” and carry the only copy of the signed letter.
 

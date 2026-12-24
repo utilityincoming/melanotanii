@@ -109,14 +109,14 @@ export const skinRecord: SkinRecordEntry[] = [
   {
     id: 'cuv105-slot',
     kind: 'approved-endpoint',
-    title: 'CUV105 vitiligo readout: the slot is empty until the paper exists',
+    title: 'CUV105 vitiligo trial: the slot is empty until the paper exists',
     claim:
-      'When the sponsor publishes the Phase III figures, the only claim this record will store is repigmentation of vitiligo on the trial’s own scores (T-VASI50, F-VASI75), in diagnosed patients, Fitzpatrick types specified by the protocol.',
+      'The sponsor reported topline results on 16 December 2026: afamelanotide plus phototherapy did not significantly beat phototherapy alone. When a paper is published, the only claim this record will store is repigmentation of vitiligo on the trial’s own scores (T-VASI50, F-VASI50), in diagnosed patients with Fitzpatrick skin types III to VI.',
     notAClaim:
       'A repigmentation photograph is not photoprotection and not a cosmetic tan. Nothing is entered here in advance of the paper.',
     citation:
-      'Clinuvel CUV105, topline expected December 2026. No citable figure yet. See the regulatory tracker.',
-    href: '/regulatory/',
+      'Clinuvel CUV105, sponsor-reported topline, 16 December 2026. No peer-reviewed paper or citable figure yet. See the record entry.',
+    href: '/record/2026-12-16-cuv105-topline/',
     hosting: 'No image is reserved, downloaded, or described as a result before publication.',
     hosted: false,
   },

@@ -30,8 +30,8 @@ reschedule. Do not invent an outcome to hit the date.
 3. `/regulatory/` — move the dersimelagon catalyst from upcoming to
    resolved, or leave it upcoming if the date moved. Restamp
    `lastReviewed` and `dateModified` only for that change.
-4. Do not ship a second article. The vitiligo readout stays its own
-   held draft; this decision does not get one.
+4. Do not ship a second article. The vitiligo readout has its own page,
+   `/articles/the-vitiligo-readout/`; this decision does not get one.
 
 ## Outcome sentences (pick one; do not embellish)
 

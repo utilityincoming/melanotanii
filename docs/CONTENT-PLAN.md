@@ -32,12 +32,10 @@ normal frontmatter/PR flow (see README "Adding an article").
 | `cautionary-tale` | 13 | The Cautionary Tale | Enforcement, legality, vial, lab-test, oral-pigment and nasal-spray files live |
 | `science` | 12 | The Science | α-MSH hub, potency levers, and the stuck-dial natural experiments are live |
 | `culture` | 8 | The Demand | Supply mechanics, oral claims, SPF feedback and the American heirs to ancient sun rituals |
-| `next-agonist` | 10 | The Next Agonist | Query pages plus the pipeline snapshot; CUV105 readout still held as a draft |
+| `next-agonist` | 10 | The Next Agonist | Query pages plus the pipeline snapshot; CUV105 readout published 24 Dec 2026 |
 
 All five clusters have cleared the original target of ~6 substantive
-articles each (46 live as of 15 Nov 2026; one further `next-agonist` piece,
-the-vitiligo-readout, is drafted and held at `draft: true` pending its
-Dec 2026 catalyst). The launch content plan
+articles each (57 live as of 24 Dec 2026). The launch content plan
 (Priority 1 and 2 below) is fully shipped. Further work is now
 gap-driven, not count-driven: commission only where a real reader query
 or a dated regulatory catalyst has no home, and lean on Priority 3
@@ -237,20 +235,12 @@ erratic. Do not restamp
 `updatedDate` unless a regulator publishes a new route-specific finding.
 
 ### `next-agonist` — "The vitiligo readout: what CUV105 does and doesn't settle"
-**Drafted and held** as `/articles/the-vitiligo-readout/` (`draft: true`,
-pre-write). Dated catalyst: `/regulatory` and `the-pipeline-right-now` both flag
-the CUV105 Phase III vitiligo readout due **Dec 2026**. When it lands it is the
-year's biggest melanocortin-agonist data event, and the market will read it as
-proof a tanning drug is coming. The draft answers that misreading in advance: a
-vitiligo repigmentation endpoint is not a photoprotection endpoint and not a
-general-public tanning indication — it is another narrow, reimbursable
-rare-disease use, exactly the pattern `the-beachhead-indications` and
-`who-would-pay-for-the-trial` describe. **To ship:** replace the two
-`[[READOUT: …]]` placeholders in the body with the actual reported result, set
-`pubDate` to the date the readout became public (not the placeholder), flip
-`draft: false`, and restamp `the-pipeline-right-now` / `/regulatory` if the
-program changed phase or status. Companion to both named predecessors, which
-forward-link on ship.
+**Published 24 Dec 2026** as `/articles/the-vitiligo-readout/`. CLINUVEL announced
+the CUV105 topline on 16 December 2026: afamelanotide plus phototherapy did not
+significantly beat phototherapy alone. `/regulatory`, `the-pipeline-right-now`,
+`the-beachhead-indications`, `the-three-doors` and `who-would-pay-for-the-trial`
+were updated with it. Next: the board decision on the vitiligo program, expected
+mid-January 2027, and final results, expected mid-2027.
 
 ## Next wave — the α-MSH understanding cluster (briefs, 13 Nov 2026)
 
@@ -596,11 +586,12 @@ to `the-side-effect-ledger` and `the-nasal-spray-myth`.
   The 6 November 2026 AGM (managing director’s address) moved first-patient
   treatment to February 2027 after a three-month protocol-validation delay.
   `/regulatory` and `the-pipeline-right-now` record that; the study is still
-  upcoming. Next scheduled restamps: CUV105 readout (Dec 2026), CUV107
+  upcoming. **24 Dec 2026:** CUV105 missed and the PCAC date
+  was set. Next scheduled restamps: CLINUVEL board decision on vitiligo
+  (mid-Jan 2027), PCAC on MT-II (18 Feb 2027), CUV107
   first patient (Feb 2027), dersimelagon decision
   (~end Feb 2027 — a dated correction on `/articles/dersimelagon/`,
-  not a new essay; procedure in `docs/DISTRIBUTION-FEB-2027.md`),
-  FDA PCAC on MT-II compounding (~Feb 2027).
+  not a new essay; procedure in `docs/DISTRIBUTION-FEB-2027.md`).
   **Restamp workflow:** the tracker's freshness is driven by a single
   `lastReviewedISO` constant at the top of `src/pages/regulatory.astro` —
   change that one ISO date and it updates both the visible "Last reviewed"

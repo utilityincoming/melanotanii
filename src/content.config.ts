@@ -62,6 +62,9 @@ const records = defineCollection({
     // Set only when the entry's text changes in substance.
     updatedDate: z.coerce.date().optional(),
     status: z.enum(['filed', 'scheduled']).default('filed'),
+    // First day the event could plausibly land. Results and decisions can come
+    // before eventDate, so `npm run records:check` starts asking from here.
+    checkFrom: z.coerce.date().optional(),
     authority: z.string(),
     jurisdiction: z.enum(['au', 'us', 'uk', 'eu', 'ca', 'global']),
     sourceUrl: z.string().url(),
@@ -74,7 +77,10 @@ const records = defineCollection({
     // Optional cross-links into the article file (article collection ids).
     related: z.array(z.string()).optional(),
     draft: z.boolean().default(false),
-  }),
+  }).refine(
+    (data) => data.status !== 'scheduled' || data.checkFrom !== undefined,
+    { message: 'Scheduled entries require checkFrom.', path: ['checkFrom'] },
+  ),
 });
 
 export const collections = { articles, records };

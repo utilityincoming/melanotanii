@@ -13,7 +13,8 @@
     "titles:check": "node scripts/check-titles.mjs",
     "seo:check": "node scripts/seo-audit.mjs",
     "gsc": "node scripts/gsc-report.mjs",
-    "voice:check": "node scripts/voice-lint.mjs"
+    "voice:check": "node scripts/voice-lint.mjs",
+    "records:check": "node scripts/check-scheduled.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

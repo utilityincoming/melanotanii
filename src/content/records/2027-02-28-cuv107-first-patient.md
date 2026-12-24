@@ -5,6 +5,7 @@ eventDate: 2027-02-28
 filedDate: 2026-11-22
 updatedDate: 2026-12-24
 status: scheduled
+checkFrom: 2027-01-11
 strand: approval
 authority: "CLINUVEL Pharmaceuticals (ASX: CUV)"
 jurisdiction: global

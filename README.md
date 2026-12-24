@@ -63,6 +63,20 @@ draft: false
 ---
 ```
 
+## Scheduled Record entries
+
+A `status: scheduled` entry needs a `checkFrom` date: the first day the event
+could plausibly land, which is often earlier than `eventDate`.
+
+```bash
+npm run records:check                          # entries due a manual check today
+npm run records:check -- --today=2027-03-01    # the same, for another date
+```
+
+The [record-watch workflow](.github/workflows/record-watch.yml) runs this daily
+and keeps one GitHub issue listing what is due. It never edits content. To clear
+an entry, file the result, or move `checkFrom` to the next date worth checking.
+
 ## Content rules (non-negotiable)
 
 - No dosing, sourcing or usage guidance. Dosing figures appear only as

@@ -18,6 +18,8 @@ jobs:
       - run: npm ci
       - run: npm run titles:check
       - run: npm run voice:check
+      # Warns about entries due a check. The calendar never fails a build.
+      - run: npm run records:check
       - run: npm run build
       - run: npm run seo:check
       - run: node --test tests/*.test.mjs

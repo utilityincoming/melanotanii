@@ -4,6 +4,7 @@ when: "By end of Feb 2027"
 eventDate: 2027-02-28
 filedDate: 2026-11-22
 status: scheduled
+checkFrom: 2026-12-24
 authority: "US FDA"
 jurisdiction: us
 sourceUrl: "https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma/"

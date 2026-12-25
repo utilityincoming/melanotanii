@@ -4,6 +4,7 @@ import { parse } from 'ultrahtml';
 import { querySelectorAll } from 'ultrahtml/selector';
 
 import { titleMax, articleTitleMax, descriptionMin, descriptionMax } from '../src/lib/seo-bounds.mjs';
+import { articleSourceErrors, unsourcedArticles } from '../src/lib/article-source-check.mjs';
 import { recordArticleResolver } from '../src/lib/record-articles.ts';
 import { collectionPages } from './collection-pages.mjs';
 
@@ -46,6 +47,7 @@ const publishedArticles = [...entries]
   .map(([url, { id, filePath }]) => ({ id, filePath, url, data: {} }));
 const resolveRelated = recordArticleResolver(publishedArticles);
 const linkedFromArticles = new Set();
+const articleSources = new Map();
 const cardOwners = new Map();
 let relatedLinkCount = 0;
 
@@ -114,11 +116,16 @@ for (const file of walk(distDir)) {
   const entry = entries.get(urlPath);
   const isArticle = urlPath.startsWith('/articles/') && entry?.draft === false;
   if (isArticle) {
-    const bodyLinks = querySelectorAll(parse(html), '.article-body a[href]');
-    for (const link of bodyLinks) {
-      const target = URL.parse(link.attributes.href, expected);
+    const document = parse(html);
+    const targets = selector => querySelectorAll(document, selector)
+      .map(link => URL.parse(link.attributes.href, expected));
+    const bodyTargets = targets('.article-body a[href]');
+    for (const target of bodyTargets) {
       if (target?.origin === site) linkedFromArticles.add(target.pathname.replace(/\/?$/, '/'));
     }
+    // Links in the shared header, footer and reading lists are not sources.
+    articleSources.set(entry.id, [...bodyTargets, ...targets('.source-list a[href]')]
+      .some(target => /^https?:$/.test(target?.protocol) && target.origin !== site));
   }
 
   const headMatch = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i);
@@ -262,6 +269,8 @@ for (const [pathname, entry] of entries) {
   }
 }
 
+errors.push(...articleSourceErrors(articleSources));
+
 if (errors.length > 0) {
   console.error(`SEO audit failed (${errors.length} issue${errors.length === 1 ? '' : 's'}):`);
   for (const e of errors) console.error(' -', e);
@@ -271,3 +280,4 @@ if (errors.length > 0) {
 console.log(`SEO audit passed: ${builtUrls.size} pages verified (titles, descriptions, canonicals, og:url, h1, JSON-LD, sitemap-0.xml).`);
 console.log(`Verified ${cardOwners.size} share cards and ${relatedLinkCount} related article links.`);
 console.log(`All ${recordCount} published Record entries have a link from a published article body.`);
+console.log(`${articleSources.size - unsourcedArticles.length} of ${articleSources.size} published articles link to an external source; ${unsourcedArticles.length} older articles are still on the allowlist.`);

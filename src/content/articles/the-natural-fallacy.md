@@ -3,30 +3,26 @@ title: "The natural fallacy: what your body actually does with α-MSH"
 serpTitle: "Is Melanotan II natural? What α-MSH actually does"
 description: "Melanotan II is sold as a 'natural' hormone your body already makes. It mimics α-MSH — but your body keeps that signal local and brief for a reason."
 pubDate: 2026-08-30
-updatedDate: 2026-11-22
+updatedDate: 2026-12-25
 cluster: science
 faq:
   - q: "Is Melanotan II natural because the body makes α-MSH?"
     a: "No. Your body makes α-MSH, but Melanotan II is a re-engineered analog — deliberately altered to resist breakdown and act longer and more broadly than the natural signal. 'Based on a natural hormone' is not the same as natural, and the edits are the whole point."
   - q: "How is Melanotan II different from natural α-MSH?"
-    a: "Natural α-MSH is released locally and cleared within minutes, so its effects are brief and contained. Injected Melanotan II circulates for hours and reaches receptors all over the body, which is why it produces effects (on appetite, arousal, pigment) that the natural signal never would systemically."
+    a: "Skin cells make α-MSH locally, where it acts on nearby pigment cells. Injected Melanotan II is built to resist breakdown, reaches the whole circulation and activates several receptor types, in the brain as well as the skin, which is why it produces effects (on appetite, arousal, pigment) that the natural signal never would systemically."
   - q: "Does 'natural' mean it's safe?"
     a: "No. Safety depends on dose, purity, and how a compound behaves in the body, not on whether a related molecule occurs naturally. An unapproved, unregulated injectable is not made safe by resembling a hormone."
 ---
 
-The most repeated justification in the Melanotan II market is one sentence
-long: *it's natural — your body already makes this hormone.*
+A common justification for Melanotan II is one sentence long: *it's natural — your body already makes this hormone.*
 
-It appears in forum guides, on wellness-clinic menus, and in the caption
-economy around the sprays. The logic sounds clean. The body makes a
+The logic sounds clean. The body makes a
 hormone; the vial contains that hormone; therefore the vial is merely
-supplementing something the body already does. The TGA, Australia's
-medicines regulator, has read this argument enough times to answer it in
-writing: "Promoters of these tanning products often claim they are safe
-and natural. They are far from safe."
+supplementing something the body already does. Regulators answer on safety.
+Australia's TGA has [warned of serious skin cancers](https://ajp.com.au/news/tga-warns-against-use-of-melanotan-tanning-products/), kidney
+dysfunction and swelling of the brain.
 
-The regulator's rebuttal stops at safety. The deeper problem is the word
-itself. "Natural" is doing pharmacological work it was never entitled to.
+The deeper problem is the word itself. "Natural" is doing pharmacological work it was never entitled to.
 What the body actually does with its own melanocortin hormone is the
 opposite of what the vial does — and the difference is not a detail. It
 is the entire design.
@@ -37,19 +33,18 @@ The natural hormone is [α-MSH](/articles/the-misnamed-hormone/) —
 alpha-melanocyte-stimulating hormone,
 thirteen amino acids cleaved from a larger precursor protein. The body
 makes it locally, where it is needed. When ultraviolet light lands on
-the skin, the cells of the epidermis manufacture their own α-MSH right
-there, and it acts on the pigment cells next door. That is how a suntan
+the skin, the cells of the epidermis [manufacture their own α-MSH](https://pubmed.ncbi.nlm.nih.gov/8182158/) right
+there, and [the tan depends on it](https://pubmed.ncbi.nlm.nih.gov/17350573/). That is how a suntan
 is built ([the tan without the sun](/articles/the-tan-without-the-sun/)):
 a local signal, released in response to a local event.
 
-The other thing the body does with α-MSH is destroy it. Plasma enzymes
-chew the hormone up within minutes of release. That measured half-life
-is short (on the order of ten minutes) and it is not a flaw. It is the
+The other thing the body does with α-MSH is destroy it. Serum enzymes break it
+down, which is why chemists went looking for
+[a version that resists them](https://pubmed.ncbi.nlm.nih.gov/6777774/). That is not a flaw. It is part of the
 control system. Melanocortin signalling runs several unrelated jobs:
 pigment in the skin, hunger and arousal in the brain, secretions in the
 glands. The body keeps those jobs from bleeding into one another by
-keeping each signal brief, local, and quickly erased. A messenger that
-vanishes in minutes can say one thing, in one place, and then be gone.
+keeping each signal brief, local, and quickly erased. A messenger that vanishes can say one thing, in one place, and then be gone.
 
 That is what "natural" melanocortin signalling actually looks like:
 whispered, addressable, disposable.
@@ -59,12 +54,10 @@ whispered, addressable, disposable.
 Melanotan II is not α-MSH. It is an engineered analog of it, and every
 edit exists to defeat exactly the controls described above.
 
-Three substitutions make the molecule resistant to the enzymes that erase
-the natural hormone in minutes: a norleucine at position 4 that can't be
-oxidised, a mirror-image D-amino acid at position 7 that ordinary
-proteases can't cut, and a cyclic ring clamping the whole structure into
-a shape that hides its remaining weak points. The result persists in the
-circulation several-fold longer than the signal it imitates.
+Three changes set it apart: a norleucine at position 4, a mirror-image D-amino
+acid at position 7, and a [ring that closes the chain](https://pubmed.ncbi.nlm.nih.gov/8637402/). The first two
+came from a 1980 analog that [resisted serum enzymes](https://pubmed.ncbi.nlm.nih.gov/6777774/) and stayed active
+far longer than the hormone in laboratory tests.
 
 Read that again, because it inverts the sales pitch. The molecule was not
 kept natural. It was deliberately edited *away* from nature — away from
@@ -81,15 +74,13 @@ circulation, and from there it goes wherever blood goes: everywhere, the
 brain included, more or less at once.
 
 So a signal the body runs as a series of local, disposable whispers
-becomes, from the vial, a body-wide broadcast that outlasts the natural
-signal many times over. Every melanocortin receptor in the body — all
-five families of them ([one hormone, five
-receptors](/articles/one-hormone-five-receptors/)) — receives the same
-message simultaneously. The skin answers with pigment. The brain answers
-with nausea, suppressed appetite, and arousal. None of that is the body
+becomes, from the vial, a body-wide broadcast built to outlast the
+natural signal. Melanocortin receptors in skin and brain ([one hormone, five
+receptors](/articles/one-hormone-five-receptors/)) receive the same message
+together. The skin answers with pigment. Melanotan II [crosses into the brain](https://pubmed.ncbi.nlm.nih.gov/39082868/), which answers with fatigue, loss of
+appetite, and arousal. None of that is the body
 doing what it naturally does. It is the body doing what it has no choice
-but to do when a durable, non-selective agonist reaches every receptor it
-owns.
+but to do when a durable, non-selective agonist reaches several receptors at once.
 
 The [pharmacokinetic file](/articles/a-drug-with-no-address/) covers the
 mechanics of this in detail. The word
@@ -136,14 +127,14 @@ sells you the fifth.
 <rect x="462" y="318" width="246" height="56" rx="4" fill="var(--brand-mission)" fill-opacity="0.07"/>
 <rect x="462" y="318" width="4" height="56" rx="2" fill="var(--brand-mission)"/>
 <text x="36" y="342" font-family="var(--font-body)" font-size="12.5" font-weight="600" fill="var(--brand-ink)">How long it lasts</text>
-<text x="182" y="351" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Minutes, then enzymes erase it</text>
-<text x="480" y="351" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Hours &#8212; built to resist breakdown</text>
+<text x="182" y="351" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Brief, then enzymes erase it</text>
+<text x="480" y="351" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Longer: built to resist breakdown</text>
 <!-- ROW 5 -->
 <rect x="462" y="382" width="246" height="56" rx="4" fill="var(--brand-mission)" fill-opacity="0.07"/>
 <rect x="462" y="382" width="4" height="56" rx="2" fill="var(--brand-mission)"/>
 <text x="36" y="406" font-family="var(--font-body)" font-size="12.5" font-weight="600" fill="var(--brand-ink)">What it reaches</text>
 <text x="182" y="415" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">The pigment cells next door</text>
-<text x="480" y="415" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Every receptor, the brain included</text>
+<text x="480" y="415" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Several receptors, the brain included</text>
 <!-- engineered brace + label for rows 2-5 -->
 <path d="M796 192 q6 0 6 8 v112 q0 8 6 8 q-6 0 -6 8 v112 q0 8 -6 8" fill="none" stroke="var(--brand-mission)" stroke-width="1.2" stroke-opacity="0.55" transform="translate(-2,0)"/>
 <text x="806" y="314" font-family="var(--font-body)" font-size="10" font-weight="700" letter-spacing="1.2" fill="var(--brand-mission)" transform="rotate(90 806 314)" text-anchor="middle">FOUR EDITS &#183; ENGINEERED</text>
@@ -168,17 +159,16 @@ What the claim actually borrows is a feeling: the warmth of supplements,
 of bio-identical hormone language, of things sold in wellness aisles
 rather than prescribed. Melanotan II fits none of those categories. It is
 a synthetic cyclic peptide, approved nowhere, for anything, sold by
-vendors who cannot say what it is in them. The TGA's January 2025 warning
-is explicit that there is no way of knowing what is in these products no
-matter what the label says — and Australia has listed melanotan in
-Schedule 4 since 2018: prescription-only, no approved product, no lawful
-supply.
+vendors who cannot say what is in them. Chemists who bought vials sold as 10 mg
+[measured 4.32 to 8.84 mg](https://pubmed.ncbi.nlm.nih.gov/24771717/). Australia has listed it in
+[Schedule 4 since 2018](https://www.legislation.gov.au/F2018L00625): prescription-only, with no approved
+product.
 
 There is also a quieter contradiction in how the market deploys the word.
-In the UK, nasal Melanotan sprays are sold precisely *as cosmetics* —
-because claiming they are medicines would put them inside the regulator's
-reach. A product cannot be "your body's own natural hormone" on the
-marketing page and a cosmetic trinket on the legal one. It is whichever
+In the UK, nasal sprays sold for tanning with no medical claim
+[fall outside medicines law](https://www.theyworkforyou.com/wrans/?id=2025-12-03.97024.h). A medical claim would bring them
+inside the regulator's reach. A product cannot be "your body's own natural hormone" on the
+marketing page and a beauty product on the legal one. It is whichever
 word the seller needs at the moment.
 
 ## What the fallacy is really for
@@ -189,14 +179,12 @@ body already makes converts a pharmacology problem into a supplement
 conversation, where standards are lower and questions feel optional.
 
 The honest version of the sentence would be: *the body has a pigment
-signal, and this molecule is built to hijack it.* That is true, and it is
-also why the original developers abandoned Melanotan II as a lifestyle
-drug while the effects were split into the three narrow, tested medicines
-that followed. The body's whisper was never the problem. The broadcast is.
+signal, and this molecule is built to hijack it.* That is true. The melanocortin drugs that did reach approval are other
+molecules, each tested for named conditions. The body's whisper was never the problem. The broadcast is.
 
 A legitimate photoprotective agonist, if one ever arrives, will arrive
-the way afamelanotide did — selective, metered, controlled in place and
-time ([the middle-ground agonist already
+the way afamelanotide did: tested, metered, and
+[aimed mainly at one receptor](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf) ([the middle-ground agonist already
 exists](/articles/middle-ground-agonist-already-exists/)). It will work
 *with* the body's design instead of overruling it. Until then, the word
 "natural" on a Melanotan listing is not a description of the product. It
@@ -204,3 +192,5 @@ is a description of the feeling the seller wants you to have while buying
 it.
 
 *Corrected 22 November 2026: melanotan has been listed in Schedule 4 (prescription-only) since 2018 — not Schedule 9; no possession offence was created. See the [correction log](/standards/#corrections).*
+
+*Corrected 25 December 2026: we removed a ten-minute half-life for α-MSH and a quotation attributed to the TGA, because we could not open a primary source for either. See the [correction log](/standards/#corrections).*

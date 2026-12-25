@@ -74,6 +74,9 @@ description: "${description}"
 answer: "A short answer with a literal </script> tag."
 pubDate: 2026-01-01
 cluster: culture
+sources:
+  - label: "Fixture source"
+    url: "https://example.org/source"
 ---
 [Draft reference](/record/fixture-draft/) [Mixed reference](/record/fixture-mixed/) and [live reference](/record/fixture-live/).
 `;
@@ -139,7 +142,8 @@ related: ${JSON.stringify(refs)}
 
   // Corrupt only the disposable output to prove the audit detects regressions.
   writeFileSync(join(cwd, 'dist/articles/fixture/canonical/index.html'),
-    html.replace(/<title>.*?<\/title>/, `<title>${'C'.repeat(71)}</title>`));
+    html.replace(/<title>.*?<\/title>/, `<title>${'C'.repeat(71)}</title>`)
+      .replace('href="https://example.org/source"', 'href="/sources/"'));
   const extraLinks = '<li><a href="/articles/fixture/canonical/">Duplicate</a></li>' +
     '<li><a href="/articles/fixture/private/">Draft</a></li>';
   writeFileSync(join(cwd, 'dist/record/fixture-live/index.html'),
@@ -155,6 +159,7 @@ related: ${JSON.stringify(refs)}
   const failures = run('seo:check', 1);
   assert.match(failures, /src\/content\/articles\/fixture\/original\.md: <title> 71 chars \(>62\)/);
   assert.doesNotMatch(failures, /fixture\/canonical\/: .*<title>/);
+  assert.match(failures, /fixture\/canonical\/: no external source/);
   assert.match(failures, /fixture-mixed\/: unexpected related article/);
   assert.match(failures, /fixture-mixed\/: missing related article/);
   assert.match(failures, /llms.txt: expected the latest 15/);

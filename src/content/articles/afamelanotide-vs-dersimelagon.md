@@ -57,8 +57,7 @@ tolerance in rare genetic photodermatoses.
 
 ## Why the delivery route differs
 
-Peptides break down in the digestive tract, which is why [oral Melanotan II
-capsules and gummies cannot work](/articles/the-pill-that-wasnt/) and why
+Peptides break down in the digestive tract, which is why [oral Melanotan II capsules and gummies are unproven](/articles/the-pill-that-wasnt/) and why
 afamelanotide ships as a clinic-placed subcutaneous implant. Dersimelagon
 is a small molecule designed to activate MC1R after swallowing. Tanabe tested it in the 165-patient INSPIRE
 Phase 3 trial ([Tanabe Pharma, Jan 2026](/record/2026-01-20-tanabe-inspire/)).

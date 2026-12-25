@@ -3,12 +3,13 @@ title: "The prevention-trial problem: why 'stops skin cancer' is so hard to prov
 serpTitle: "Why ‘prevents skin cancer’ is hard to prove"
 description: "Proving a drug prevents skin cancer needs one of the longest, largest trials in medicine. Why the evidence bar — not the chemistry — is the real wall."
 pubDate: 2026-08-18
+updatedDate: 2026-12-25
 cluster: next-agonist
 faq:
   - q: "Why is 'prevents skin cancer' so hard to prove?"
-    a: "Because prevention means demonstrating the absence of an event, a cancer that never appeared, in enormous numbers of healthy people followed for years. Big cohort, long horizon, a rare-ish endpoint: it's one of the most expensive shapes a trial can take. By contrast, afamelanotide cleared trials for a rare disease where the endpoint showed up in weeks."
+    a: "Because prevention means demonstrating the absence of an event, a cancer that never appeared, in enormous numbers of healthy people followed for years. Big cohort, long horizon, a rare-ish endpoint: it's one of the most expensive shapes a trial can take. By contrast, afamelanotide was approved for a rare disease on trials that followed fewer than 100 people each for 180 and 270 days."
   - q: "Couldn't surrogate endpoints make the trial faster?"
-    a: "Proxies like reduced UV-induced DNA damage or slower burning could de-risk the early phases, but regulators are rightly wary of surrogates for cancer prevention — a drug can move a proxy without moving the outcome that matters. The shortcut can start the journey; it can't finish it. Someone still has to run the long, real study."
+    a: "Proxies like reduced UV-induced DNA damage or slower burning could de-risk the early phases, but surrogates are risky evidence for cancer prevention: a drug can move a proxy without moving the outcome that matters. The shortcut can start the journey; it can't finish it. Someone still has to run the long, real study."
 ---
 
 *Analysis. Assume, for this piece, that the chemistry problem is already
@@ -26,11 +27,21 @@ some people, and asks you to prove the absence was your doing.
 To show a drug prevents melanoma or other skin cancers, you enroll an enormous
 number of healthy people, give half of them the drug, and follow everyone for
 years, long enough for a real gap in cancer rates to open between the two
-groups. Big cohort, long horizon, a rare-ish endpoint: that combination is one
-of the most expensive shapes a clinical trial can take.
+groups. Methodologists describe the same shape: definitive cancer-prevention trials
+must be [very large and long](https://pubmed.ncbi.nlm.nih.gov/11902582/).
 
-The contrast with the approved melanocortin drug is stark. Afamelanotide
-cleared trials for a rare light-sensitivity disease where the endpoint, pain-free time under light, appears in weeks ([the middle-ground agonist
+The nearest real example is sunscreen. In Nambour, Australia, 1,621 adults were
+randomised to daily or discretionary use between 1992 and 1996 and followed to
+2006. [Eleven melanomas appeared in one group and 22 in the other](https://pubmed.ncbi.nlm.nih.gov/21135266/):
+half the rate, at a P value of .051. A decade and more of follow-up bought a
+result on the edge of significance. Trials can be shorter where cancers are
+common. In 386 high-risk patients, nicotinamide cut new non-melanoma skin
+cancers by [23 percent over 12 months](https://pubmed.ncbi.nlm.nih.gov/26488693/), and the benefit stopped
+when the pills did.
+
+The contrast with the approved melanocortin drug is stark. Afamelanotide was approved for a rare light-sensitivity disease on
+[trials of 93 and 74 people](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf) that counted pain-free time in light over
+180 and 270 days ([the middle-ground agonist
 already exists](/articles/middle-ground-agonist-already-exists/)). Same class
 of molecule; incomparably easier proof. The disease was the easy customer.
 Prevention is the hard one.
@@ -38,9 +49,11 @@ Prevention is the hard one.
 ## The risk bar moves the wrong way
 
 The healthier the population, the less risk a regulator will tolerate — and
-reasonably so, because you're dosing people who aren't sick. Medicine's history
-is unkind to lifestyle drugs handed broadly to well people and later found to
-carry rare but serious harms. A prevention drug has to be not merely effective
+reasonably so, because you're dosing people who aren't sick. Prevention has gone wrong before. Beta carotene looked protective in
+observational studies. Given to 29,133 Finnish smokers, it was followed by
+[18 percent more lung cancer](https://pubmed.ncbi.nlm.nih.gov/8127329/), and
+[a second trial](https://pubmed.ncbi.nlm.nih.gov/8602180/) was stopped early after finding the same
+direction of harm. A prevention drug has to be not merely effective
 over a decade but *clean* over a decade, across millions of users, and be shown
 to be. The safety burden scales with the size of the healthy population you
 hope to reach.
@@ -51,9 +64,9 @@ There are faster proxies a program might lean on: reductions in ultraviolet-
 induced DNA damage, in actinic skin changes, in how readily skin burns. Good
 surrogates could de-risk a program and shorten its early phases.
 
-But regulators are justifiably wary of surrogate endpoints for *cancer*
-prevention, because a drug can move a proxy without moving the outcome that
-actually matters to a patient. Sooner or later, for a claim this consequential,
+But surrogate endpoints for *cancer* prevention
+[carry a known risk](https://pubmed.ncbi.nlm.nih.gov/11902582/): a drug can move a proxy without moving the
+outcome that actually matters to a patient. Sooner or later, for a claim this consequential,
 someone has to run the long, real study. The shortcut can start the journey; it
 can't finish it.
 
@@ -74,10 +87,10 @@ can't finish it.
 ## Why it isn't hopeless
 
 Medicine does eventually clear bars exactly this high — when the market at the
-top is big enough to pay for the climb. Statins earned their long cardiovascular
-outcome trials. GLP-1 drugs earned the cardiovascular and weight-outcome data
-that turned a diabetes treatment into a blockbuster for a vastly larger
-population. In each case a sponsor chose to fund the mountain because the payoff
+top is big enough to pay for the climb. Statins earned [a 4,444-person trial](https://pubmed.ncbi.nlm.nih.gov/7968073/) that followed heart patients
+for a median of 5.4 years. The GLP-1 drug semaglutide earned
+[a 17,604-person trial](https://pubmed.ncbi.nlm.nih.gov/37952131/) in people with heart disease and excess
+weight but no diabetes. In each case a sponsor chose to fund the mountain because the payoff
 justified it.
 
 Photoprotection's mountain is the same shape and the same height. What it's
@@ -88,7 +101,10 @@ made isn't one heroic leap — it's a series of smaller, fundable steps
 [Who writes the cheque](/articles/who-would-pay-for-the-trial/) is the
 file that decision actually lives in.
 
-The trial doesn't exist yet. The marketing, unfortunately, already does —
-the caption-level claim that Melanotan prevents skin cancer, citing a
-result nobody has ever run. That gap is
+For the general public, we found no such trial. The nearest attempt is
+[a registered phase 2 study](https://clinicaltrials.gov/study/NCT00829192) of afamelanotide, planned for 200 organ-transplant patients and begun in 2007. It was
+designed to count precancerous lesions, with skin cancers as
+a secondary measure. The registry lists its status as unknown and shows no
+results. The marketing, unfortunately, already exists: the caption-level claim
+that Melanotan prevents skin cancer, citing a result nobody has. That gap is
 [its own file](/articles/the-prevention-claim-misread/).

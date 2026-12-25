@@ -3,6 +3,7 @@ title: "One hormone, five receptors: pigment, appetite and libido"
 serpTitle: "Melanocortin receptors: why MT-II does more"
 description: "Why Melanotan II tans, suppresses appetite, and affects libido at once: one non-selective agonist hitting all five melanocortin receptors."
 pubDate: 2026-08-18
+updatedDate: 2026-12-25
 cluster: science
 faq:
   - q: "Why did Melanotan II do so much more than tan?"
@@ -82,31 +83,29 @@ molecule entirely, with nothing to do with pigment.
 ## The receptor family
 
 The body uses melanocortin peptides, [α-MSH](/articles/the-misnamed-hormone/) chief among them, as signals
-across at least five receptor types, each doing different work:
+across [five receptor types](https://pubmed.ncbi.nlm.nih.gov/8701084/), each doing different work:
 
 **MC1R** sits on melanocytes and drives pigment production. This is the
 tanning receptor, and it's the one the original researchers cared about.
-Variants in the MC1R gene are why redheads burn: their receptor responds
+[Variants in the MC1R gene](https://pubmed.ncbi.nlm.nih.gov/7581459/) are why redheads burn: their receptor responds
 poorly, shifting output toward the sun-vulnerable red-yellow pigment
 pheomelanin instead of protective brown-black eumelanin.
 
 **MC3R and MC4R** operate in the brain's energy-balance circuits. MC4R
 signaling suppresses appetite — it is one of the most important known
-regulators of body weight, and rare MC4R mutations cause severe childhood
-obesity.
+regulators of body weight, and [mutations in MC4R](https://pubmed.ncbi.nlm.nih.gov/12646665/) were found in about 6 percent of 500 people with severe childhood obesity.
 
-**MC5R** is involved in exocrine gland function, including sebum production.
+**MC5R** is involved in [exocrine gland function](https://pubmed.ncbi.nlm.nih.gov/9413988/), including sebum production in mice.
 
 **MC2R** is the outlier — it responds to ACTH in the adrenal system and MT-II
 largely leaves it alone.
 
 ## MT-II is a shotgun
 
-Melanotan II activates MC1R, MC3R, MC4R, and MC5R with meaningful potency.
+Melanotan II is a [nonselective agonist](https://pubmed.ncbi.nlm.nih.gov/39082868/): it activates MC1R, MC3R, MC4R, and MC5R with meaningful potency.
 Read the receptor list against the forum lore and everything matches: MC1R
 gave the tan, MC4R gave the appetite suppression and (via central pathways)
-the libido effects, and central melanocortin activity broadly is consistent
-with the nausea, flushing, and yawning users reported. The compound "did
+the libido effects, and central melanocortin activity broadly is consistent with the nausea and yawning [seen in the first human study](https://pubmed.ncbi.nlm.nih.gov/8637402/) and the flushing users reported. The compound "did
 everything" because it hit everything.
 
 ## Why non-selectivity killed it as a tanning drug
@@ -116,12 +115,7 @@ else. A compound that also reaches into the brain's weight and sexual-arousal
 circuitry can't be a casual lifestyle drug — the off-target profile is the
 safety problem, independent of any manufacturing or dosing concerns.
 
-The pharmaceutical world responded logically: it split the shotgun into
-rifles. The libido side effect was developed deliberately into bremelanotide
-(Vyleesi), an approved drug for hypoactive sexual desire disorder in women.
-The MC4R pathway became setmelanotide (Imcivree), approved for rare genetic
-obesity syndromes. And the MC1R goal survived in MT-II's older sibling
-Melanotan I, which, as the next section of this site covers, became an
+The pharmaceutical world responded by giving each effect its own drug and its own label. The libido side effect was developed deliberately into bremelanotide (Vyleesi), an approved drug for hypoactive sexual desire disorder in premenopausal women. It is still a shotgun: [its label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210557s000lbl.pdf) calls it nonselective. The MC4R pathway became setmelanotide ([Imcivree](https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/213793s000lbl.pdf)), first approved for rare genetic obesity syndromes. And the MC1R goal survived in MT-II's older sibling Melanotan I, which [binds predominantly to MC1R](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf) and, as the next section of this site covers, became an
 approved photoprotective drug with a very narrow label.
 
 One failed tanning peptide, three approved-drug lineages, zero of them

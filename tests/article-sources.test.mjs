@@ -17,6 +17,6 @@ test('the allowlist can only shrink', () => {
     'unsourcedArticles: gone is not a published article; remove it',
   ]);
   assert.deepEqual(articleSourceErrors(published, ['older', 'older']), ['unsourcedArticles: duplicate slug']);
-  // The 18 articles left when the check was added. Lower this as they gain sources.
-  assert.ok(unsourcedArticles.length <= 18);
+  // It held 18 articles when the check was added. All have since gained sources.
+  assert.deepEqual(unsourcedArticles, []);
 });

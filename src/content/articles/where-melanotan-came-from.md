@@ -26,10 +26,8 @@ alpha-melanocyte-stimulating hormone, the body's own signal telling
 melanocytes to produce pigment.
 
 Natural α-MSH breaks down in the body too quickly to be a practical drug. So
-the team engineered synthetic analogs: peptides shaped enough like α-MSH to
-activate the same receptors, but stable enough to last. The stabilized
-linear analog became known as Melanotan I. A later, more potent cyclic
-variant (smaller, and active at more receptor types) became Melanotan II.
+the team [engineered synthetic analogs](https://pubmed.ncbi.nlm.nih.gov/16412534/): peptides shaped enough like α-MSH to
+activate the same receptors, but stable enough to last. The [stabilized linear analog](https://pubmed.ncbi.nlm.nih.gov/6777774/) became known as Melanotan I. A later, [more potent cyclic variant](https://pubmed.ncbi.nlm.nih.gov/2555512/) (smaller, and active at more receptor types) became Melanotan II.
 From that single fork the two would diverge completely: [one became an
 approved medicine, the other the gray market's favorite](/articles/melanotan-1-vs-melanotan-2/).
 
@@ -38,8 +36,7 @@ approved medicine, the other the gray market's favorite](/articles/melanotan-1-v
 The logic was public-health logic. A tan built *before* heavy sun exposure,
 induced pharmacologically rather than by UV damage, could function as
 built-in sunscreen — melanin sitting in the skin absorbing radiation before
-it reaches DNA. For fair-skinned populations in high-UV regions, the
-researchers imagined something like a vaccination model for melanoma risk.
+it reaches DNA. In 1991 the Arizona group reported that the linear analog [darkened the skin of volunteers](https://pubmed.ncbi.nlm.nih.gov/1658407/) in a placebo-controlled trial of 28 men. For fair-skinned populations in high-UV regions, the researchers imagined something like a vaccination model for melanoma risk.
 
 It's worth sitting with how reasonable that was. Sunscreen fails constantly
 in practice: people under-apply it, forget to reapply, skip it entirely.

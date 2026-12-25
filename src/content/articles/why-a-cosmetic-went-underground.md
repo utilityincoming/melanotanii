@@ -1,7 +1,7 @@
 ---
 title: "Why a cosmetic went underground"
 serpTitle: "Why Melanotan II went underground"
-description: "Why Melanotan II became the most self-injected unapproved drug: it served a want, not a need — and wants don't wait for clinical trials."
+description: "Why Melanotan II went underground: it served a want, not a need, and wants don't wait for clinical trials. The approved route was closed."
 pubDate: 2026-08-18
 cluster: culture
 faq:
@@ -25,13 +25,12 @@ commercially, a dead end — and for a specific reason.
 
 Selling a tan as *protection* means making a prevention claim, and prevention
 is the single hardest thing to prove in all of medicine. You have to
-demonstrate that something *didn't* happen, a cancer that never appeared, in
-very large numbers of people, followed for many years. That is
+demonstrate that something *didn't* happen, a cancer that never appeared, in [very large numbers of people](https://pubmed.ncbi.nlm.nih.gov/11902582/), followed for many years. That is
 [the prevention-trial problem](/articles/the-prevention-trial-problem/), and it
 is brutal arithmetic: no company was ever going to fund a decade-long,
 tens-of-thousands-strong melanoma-prevention trial in order to sell a
 cosmetic glow. The one melanocortin drug that did earn approval,
-afamelanotide, only managed it by
+[afamelanotide](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf), only managed it by
 [aiming at a rare disease instead of the general public](/articles/middle-ground-agonist-already-exists/) —
 a narrow door, deliberately chosen, precisely because the wide one was shut.
 
@@ -48,12 +47,10 @@ This was not a fringe appetite waiting for a nudge. It was mass-scale and, in
 part, biologically underwritten.
 
 When a want that large meets a legitimate supply of exactly zero, the space
-fills from somewhere. And Melanotan II was unusually easy to supply: its
-structure sat in the published literature and the patents, so
+fills from somewhere. And Melanotan II was unusually easy to supply: its structure sat in [the published literature](https://pubmed.ncbi.nlm.nih.gov/2555512/) and [the patents](https://patents.google.com/patent/US5674839A/en), so
 [any competent peptide lab could make it](/articles/how-the-science-escaped-the-lab/).
 The vials arrived labelled *research chemical — not for human consumption*, a
-disclaimer everyone involved read as the fiction it was, and the forums
-supplied the rest: the protocols, the trip reports, the reassurance from
+disclaimer everyone involved read as the fiction it was, and [the forums](https://pubmed.ncbi.nlm.nih.gov/34464955/) supplied the rest: the protocols, the trip reports, the reassurance from
 strangers with no stake in how it turned out.
 
 ## The asymmetry that makes it dangerous

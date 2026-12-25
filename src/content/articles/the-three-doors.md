@@ -3,13 +3,13 @@ title: "The three doors: the U.S. regulatory map for a melanocortin sun drug"
 serpTitle: "Three U.S. doors for Melanotan II"
 description: "The U.S. map for Melanotan II: FDA approval, compounding, and the gray market. Not the country-by-country legal verdict."
 pubDate: 2026-08-18
-updatedDate: 2026-12-24
+updatedDate: 2026-12-25
 cluster: next-agonist
 faq:
   - q: "What are the three U.S. regulatory doors for Melanotan II?"
     a: "Melanotan II is not approved by the FDA for any use. There are three regulatory doors: FDA approval (open — SCENESSE walked through it in 2019), pharmacy compounding (shut for Melanotan II, which was removed from the restricted 'Category 2' in April 2026 and is on no list that permits compounding; an FDA advisory committee discusses it on 18 February 2027), and the gray market (illegal). Melanotan II flows only through the third."
   - q: "Has the FDA ever approved a melanocortin sun drug?"
-    a: "Yes. In October 2019 the FDA approved SCENESSE (afamelanotide), a selective MC1R agonist that protects skin by driving it to make more eumelanin, for the rare disease EPP. That settles the existential question — a melanocortin agonist which protects skin by increasing pigment is approvable. The front door opens."
+    a: "Yes. In October 2019 the FDA approved SCENESSE (afamelanotide), an agonist that binds predominantly to MC1R and protects skin by driving it to make more eumelanin, for the rare disease EPP. That settles the existential question — a melanocortin agonist which protects skin by increasing pigment is approvable. The front door opens."
 ---
 
 The gray market makes Melanotan II look like the whole story of melanocortin
@@ -29,13 +29,12 @@ This page is only the American map.
 ## The door marked "approved" is already open
 
 On October 8, 2019, the [FDA approved a drug called SCENESSE](/record/2019-10-08-fda-scenesse/). Its active
-ingredient, afamelanotide, is a selective agonist of the melanocortin-1
-receptor, the same receptor at the center of
+ingredient, afamelanotide, [binds predominantly to the melanocortin-1 receptor](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf), the same receptor at the center of
 [how the tanning signal works](/articles/one-hormone-five-receptors/), the same
 family Melanotan II hits. It is, in the plainest terms, a melanocortin agonist
 that works by driving the skin to make more eumelanin.
 
-It was approved to prevent phototoxicity in adults with erythropoietic
+It was approved for adults with erythropoietic
 protoporphyria (EPP), a rare inherited disorder in which sunlight triggers
 severe, burning skin pain. The label is precise: to increase pain-free light
 exposure in patients with a history of phototoxic reactions. It is delivered as
@@ -156,16 +155,13 @@ supplement aisle, and approved medicine alike. What the FDA regulates most
 sharply is the *claim*.
 
 Say "this protects you from the sun" without having proven it, and you draw a
-warning letter — it does not matter what form you took. In 2018 the agency hit
-four companies selling ingestible "sunscreen pills" as dietary supplements; the
+warning letter — it does not matter what form you took. In May 2018 the agency [wrote to four companies](https://fortune.com/2018/05/23/fda-sunscreen-pills-skin-cancer/) selling ingestible "sunscreen pills" as dietary supplements; the
 Commissioner's line was blunt: there is no pill or capsule that can replace your
-sunscreen. The same enforcement logic sends warning letters to gray-market
-Melanotan distributors the instant they imply their vial is for tanning.
+sunscreen. The agency also [warned a Melanotan II seller in 2007](https://www.drugtopics.com/view/fda-issues-warning-letter-melanocorp).
 
 Which means a legitimate systemic sun drug is not defined by being an injection,
 an implant, or a pill. It is defined by having run the trials to *earn the
-claim*. SCENESSE is allowed to say "prevents phototoxicity in EPP" because it
-proved exactly that. Nobody else gets to say "protects your skin from the sun"
+claim*. SCENESSE is allowed to say it increases [pain-free light exposure](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf) in adults with EPP because it proved exactly that. Nobody else gets to say "protects your skin from the sun"
 until they do the same work. That is the bar — and for a claim about cancer and
 sunlight, it is the right one.
 

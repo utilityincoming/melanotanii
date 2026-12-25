@@ -7,14 +7,39 @@
     "title": "Australian Journal of Pharmacy on the TGA warning, January 2025",
     "date": "2025-01-24"
   },
+  "https://announcements.asx.com.au/asxpdf/20260827/pdf/073bbz6kgsrq2d.pdf": {
+    "title": "Clinuvel annual report 2026 (ASX)",
+    "date": "2026-08-27",
+    "type": "company"
+  },
   "https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/33/2021/04/22172648/1974-may.pdf": {
     "date": "1974"
   },
   "https://clinicaltrials.gov/study/NCT00829192": {
     "title": "ClinicalTrials.gov NCT00829192: afamelanotide in organ-transplant patients"
   },
+  "https://clinicaltrials.gov/study/NCT03574597": {
+    "title": "ClinicalTrials.gov NCT03574597: semaglutide outcomes trial SELECT"
+  },
+  "https://clinicaltrials.gov/study/NCT04704713": {
+    "title": "ClinicalTrials.gov NCT04704713: afamelanotide in polymorphic light eruption (CUV032)"
+  },
+  "https://clinicaltrials.gov/study/NCT05159752": {
+    "title": "ClinicalTrials.gov NCT05159752: afamelanotide in xeroderma pigmentosum (CUV156)"
+  },
+  "https://clinicaltrials.gov/study/NCT05854784": {
+    "title": "ClinicalTrials.gov NCT05854784: afamelanotide in variegate porphyria (CUV040)"
+  },
+  "https://clinuvel.com/wp-content/uploads/2024/06/20240618CUV901.pdf": {
+    "title": "Clinuvel on its Parkinson’s study, June 2024",
+    "date": "2024-06-18"
+  },
   "https://dermnetnz.org/topics/melanotan-ii": {
     "date": "2023"
+  },
+  "https://fortune.com/2018/05/23/fda-sunscreen-pills-skin-cancer": {
+    "title": "Fortune on the FDA sunscreen-pill letters, May 2018",
+    "date": "2018-05-23"
   },
   "https://laegemiddelstyrelsen.dk/en/pharmacies/medicines-imported-from-abroad/warnings-against-products/warning-against-the-tanning-product-melanotan": {
     "title": "Danish Medicines Agency warning, June 2011",
@@ -31,6 +56,22 @@
   "https://patents.google.com/patent/US1680818A/en": {
     "date": "1928"
   },
+  "https://patents.google.com/patent/US5576290A/en": {
+    "title": "US Patent 5,576,290: erectile dysfunction",
+    "date": "1996-11-19"
+  },
+  "https://patents.google.com/patent/US5674839A/en": {
+    "title": "US Patent 5,674,839: cyclic α-MSH analogues",
+    "date": "1997-10-07"
+  },
+  "https://patents.google.com/patent/US5714576A/en": {
+    "title": "US Patent 5,714,576: linear α-MSH analogues",
+    "date": "1998-02-03"
+  },
+  "https://patents.google.com/patent/US6051555A/en": {
+    "title": "US Patent 6,051,555: sexual response in females",
+    "date": "2000-04-18"
+  },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582493": {
     "date": "2024"
   },
@@ -43,8 +84,20 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6388891": {
     "date": "2019"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/10101176": {
+    "title": "Rana et al., 1999: MC1R in world populations",
+    "date": "1999"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/10433619": {
     "date": "1999"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/10733465": {
+    "title": "Harding et al., 2000: selection at MC1R",
+    "date": "2000"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/10971322": {
+    "title": "Lindelöf et al., 2000: skin cancer after organ transplant",
+    "date": "2000"
   },
   "https://pubmed.ncbi.nlm.nih.gov/11035391": {
     "date": "2000"
@@ -53,16 +106,52 @@
     "title": "Schatzkin and Gail, 2002: surrogate end points in cancer",
     "date": "2002"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/12006619": {
+    "title": "Scott et al., 2002: MC1R variants in human pigment cells",
+    "date": "2002"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/12646665": {
+    "title": "Farooqi et al., 2003: MC4R mutations and obesity",
+    "date": "2003"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/13845496": {
     "date": "1960"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/14709592": {
+    "title": "Duffy et al., 2004: MC1R in Australian twin families",
+    "date": "2004"
   },
   "https://pubmed.ncbi.nlm.nih.gov/15748643": {
     "title": "Agar and Young, 2005: melanogenesis and DNA damage",
     "date": "2005"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/15972726": {
+    "title": "Beaumont et al., 2005: MC1R variants at the cell surface",
+    "date": "2005"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/15996790": {
+    "title": "Hadley, 2005: discovery of the sexual effects",
+    "date": "2005"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/16412534": {
     "title": "Hadley and Dorr, 2006: melanocortin therapeutics history",
     "date": "2006"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/16546596": {
+    "title": "Kaur et al., 2006: naltrexone trial in frequent tanners",
+    "date": "2006"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/1658407": {
+    "title": "Levine et al., 1991: first tanning trial of the linear analogue",
+    "date": "1991"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/16827749": {
+    "title": "Hauser et al., 2006: melanin, MC1R and DNA damage",
+    "date": "2006"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/17279550": {
+    "title": "Gerstenblith et al., 2007: MC1R allele frequencies",
+    "date": "2007"
   },
   "https://pubmed.ncbi.nlm.nih.gov/17350573": {
     "title": "Cui et al., 2007: p53 in the suntan response",
@@ -71,7 +160,15 @@
   "https://pubmed.ncbi.nlm.nih.gov/17493070": {
     "date": "2007"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/17616515": {
+    "title": "Beaumont et al., 2007: function of nine MC1R variants",
+    "date": "2007"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/18209169": {
+    "date": "2008"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/18366057": {
+    "title": "Raimondi et al., 2008: MC1R meta-analysis",
     "date": "2008"
   },
   "https://pubmed.ncbi.nlm.nih.gov/18435612": {
@@ -84,11 +181,19 @@
   "https://pubmed.ncbi.nlm.nih.gov/19575725": {
     "date": "2009"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/20519635": {
+    "title": "Kadekaro et al., 2010: MC1R and UV damage response",
+    "date": "2010"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/20545686": {
     "date": "2010"
   },
   "https://pubmed.ncbi.nlm.nih.gov/20979596": {
     "title": "Miyamura et al., 2011: UVA tans and UVB tans compared",
+    "date": "2011"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/21097776": {
+    "title": "Bradford et al., 2011: cancer in xeroderma pigmentosum",
     "date": "2011"
   },
   "https://pubmed.ncbi.nlm.nih.gov/21135266": {
@@ -102,6 +207,10 @@
     "date": "2012"
   },
   "https://pubmed.ncbi.nlm.nih.gov/22724573": {
+    "date": "2012"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/22854540": {
+    "title": "Yamaguchi et al., 2012: MC1R in Japanese people",
     "date": "2012"
   },
   "https://pubmed.ncbi.nlm.nih.gov/23023728": {
@@ -142,6 +251,30 @@
     "date": "2015",
     "title": "Breindahl et al., 2015: tests of Melanotan II sold online"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/24917043": {
+    "title": "Pasquali et al., 2015: MC1R pooled melanoma analysis",
+    "date": "2015"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/24949966": {
+    "title": "Fell et al., 2014: skin β-endorphin and UV in mice",
+    "date": "2014"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/24982914": {
+    "title": "Hu et al., 2014: French MC1R and melanoma study",
+    "date": "2014"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/2555512": {
+    "title": "Al-Obeidi et al., 1989: cyclic α-MSH analogues",
+    "date": "1989"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/2557603": {
+    "title": "Hadley et al., 1989: enzyme resistance of α-MSH analogues",
+    "date": "1989"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/26132941": {
+    "title": "Langendonk et al., 2015: afamelanotide trials in EPP",
+    "date": "2015"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/26488693": {
     "title": "Chen et al., 2015: ONTRAC nicotinamide trial",
     "date": "2015"
@@ -160,6 +293,10 @@
     "date": "2018",
     "title": "Janvier et al., 2018: impurities in falsified peptide drugs"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/30531825": {
+    "title": "Morgan et al., 2018: hair colour in UK Biobank",
+    "date": "2018"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/31119650": {
     "date": "2019"
   },
@@ -173,9 +310,21 @@
     "date": "2021",
     "title": "Gilhooley et al., 2021: study of Melanotan II forums"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/37043653": {
+    "title": "Balwani et al., 2023: dersimelagon phase 2 trial",
+    "date": "2023"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/37496004": {
+    "title": "Stanislaus et al., 2023: afamelanotide in acute stroke",
+    "date": "2023"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/37952131": {
     "title": "Lincoff et al., 2023: SELECT semaglutide trial",
     "date": "2023"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/38941099": {
+    "title": "Sertkaya et al., 2024: costs of drug development",
+    "date": "2024"
   },
   "https://pubmed.ncbi.nlm.nih.gov/39082868": {
     "title": "Böhm et al., 2024: review of chronic MC1R activation",
@@ -201,8 +350,24 @@
     "date": "1980",
     "title": "Sawyer et al., 1980: Nle4, D-Phe7 α-MSH"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/7430889": {
+    "title": "Wilson and Harry, 1980: α-MSH half-life in rats",
+    "date": "1980"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/7581459": {
+    "title": "Valverde et al., 1995: MC1R variants and red hair",
+    "date": "1995"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/7935841": {
+    "title": "Lu et al., 1994: agouti protein blocks the MSH receptor",
+    "date": "1994"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/7968073": {
     "title": "4S, 1994: simvastatin outcome trial",
+    "date": "1994"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/7981427": {
+    "title": "Ugwu et al., 1994: Melanotan II in rat plasma",
     "date": "1994"
   },
   "https://pubmed.ncbi.nlm.nih.gov/7983590": {
@@ -221,16 +386,44 @@
     "title": "Omenn et al., 1996: CARET trial",
     "date": "1996"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/8612494": {
+    "title": "Suzuki et al., 1996: ACTH and α-MSH at human MC1R",
+    "date": "1996"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/8637402": {
     "date": "1996",
     "title": "Dorr et al., 1996: first human study of Melanotan II"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/8701084": {
+    "title": "Cone et al., 1996: review of the melanocortin receptors",
+    "date": "1996"
   },
   "https://pubmed.ncbi.nlm.nih.gov/9113347": {
     "title": "Ugwu et al., 1997: Melanotan I by three routes in humans",
     "date": "1997"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/9182807": {
+    "title": "Suzuki et al., 1997: ASIP in human pigment cells",
+    "date": "1997"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/9413988": {
+    "title": "Chen et al., 1997: MC5R and exocrine glands in mice",
+    "date": "1997"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/9579550": {
     "title": "Kobayashi et al., 1998: melanin caps and DNA damage",
+    "date": "1998"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/9620771": {
+    "title": "Krude et al., 1998: POMC deficiency in people",
+    "date": "1998"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/9679884": {
+    "title": "Wessells et al., 1998: Melanotan II erection study",
+    "date": "1998"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/9747868": {
+    "title": "Fisher et al., 1998: tamoxifen prevention trial P-1",
     "date": "1998"
   },
   "https://pubmed.ncbi.nlm.nih.gov/9796443": {
@@ -290,6 +483,10 @@
   "https://www.bbc.com/news/uk-england-lancashire-22284433": {
     "date": "2013-04-24"
   },
+  "https://www.biocentury.com/article/177457": {
+    "title": "BioCentury on the Palatin settlement, January 2008",
+    "date": "2008-01-28"
+  },
   "https://www.bmj.com/content/bmj/2/3599/1206.full.pdf": {
     "date": "1929"
   },
@@ -304,6 +501,10 @@
   },
   "https://www.clinuvel.com/2026/04/clinuvel-receives-final-ema-scientific-advice-for-pivotal-phase-iii-vitiligo-study-20260424": {
     "date": "2026-04-24"
+  },
+  "https://www.clinuvel.com/wp-content/uploads/2018/10/Annual_Report_2006.pdf": {
+    "title": "Clinuvel annual report 2006",
+    "date": "2006"
   },
   "https://www.clinuvel.com/wp-content/uploads/2019/10/FDA-GRANTS-MARKETING-APPROVAL-FOR-SCENESSE.pdf": {
     "date": "2019-10-09"
@@ -388,11 +589,29 @@
   "https://www.nhs.uk/conditions/priapism": {
     "date": "2023-12-05"
   },
+  "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/symptoms-causes": {
+    "title": "NIDDK on the symptoms of Addison’s disease"
+  },
   "https://www.nobelprize.org/prizes/medicine/1903/summary": {
     "date": "1903"
   },
   "https://www.science.org/doi/10.1126/science.1325670": {
     "date": "1992"
+  },
+  "https://www.sec.gov/Archives/edgar/data/0000911216/000108802008000002/ex99.htm": {
+    "title": "Palatin announcement of the 2008 settlement",
+    "date": "2008-01-22",
+    "type": "company"
+  },
+  "https://www.sec.gov/Archives/edgar/data/0001290877/000149315226049364/form20-f.htm": {
+    "title": "Clinuvel annual report to the SEC (Form 20-F), year to June 2026",
+    "date": "2026",
+    "type": "company"
+  },
+  "https://www.sec.gov/Archives/edgar/data/1290877/000149315226028643/form20fr12b.htm": {
+    "title": "Clinuvel SEC registration statement, June 2026",
+    "date": "2026-06-15",
+    "type": "company"
   },
   "https://www.skincancer.org/press/the-skin-cancer-foundation-issues-warning-regarding-melanotan-ii": {
     "date": "2026"

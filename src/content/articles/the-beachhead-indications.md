@@ -3,7 +3,7 @@ title: "The beachhead: the narrow uses that could open the door for everyone"
 serpTitle: "How a photoprotective drug reaches everyone"
 description: "How a photoprotective melanocortin drug could reach everyone: beachhead indications, from approved EPP to a vitiligo trial that missed in December 2026."
 pubDate: 2026-08-18
-updatedDate: 2026-12-24
+updatedDate: 2026-12-25
 cluster: next-agonist
 faq:
   - q: "How could a melanocortin drug ever reach the general public?"
@@ -56,8 +56,7 @@ For melanocortin drugs, EPP is the first rung. Vitiligo was meant to be the seco
 ## The first two rungs
 
 **Erythropoietic protoporphyria.** The first beachhead, already taken.
-Afamelanotide, chemically the original Melanotan I, is approved for EPP
-([the middle-ground agonist already exists](/articles/middle-ground-agonist-already-exists/)).
+Afamelanotide, chemically the original Melanotan I, is [approved for EPP](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf) ([the middle-ground agonist already exists](/articles/middle-ground-agonist-already-exists/)).
 It proved the target is druggable, the molecule approvable, and a melanocortin
 implant manufacturable and shippable.
 
@@ -72,17 +71,11 @@ larger population than EPP. For now that rung is unproven.
 
 ## The rungs that would make sense next
 
-These aren't announced programs — they're where the benefit-risk logic points
-if the ladder keeps climbing:
+Clinuvel has already run or registered studies in all three of these areas. None has led to an approval. They are where the benefit-risk logic points if the ladder keeps climbing:
 
-- **Organ-transplant recipients**, whose lifelong immunosuppression drives
-  skin-cancer rates far above the general population's. Strong prevention
-  rationale, and a risk tolerance to match it.
-- **Inherited high-risk groups**: xeroderma pigmentosum, familial atypical
-  multiple mole–melanoma syndrome, and other genetic photosensitivity and
-  melanoma-predisposition conditions.
-- **Other photodermatoses**: polymorphic light eruption and related sun-driven
-  diseases.
+- **Organ-transplant recipients**, whose lifelong immunosuppression drives non-melanoma skin cancer to [about 100 times the general rate](https://pubmed.ncbi.nlm.nih.gov/10971322/) in one Swedish cohort. A [phase 2 study](https://clinicaltrials.gov/study/NCT00829192) planned for 200 patients has no posted outcome, and the registry lists its status as unknown.
+- **Inherited high-risk groups**: xeroderma pigmentosum, where skin cancer [begins in childhood](https://pubmed.ncbi.nlm.nih.gov/21097776/), and inherited melanoma syndromes. Clinuvel has registered [a study in six people](https://clinicaltrials.gov/study/NCT05159752) with xeroderma pigmentosum.
+- **Other photodermatoses**: polymorphic light eruption, where [a study of 31 people](https://clinicaltrials.gov/study/NCT04704713) is complete, and related sun-driven diseases.
 
 Each is a population where "reduce ultraviolet damage" is plainly worth more
 than it costs, which is exactly the condition a trial needs to be runnable and
@@ -94,7 +87,6 @@ The general-public tanning-and-protection drug is still speculative — labeled
 hope, as this pillar always labels it. One beachhead is real. A melanocortin
 pigment drug is approved for a rare disease, by a company that has cleared the
 regulatory path before. The attempt to carry it into a more common disease has
-missed its first Phase III test. Clinuvel is even exploring the same molecule in early Parkinson's
-disease, a sign the field keeps finding new ground under it.
+missed its first Phase III test. Clinuvel also [announced a small study](https://clinuvel.com/wp-content/uploads/2024/06/20240618CUV901.pdf) of the same molecule in early Parkinson's disease in June 2024.
 
 The EPP approval is the most concrete reason for optimism the honest version of this story allows. CUV105 is a reason to hold the next rung to the same standard of proof.

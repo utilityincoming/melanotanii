@@ -3,6 +3,7 @@ title: "Why redheads burn: the MC1R gene and the pigment switch"
 serpTitle: "What is the MC1R gene? Why redheads burn"
 description: "The MC1R gene is the pigment switch: variants explain red hair, burning, and extra melanoma risk. It is the receptor Melanotan was built to hit."
 pubDate: 2026-08-18
+updatedDate: 2026-12-25
 cluster: science
 faq:
   - q: "What is the MC1R gene?"
@@ -10,7 +11,7 @@ faq:
   - q: "Why do redheads burn instead of tan?"
     a: "A single receptor, MC1R, is the switch between tanning and burning. When α-MSH activates it strongly, the cell makes protective brown-black eumelanin. Common 'red-hair-colour' variants build a receptor that responds poorly, so the cell falls back on red-yellow pheomelanin, which barely shields — carrying red hair, fair skin, freckling and a tendency to burn as a set. It's a receptor that doesn't fully answer, not a failure of willpower."
   - q: "Does the redhead gene affect melanoma risk?"
-    a: "Yes. Weak MC1R variants raise melanoma risk beyond what skin tone alone accounts for — partly because pheomelanin generates damaging free radicals under UV, and partly because MC1R signalling is wired into the cell's DNA-repair machinery. A poorly responding receptor means both a thinner shield and a slower repair crew: a double burden in the same fair-skinned population."
+    a: "Yes. Weak MC1R variants raise melanoma risk beyond what skin tone alone accounts for — partly because pheomelanin itself appears to do harm, and partly because MC1R signalling is wired into the cell's DNA-repair machinery. A poorly responding receptor means both a thinner shield and a slower repair crew: a double burden in the same fair-skinned population."
 ---
 
 Some people tan; some people burn, freckle, and peel. That difference isn't
@@ -67,9 +68,7 @@ MC1R is, quite literally, the switch between tanning and burning.
 
 ## The redhead variants
 
-The MC1R gene is unusually variable in people of European ancestry, and a
-cluster of common variants, often called the "red-hair-colour" variants,
-build a receptor that responds poorly to its signal. The consequences travel
+The MC1R gene is unusually variable in people of European ancestry, and a cluster of common variants, often called the "red-hair-colour" variants, [found in over 80 percent](https://pubmed.ncbi.nlm.nih.gov/7581459/) of people with red hair or fair skin that tans poorly in the first study to look, build a receptor that responds poorly to its signal. The consequences travel
 as a set: red or reddish hair, fair skin, freckling, and a strong tendency to
 burn rather than tan, because the pigment switch can't throw itself all the
 way over to eumelanin.
@@ -87,12 +86,10 @@ It explains what the drugs were aiming at: switch on MC1R, get eumelanin,
 without waiting for the sun ([the tan without the sun](/articles/the-tan-without-the-sun/)).
 
 It explains a real limit of the drugs: people carrying strong loss-of-function
-MC1R variants (the very fair, the red-haired) may respond weakly even to a
-melanocortin drug, because the keyhole itself is the malfunction. The people a
+MC1R variants (the very fair, the red-haired) may respond weakly even to a melanocortin drug ([their cells do in the dish](https://pubmed.ncbi.nlm.nih.gov/12006619/)), because the keyhole itself is the malfunction. The people a
 tanning drug would most help are partly the people whose receptors answer it
 least. The [full spectrum](/articles/mc1r-variants-not-universal/) is not a
-binary. Most of the extra risk, and most of the people a future agonist
-would actually meet, do not have red hair.
+binary. Much of the extra risk, and most of the people a future agonist would actually meet, do not have red hair.
 
 And it explains why *selectivity* became the holy grail: a molecule that hit
 only MC1R would do the one useful thing and none of the dangerous ones
@@ -100,10 +97,7 @@ only MC1R would do the one useful thing and none of the dangerous ones
 
 ## The risk hiding inside the gene
 
-MC1R isn't only about how you look. Its weak variants raise melanoma risk
-beyond what skin tone alone accounts for. Part of that is pheomelanin's
-pro-oxidant chemistry under ultraviolet light; part is that MC1R signaling is
-wired into the cell's DNA-repair machinery, so a poorly responding receptor
+MC1R isn't only about how you look. Its variants raise melanoma risk [independently of skin and hair type](https://pubmed.ncbi.nlm.nih.gov/24917043/). Part of that may be pheomelanin itself, which [promoted melanoma in mice without any ultraviolet light](https://pubmed.ncbi.nlm.nih.gov/23123854/). Part is that MC1R signaling is wired into the cell's [DNA-repair machinery](https://pubmed.ncbi.nlm.nih.gov/16827749/), so a poorly responding receptor
 means both a thinner shield and a slower repair crew.
 
 The gene that makes a person burn is, independently, a gene that makes melanoma

@@ -3,6 +3,7 @@ title: "Tanorexia: the opioid your skin makes in the sun"
 serpTitle: "Tanorexia and skin’s UV opioid loop"
 description: "UV light makes skin manufacture its own opioid — the hidden reward inside every tan. The science of tanning dependence, and what it says about Melanotan."
 pubDate: 2026-08-18
+updatedDate: 2026-12-25
 cluster: culture
 faq:
   - q: "Can you really be addicted to tanning?"
@@ -76,7 +77,7 @@ tan is the visible product. The endorphin is the hidden one.
 
 For a long time "tanning addiction" sounded like a figure of speech. Then, in
 2014, David Fisher's lab at Massachusetts General Hospital put it on a
-mechanism. Writing in *Cell*, the team exposed mice to chronic low-dose UV and
+mechanism. Writing in [*Cell*](https://pubmed.ncbi.nlm.nih.gov/24949966/), the team exposed mice to chronic low-dose UV and
 watched their blood: β-endorphin rose, and the animals' pain thresholds rose
 with it — a classic opioid effect, since opioids blunt pain. The mice were,
 biochemically, mildly high.
@@ -92,13 +93,9 @@ story gets. The reward was coming from the skin, not the imagination.
 ## Eight frequent tanners
 
 Mice are not people, and the honest caveats matter here more than usual. But
-there is a human hint, and it points the same way. In a small randomized trial
-published in 2006 in the *Journal of the American Academy of Dermatology*,
+there is a human hint, and it points the same way. In a [small randomized trial](https://pubmed.ncbi.nlm.nih.gov/16546596/) published in 2006 in the *Journal of the American Academy of Dermatology*,
 researchers gave the opioid blocker naltrexone to habitual tanners. Four of the
-eight frequent tanners, and none of the infrequent ones, developed
-withdrawal-like symptoms: nausea, jitteriness, the feeling of being
-"emotionally drained." Opioid blockade also nudged down their preference for a
-UV light source over a sham one.
+eight frequent tanners, and none of the infrequent ones, developed withdrawal-like symptoms. Opioid blockade also reduced the frequent tanners' preference for ultraviolet light.
 
 Eight people is not a mountain of evidence, and "tanorexia" is not a diagnosis
 you will find settled in a manual — it remains under investigation, and this

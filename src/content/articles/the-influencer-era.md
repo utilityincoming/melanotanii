@@ -3,10 +3,11 @@ title: "The influencer era: how the Barbie drug got re-sold"
 serpTitle: "Melanotan nasal sprays on TikTok"
 description: "How Melanotan II went viral: nasal sprays, flavored drops, and the TikTok 'vacation peptide' re-packaged an unregulated injectable for the open market."
 pubDate: 2026-08-18
+updatedDate: 2026-12-25
 cluster: culture
 faq:
   - q: "Why are Melanotan nasal sprays all over TikTok, and are they safe?"
-    a: "Social media restyled a bodybuilding-forum injectable as a scrollable wellness treat — nasal sprays and flavoured drops ('vacation peptide,' peach and bubblegum), aimed at a far younger audience than the forums reached. The pharmacology didn't change: every documented harm rode along, and the inhaled sprays added respiratory irritation serious enough to hospitalise some users."
+    a: "Social media restyled a bodybuilding-forum injectable as a scrollable wellness treat — nasal sprays and flavoured drops ('vacation peptide,' peach and bubblegum), aimed at a far younger audience than the forums reached. The pharmacology didn't change: every documented harm rode along, and the inhaled sprays added respiratory irritation. UK trading standards described one user left in hospital, unable to breathe."
   - q: "How can an unapproved drug be advertised so openly?"
     a: "In the UK it falls through a gap between two rulebooks. It is illegal to sell as a medicine, so sellers market it as a cosmetic, but cosmetics law doesn't cover it either, so it skips the checks real cosmetics face. And while selling is illegal, using is not, so the buyer breaks no law. The product lives in the gap."
 ---
@@ -29,13 +30,10 @@ with it the single biggest thing standing between the drug and a casual user:
 the ick of injecting yourself. A spray feels like a beauty product. A needle
 feels like a decision.
 
-The second was the language. The old nickname — "the Barbie drug," a label that
-has appeared in dermatology journals since around 2010 for the tan-plus-
+The second was the language. The old nickname — "the Barbie drug," a label that had reached [a dermatology journal by 2010](https://pubmed.ncbi.nlm.nih.gov/20545686/), for the tan-plus-
 appetite-plus-libido profile — got a softer coat of paint for the feed: "the
 vacation peptide," "the Barbie peptide," terms engineered to sound like a treat
-rather than an unlicensed hormone. By 2026, trading-standards bodies were
-flagging something blunter still: flavoured versions (peach, bubblegum, grape,
-strawberry) sold as sprays, drops, and [gummies nobody has shown to work](/articles/the-pill-that-wasnt/). You do not flavour a product
+rather than an unlicensed hormone. In May 2025 the UK's [Chartered Trading Standards Institute](https://www.tradingstandards.uk/news-policy-campaigns/news-room/2025/nasal-tanning-sprays-linked-with-skin-cancer-and-serious-respiratory-problems/) flagged something blunter still: flavoured versions (peach, bubblegum, grape, strawberry) sold as sprays, drops, and [gummies nobody has shown to work](/articles/the-pill-that-wasnt/). You do not flavour a product
 peach for an audience of adults who inject their own peptides. The target
 market of a bubblegum tanning drop is not subtle.
 
@@ -86,8 +84,7 @@ done so little.
 </figure>
 
 It is illegal to sell Melanotan II as a *medicine* — it is an unlicensed drug.
-So sellers market it as a *cosmetic* instead. But cosmetics regulations don't
-cover it, which means it dodges the safety scrutiny every legitimate
+So sellers market it as a *cosmetic* instead. But [cosmetics regulations don’t cover it](https://www.tradingstandards.uk/news-policy-campaigns/news-room/2025/nasal-tanning-sprays-linked-with-skin-cancer-and-serious-respiratory-problems/), which means it dodges the safety scrutiny every legitimate
 over-the-counter beauty product must pass. It is too drug-like for cosmetics
 law and sold too cosmetically for medicines law to catch at the point of sale.
 A second split widens the door: it is illegal to *sell*, but not illegal to
@@ -101,9 +98,7 @@ documented risk rode along, unchanged, into a bigger and much younger audience:
 the [changing moles and the unresolved melanoma question](/articles/the-mole-problem/),
 the [vial whose actual contents nobody has verified](/articles/whats-in-the-vial/),
 and [the full ledger of what MT-II is documented to do](/articles/the-side-effect-ledger/).
-The nasal versions added a fresh hazard of their own — inhaled, the sprays
-irritate the respiratory tract, and there have been cases serious enough to put
-people in hospital gasping for air. A strawberry flavour does not sanitize an
+The nasal versions added a fresh hazard of their own — inhaled, the sprays [can irritate the respiratory tract](https://www.tradingstandards.uk/news-policy-campaigns/news-room/2025/nasal-tanning-sprays-linked-with-skin-cancer-and-serious-respiratory-problems/), and the same notice describes a woman left in hospital "unable to breathe" after using one bought online. A strawberry flavour does not sanitize an
 untested hormone; it only makes it easier to hand to someone who never would
 have picked up a syringe.
 

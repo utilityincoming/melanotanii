@@ -3,11 +3,11 @@ title: "Who would pay for the trial: the sponsor problem"
 serpTitle: "Who would pay for a sun-drug trial?"
 description: "Clinuvel profits from a rare-disease implant. Novo funds prevention trials insurers pay for. A general-public sun drug needs both, and has neither."
 pubDate: 2026-08-26
-updatedDate: 2026-12-24
+updatedDate: 2026-12-25
 cluster: next-agonist
 faq:
   - q: "Why won't a drug company fund a general-public sun-protection trial?"
-    a: "Because the molecule and the money live at different addresses. Clinuvel owns the approved photoprotective but runs a rare-disease business — ~$61m a year from EPP implants — and put its surplus into a vitiligo trial, which missed in December 2026, and a cosmetics line, not a prevention NDA. The firms with outcomes-trial budgets, like the GLP-1 sponsors, don't own the molecule or have a reason to build it."
+    a: "Because the molecule and the money live at different addresses. Clinuvel owns the approved photoprotective but runs a rare-disease business — about $64m a year from EPP implants — and put its surplus into a vitiligo trial, which missed in December 2026, and a cosmetics line, not a prevention NDA. The firms with outcomes-trial budgets, like the GLP-1 sponsors, don't own the molecule or have a reason to build it."
   - q: "Why doesn't the GLP-1 success story apply here?"
     a: "The analogy holds for beachheads, delivery engineering and the gray market — but it breaks at reimbursement. Obesity became a billable indication, so insurers could be argued into covering the weekly pen. No health system reimburses looking tan: sunscreen is already the cheap standard of care, so a prevention trial has no payer at the far end, which is what funded GLP-1's mountain."
 ---
@@ -41,14 +41,14 @@ needed one. An approved general-public agonist cannot exist without one.
 <rect x="40" y="96" width="280" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--brand-approval)" stroke-width="1.5"/>
 <text x="180" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-approval)">HAS THE DRUG</text>
 <text x="180" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--brand-ink)">Clinuvel</text>
-<text x="180" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">~$61m from EPP implants</text>
-<text x="180" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">more than 90% of product sales</text>
+<text x="180" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">$64.3m from EPP implants</text>
+<text x="180" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">in the year to June 2026</text>
 <text x="180" y="222" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">paid for vitiligo trial + cosmetics</text>
 <text x="180" y="244" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-approval)">not a prevention NDA</text>
 <rect x="460" y="96" width="280" height="168" rx="10" fill="var(--brand-paper)" stroke="var(--brand-mission)" stroke-width="1.5"/>
 <text x="600" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" letter-spacing="0.08em" fill="var(--brand-mission)">HAS THE TRIAL</text>
 <text x="600" y="158" text-anchor="middle" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--brand-ink)">GLP-1 sponsors</text>
-<text x="600" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">SELECT: 804 sites, 41 countries</text>
+<text x="600" y="186" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">SELECT: over 800 sites</text>
 <text x="600" y="204" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Novo paid because insurers might</text>
 <text x="600" y="222" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">no melanocortin franchise</text>
 <text x="600" y="244" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--brand-mission)">not this molecule</text>
@@ -68,13 +68,7 @@ needed one. An approved general-public agonist cannot exist without one.
 ## The incumbent already answered
 
 Clinuvel Pharmaceuticals is not a hypothetical. It is the sponsor the
-Arizona work eventually got. In its 2026 U.S. registration statement,
-sales of Scenesse to treat erythropoietic protoporphyria accounted for
-$61.1 million in the year to June 2025 — more than 90 percent of product
-revenue — and $24.2 million in the following six months, still more than
-90 percent. Nine consecutive years of profit. U.S. orphan exclusivity
-runs to October 2026; the European orphan clock already ran out, and no
-generic manufacturer has walked in.
+Arizona work eventually got. Its [2026 annual report to the SEC](https://www.sec.gov/Archives/edgar/data/0001290877/000149315226049364/form20-f.htm) puts sales of Scenesse to treat erythropoietic protoporphyria at $64.3 million in the year to June 2026, which it describes as all of its revenue. That was its [tenth consecutive year of profit](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bbz6kgsrq2d.pdf). The same filing says U.S. orphan exclusivity lasted until October 2026. European exclusivity lapsed in October 2024, and the company said no generic manufacturer had tried to enter that market.
 
 That is a working rare-disease business. Few patients, a clinic-administered
 implant, a price the specialty system will bear, a sales force that knows
@@ -85,29 +79,21 @@ less skin cancer.
 Look at where the cash actually goes. The next pharmaceutical bet was
 [vitiligo](/articles/the-beachhead-indications/), a reimbursable dermatology
 indication, tested in a 210-patient Phase III. In December 2026 the company
-[reported that the trial missed](/record/2026-12-16-cuv105-topline/). The
-diversification bet, named in the same registration statement, is not a
+[reported that the trial missed](/record/2026-12-16-cuv105-topline/). The diversification bet, named in its [June 2026 registration statement](https://www.sec.gov/Archives/edgar/data/1290877/000149315226028643/form20fr12b.htm), is not a
 prevention NDA. It is a cosmetics line based on melanocortin technology:
-the company that owns the only systemic photoprotective drug on earth
-intends to "tap into the cosmetic industry" so it is less dependent on a
-single rare-disease segment. Cosmetics do not require a cancer-prevention
+the company that owns the approved photoprotective drug plans to "tap into the cosmetic industry" to diversify its revenue. Cosmetics do not require a cancer-prevention
 trial. That is the point of cosmetics.
 
-This is not a moral failure. It is capital allocation. Clinuvel's cash
-reserves at the 2025 year-end were on the order of $150 million. Novo
-Nordisk ran SELECT — the cardiovascular-outcomes trial of semaglutide in
-people with obesity and no diabetes — at 804 clinical sites in 41
-countries. Those two numbers do not belong in the same sentence as
+This is not a moral failure. It is capital allocation. Clinuvel's cash reserves at the end of June 2026 were [A$252 million](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bbz6kgsrq2d.pdf). Novo Nordisk ran SELECT, the [cardiovascular-outcomes trial of semaglutide](https://pubmed.ncbi.nlm.nih.gov/37952131/) in people with heart disease, excess weight and no diabetes. It enrolled 17,604 patients, at [more than 800 sites in over 40 countries](https://clinicaltrials.gov/study/NCT03574597). Those two companies do not belong in the same sentence as
 equals. The incumbent can fund a beachhead. It cannot fund the mountain.
 
-Mitsubishi Tanabe's oral MC1R agonist, dersimelagon, posted a positive
-Phase 3 in EPP and X-linked protoporphyria in January 2026. Same shape:
+Dersimelagon, an oral MC1R agonist, is the other case. Its then sponsor, Tanabe, [reported positive Phase 3 topline results](https://us.tanabe-pharma.com/news-and-media/press-releases/2026/tanabe-pharma-america-announces-positive-topline-results-for-dersimelagon-in-erythropoietic-protoporphyria-epp-and-x-linked-protoporphyria-xlp) in EPP and X-linked protoporphyria in January 2026, and [LEO Pharma now owns it](https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma/). Same shape:
 a rare phototoxicity indication, a company that knows how to sell to it.
 Another beachhead. Not the general public.
 
 ## What a prevention invoice actually looks like
 
-A 2024 analysis in *JAMA Network Open* put the expected capitalized cost
+A [2024 analysis in *JAMA Network Open*](https://pubmed.ncbi.nlm.nih.gov/38941099/) put the expected capitalized cost
 of bringing a dermatology drug through development — failures included,
 2018 dollars — at about $680 million. That is an *average* dermatology
 program. It is not a decade-long cancer-prevention study in healthy
@@ -144,8 +130,7 @@ pharmacovigilance, the regulators on speed-dial. Spent its surplus
 on a 210-person vitiligo trial that missed, and on a cosmetics line. Rational. Wrong
 shape for "everyone."
 
-**A Novo-scale firm.** Has the balance sheet that funds 804-site outcomes
-work. Already owns the lifestyle-injectable franchise of the decade.
+**A Novo-scale firm.** Has the balance sheet that funds outcomes work at 800 sites. Already owns the lifestyle-injectable franchise of the decade.
 Would need a reason to build a melanocortin photoprotective instead of
 another incretin, and a payer story that is not "it competes with
 sunscreen." Nobody has announced that program. Treating the absence as
@@ -159,10 +144,8 @@ adjacent populations — if anyone does. A specialty P&L can carry a few
 thousand high-risk patients. It cannot carry a nation.
 
 **A public funder.** When commercial sponsors will not run prevention
-trials, governments sometimes have. The U.S. breast-cancer prevention
-work on tamoxifen was that kind of bet: a public-health invoice, not a
-brand. There is no equivalent National Cancer Institute program for a
-melanocortin photoprotective. The empty chair is data. Public money
+trials, governments sometimes have. The U.S. [breast-cancer prevention work on tamoxifen](https://pubmed.ncbi.nlm.nih.gov/9747868/) was that kind of bet: a public-health invoice, not a
+brand. We have found no equivalent public program for a melanocortin photoprotective. The empty chair is data. Public money
 follows the cancers it has already decided to prevent with drugs it
 already knows. A new agonist is a harder ask than a drug on the shelf.
 

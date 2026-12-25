@@ -1,0 +1,57 @@
+name: record-watch
+
+# Looks at the calendar once a day, because CI only looks when someone pushes.
+# Keeps one issue listing scheduled Record entries due a manual check.
+on:
+  schedule:
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+concurrency:
+  group: record-watch
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run -s records:check -- --markdown > due.md
+      - name: Open, update or close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITLE: Scheduled Record entries due a check
+        run: |
+          issues="repos/$GH_REPO/issues"
+          # The bot's own issue, open or closed, so there is only ever one.
+          found=$(gh api --paginate "$issues?state=all&creator=github-actions%5Bbot%5D&per_page=100" \
+            --jq '.[] | select(.title == env.TITLE and .pull_request == null) | "\(.number) \(.state)"')
+          read -r number state <<< "$(head -n 1 <<< "$found")"
+
+          if [ ! -s due.md ]; then
+            if [ "$state" = open ]; then
+              gh api --silent "$issues/$number/comments" -f body="Nothing is due a check."
+              gh api --silent -X PATCH "$issues/$number" -f state=closed
+            fi
+            exit 0
+          fi
+          if [ -z "$number" ]; then
+            gh api --silent "$issues" -f title="$TITLE" -F body=@due.md
+            exit 0
+          fi
+          old=$(gh api "$issues/$number" --jq .body | tr -d '\r')
+          gh api --silent -X PATCH "$issues/$number" -F body=@due.md -f state=open
+          # Editing a body notifies nobody, so a changed list also gets a comment.
+          if [ "$old" != "$(cat due.md)" ]; then
+            gh api --silent "$issues/$number/comments" -f body="The list above has changed."
+          fi

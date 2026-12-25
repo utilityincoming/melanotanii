@@ -5,6 +5,7 @@ eventDate: 2027-02-18
 filedDate: 2026-11-22
 updatedDate: 2026-12-24
 status: scheduled
+checkFrom: 2027-01-22
 authority: "US FDA, Pharmacy Compounding Advisory Committee"
 jurisdiction: us
 sourceUrl: "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request"

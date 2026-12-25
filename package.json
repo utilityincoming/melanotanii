@@ -31,7 +31,8 @@
       "path-to-regexp": "6.3.0"
     },
     "svgo": {
-      "css-what": "8.1.0"
+      "css-what": "8.1.0",
+      "domutils": "4.1.2"
     },
     "@mapbox/node-pre-gyp": {
       "tar": "8.1.8"

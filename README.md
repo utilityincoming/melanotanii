@@ -10,12 +10,12 @@ question of whether a legitimate photoprotective agonist ever reaches the
 general public (the GLP-1 parallel).
 
 No commerce on this domain, and no dosing, sourcing or usage guidance.
-Dosing figures may be reported as record, always attributed — to a paper,
-a regulator, or explicitly to "the forums say" — never presented as this
-site's own recommendation, never converted into a per-person amount, and
-never offered in FAQPage markup (`noSchema: true`). The site takes no
-position on any vendor. Journalism about the gray market, never a guide
-to it.
+Figures and market facts appear only as attributed record: tied to a named
+source, such as a paper or a regulator, or explicitly to "the forums say". They
+are never presented as this site's own recommendation, never converted into a
+per-person amount, and dosing figures are never offered in FAQPage markup
+(`noSchema: true`). The site takes no position on any vendor. Journalism about
+the gray market, never a guide to it.
 
 ## Editorial pillars
 
@@ -55,7 +55,7 @@ Bring a draft through the [voice review](docs/VOICE.md) and compare it with the 
 ---
 title: "..."
 description: "..."        # written for the SERP
-serpTitle: "..."          # optional; required in spirit for kind: query (max 70)
+serpTitle: "..."          # optional; required in spirit for kind: query (max 52)
 pubDate: 2026-08-18
 cluster: history           # history | cautionary-tale | science | culture | next-agonist
 kind: essay                # essay | query  (query pages need an faq)
@@ -79,10 +79,11 @@ an entry, file the result, or move `checkFrom` to the next date worth checking.
 
 ## Content rules (non-negotiable)
 
-- No dosing, sourcing or usage guidance. Dosing figures appear only as
-  attributed record — a paper, a regulator, or explicitly "the forums
-  say" — never as this site's own recommendation, never worked out for a
-  body weight, and FAQ answers that quote them carry `noSchema: true`.
+- No dosing, sourcing or usage guidance. Figures and market facts appear
+  only as attributed record: tied to a named source, such as a paper or a
+  regulator, or explicitly to "the forums say". They are never this site's
+  own recommendation and never worked out for a body weight. FAQ answers that
+  quote dosing figures carry `noSchema: true`.
 - No affiliate links, vendor referrals, discount codes, or researcher
   gates on this domain, whatever they are called.
 - Harms reported plainly; uncertainty stated, not smoothed over.
@@ -98,7 +99,7 @@ Analytics only; no other client JS.
 
 ## Roadmap
 
-- [x] Fill pillars to 4 articles each before launch — now 21 articles across 5 clusters
+- [x] Fill pillars to 4 articles each before launch — launched with 21 articles across 5 clusters
 - [x] Timeline page (1980s Arizona → Scenesse FDA 2019 → today)
 - [x] Regulator-warning tracker page (`/regulatory`)
 - [x] RSS feed, sitemap, robots.txt
@@ -106,5 +107,5 @@ Analytics only; no other client JS.
 - [x] Per-article JSON-LD + SERP-tuned meta descriptions
 - [x] Keep melanotanii.com editorially independent of melanocortin.com — no reciprocal cross-links
 - [x] Author block — masthead byline on every article (`src/components/Byline.astro`). Article JSON-LD names the publication as author and publisher. No `reviewedBy`: there is no separate reviewer (see `/standards/`)
-- [x] Expand thin clusters toward 6 articles as topics warrant — all five cleared (38 live)
+- [x] Expand thin clusters toward 6 articles as topics warrant — all five cleared (57 articles live as of 25 December 2026)
 - [x] Keep melanotanii.com editorially independent of peptidehormone.com — no network cross-links

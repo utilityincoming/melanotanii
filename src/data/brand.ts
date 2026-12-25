@@ -16,8 +16,8 @@ export const authorBlurb =
   'sources — peer-reviewed literature, patent filings, regulatory records and ' +
   'companies’ own disclosures — dated, and corrected in the open when it is wrong. ' +
   'The publication is independent of every manufacturer, vendor and clinic it covers, ' +
-  'sells nothing, and publishes dosing and sourcing only as attributed record, never as ' +
-  'its own recommendation. Nothing here is medical advice.';
+  'and sells nothing. It gives no dosing, sourcing or usage guidance: figures and market facts ' +
+  'appear only as attributed record. Nothing here is medical advice.';
 
 export const knowsAbout = [
   'Melanotan II',

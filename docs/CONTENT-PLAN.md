@@ -10,13 +10,14 @@ normal frontmatter/PR flow (see README "Adding an article").
 
 ## Non-negotiables (carry over from README)
 
-- Dosing and sourcing are now in scope. Numbers are always attributed —
-  to a paper, a regulator, or explicitly to "the forums say" — never
-  presented as this site's own recommendation.
+- No dosing, sourcing or usage guidance. Figures and market facts appear
+  only as attributed record: tied to a named source, such as a paper or a
+  regulator, or explicitly to "the forums say". They are never presented as
+  this site's own recommendation.
 - No affiliate links, vendor referrals, discount codes, or "researcher
   verification" gates on this domain. Commerce stays off, including when
-  it is framed as help. Sourcing is covered as market reporting — by
-  category, no vendor named or linked.
+  it is framed as help. Market reporting describes sellers by
+  category, with no vendor named or linked.
 - Harms reported plainly; uncertainty stated, not smoothed over.
 - The future-agonist thesis is opinion and is labeled as such in-article.
 - Every article should survive a regulator, a dermatologist, and a
@@ -28,11 +29,11 @@ normal frontmatter/PR flow (see README "Adding an article").
 
 | Cluster | Live | Site label | Depth read |
 | --- | --- | --- | --- |
-| `history` | 6 | The History | Origin, patent/ownership arc, and the pre-receptor discovery-chemistry file all live |
-| `cautionary-tale` | 13 | The Cautionary Tale | Enforcement, legality, vial, lab-test, oral-pigment and nasal-spray files live |
-| `science` | 12 | The Science | α-MSH hub, potency levers, and the stuck-dial natural experiments are live |
+| `history` | 7 | The History | Origin, patent/ownership arc, and the pre-receptor discovery-chemistry file all live |
+| `cautionary-tale` | 15 | The Cautionary Tale | Enforcement, legality, vial, lab-test, oral-pigment and nasal-spray files live |
+| `science` | 14 | The Science | α-MSH hub, potency levers, and the stuck-dial natural experiments are live |
 | `culture` | 8 | The Demand | Supply mechanics, oral claims, SPF feedback and the American heirs to ancient sun rituals |
-| `next-agonist` | 10 | The Next Agonist | Query pages plus the pipeline snapshot; CUV105 readout published 24 Dec 2026 |
+| `next-agonist` | 13 | The Next Agonist | Query pages plus the pipeline snapshot; CUV105 readout published 24 Dec 2026 |
 
 All five clusters have cleared the original target of ~6 substantive
 articles each (57 live as of 24 Dec 2026). The launch content plan

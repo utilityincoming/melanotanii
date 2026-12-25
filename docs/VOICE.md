@@ -26,7 +26,7 @@ Use `serpTitle` for a search query that reads differently from the H1. The HTML 
 
 ## Reporting and service copy
 
-Name the source of every number. Describe harms plainly and keep the limits of the evidence beside the finding. Label opinion where the argument begins. Describe editorial checks as desk practice. Attribute clinical guidance to its issuer. No affiliate arrangements, named or linked vendors, purchase recommendations or house dosing advice. Only new reporting that changes the substance earns a new update date.
+Name the source of every number. Describe harms plainly and keep the limits of the evidence beside the finding. Label opinion where the argument begins. Describe editorial checks as desk practice. Attribute clinical guidance to its issuer. No affiliate arrangements, named or linked vendors, or purchase recommendations. Give no dosing, sourcing or usage guidance; figures and market facts appear only as attributed record. Only new reporting that changes the substance earns a new update date.
 
 [Edits from the published copy](VOICE-EXAMPLES.md)
 

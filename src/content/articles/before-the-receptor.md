@@ -23,8 +23,7 @@ the dark, on a target no one could yet name.
 
 [α-MSH](/articles/the-misnamed-hormone/) — alpha-melanocyte-stimulating hormone — is the body's own tanning
 signal. It is a small linear peptide, thirteen amino acids long, and it is
-biologically brilliant and pharmaceutically useless. Serum proteases chew a
-linear peptide to fragments within minutes. Inject it and it would never
+biologically brilliant and pharmaceutically useless. In rats, half of an injected dose is [eliminated in about seven minutes](https://pubmed.ncbi.nlm.nih.gov/7430889/). Inject it and it would never
 survive long enough to do anything, let alone darken skin over days.
 
 The team that set out to change that was at the University of Arizona (the
@@ -39,7 +38,7 @@ offered them for the job fell apart on arrival.
 
 They had to make the peptide stable and potent, and to know whether they had
 succeeded they needed a readout. The researchers had yet to identify the melanocortin receptors. MC1R, the tanning
-receptor, would not be cloned until 1992, twelve years after the chemistry
+receptor, would not be [cloned until 1992](https://www.science.org/doi/10.1126/science.1325670), twelve years after the chemistry
 that made this project famous. In the 1970s and 1980s the target was a black
 box.
 
@@ -62,8 +61,7 @@ shape, minus the sulfur atom that oxidizes and destabilizes the peptide. At
 position seven they swapped the natural L-phenylalanine for its mirror-image
 D-form, a change proteases cannot recognize and therefore cannot cut. The
 result was [Nle⁴, D-Phe⁷]α-MSH, published in 1980 by Sawyer, Hadley, Hruby
-and colleagues — better known as NDP-MSH. In the adenylate-cyclase assay it
-ran 26 times as potent as natural α-MSH, and it was "ultralong": resistant
+and colleagues — better known as NDP-MSH. In the adenylate-cyclase assay it ran [26 times as potent as natural α-MSH](https://pubmed.ncbi.nlm.nih.gov/6777774/), and it was "ultralong": resistant
 to the enzymes that had made the natural hormone a non-starter.
 
 <figure class="figure">
@@ -114,8 +112,7 @@ to the enzymes that had made the natural hormone a non-starter.
 
 NDP-MSH is the linear molecule that, developed further, became Melanotan I and
 eventually the approved drug afamelanotide ([the two
-fates](/articles/melanotan-1-vs-melanotan-2/)). But the same program also
-produced a second, tighter design: cyclic analogs, in which the pharmacophore
+fates](/articles/melanotan-1-vs-melanotan-2/)). But the same program also produced a second, tighter design: [cyclic analogs](https://pubmed.ncbi.nlm.nih.gov/2555512/), still tested on frog and lizard skin, in which the pharmacophore
 is locked into its active shape by bridging the peptide into a ring.
 Cyclization made the molecule smaller, more resistant, and — critically —
 more potent at more places. That cyclic variant became Melanotan II.
@@ -132,7 +129,7 @@ map existed ([why it did everything](/articles/one-hormone-five-receptors/)).
 ## The dark has a cost
 
 The receptor family was finally cloned in 1992 by Mountjoy, Cone, and
-colleagues — MC1R and MC2R first, the others shortly after. It landed like a
+colleagues — MC1R and MC2R first, [the other three](https://pubmed.ncbi.nlm.nih.gov/8701084/) shortly after. It landed like a
 late answer key. The frog skin, it turned out, had been reading MC1R all
 along; the bioassay had been faithfully reporting a single, real target that
 nobody could yet name.

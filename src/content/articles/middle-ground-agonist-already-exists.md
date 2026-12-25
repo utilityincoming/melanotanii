@@ -11,9 +11,9 @@ faq:
     a: "Not because of chemistry — because of trials economics. Proving a drug prevents skin cancer in healthy people needs enormous cohorts followed for years; the safety bar for dosing well people is far stricter; and a clinic implant is the wrong delivery format for mass use. The gap is institutional, not scientific."
 ---
 
-Scenesse carries the original Arizona peptide, Melanotan I, in a clinic implant. Developing afamelanotide into an approved MC1R-targeted photoprotective drug took three decades.
+Scenesse carries the original Arizona peptide, Melanotan I, in a clinic implant. Developing afamelanotide into an approved MC1R-targeted photoprotective drug took more than three decades from [the 1980 paper](https://pubmed.ncbi.nlm.nih.gov/6777774/) that described it.
 
-The EU approved it in 2014 and the FDA followed in 2019. Patients outside the rare-disease indication have little access to it. The [Scenesse label](/articles/scenesse/) sets out who qualifies.
+[The EU approved it in 2014](https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse) and [the FDA followed in 2019](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/210797Orig1s000ltr.pdf). Patients outside the rare-disease indication have little access to it. The [Scenesse label](/articles/scenesse/) sets out who qualifies.
 
 ## Why it's locked away
 
@@ -28,8 +28,7 @@ Extending the approval from "treats a rare light-sensitivity disease" to "reduce
 
 **The endpoint is slow and expensive.** Proving a drug prevents skin cancer
 in healthy people means enrolling enormous cohorts and following them for
-years. Compare that to EPP, where the endpoint, pain-free time in light,
-shows up in months.
+years. Compare that to EPP, where the endpoint, [pain-free time in light](https://pubmed.ncbi.nlm.nih.gov/26132941/), was measured over six to nine months.
 
 **The risk tolerance flips.** A drug for healthy people gets held to a far
 stricter safety standard than a drug for a painful disease with no

@@ -3,7 +3,7 @@ title: "The class is moving: the melanocortin sun drugs actually in trials now"
 serpTitle: "Melanocortin drugs in development (2026)"
 description: "A 2026 snapshot of the melanocortin drugs in real development: an oral MC1R agonist near an FDA decision, and an approved one whose vitiligo trial missed."
 pubDate: 2026-09-24
-updatedDate: 2026-12-24
+updatedDate: 2026-12-25
 cluster: next-agonist
 faq:
   - q: "Is there an oral Melanotan-type drug in development?"
@@ -31,15 +31,14 @@ gray market wanted.
 For the entire gray-market era the technology had one shape — a peptide you had to
 inject, because peptides don't survive the gut. That constraint is breaking.
 
-**Dersimelagon (MT-7117)** is a non-peptide, orally available selective
-agonist of the melanocortin-1 receptor — the same receptor at the center of
+**Dersimelagon (MT-7117)** is an [orally available selective agonist](https://pubmed.ncbi.nlm.nih.gov/37043653/) of the melanocortin-1 receptor — the same receptor at the center of
 [how the tanning signal works](/articles/one-hormone-five-receptors/).
 A pill, not a needle. Tanabe Pharma ran the program; on 18 September 2026
-LEO Pharma said it had closed the acquisition of worldwide rights and that
+[LEO Pharma said](https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma/) it had closed the acquisition of worldwide rights and that
 the FDA had accepted the application under priority review, with a decision
 by the end of February 2027. The dedicated file is
 [dersimelagon](/articles/dersimelagon/) — including what the filing
-announcement did not publish. The January sponsor announcement, recorded on
+announcement did not publish. The [January sponsor announcement](https://us.tanabe-pharma.com/news-and-media/press-releases/2026/tanabe-pharma-america-announces-positive-topline-results-for-dersimelagon-in-erythropoietic-protoporphyria-epp-and-x-linked-protoporphyria-xlp), recorded on
 the [regulatory file](/regulatory/), put INSPIRE at 165 patients and said
 the primary endpoint was met. That figure is not re-proven here.
 
@@ -63,10 +62,8 @@ describing, now repeating with an oral drug instead of an implant.
 ## The incumbent, and a miss in vitiligo
 
 The other live program belongs to the drug that already made it:
-**afamelanotide (Scenesse)**, approved for EPP in the EU in 2014 and by the FDA
-in 2019. The [Scenesse label](/articles/scenesse/) covers EPP, but its maker is no longer treating EPP as the
-ceiling. Afamelanotide is now in clinical study across a spread of indications
-that, taken together, sketch the outline of a general photomedicine:
+**afamelanotide (Scenesse)**, [approved for EPP in the EU in 2014](https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse) and [by the FDA in 2019](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/210797Orig1s000ltr.pdf). The [Scenesse label](/articles/scenesse/) covers EPP, but its maker is no longer treating EPP as the
+ceiling. Afamelanotide has been studied across a spread of indications that, taken together, sketch the outline of a general photomedicine:
 
 - **Vitiligo**: a Phase III program testing whether driving eumelanin can
   *repigment* skin that has lost its colour. Its first Phase III trial missed. On
@@ -77,12 +74,11 @@ that, taken together, sketch the outline of a general photomedicine:
   [final EMA scientific advice](/record/2026-04-24-ema-cuv107/) on its design and
   was last scheduled to see its [first patient in February
   2027](/record/2027-02-28-cuv107-first-patient/).
-- **Xeroderma pigmentosum (XP)** — a study (CUV156) evaluating safety in XP-C
+- **Xeroderma pigmentosum (XP)** — [a six-person study (CUV156)](https://clinicaltrials.gov/study/NCT05159752), its status now listed as unknown, evaluating safety in XP-C
   patients and, tellingly, the drug's ability to *assist reparative processes*
   after UV-provoked DNA damage. This is the frontier claim: pigment as a sunshade and melanocortin signalling as an input to DNA repair. If it holds
   up, it reframes what "photoprotection" even means.
-- **Variegate porphyria** and **arterial ischaemic stroke** round out the list —
-  neither cosmetic, both far afield from a tan, both evidence that the receptor
+- **Variegate porphyria** ([a completed six-person study](https://clinicaltrials.gov/study/NCT05854784)) and **arterial ischaemic stroke** ([six patients](https://pubmed.ncbi.nlm.nih.gov/37496004/), no comparison group) round out the list — neither cosmetic, both far afield from a tan, both evidence that the receptor
   family reaches into biology the gray market never advertised.
 
 The delivery format is still the specialty implant, and every one of these is a
@@ -99,11 +95,9 @@ been since the Arizona lab:
 - **Delivery is being solved.** Oral MC1R agonism is no longer hypothetical — it
   is under FDA review.
 - **The second rung has not held.** EPP was the beachhead. Vitiligo was the next
-  step, and its first Phase III trial missed. The DNA-repair studies are still
-  open. Only an indication that clears widens what a regulator has seen this
+  step, and its first Phase III trial missed. The DNA-repair studies are small, and we have found no published results. Only an indication that clears widens what a regulator has seen this
   class safely do.
-- **The last rung is still missing.** Nobody, as of this writing, is running the
-  large, long, expensive [prevention trial](/articles/who-would-pay-for-the-trial/)
+- **The last rung is still missing.** We have found nobody, as of this writing, running the large, long, expensive [prevention trial](/articles/who-would-pay-for-the-trial/)
   that a "reduces sun damage for healthy fair-skinned people" claim would demand.
   That gap is institutional, not chemical, and it is the same gap it has always
   been.

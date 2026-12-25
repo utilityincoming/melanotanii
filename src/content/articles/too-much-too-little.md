@@ -23,8 +23,8 @@ the pituitary hormone that tells the adrenal to make cortisol.
 In primary adrenal insufficiency — Addison's disease — the adrenal does not
 answer. Cortisol stays low, feedback fails, and the pituitary keeps releasing
 ACTH. ACTH is itself a melanocortin peptide. At the concentrations this
-disease produces, it activates MC1R, the same pigment receptor α-MSH uses.
-Skin darkens: creases, scars, gums, sun-exposed skin, sometimes a new
+disease produces, it activates MC1R, the same pigment receptor α-MSH uses. In cultured human pigment cells, ACTH and α-MSH were [equally potent](https://pubmed.ncbi.nlm.nih.gov/8612494/).
+[Skin darkens](https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/symptoms-causes): folds, scars, pressure points, the lining of the cheek, sometimes a new
 photograph that no longer matches the old one. Those sites are drawn, not
 photographed, in the [skin visual record](/skin-record/). Physicians have used that
 darkening as a clue for generations. It is
@@ -40,8 +40,7 @@ illness. The darkening is not a benefit to be copied. Adrenal failure requires m
 ## Too little: red hair, pale skin, and a receptor with nothing to read
 
 Run the same axis the other way. Some children are born unable to make POMC
-at all. The mutation, first described in people by Krude and colleagues in
-1998, removes the precursor, so the fragments never appear: no ACTH for the
+at all. The mutation, [first described in people by Krude and colleagues in 1998](https://pubmed.ncbi.nlm.nih.gov/9620771/), removes the precursor, so the fragments never appear: no ACTH for the
 adrenal, no α-MSH for the pigment receptor, no melanocortin signal at the
 hypothalamic receptor that restrains appetite.
 
@@ -54,8 +53,7 @@ by never sending the message. Same axis, opposite fault. The genetics are
 laid out further in
 [why the tanning response is not universal](/articles/mc1r-variants-not-universal/).
 
-That missing message is also why an MC4R agonist, setmelanotide (Imcivree),
-exists as a prescription drug for a handful of ultra-rare genetic obesities,
+That missing message is also why an MC4R agonist, setmelanotide ([Imcivree](https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/213793s000lbl.pdf)), exists as a prescription drug for a handful of ultra-rare genetic obesities,
 POMC deficiency among them. The approved drug is named on the
 [wellness-menu piece](/articles/the-wellness-menu/), which is where its
 indication and its limits live. A disease in which the signal is absent is not evidence that healthy people need more
@@ -68,8 +66,7 @@ An accelerator with no brake is not how this system is built.
 The endogenous antagonist at MC1R is agouti signalling protein, ASIP. In the
 mouse, switching agouti on across the hair cycle bands the pigment from black
 eumelanin to yellow pheomelanin — the same fork the redhead gene forces by
-weakening the receptor. In people, ASIP is expressed in skin and is part of
-how the melanocyte is told to stop. Lu and colleagues showed in 1994 that
+weakening the receptor. In cultured human pigment cells, ASIP [blocked the effects of α-MSH](https://pubmed.ncbi.nlm.nih.gov/9182807/). Lu and colleagues [showed in 1994](https://pubmed.ncbi.nlm.nih.gov/7935841/) that
 agouti protein antagonises the melanocyte-stimulating hormone receptor: it
 occupies the lock so the hormone cannot. The dial has two hands.
 

@@ -74,8 +74,8 @@ circulation, and from there it goes wherever blood goes: everywhere, the
 brain included, more or less at once.
 
 So a signal the body runs as a series of local, disposable whispers
-becomes, from the vial, a body-wide broadcast that outlasts the natural
-signal many times over. Melanocortin receptors in skin and brain ([one hormone, five
+becomes, from the vial, a body-wide broadcast built to outlast the
+natural signal. Melanocortin receptors in skin and brain ([one hormone, five
 receptors](/articles/one-hormone-five-receptors/)) receive the same message
 together. The skin answers with pigment. Melanotan II [crosses into the brain](https://pubmed.ncbi.nlm.nih.gov/39082868/), which answers with fatigue, loss of
 appetite, and arousal. None of that is the body
@@ -128,7 +128,7 @@ sells you the fifth.
 <rect x="462" y="318" width="4" height="56" rx="2" fill="var(--brand-mission)"/>
 <text x="36" y="342" font-family="var(--font-body)" font-size="12.5" font-weight="600" fill="var(--brand-ink)">How long it lasts</text>
 <text x="182" y="351" font-family="var(--font-body)" font-size="12" fill="var(--brand-soft)">Brief, then enzymes erase it</text>
-<text x="480" y="351" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Hours &#8212; built to resist breakdown</text>
+<text x="480" y="351" font-family="var(--font-body)" font-size="12" fill="var(--brand-ink)">Longer: built to resist breakdown</text>
 <!-- ROW 5 -->
 <rect x="462" y="382" width="246" height="56" rx="4" fill="var(--brand-mission)" fill-opacity="0.07"/>
 <rect x="462" y="382" width="4" height="56" rx="2" fill="var(--brand-mission)"/>

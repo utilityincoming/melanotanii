@@ -1,12 +1,32 @@
 {
+  "https://ajp.com.au/news/fines-issued-for-unlawful-tanning-product-supply": {
+    "title": "Australian Journal of Pharmacy on the fines, May 2026",
+    "date": "2026-05-22"
+  },
+  "https://ajp.com.au/news/tga-warns-against-use-of-melanotan-tanning-products": {
+    "title": "Australian Journal of Pharmacy on the TGA warning, January 2025",
+    "date": "2025-01-24"
+  },
   "https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/33/2021/04/22172648/1974-may.pdf": {
     "date": "1974"
+  },
+  "https://clinicaltrials.gov/study/NCT00829192": {
+    "title": "ClinicalTrials.gov NCT00829192: afamelanotide in organ-transplant patients"
   },
   "https://dermnetnz.org/topics/melanotan-ii": {
     "date": "2023"
   },
+  "https://laegemiddelstyrelsen.dk/en/pharmacies/medicines-imported-from-abroad/warnings-against-products/warning-against-the-tanning-product-melanotan": {
+    "title": "Danish Medicines Agency warning, June 2011",
+    "date": "2011-06-20",
+    "type": "regulator"
+  },
   "https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma": {
     "date": "2026-09-18"
+  },
+  "https://nation.cymru/news/undercover-investigation-exposes-salons-admitting-to-selling-illegal-tanning-products-in-wales": {
+    "title": "Nation.Cymru on the S4C investigation, June 2026",
+    "date": "2026-06-09"
   },
   "https://patents.google.com/patent/US1680818A/en": {
     "date": "1928"
@@ -29,13 +49,33 @@
   "https://pubmed.ncbi.nlm.nih.gov/11035391": {
     "date": "2000"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/11902582": {
+    "title": "Schatzkin and Gail, 2002: surrogate end points in cancer",
+    "date": "2002"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/13845496": {
     "date": "1960"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/15748643": {
+    "title": "Agar and Young, 2005: melanogenesis and DNA damage",
+    "date": "2005"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/16412534": {
+    "title": "Hadley and Dorr, 2006: melanocortin therapeutics history",
+    "date": "2006"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/17350573": {
+    "title": "Cui et al., 2007: p53 in the suntan response",
+    "date": "2007"
   },
   "https://pubmed.ncbi.nlm.nih.gov/17493070": {
     "date": "2007"
   },
   "https://pubmed.ncbi.nlm.nih.gov/18209169": {
+    "date": "2008"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/18435612": {
+    "title": "Brenner and Hearing, 2008: melanin and UV damage",
     "date": "2008"
   },
   "https://pubmed.ncbi.nlm.nih.gov/19380666": {
@@ -46,6 +86,14 @@
   },
   "https://pubmed.ncbi.nlm.nih.gov/20545686": {
     "date": "2010"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/20979596": {
+    "title": "Miyamura et al., 2011: UVA tans and UVB tans compared",
+    "date": "2011"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/21135266": {
+    "title": "Green et al., 2011: Nambour sunscreen trial follow-up",
+    "date": "2011"
   },
   "https://pubmed.ncbi.nlm.nih.gov/21564053": {
     "date": "2011"
@@ -63,6 +111,10 @@
     "date": "2012"
   },
   "https://pubmed.ncbi.nlm.nih.gov/23121206": {
+    "date": "2012"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/23123854": {
+    "title": "Mitra et al., 2012: pheomelanin and melanoma in mice",
     "date": "2012"
   },
   "https://pubmed.ncbi.nlm.nih.gov/23451671": {
@@ -87,10 +139,16 @@
     "date": "2014"
   },
   "https://pubmed.ncbi.nlm.nih.gov/24771717": {
+    "date": "2015",
+    "title": "Breindahl et al., 2015: tests of Melanotan II sold online"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/26488693": {
+    "title": "Chen et al., 2015: ONTRAC nicotinamide trial",
     "date": "2015"
   },
   "https://pubmed.ncbi.nlm.nih.gov/28266027": {
-    "date": "2017"
+    "date": "2017",
+    "title": "Habbema et al., 2017: review of unregulated melanotan use"
   },
   "https://pubmed.ncbi.nlm.nih.gov/28886799": {
     "date": "2017"
@@ -99,7 +157,8 @@
     "date": "2018"
   },
   "https://pubmed.ncbi.nlm.nih.gov/30029448": {
-    "date": "2018"
+    "date": "2018",
+    "title": "Janvier et al., 2018: impurities in falsified peptide drugs"
   },
   "https://pubmed.ncbi.nlm.nih.gov/31119650": {
     "date": "2019"
@@ -111,7 +170,16 @@
     "date": "2021"
   },
   "https://pubmed.ncbi.nlm.nih.gov/34464955": {
-    "date": "2021"
+    "date": "2021",
+    "title": "Gilhooley et al., 2021: study of Melanotan II forums"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/37952131": {
+    "title": "Lincoff et al., 2023: SELECT semaglutide trial",
+    "date": "2023"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/39082868": {
+    "title": "Böhm et al., 2024: review of chronic MC1R activation",
+    "date": "2024"
   },
   "https://pubmed.ncbi.nlm.nih.gov/40210573": {
     "date": "2025"
@@ -125,11 +193,54 @@
   "https://pubmed.ncbi.nlm.nih.gov/43060386": {
     "date": "2026"
   },
+  "https://pubmed.ncbi.nlm.nih.gov/6423246": {
+    "title": "Boudreault et al., 1983: canthaxanthin retinopathy",
+    "date": "1983"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/6777774": {
-    "date": "1980"
+    "date": "1980",
+    "title": "Sawyer et al., 1980: Nle4, D-Phe7 α-MSH"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/7968073": {
+    "title": "4S, 1994: simvastatin outcome trial",
+    "date": "1994"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/7983590": {
+    "title": "Lan et al., 1994: Melanotan II preformulation study",
+    "date": "1994"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/8127329": {
+    "title": "ATBC, 1994: vitamin E and beta carotene trial",
+    "date": "1994"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/8182158": {
+    "title": "Schauer et al., 1994: α-MSH made by human skin cells",
+    "date": "1994"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/8602180": {
+    "title": "Omenn et al., 1996: CARET trial",
+    "date": "1996"
   },
   "https://pubmed.ncbi.nlm.nih.gov/8637402": {
-    "date": "1996"
+    "date": "1996",
+    "title": "Dorr et al., 1996: first human study of Melanotan II"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/9113347": {
+    "title": "Ugwu et al., 1997: Melanotan I by three routes in humans",
+    "date": "1997"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/9579550": {
+    "title": "Kobayashi et al., 1998: melanin caps and DNA damage",
+    "date": "1998"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/9796443": {
+    "title": "Sheehan et al., 1998: protection from a tan in skin types II and III",
+    "date": "1998"
+  },
+  "https://recalls-rappels.canada.ca/en/alert-recall/think-twice-injecting-peptides-bought-online-unauthorized-products-can-seriously-harm": {
+    "title": "Health Canada advisory on injectable peptides, April 2026",
+    "date": "2026-04-09",
+    "type": "regulator"
   },
   "https://us.tanabe-pharma.com/news-and-media/press-releases/2026/tanabe-pharma-america-announces-positive-topline-results-for-dersimelagon-in-erythropoietic-protoporphyria-epp-and-x-linked-protoporphyria-xlp": {
     "date": "2026-01-20"
@@ -137,14 +248,38 @@
   "https://wellcomecollection.org/works/hx59vy5w": {
     "date": "1910"
   },
+  "https://www.abc.net.au/news/health/2024-12-10/diabetes-supplements-deepfake-ads-targeting-health-professionals/104665824": {
+    "title": "ABC News on TGA advertising removals, December 2024",
+    "date": "2024-12-10"
+  },
+  "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/210557Orig1s000ltr.pdf": {
+    "title": "FDA approval letter for Vyleesi, June 2019",
+    "date": "2019-06-21",
+    "type": "regulator"
+  },
   "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/210797Orig1s000ltr.pdf": {
     "date": "2019"
+  },
+  "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/213793Orig1s000ltr.pdf": {
+    "title": "FDA approval letter for Imcivree, November 2020",
+    "date": "2020-11-25",
+    "type": "regulator"
   },
   "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210557s000lbl.pdf": {
     "date": "2019"
   },
   "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf": {
     "date": "2019"
+  },
+  "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/213793s000lbl.pdf": {
+    "title": "FDA Imcivree label, November 2020",
+    "date": "2020-11",
+    "type": "regulator"
+  },
+  "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213793s009lbl.pdf": {
+    "title": "FDA Imcivree label, March 2026",
+    "date": "2026-03",
+    "type": "regulator"
   },
   "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/210797Orig1s000lbl.pdf": {
     "date": "2019"
@@ -157,9 +292,6 @@
   },
   "https://www.bmj.com/content/bmj/2/3599/1206.full.pdf": {
     "date": "1929"
-  },
-  "https://www.legitscript.com/about/press/problematic-peptides-legitscript-data-findings": {
-    "date": "2025-12-09"
   },
   "https://www.cdc.gov/niosh/rhabdo/signs-symptoms": {
     "date": "2026-10-28"
@@ -185,6 +317,10 @@
   "https://www.dermatologytimes.com/view/dersimelagon-nda-accepted-fda-priority-review-epp-xlp": {
     "date": "2026"
   },
+  "https://www.drugtopics.com/view/fda-issues-warning-letter-melanocorp": {
+    "title": "Drug Topics on the FDA warning letter to Melanocorp, September 2007",
+    "date": "2007-09-07"
+  },
   "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q-6-test-procedures-and-acceptance-criteria-new-drug-substances-and-new-drug-products-chemical-substances-step-5_en.pdf": {
     "date": "2000-05"
   },
@@ -194,8 +330,17 @@
   "https://www.fda.gov/cosmetics/cosmetic-products/sunless-tanners-bronzers": {
     "date": "2024-10-15"
   },
+  "https://www.fda.gov/cosmetics/cosmetic-products/tanning-pills": {
+    "title": "FDA page on tanning pills",
+    "type": "regulator"
+  },
   "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks": {
     "date": "2026-04-22"
+  },
+  "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tailor-made-compounding-llc-594743-04012020": {
+    "title": "FDA warning letter to Tailor Made Compounding, April 2020",
+    "date": "2020-04-01",
+    "type": "regulator"
   },
   "https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation": {
     "date": "2020-08-19"
@@ -203,17 +348,39 @@
   "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances": {
     "date": "2026-10-30"
   },
+  "https://www.govinfo.gov/content/pkg/FR-2016-11-14/html/2016-27244.htm": {
+    "title": "FDA debarment order, Federal Register, November 2016",
+    "date": "2016-11-14",
+    "type": "regulator"
+  },
   "https://www.govinfo.gov/content/pkg/FR-2019-02-26/html/2019-03019.htm": {
     "date": "2019"
   },
   "https://www.govinfo.gov/content/pkg/USCODE-2014-title26/html/USCODE-2014-title26-subtitleD-chap49-sec5000B.htm": {
     "date": "2014"
   },
+  "https://www.irishtimes.com/health/2022/06/27/hpra-warns-of-serious-health-risks-of-self-tanning-aid-advertised-on-social-media": {
+    "title": "Irish Times on the HPRA warning, June 2022",
+    "date": "2022-06-27"
+  },
+  "https://www.irishtimes.com/health/2023/08/10/purported-tanning-aid-advertised-on-social-media-may-cause-serious-health-issues-regulator-warns": {
+    "title": "Irish Times on the HPRA warning, August 2023",
+    "date": "2023-08-10"
+  },
   "https://www.legislation.gov.au/F2018L00625": {
-    "date": "2018-06"
+    "date": "2018-06",
+    "title": "Australian Poisons Standard, June 2018",
+    "type": "regulator"
+  },
+  "https://www.legitscript.com/about/press/problematic-peptides-legitscript-data-findings": {
+    "date": "2025-12-09"
   },
   "https://www.ncbi.nlm.nih.gov/books/NBK247166": {
     "date": "2014"
+  },
+  "https://www.news-medical.net/news/20190623/FDA-approves-new-drug-to-treat-hypoactive-sexual-desire-disorder-in-premenopausal-women.aspx": {
+    "title": "FDA announcement of Vyleesi, reprinted by News-Medical, June 2019",
+    "date": "2019-06-23"
   },
   "https://www.nhs.uk/conditions/mouth-cancer/symptoms": {
     "date": "2026-11-10"
@@ -239,8 +406,29 @@
   "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/melanotan-ii-tanning-peptide-products-found-be-inconsistently-dosed": {
     "date": "2026-08-17"
   },
+  "https://www.thejournal.ie/article.php?id=5800818": {
+    "title": "The Journal on the HPRA warning, June 2022",
+    "date": "2022-06-27"
+  },
+  "https://www.theyworkforyou.com/wrans/?id=2014-06-16e.200340.h": {
+    "title": "UK Parliament written answer on Melanotan, 16 June 2014",
+    "date": "2014-06-16"
+  },
+  "https://www.theyworkforyou.com/wrans/?id=2025-12-03.97023.h": {
+    "title": "UK Parliament written answer on Melanotan II, 15 December 2025",
+    "date": "2025-12-15"
+  },
+  "https://www.theyworkforyou.com/wrans/?id=2025-12-03.97024.h": {
+    "title": "UK Parliament written answer on Melanotan II, 17 December 2025",
+    "date": "2025-12-17"
+  },
   "https://www.theyworkforyou.com/wrans/?id=2025-12-03.97025.h": {
     "date": "2025-12-15"
+  },
+  "https://www.toll.no/no/om-oss/aktuelt-fra-tolletaten/2025-advarer-mot-barbiedop-og-slankemidler": {
+    "title": "Norwegian Customs on seizures, May 2025",
+    "date": "2025-05-08",
+    "type": "regulator"
   },
   "https://www.tradingstandards.uk/news-policy-campaigns/news-room/2025/nasal-tanning-sprays-linked-with-skin-cancer-and-serious-respiratory-problems": {
     "date": "2025"

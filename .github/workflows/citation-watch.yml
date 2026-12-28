@@ -1,9 +1,8 @@
 name: citation-watch
 
 on:
-  schedule:
-    - cron: '37 11 * * 2'
-  workflow_dispatch:
+  push:
+    branches: ['codex/citation-baseline-b55da35']
 
 permissions:
   contents: read
@@ -25,6 +24,18 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run --silent citations:watch > citation-report.json
+      - name: Review baseline by inventory position
+        run: |
+          node --input-type=commonjs <<'NODE'
+          const report = require('./citation-report.json');
+          console.log('BASELINE', report.started, report.total, JSON.stringify(report.counts));
+          report.rows.forEach((r, i) => {
+            const last = r.hops.at(-1);
+            const dest = last?.url;
+            const simple = dest && dest.replace(/\/$/, '') === r.url.replace(/\/$/, '');
+            console.log('CITE', JSON.stringify([i,r.state,r.url,r.reason || '',r.hops.map(h => h.status),simple ? '' : dest,r.state === 'reachable' || (simple && r.state === 'redirected') ? [] : r.paths]));
+          });
+          NODE
       - uses: actions/upload-artifact@v4
         with:
           name: citation-report

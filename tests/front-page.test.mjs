@@ -34,6 +34,12 @@ async function checkPage() {
   verify(doc.querySelector('.art svg[role="img"][aria-labelledby]') && doc.querySelector('.art + figcaption .figure-note a'), 'Evidence caption');
   const button = doc.querySelector('#theme');
   verify(button?.getAttribute('aria-label') && !button.hidden, 'Named theme switch');
+  // A preload hint can succeed even when CSS never uses the downloaded face.
+  for (const [family, weight] of [['Spectral', '600'], ['Archivo', '400 700']]) {
+    verify([...doc.fonts].some(face =>
+      face.family.replace(/['"]/g, '') === family && face.weight === weight && face.status === 'loaded'
+    ), family + ' unavailable on first render');
+  }
   const fonts = doc.querySelectorAll('link[rel="preload"][as="font"]');
   verify(fonts.length === 2 && [...fonts].every(link => link.hasAttribute('crossorigin') &&
     link.compareDocumentPosition(doc.querySelector('script[src="/theme.js"]')) & Node.DOCUMENT_POSITION_FOLLOWING
@@ -48,7 +54,7 @@ async function checkPage() {
   const fallbacks = heroText.map(el =>
     doc.defaultView.getComputedStyle(el).fontFamily.split(',').slice(1).join(',')
   );
-  for (const width of [375, 768, 1440]) {
+  for (const width of [320, 375, 390, 430, 768, 1024, 1440, 1920]) {
     frame.width = width;
     const primary = doc.querySelector('header .primary');
     const navLeft = primary.lastElementChild.getBoundingClientRect().left;
@@ -58,16 +64,18 @@ async function checkPage() {
     button.hidden = false;
 
     const heroHeight = heroText[0].offsetHeight;
+    const titleHeight = heroText[1].offsetHeight;
     heroText.forEach((el, i) => { el.style.fontFamily = fallbacks[i]; });
     void heroText[0].offsetHeight;
     await doc.fonts.ready;
+    verify(Math.abs(heroText[1].offsetHeight - titleHeight) <= 1, 'Headline rewraps at ' + width);
     verify(Math.abs(heroText[0].offsetHeight - heroHeight) <= 32, 'Hero shifts over one lede line at ' + width);
     heroText.forEach(el => el.style.removeProperty('font-family'));
   }
 
   for (const theme of ['dark', 'light']) {
     if (button.getAttribute('aria-pressed') !== String(theme === 'dark')) button.click();
-    for (const width of [320, 375, 768, 896, 897, 1024, 1440, 1920]) {
+    for (const width of [320, 375, 390, 430, 768, 896, 897, 1024, 1440, 1920]) {
       frame.width = width;
       const root = doc.documentElement;
       verify(root.clientWidth === width && root.scrollWidth === width, theme + ' overflow at ' + width);
@@ -100,6 +108,17 @@ async function checkPage() {
   const restored = await load();
   verify(restored.documentElement.dataset.theme === 'dark' &&
     restored.querySelector('#theme').getAttribute('aria-pressed') === 'true', 'Theme after reload');
+
+  // Simulate a blocked theme script and ensure native navigation still works.
+  frame.setAttribute('sandbox', 'allow-same-origin');
+  const staticDoc = await load();
+  const switcher = staticDoc.getElementById('theme');
+  verify(switcher.hidden && staticDoc.defaultView.getComputedStyle(switcher).visibility === 'hidden',
+    'Inert theme control should stay hidden without JavaScript');
+  const disclosure = staticDoc.querySelector('header details');
+  disclosure.querySelector('summary').click();
+  verify(disclosure.open && disclosure.querySelector('nav a').offsetWidth > 0, 'Static mobile menu');
+  verify(staticDoc.querySelectorAll('.article-card a').length === 13, 'Static article links');
 }
 
 test('built front page in Chrome', { skip: !process.env.CI && !process.env.CHROME_BIN }, async t => {

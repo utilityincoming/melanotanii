@@ -14,11 +14,13 @@ const rows = values['dry-run']
   : await scan(targets);
 const counts = {};
 for (const { state } of rows) counts[state] = (counts[state] ?? 0) + 1;
-console.log(JSON.stringify({ started, total: rows.length, counts, rows }, null, 2));
+const retried = rows.filter(row => row.retry).length;
+console.log(JSON.stringify({ started, total: rows.length, counts, retried, rows }, null, 2));
 if (!values['dry-run'] && process.env.GITHUB_STEP_SUMMARY) {
   appendFileSync(process.env.GITHUB_STEP_SUMMARY, [
     '## Citation availability', '',
     ...Object.entries(counts).map(([state, count]) => '- ' + state + ' — ' + count),
+    '', 'Citations retried: ' + retried,
     '', 'Inspect the JSON artifact for source files and redirect chains. Confirm missing links manually.', '',
   ].join('\n'));
 }

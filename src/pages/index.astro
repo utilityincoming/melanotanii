@@ -144,6 +144,14 @@ function articlesForStrand(key: Strand) {
       font-family: 'Archivo fallback';
       src: local('Arial'), local('Liberation Sans');
       size-adjust: 98%;
+      size-adjust: 100.25%;
+    }
+    /* Arial's spaces run wider than Archivo's. Only adjust the local substitute. */
+    @font-face {
+      font-family: 'Archivo space';
+      src: local('Arial'), local('Liberation Sans');
+      size-adjust: 80%;
+      unicode-range: U+0020;
     }
     /* Match the zero advance separately because the lede is 54ch wide. */
     @font-face {
@@ -182,6 +190,7 @@ function articlesForStrand(key: Strand) {
       margin: auto;
       text-wrap: pretty;
       font-family: 'Archivo', 'Archivo zero', 'Archivo fallback', system-ui, sans-serif;
+      font-family: 'Archivo', 'Archivo zero', 'Archivo space', 'Archivo fallback', system-ui, sans-serif;
     }
     .hero-cta { margin: var(--s3) 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
     .hero .hero-cta { justify-content: center; }

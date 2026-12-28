@@ -21,20 +21,61 @@ async function checkPage() {
   };
   const doc = await load();
   verify(doc.querySelector('.hero').offsetHeight > 0 && doc.defaultView.getComputedStyle(doc.querySelector('.clusters')).display === 'grid', 'Stylesheet missing');
-  const cards = [...doc.querySelectorAll('.article-card h3 a')];
+  const cards = [...doc.querySelectorAll('.article-card .card-title a')];
   verify(cards.length === 13 && new Set(cards.map(a => a.href)).size === 13, 'Expected 13 distinct articles');
-  verify(doc.querySelectorAll('.latest .article-card').length === 4, 'Latest');
+  verify(doc.querySelectorAll('.latest .article-card h3 a').length === 4, 'Latest');
   const strands = [...doc.querySelectorAll('.cluster')];
-  verify(strands.length === 3 && strands.every(s => s.querySelectorAll('.article-card').length === 3), 'Strands');
+  verify(strands.length === 3 && strands.every(s =>
+    s.querySelector('h3.cluster-label') && s.querySelectorAll('.article-card h4 a').length === 3
+  ), 'Strand heading hierarchy');
   verify(!doc.querySelector('.diagram, .strand-index'), 'Archive leaked onto front page');
   verify(doc.querySelector('.skip-link')?.hash === '#main-content' && doc.getElementById('main-content'), 'Skip target');
   verify(doc.querySelectorAll('h1').length === 1, 'Heading');
   verify(doc.querySelector('.art svg[role="img"][aria-labelledby]') && doc.querySelector('.art + figcaption .figure-note a'), 'Evidence caption');
   const button = doc.querySelector('#theme');
   verify(button?.getAttribute('aria-label') && !button.hidden, 'Named theme switch');
+  // A preload hint can succeed even when CSS never uses the downloaded face.
+  for (const [family, weight] of [['Spectral', '600'], ['Archivo', '400 700']]) {
+    verify([...doc.fonts].some(face =>
+      face.family.replace(/['"]/g, '') === family && face.weight === weight && face.status === 'loaded'
+    ), family + ' unavailable on first render');
+  }
+  const fonts = doc.querySelectorAll('link[rel="preload"][as="font"]');
+  verify(fonts.length === 2 && [...fonts].every(link => link.hasAttribute('crossorigin') &&
+    link.compareDocumentPosition(doc.querySelector('script[src="/theme.js"]')) & Node.DOCUMENT_POSITION_FOLLOWING
+  ), 'Discover both critical fonts before the theme script');
+  const study = doc.querySelector('.record-intro img');
+  verify(study.loading === 'lazy' && study.width > 0 && study.getAttribute('width') / study.getAttribute('height') === 1.5,
+    'Record image needs lazy loading and intrinsic dimensions');
+
+  // Compare the same text with and without the primary faces. Geometry is
+  // deterministic even when headless Chrome serves both fonts from cache.
+  const heroText = [...doc.querySelectorAll('.hero, .hero h1, .hero .lede')];
+  const fallbacks = heroText.map(el =>
+    doc.defaultView.getComputedStyle(el).fontFamily.split(',').slice(1).join(',')
+  );
+  for (const width of [320, 375, 390, 430, 768, 1024, 1440, 1920]) {
+    frame.width = width;
+    const primary = doc.querySelector('header .primary');
+    const navLeft = primary.lastElementChild.getBoundingClientRect().left;
+    button.hidden = true;
+    verify(primary.lastElementChild.getBoundingClientRect().left === navLeft && button.offsetWidth === 44,
+      'Theme control moves navigation at ' + width);
+    button.hidden = false;
+
+    const heroHeight = heroText[0].offsetHeight;
+    const titleHeight = heroText[1].offsetHeight;
+    heroText.forEach((el, i) => { el.style.fontFamily = fallbacks[i]; });
+    void heroText[0].offsetHeight;
+    await doc.fonts.ready;
+    verify(Math.abs(heroText[1].offsetHeight - titleHeight) <= 1, 'Headline rewraps at ' + width);
+    verify(Math.abs(heroText[0].offsetHeight - heroHeight) <= 32, 'Hero shifts over one lede line at ' + width);
+    heroText.forEach(el => el.style.removeProperty('font-family'));
+  }
+
   for (const theme of ['dark', 'light']) {
     if (button.getAttribute('aria-pressed') !== String(theme === 'dark')) button.click();
-    for (const width of [320, 375, 768, 896, 897, 1024, 1440, 1920]) {
+    for (const width of [320, 375, 390, 430, 768, 896, 897, 1024, 1440, 1920]) {
       frame.width = width;
       const root = doc.documentElement;
       verify(root.clientWidth === width && root.scrollWidth === width, theme + ' overflow at ' + width);
@@ -45,14 +86,39 @@ async function checkPage() {
         verify(root.scrollWidth === width && menu.querySelector('nav').offsetWidth > width * .8, 'Open menu at ' + width);
         menu.open = false;
       }
+      verify(cards.every(link => link.offsetHeight >= 24), 'Headline target at ' + width);
       const first = strands[0].getBoundingClientRect();
       verify((first.top === strands[2].getBoundingClientRect().top) === (width > 896), 'Strand grid at ' + width);
     }
   }
+  frame.width = 320;
+  frame.height = 20000;
+  doc.documentElement.style.fontSize = '200%';
+  const menu = doc.querySelector('header details');
+  const brand = doc.querySelector('header .brand-name');
+  for (const open of [false, true]) {
+    menu.open = open;
+    verify(doc.documentElement.scrollWidth === 320, 'Overflow with enlarged text, menu open = ' + open);
+    verify(brand.getBoundingClientRect().left + brand.scrollWidth <= button.getBoundingClientRect().left,
+      'Brand overlaps the theme switch');
+    verify(menu.querySelector('summary').offsetWidth >= 44, 'Menu target');
+  }
+  menu.open = false;
   button.click();
   const restored = await load();
   verify(restored.documentElement.dataset.theme === 'dark' &&
     restored.querySelector('#theme').getAttribute('aria-pressed') === 'true', 'Theme after reload');
+
+  // Simulate a blocked theme script and ensure native navigation still works.
+  frame.setAttribute('sandbox', 'allow-same-origin');
+  const staticDoc = await load();
+  const switcher = staticDoc.getElementById('theme');
+  verify(switcher.hidden && staticDoc.defaultView.getComputedStyle(switcher).visibility === 'hidden',
+    'Inert theme control should stay hidden without JavaScript');
+  const disclosure = staticDoc.querySelector('header details');
+  disclosure.querySelector('summary').click();
+  verify(disclosure.open && disclosure.querySelector('nav a').offsetWidth > 0, 'Static mobile menu');
+  verify(staticDoc.querySelectorAll('.article-card a').length === 13, 'Static article links');
 }
 
 test('built front page in Chrome', { skip: !process.env.CI && !process.env.CHROME_BIN }, async t => {

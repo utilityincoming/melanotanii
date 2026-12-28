@@ -1,6 +1,7 @@
 ---
 import { serializeJsonLd } from '../lib/json-ld';
 import '../styles/editorial.css';
+import bodyFace from '../assets/fonts/Archivo.woff2?url';
 import displayFace from '../assets/fonts/Spectral-SemiBold.woff2?url';
 import PigmentScale from '../components/PigmentScale.astro';
 import { palette, tones, visualProperties } from '../data/visual';
@@ -30,6 +31,8 @@ const siteLd = websiteLd(Astro.site);
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preload" href={displayFace} as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href={bodyFace} as="font" type="font/woff2" crossorigin />
   <script is:inline src="/theme.js"></script>
   <title>{title}</title>
   <meta name="description" content={description} />
@@ -58,7 +61,6 @@ const siteLd = websiteLd(Astro.site);
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image:alt" content={cardAlt} />
   <meta name="twitter:image" content={ogImage} />
-  <link rel="preload" href={displayFace} as="font" type="font/woff2" crossorigin />
   <script type="application/ld+json" set:html={serializeJsonLd(orgLd)} is:inline />
   <script type="application/ld+json" set:html={serializeJsonLd(siteLd)} is:inline />
 </head>

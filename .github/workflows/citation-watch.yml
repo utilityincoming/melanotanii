@@ -14,12 +14,12 @@ jobs:
           node-version: 24
       - run: |
           node --input-type=module <<'NODE'
-          const urls = ["https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0062.tlg034.perseus-eng2%3A1-5/","https://plinys.org/book-15/chapter-5/","https://plinys.org/book-28/chapter-13/","https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0836.phi002.perseus-eng2%3A2.17/","https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0836.phi002.perseus-eng2%3A2/","https://la.wikisource.org/wiki/De_medicina_%28Celsus%29/II","https://www.roadarch.com/signs/fl4.html","https://pmc.ncbi.nlm.nih.gov/articles/PMC2452386/","https://pubmed.ncbi.nlm.nih.gov/20775173/","https://www.metmuseum.org/art/collection/search/248881"];
+          const urls = ["https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0978.phi001.perseus-lat2%3A15.19/","https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0978.phi001.perseus-lat2%3A28.50/","https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0978.phi001.perseus-lat2%3A15/","https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0978.phi001.perseus-lat2%3A28/"];
           for (const [i,url] of urls.entries()){
             try {
               const r=await fetch(url,{signal:AbortSignal.timeout(12000),headers:{'User-Agent':'TanLinesCitationMonitor/1.0 (+https://melanotanii.com/sources/)'}});
               const s=(await r.text()).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
-              console.log('RESULT', i,r.status,r.url.split('?')[0],s.slice(0,70),s.match(/.{0,15}(?:firmer grip|scrapings|sweating also|sun and exercise|sole quoque|coppertone|rollier|strigil).{0,35}/i)?.[0]);
+              console.log('RESULT', i,r.status,r.url.split('?')[0],s.slice(220,410),s.match(/.{0,15}(?:gymnasi|strigment|gloeo|olei|sweating also|sun and exercise|sole quoque|coppertone|rollier|strigil).{0,150}/i)?.[0]);
             } catch(e){console.log('RESULT',i,e.cause?.code || e.name)}
             await new Promise(r=>setTimeout(r,1000));
           }

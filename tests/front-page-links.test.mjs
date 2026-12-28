@@ -10,6 +10,7 @@ test('homepage links resolve in the static build and each strand opens its own i
   const home = parse(readFileSync('dist/index.html', 'utf8'));
   const origin = 'https://melanotanii.com';
   const links = querySelectorAll(home, 'a[href]');
+  assert.ok(links.length > 0, 'No homepage links found');
   const targets = new Set(links.map(a => a.attributes.href));
   for (const href of targets) {
     const target = new URL(href, origin);
@@ -24,8 +25,13 @@ test('homepage links resolve in the static build and each strand opens its own i
       assert.equal(matches.length, 1, 'Missing or ambiguous anchor: ' + href);
     }
   }
+  const sections = querySelectorAll(home, '.cluster');
+  assert.equal(sections.length, Object.keys(strandPaths).length);
   for (const [strand, path] of Object.entries(strandPaths)) {
-    const links = querySelectorAll(home, '#strand-' + strand + ' .more a');
-    assert.deepEqual(links.map(a => a.attributes.href), [path]);
+    const section = sections.find(node => node.attributes.id === 'strand-' + strand);
+    assert.ok(section, 'Missing strand section: ' + strand);
+    const indexes = querySelectorAll(section, 'a').map(a => a.attributes.href)
+      .filter(href => href?.startsWith('/strands/'));
+    assert.deepEqual(indexes, [path], 'Wrong index for ' + strand);
   }
 });

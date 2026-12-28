@@ -1,5 +1,6 @@
 import overridesFile from '../data/source-overrides.json';
-import { citationsFromMarkdown, mergeCitations } from './citations';
+import { canonicalSourceUrl, citationsFromMarkdown, mergeCitations, pmidFrom } from './citations';
+export { canonicalSourceUrl } from './citations';
 import { clusterStrand, type Strand } from '../data/clusters';
 
 export type SourceType = 'paper' | 'regulator' | 'company' | 'foi' | 'other';
@@ -82,22 +83,6 @@ function hostOf(url: string): string {
 
 function matches(host: string, list: string[]): boolean {
   return list.some((item) => host === item || host.endsWith(`.${item}`));
-}
-
-export function canonicalSourceUrl(url: string): string {
-  try {
-    const parsed = new URL(url);
-    parsed.hash = '';
-    if (parsed.pathname.length > 1) parsed.pathname = parsed.pathname.replace(/\/+$/, '');
-    return parsed.toString();
-  } catch {
-    return url;
-  }
-}
-
-function pmidFrom(url: string): string | null {
-  const match = url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/) ?? url.match(/[?&]pmid=(\d+)/i);
-  return match?.[1] ?? null;
 }
 
 export function inferSourceType(url: string, title: string): SourceType {

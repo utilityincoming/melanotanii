@@ -14,6 +14,7 @@
     "seo:check": "node scripts/seo-audit.mjs",
     "gsc": "node scripts/gsc-report.mjs",
     "voice:check": "node scripts/voice-lint.mjs",
+    "evidence:check": "node scripts/check-evidence.mjs",
     "records:check": "node scripts/check-scheduled.mjs"
   },
   "dependencies": {

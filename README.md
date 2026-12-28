@@ -63,6 +63,24 @@ draft: false
 ---
 ```
 
+## Citation integrity and review dates
+
+Run `npm run evidence:check` for the same offline check as CI. For a
+repeatable report including undated URLs, use
+`npm run --silent evidence:check -- --today=2026-12-28 --json`.
+
+The check reads published Markdown, source overrides and the oral ledger.
+Invalid source URLs, missing article source labels, impossible source dates,
+inconsistent PubMed IDs and duplicate URLs within a source list, ledger or
+override map fail verification. Reusing a citation in prose or on another
+page is fine. URL matching follows the public catalog.
+
+Review conflicting dates and unused overrides by hand. A year can agree
+with a more precise publication date. The report lists scheduled Records
+from 30 days before `checkFrom` in UTC. Calendar changes and metadata
+advisories never block publication. The report does not fetch documents,
+infer staleness from publication age or update review dates.
+
 ## Scheduled Record entries
 
 A `status: scheduled` entry needs a `checkFrom` date: the first day the event

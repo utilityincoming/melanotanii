@@ -8,13 +8,13 @@ function validDate(value) {
   return Number.isFinite(time) && new Date(time).toISOString().startsWith(full);
 }
 
-export function auditEvidence({ entries, overrides, ledger, today }) {
+export function auditEvidence({ entries, overrides, ledger, today, targets }) {
   today = day(today, '--today');
   const errors = [], warnings = [], reviews = [];
   const catalog = new Set(), dates = new Map();
   const counts = { articles: 0, records: 0, ledger: ledger.length };
 
-  function reference(raw, path, list) {
+  function reference(raw, path, list, cited = true) {
     if (typeof raw !== 'string' || !URL.canParse(raw) || !/^https?:\/\//i.test(raw)) {
       errors.push(`${path}: expected an HTTP(S) source, got ${raw}`);
       return;
@@ -22,6 +22,10 @@ export function auditEvidence({ entries, overrides, ledger, today }) {
     const url = canonicalSourceUrl(raw);
     if (list?.has(url)) errors.push(`${path}: duplicate reference ${url}`);
     list?.add(url);
+    if (targets && cited) {
+      if (!targets.has(url)) targets.set(url, new Set());
+      targets.get(url).add(path);
+    }
     return url;
   }
 
@@ -84,7 +88,7 @@ export function auditEvidence({ entries, overrides, ledger, today }) {
   const keys = new Set();
   for (const [raw, patch] of Object.entries(overrides)) {
     const path = 'src/data/source-overrides.json';
-    const url = reference(raw, path, keys);
+    const url = reference(raw, path, keys, false);
     if (!url) continue;
     if (!catalog.has(url)) warnings.push(`${path}: unused override ${url}`);
     published(url, patch.date, path);

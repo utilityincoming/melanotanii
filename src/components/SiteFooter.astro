@@ -64,8 +64,6 @@ import { strandPaths } from '../data/strands-pages';
   a { display: inline-block; color: inherit; text-decoration: none; padding-block: .25rem; }
   a:is(:hover, :focus-visible) { color: var(--ink); text-decoration: underline; }
   .strands {
-    --glyph-width: 4.5rem;
-    border-block: 1px solid var(--line);
     padding-block: .75rem;
     row-gap: 0;
   }
@@ -83,7 +81,7 @@ import { strandPaths } from '../data/strands-pages';
   .utilities a { color: var(--ink); font-weight: 500; }
   .utilities span { margin-inline-start: .3rem; }
   small { font-size: var(--metadata-size); }
-  @media (min-width: 44rem) {
+  @media (min-width: 56rem) {
     .directory { grid-template-columns: 1fr 1fr; gap: 5vw; }
     .strands { grid-template-columns: repeat(3, auto); justify-content: space-between; }
     .utilities nav { width: auto; margin-inline-end: auto; }

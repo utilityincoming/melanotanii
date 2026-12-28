@@ -1,4 +1,5 @@
 ---
+import StrandDiagram from '../../components/StrandDiagram.astro';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { clusterColorVar, clustersByStrand, strands, strandOrder } from '../../data/clusters';
@@ -22,6 +23,7 @@ function articlesForStrand(strand: (typeof strandOrder)[number]) {
     <h1 class="page-title">All articles</h1>
     <p class="page-sub">{all.length} pieces, three strands. The short answers are first. The essays are filed under the strand they belong to.</p>
   </header>
+  <StrandDiagram />
 
   {answers.length > 0 && (
     <section class="answers" id="answers">

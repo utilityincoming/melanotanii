@@ -1,22 +1,25 @@
 ---
 import { pigments, darkPigments } from '../data/visual';
 ---
-<ol class="pigment-scale" aria-label="Pigment swatches, light to dark" role="list">
+<figure>
+<ol class="pigment-scale" aria-hidden="true">
   {pigments.map((_, i) => (
     <li style={`--swatch: var(--pigment-${i + 1}); --night-swatch: ${darkPigments[i]}`}>
       {String(i + 1).padStart(2, '0')}
     </li>
   ))}
 </ol>
+<figcaption>Pigment stops, light to dark</figcaption>
+</figure>
 
 <style>
+  figure { margin: var(--space-section) 0 0; text-align: center; color: var(--ink-soft); font-size: var(--metadata-size); }
   .pigment-scale {
     display: grid;
     grid-auto-flow: column;
     grid-auto-columns: minmax(3ch, 1fr);
-    overflow-x: auto;
     list-style: none;
-    margin: var(--space-section) 0 0;
+    margin: 0 0 var(--s1);
     padding: 0;
     color: var(--ink-soft);
     font: 500 var(--metadata-size)/1.5 var(--font-body);
@@ -33,7 +36,8 @@ import { pigments, darkPigments } from '../data/visual';
     height: .625rem;
     background: currentColor;
   }
+  :global(:root[data-theme="dark"]) li { border-top-color: var(--night-swatch); }
   @media (prefers-color-scheme: dark) {
-    li { border-top-color: var(--night-swatch); }
+    :global(:root:not([data-theme])) li { border-top-color: var(--night-swatch); }
   }
 </style>

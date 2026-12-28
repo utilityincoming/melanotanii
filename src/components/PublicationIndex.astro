@@ -1,0 +1,57 @@
+---
+import StrandGlyph from './StrandGlyph.astro';
+import { strandOrder, strands } from '../data/clusters';
+import { strandPaths } from '../data/strands-pages';
+import { primary, sections, desk } from '../data/navigation';
+
+const path = Astro.url.pathname;
+const current = (href: string) =>
+  path === href ? 'page' : path.startsWith(href) ? 'location' : undefined;
+---
+<nav class="index" aria-label="Publication index">
+  {sections.map(({ title, links }, i) => (
+    <section>
+      <h2><span aria-hidden="true">0{i + 1}</span>{title}</h2>
+      {links.filter(link => !primary.some(item => item.href === link.href)).map(({ href, label }) => (
+        <a href={href} aria-current={current(href)}>{label}</a>
+      ))}
+    </section>
+  ))}
+  <section class="strands">
+    <h2><span aria-hidden="true">03</span>Strands</h2>
+    {strandOrder.map((key) => (
+      <a href={strandPaths[key]} aria-current={current(strandPaths[key])} style={`--accent: ${strands[key].colorVar}`}>
+        <StrandGlyph strand={key} />{strands[key].label}
+      </a>
+    ))}
+  </section>
+  <section class="desk">
+    <h2><span aria-hidden="true">04</span>The desk</h2>
+    {desk.map(({ href, label }) => (
+      <a href={href} aria-current={current(href)}>{label}</a>
+    ))}
+    <a href="/faqs/" aria-current={current('/faqs/')}>FAQs</a>
+  </section>
+</nav>
+
+<style>
+  nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); padding-block: var(--s2); }
+  h2 { font-size: 1.125rem; margin: 0 0 var(--s1); }
+  h2 span { font: 500 .8125rem var(--font-body); margin-right: .5em; color: var(--ink-soft); }
+  a { display: flex; align-items: center; gap: .4rem; min-height: 44px; text-decoration: none; overflow-wrap: anywhere; }
+  a:is(:hover, [aria-current]) { text-decoration: underline; }
+  .strands, .desk { grid-column: 1 / -1; }
+  .desk { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+  .desk h2 { width: 100%; }
+  @media (width > 56rem) {
+    nav { grid-template-columns: auto auto; justify-content: space-between; gap: .25rem 1rem; padding: 0 0 var(--s2); font-size: .8125rem; }
+    section, .strands, .desk { grid-column: auto; display: flex; flex-wrap: wrap; gap: 0 clamp(.625rem, 1.25vw, 1.25rem); }
+    section:nth-child(even) { justify-content: flex-end; }
+    h2 { display: none; }
+    a { color: var(--ink-soft); min-height: 28px; }
+  }
+  @media (min-width: 72rem) {
+    nav { font-size: .875rem; }
+    section, .desk, .strands { column-gap: var(--s3); }
+  }
+</style>

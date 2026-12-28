@@ -3,7 +3,7 @@
 // The whole site turns on one thesis — "one origin, three strands" (see the
 // timeline). The three strands each have a color, defined in editorial.css:
 //   mission  -> --strand-mission (indigo)  the original photoprotection goal
-//   market   -> --caution        (rust)       the gray market that filled the void
+//   market   -> --strand-market        (rust)       the gray market that filled the void
 //   approval -> --approved        (green)      the approved drugs spun off from it
 // This module is the single source of truth that lets the homepage, the article
 // template, and the article index share the same labels, order, and colors.
@@ -95,7 +95,7 @@ export const strands: Record<Strand, StrandMeta> = {
   market: {
     label: 'The gray market',
     caption: 'The demand, then the vials that showed up when no drug did.',
-    colorVar: 'var(--caution)',
+    colorVar: 'var(--strand-market)',
   },
   approval: {
     label: 'The spinoffs',

@@ -271,6 +271,7 @@ const { redirects } = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
 const articles = publishedArticles.map(a => a.url);
 const discovery = auditDiscovery({ site, pages, articles, redirects });
 errors.push(...discovery.errors);
+for (const alias of discovery.aliases) console.warn('Discovery notice:', alias);
 function crawlFile(name) {
   const file = path.join(distDir, name);
   return fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';

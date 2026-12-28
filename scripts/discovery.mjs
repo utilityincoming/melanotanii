@@ -1,6 +1,7 @@
 // Only rendered anchors count. A sitemap entry or a redirect is not an inbound link.
 export function auditDiscovery({ site, pages, articles, redirects = [] }) {
   const errors = new Set();
+  const aliases = new Set();
   const graph = new Map();
   if (!pages.has('/')) errors.add('Missing homepage');
   const host = new URL(site).hostname;
@@ -9,6 +10,7 @@ export function auditDiscovery({ site, pages, articles, redirects = [] }) {
   for (const [path, page] of pages) {
     const edges = new Set();
     graph.set(path, edges);
+    const slashless = new Set();
     const blocked = page.robots.find(value => policy.test(value));
     if (blocked && !page.scheduled) errors.add(`${path}: restrictive robots meta "${blocked}"`);
     for (const { href, rel } of page.links) {
@@ -21,12 +23,23 @@ export function auditDiscovery({ site, pages, articles, redirects = [] }) {
       const target = url.pathname;
       // Query strings and fragments do not create separate discovery paths.
       if (!pages.has(target) && /\.[a-z0-9]+$/i.test(target) && !/\.html?$/i.test(target)) continue;
+      if (url.origin === site && !pages.has(target) && pages.has(target + '/')) {
+        slashless.add(target);
+        continue;
+      }
       if (url.origin !== site || !pages.has(target)) {
         errors.add(`${path}: missing or noncanonical page link ${href}`);
         continue;
       }
       if (blocked || page.scheduled || pages.get(target).scheduled || target === path) continue;
       if (!/\bnofollow\b/i.test(rel ?? '')) edges.add(target);
+    }
+    // Preserve verbatim captions. A redundant slashless reference is diagnostic
+    // only when this same page already links directly to the canonical route.
+    // Never count an alias as a crawl edge.
+    for (const target of slashless) {
+      if (edges.has(target + '/')) aliases.add(`${path}: redundant alias ${target} (canonical: ${target}/)`);
+      else errors.add(`${path}: noncanonical page link ${target}; use ${target}/`);
     }
   }
   for (const { source, destination } of redirects) {
@@ -54,7 +67,7 @@ export function auditDiscovery({ site, pages, articles, redirects = [] }) {
     if (!archive?.has(path)) errors.add(`${path}: no followable link from /articles/`);
     if (depths.get(path) > 2) errors.add(`${path}: ${depths.get(path)} clicks from homepage (limit 2)`);
   }
-  return { depths, errors: [...errors] };
+  return { depths, aliases: [...aliases], errors: [...errors] };
 }
 
 // Enforce this publication's open search policy, not a general robots.txt parser.

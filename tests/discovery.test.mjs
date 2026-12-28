@@ -76,3 +76,18 @@ test('check the publication robots policy and the canonical sitemap chain', () =
   assert.equal(checkCrawlFiles(site, robots.replace('Allow: /', 'Disallow: /'), index).length, 1);
   assert.equal(checkCrawlFiles(site, robots.replace(site, 'https://other.test'), '').length, 2);
 });
+
+test('a redundant slashless alias is reported but cannot replace its canonical link', () => {
+  const routes = {
+    '/': page('/articles/'),
+    '/articles/': page(article, '/articles/essay'),
+    [article]: page(),
+  };
+  const result = audit(routes);
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.aliases.length, 1);
+  routes['/articles/'] = page('/articles/essay', { href: article, rel: 'nofollow' });
+  const broken = audit(routes);
+  assert.equal(broken.depths.has(article), false);
+  assert.ok(broken.errors.some(e => e.includes('noncanonical page link')));
+});

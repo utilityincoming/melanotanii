@@ -48,10 +48,27 @@ const current = (href: string) =>
     section, .strands, .desk { grid-column: auto; display: flex; flex-wrap: wrap; gap: 0 clamp(.625rem, 1.25vw, 1.25rem); }
     section:nth-child(even) { justify-content: flex-end; }
     h2 { display: none; }
+    a:is(:hover, :focus-visible, [aria-current]) { color: var(--accent, var(--uv)); text-underline-offset: .3em; }
+    .strands a { font-weight: 600; color: var(--accent); }
     a { color: var(--ink-soft); min-height: 28px; }
   }
   @media (min-width: 72rem) {
     nav { font-size: .875rem; }
+    section, .desk, .strands { align-items: center; column-gap: var(--s2); }
+    h2, .desk h2 {
+      display: block;
+      width: auto;
+      margin: 0;
+      font: 600 .75rem/1.4 var(--font-body);
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    h2 span { display: none; }
+    section:nth-child(odd) h2 { min-width: 7rem; }
+    section:nth-child(even) { justify-content: flex-start; }
+    section:nth-child(even) h2 { min-width: 6rem; }
+  }
+  @media (min-width: 90rem) {
     section, .desk, .strands { column-gap: var(--s3); }
   }
 </style>

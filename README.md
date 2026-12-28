@@ -122,6 +122,19 @@ requests per scan. The report records the retry host and cause. Responses
 with Retry-After are never retried. A 429 pauses that host for the run.
 Certificate errors and access restrictions receive no retries.
 
+Each artifact also includes two files. `citation-history.json` carries
+the latest 12 scans forward. `citation-changes.json` lists new and repeat
+404/410 findings, unresolved checks, recoveries and URLs removed from the
+inventory. A direct success or a successful trailing-slash change clears a
+missing finding. Other redirects and inconclusive checks keep it pending.
+
+Actions warns once per new missing URL, including first observations on
+a fresh baseline. Only successful scheduled or manual default-branch scans
+supply history. A missing or expired artifact starts a new baseline.
+To compare downloaded reports locally, run
+`node /path/to/scripts/citation-history.mjs /path/to/prior` from the
+directory containing the current `citation-report.json`.
+
 The workflow reports findings without editing content or opening
 issues. Builds and pull requests never run the live scan.
 

@@ -50,6 +50,9 @@ const publishedArticles = [...entries]
 const resolveRelated = recordArticleResolver(publishedArticles);
 const linkedFromArticles = new Set();
 const articleSources = new Map();
+const articlePaths = new Set(publishedArticles.map(a => a.url));
+const bodyInbound = new Set();
+const readingInbound = new Set();
 const cardOwners = new Map();
 let relatedLinkCount = 0;
 
@@ -123,7 +126,21 @@ for (const file of walk(distDir)) {
       .map(link => URL.parse(link.attributes.href, expected));
     const bodyTargets = targets('.article-body a[href]');
     for (const target of bodyTargets) {
-      if (target?.origin === site) linkedFromArticles.add(target.pathname.replace(/\/?$/, '/'));
+      if (target?.origin !== site) continue;
+      const destination = target.pathname.replace(/\/?$/, '/');
+      linkedFromArticles.add(destination);
+      if (destination !== urlPath && articlePaths.has(destination)) bodyInbound.add(destination);
+    }
+    const seen = new Set();
+    for (const target of targets('.related a[href]')) {
+      if (target?.origin === site && target.pathname.startsWith('/strands/')) continue;
+      const destination = target?.pathname;
+      if (target?.origin !== site || !articlePaths.has(destination) || destination === urlPath || seen.has(destination)) {
+        errors.push(`${urlPath}: invalid, self or repeated reading suggestion ${target?.href}`);
+        continue;
+      }
+      seen.add(destination);
+      readingInbound.add(destination);
     }
     // Links in the shared header, footer and reading lists are not sources.
     articleSources.set(entry.id, [...bodyTargets, ...targets('.source-list a[href]')]
@@ -288,6 +305,14 @@ for (const [pathname, entry] of entries) {
   }
 }
 
+// Keep contextual discovery separate from archive and navigation links.
+// A new publication may legitimately lack inbound references on launch.
+for (const path of articles) {
+  if (!bodyInbound.has(path) && !readingInbound.has(path)) {
+    console.warn(`Contextual discovery: ${path} has no incoming body or related-reading link`);
+  }
+}
+console.log(`Article coverage: ${bodyInbound.size}/${articles.length} linked from another article body; ${readingInbound.size}/${articles.length} recommended in Related reading.`);
 errors.push(...articleSourceErrors(articleSources));
 
 if (errors.length > 0) {

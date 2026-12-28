@@ -6,6 +6,7 @@ import { querySelectorAll } from 'ultrahtml/selector';
 import { titleMax, articleTitleMax, descriptionMin, descriptionMax } from '../src/lib/seo-bounds.mjs';
 import { articleSourceErrors, unsourcedArticles } from '../src/lib/article-source-check.mjs';
 import { recordArticleResolver } from '../src/lib/record-articles.ts';
+import { auditDiscovery, checkCrawlFiles } from './discovery.mjs';
 import { collectionPages } from './collection-pages.mjs';
 
 const distDir = path.resolve('dist');
@@ -40,6 +41,7 @@ function attr(tag, name) {
 }
 
 const errors = [];
+const pages = new Map();
 const builtUrls = new Set();
 const entries = collectionPages();
 const publishedArticles = [...entries]
@@ -77,11 +79,11 @@ function checkCard(urlPath, metas) {
   }
 }
 
-function checkRelatedLinks(urlPath, html) {
+function checkRelatedLinks(urlPath, document) {
   const { relatedArticles } = resolveRelated(entries.get(urlPath).related);
   const expected = new Set(relatedArticles.map(article => article.url));
   const seen = new Set();
-  for (const link of querySelectorAll(parse(html), '.related-list a')) {
+  for (const link of querySelectorAll(document, '.related-list a')) {
     const href = link.attributes.href;
     if (!href?.startsWith('/articles/') || entries.get(href)?.draft !== false) {
       errors.push(`${urlPath}: invalid or unpublished related article ${href}`);
@@ -115,8 +117,8 @@ for (const file of walk(distDir)) {
   const html = fs.readFileSync(file, 'utf8');
   const entry = entries.get(urlPath);
   const isArticle = urlPath.startsWith('/articles/') && entry?.draft === false;
+  const document = parse(html);
   if (isArticle) {
-    const document = parse(html);
     const targets = selector => querySelectorAll(document, selector)
       .map(link => URL.parse(link.attributes.href, expected));
     const bodyTargets = targets('.article-body a[href]');
@@ -143,8 +145,14 @@ for (const file of walk(distDir)) {
   const metas = head.match(/<meta\b[^>]*>/gi) ?? [];
   if (entry && !entry.draft) {
     checkCard(urlPath, metas);
-    if (!isArticle) checkRelatedLinks(urlPath, html);
+    if (!isArticle) checkRelatedLinks(urlPath, document);
   }
+  pages.set(urlPath, {
+    scheduled: entry?.scheduled ?? false,
+    links: querySelectorAll(document, 'a[href]').map(a => a.attributes),
+    robots: metas.filter(t => /^(robots|googlebot|bingbot)$/i.test(attr(t, 'name')))
+      .map(t => attr(t, 'content')),
+  });
   const descTag = metas.find((t) => attr(t, 'name').toLowerCase() === 'description');
   const desc = descTag ? attr(descTag, 'content').trim() : '';
   if (desc.length < descriptionMin || desc.length > descriptionMax) {
@@ -259,6 +267,17 @@ function checkRecordIndex() {
   }
 }
 
+const { redirects } = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
+const articles = publishedArticles.map(a => a.url);
+const discovery = auditDiscovery({ site, pages, articles, redirects });
+errors.push(...discovery.errors);
+for (const alias of discovery.aliases) console.warn('Discovery notice:', alias);
+function crawlFile(name) {
+  const file = path.join(distDir, name);
+  return fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+}
+errors.push(...checkCrawlFiles(site, crawlFile('robots.txt'), crawlFile('sitemap-index.xml')));
+
 checkRecordIndex();
 let recordCount = 0;
 for (const [pathname, entry] of entries) {
@@ -278,6 +297,8 @@ if (errors.length > 0) {
 }
 
 console.log(`SEO audit passed: ${builtUrls.size} pages verified (titles, descriptions, canonicals, og:url, h1, JSON-LD, sitemap-0.xml).`);
+const direct = articles.filter(path => discovery.depths.get(path) === 1).length;
+console.log(`Discovery: ${discovery.depths.size} pages reachable. Articles: ${direct} one click, ${articles.length - direct} two clicks, 0 unreachable.`);
 console.log(`Verified ${cardOwners.size} share cards and ${relatedLinkCount} related article links.`);
 console.log(`All ${recordCount} published Record entries have a link from a published article body.`);
 console.log(`${articleSources.size - unsourcedArticles.length} of ${articleSources.size} published articles link to an external source; ${unsourcedArticles.length} older articles are still on the allowlist.`);

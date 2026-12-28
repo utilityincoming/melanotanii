@@ -47,7 +47,7 @@ test('card strand skips unpublished refs and yields to a declared strand', () =>
 test('record references, nested cards and article metadata', (t) => {
   const cwd = mkdtempSync(join(tmpdir(), 'record-pages-'));
   t.after(() => rmSync(cwd, { recursive: true, force: true }));
-  for (const item of ['src', 'public', 'scripts', 'astro.config.mjs', 'package.json']) {
+  for (const item of ['src', 'public', 'scripts', 'astro.config.mjs', 'package.json', 'vercel.json']) {
     cpSync(item, join(cwd, item), { recursive: true });
   }
   // Astro expects imported .astro components to resolve inside the project.
@@ -141,6 +141,10 @@ related: ${JSON.stringify(refs)}
   run('seo:check');
 
   // Corrupt only the disposable output to prove the audit detects regressions.
+  const archive = read('articles/index.html');
+  const fixtureHref = 'href="/articles/fixture/canonical/"';
+  assert.ok(archive.includes(fixtureHref));
+  writeFileSync(join(cwd, 'dist/articles/index.html'), archive.replaceAll(fixtureHref, 'href="#top"'));
   writeFileSync(join(cwd, 'dist/articles/fixture/canonical/index.html'),
     html.replace(/<title>.*?<\/title>/, `<title>${'C'.repeat(71)}</title>`)
       .replace('href="https://example.org/source"', 'href="/sources/"'));
@@ -157,6 +161,7 @@ related: ${JSON.stringify(refs)}
   writeFileSync(join(cwd, 'dist/llms.txt'),
     llms.replace(inline[0][0], inline[1][0]).replace('[All record entries]', '[Wrong label]'));
   const failures = run('seo:check', 1);
+  assert.ok(failures.includes('/articles/fixture/canonical/: no followable link from /articles/'), failures);
   assert.match(failures, /src\/content\/articles\/fixture\/original\.md: <title> 71 chars \(>62\)/);
   assert.doesNotMatch(failures, /fixture\/canonical\/: .*<title>/);
   assert.match(failures, /fixture\/canonical\/: no external source/);

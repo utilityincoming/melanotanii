@@ -110,10 +110,19 @@ npm run --silent citations:watch                # live scan, JSON to stdout
 
 Only published citations and the oral ledger are queried. The monitor sends
 one HTTPS GET at a time to public IPv4 destinations on the default port,
-stops at response headers, allows ten seconds per hop and follows up to
-five redirects. A 429 pauses that host for the rest of the run. Access
-restrictions, timeouts and skipped targets remain separate from missing
-pages. The workflow reports findings without editing content or opening
+allows ten seconds per request and follows up to five redirects. A chain
+that changes only trailing slashes and ends successfully is `normalized`.
+Changes to the host, path or query remain `redirected`. The monitor checks
+up to 8 KiB of successful HTML for known browser challenges and labels
+these and federal access checks `restricted`. No bodies are retained.
+
+Timeouts, connection resets, temporary DNS failures and HTTP 408, 500,
+502, 503 or 504 get one retry after two seconds, limited to 12 extra
+requests per scan. The report records the retry host and cause. Responses
+with Retry-After are never retried. A 429 pauses that host for the run.
+Certificate errors and access restrictions receive no retries.
+
+The workflow reports findings without editing content or opening
 issues. Builds and pull requests never run the live scan.
 
 ## Scheduled Record entries

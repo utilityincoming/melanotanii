@@ -1,5 +1,6 @@
 // Lists scheduled Record entries that are due a manual check. The calendar
 // alone never fails this command: it reports, and an editor decides.
+import { day, reviewState } from './review-dates.mjs';
 import { globSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -12,16 +13,6 @@ const { values } = parseArgs({
     markdown: { type: 'boolean', default: false },
   },
 });
-
-// YAML gives a Date or a string. ISO days compare correctly as strings.
-function day(value, label) {
-  const date = new Date(value);
-  const iso = Number.isNaN(date.valueOf()) ? undefined : date.toISOString().slice(0, 10);
-  if (!iso || (typeof value === 'string' && value !== iso)) {
-    throw new Error(`${label}: expected a YYYY-MM-DD date, got ${value}`);
-  }
-  return iso;
-}
 
 const today = values.today === undefined
   ? new Date().toISOString().slice(0, 10)
@@ -37,9 +28,9 @@ for (const file of globSync('**/*.md', { cwd }).sort()) {
   scheduled++;
   const checkFrom = day(data.checkFrom, `${path}: checkFrom`);
   const eventDate = day(data.eventDate, `${path}: eventDate`);
-  const overdue = today > eventDate;
-  if (overdue || today >= checkFrom) {
-    due.push({ path, title: data.title, sourceUrl: data.sourceUrl, checkFrom, eventDate, state: overdue ? 'OVERDUE' : 'DUE' });
+  const state = reviewState(today, checkFrom, eventDate);
+  if (state === 'DUE' || state === 'OVERDUE') {
+    due.push({ path, title: data.title, sourceUrl: data.sourceUrl, checkFrom, eventDate, state });
   }
 }
 due.sort((a, b) => a.eventDate.localeCompare(b.eventDate) || a.path.localeCompare(b.path));

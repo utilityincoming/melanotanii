@@ -54,3 +54,19 @@ export function mergeCitations(...groups: Array<Citation[] | undefined>): Citati
   }
   return out;
 }
+
+export function canonicalSourceUrl(url: string): string {
+  try {
+    const parsed = new URL(url);
+    parsed.hash = '';
+    if (parsed.pathname.length > 1) parsed.pathname = parsed.pathname.replace(/\/+$/, '');
+    return parsed.toString();
+  } catch {
+    return url;
+  }
+}
+
+export function pmidFrom(url: string): string | null {
+  const match = url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/) ?? url.match(/[?&]pmid=(\d+)/i);
+  return match?.[1] ?? null;
+}

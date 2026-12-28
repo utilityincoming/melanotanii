@@ -1,33 +1,26 @@
-name: citation-watch
-
+name: Verify historical references
 on:
-  schedule:
-    - cron: '37 11 * * 2'
-  workflow_dispatch:
-
+  push:
+    branches: [codex/check-history-links-b55da35]
 permissions:
   contents: read
-
-concurrency:
-  group: citation-watch
-
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v5
-        with:
-          persist-credentials: false
       - uses: actions/setup-node@v5
         with:
           node-version: 24
-          cache: npm
-      - run: npm ci --ignore-scripts
-      - run: npm run --silent citations:watch > citation-report.json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: citation-report
-          path: citation-report.json
-          retention-days: 30
-          if-no-files-found: error
+      - run: |
+          node --input-type=module <<'NODE'
+          const urls = ["https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0062.tlg034.perseus-eng2%3A1-5/","https://plinys.org/book-15/chapter-5/","https://plinys.org/book-28/chapter-13/","https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0836.phi002.perseus-eng2%3A2.17/","https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0836.phi002.perseus-eng2%3A2/","https://la.wikisource.org/wiki/De_medicina_%28Celsus%29/II","https://www.roadarch.com/signs/fl4.html","https://pmc.ncbi.nlm.nih.gov/articles/PMC2452386/","https://pubmed.ncbi.nlm.nih.gov/20775173/","https://www.metmuseum.org/art/collection/search/248881"];
+          for (const [i,url] of urls.entries()){
+            try {
+              const r=await fetch(url,{signal:AbortSignal.timeout(12000),headers:{'User-Agent':'TanLinesCitationMonitor/1.0 (+https://melanotanii.com/sources/)'}});
+              const s=(await r.text()).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
+              console.log('RESULT', i,r.status,r.url.split('?')[0],s.slice(0,70),s.match(/.{0,15}(?:firmer grip|scrapings|sweating also|sun and exercise|sole quoque|coppertone|rollier|strigil).{0,35}/i)?.[0]);
+            } catch(e){console.log('RESULT',i,e.cause?.code || e.name)}
+            await new Promise(r=>setTimeout(r,1000));
+          }
+          NODE

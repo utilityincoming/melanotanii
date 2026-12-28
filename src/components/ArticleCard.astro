@@ -31,12 +31,11 @@ const dateLabel = date
     margin-block: .75rem;
     overflow-wrap: anywhere;
   }
-  .article-card:is(:hover,:focus-within) { background: var(--surface-raised); }
+  .article-card:not(.compact):is(:hover,:focus-within) { background: var(--surface-raised); }
   .metadata { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem; }
   .metadata > :nth-child(2)::before { content: '·'; margin-right: .5rem; }
   .compact { border: 0; padding: 0; margin: 0; }
   .compact .metadata { row-gap: 0; }
-  .compact:focus-within, .compact:hover { background: transparent; }
   .card-kicker {
     margin: 0;
     font-size: 0.75rem;
@@ -48,7 +47,15 @@ const dateLabel = date
   h3 { font-size: 1.0625rem; margin: 0.25rem 0 0.3rem; line-height: 1.3; letter-spacing: -0.006em; }
   h3 a { text-decoration: none; color: var(--ink); }
   h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .card-desc { margin: 0; color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.5;
-    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .card-desc {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
   time { font-variant-numeric: tabular-nums; color: var(--ink-soft); font-size: var(--metadata-size); }
 </style>

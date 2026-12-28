@@ -86,7 +86,7 @@ function articlesForStrand(key: Strand) {
     </div>
     <EditorialFigure label="Record illustration" description="Each amber vial contains a single pale implant.">
       <Picture src={recordStudy} formats={['avif', 'webp']} fallbackFormat="webp"
-        widths={[360, 540, 720, 1080]} sizes="(min-width: 90rem) 34rem, (width > 56rem) 43vw, 92vw"
+        widths={[360, 540, 720, 1080]} sizes="(min-width: 90rem) 34rem, (min-width: 56rem) 43vw, 92vw"
         width={1080} height={720} loading="lazy" decoding="async"
         alt="A stoppered amber vial tilts on its side. A thin, pale rod rests against the base." />
       <span slot="note">Drawn from the <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">FDA’s 2019 Scenesse label</a>, section 16.</span>
@@ -167,6 +167,7 @@ function articlesForStrand(key: Strand) {
       text-align: center;
       padding: var(--s3) var(--gutter) 0;
     }
+    .pond :global(.figure-label) { justify-self: center; }
     .ruler { display: block; font-variant-numeric: tabular-nums; margin-bottom: var(--s1); }
     .latest, .threads, .record-intro { margin-top: var(--space-section); }
     .section-head h2, .latest h2, .closer h2 { font-size: clamp(1.875rem, 3.2vw, 2.5rem); margin: 0; }

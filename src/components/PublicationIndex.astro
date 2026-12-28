@@ -2,7 +2,7 @@
 import StrandGlyph from './StrandGlyph.astro';
 import { strandOrder, strands } from '../data/clusters';
 import { strandPaths } from '../data/strands-pages';
-import { sections, desk } from '../data/navigation';
+import { primary, sections, desk } from '../data/navigation';
 
 const path = Astro.url.pathname;
 const current = (href: string) =>
@@ -12,7 +12,7 @@ const current = (href: string) =>
   {sections.map(({ title, links }, i) => (
     <section>
       <h2><span aria-hidden="true">0{i + 1}</span>{title}</h2>
-      {links.map(({ href, label }) => (
+      {links.filter(link => !primary.some(item => item.href === link.href)).map(({ href, label }) => (
         <a href={href} aria-current={current(href)}>{label}</a>
       ))}
     </section>

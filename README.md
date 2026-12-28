@@ -94,6 +94,28 @@ report keeps every gap in `undated`, with explanations in `dateNotes` and
 unexplained URLs in `needsDateReview`. Remove the note when adding a date.
 The oral ledger maintains its own dates independently of the public catalog.
 
+## Citation availability
+
+The [citation-watch workflow](.github/workflows/citation-watch.yml) runs
+Tuesdays at 11:37 UTC or manually from Actions. Download `citation-report`
+from a run within 30 days. The JSON lists each canonical URL, referring
+files and HTTP hops. Check the final destination of redirects and confirm
+404/410 responses by hand before editing a citation. A successful response
+can still be a login, bot challenge or unrelated page.
+
+```bash
+npm run --silent citations:watch -- --dry-run   # inventory only, no requests
+npm run --silent citations:watch                # live scan, JSON to stdout
+```
+
+Only published citations and the oral ledger are queried. The monitor sends
+one HTTPS GET at a time to public IPv4 destinations on the default port,
+stops at response headers, allows ten seconds per hop and follows up to
+five redirects. A 429 pauses that host for the rest of the run. Access
+restrictions, timeouts and skipped targets remain separate from missing
+pages. The workflow reports findings without editing content or opening
+issues. Builds and pull requests never run the live scan.
+
 ## Scheduled Record entries
 
 A `status: scheduled` entry needs a `checkFrom` date: the first day the event

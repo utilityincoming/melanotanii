@@ -55,3 +55,23 @@ test('UTC lookahead includes day 30, stays due through event day and skips draft
   }
   assert.throws(() => scan({ today: '2027-02-29' }), /YYYY-MM-DD/);
 });
+
+test('ledger dates and editorial notes cannot inflate catalog coverage', () => {
+  const ledger = [['[1]', 'Title', url, '2024-03-01', '2024-02-29']];
+  const entries = [article];
+  assert.deepEqual(scan({ entries, ledger }).needsDateReview, [url]);
+  const dateNote = 'Only a review date is available.';
+  const result = scan({ entries, ledger, overrides: { [url + '/']: { dateNote } } });
+  assert.deepEqual(result.undated, [url]);
+  assert.deepEqual(result.dateNotes, { [url]: dateNote });
+  assert.deepEqual(result.needsDateReview, []);
+  assert.deepEqual(result.errors, []);
+  assert.deepEqual(scan({ entries, ledger, overrides: { [url]: { date: '2024' } } }).undated, []);
+});
+
+test('reject empty date notes and notes on dated sources', () => {
+  for (const patch of [{ dateNote: ' ' }, { dateNote: 'Unknown', date: '2024' }]) {
+    assert.match(scan({ entries: [article], overrides: { [url]: patch } }).errors[0], /dateNote/);
+  }
+  assert.match(scan({ overrides: { [url]: { dateNote: 'Unknown' } } }).errors[0], /dateNote/);
+});

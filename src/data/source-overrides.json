@@ -12,23 +12,34 @@
     "date": "2026-08-27",
     "type": "company"
   },
+  "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0062.tlg034.perseus-eng2%3A2": {
+    "date": "1925"
+  },
   "https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/33/2021/04/22172648/1974-may.pdf": {
     "date": "1974"
   },
   "https://clinicaltrials.gov/study/NCT00829192": {
-    "title": "ClinicalTrials.gov NCT00829192: afamelanotide in organ-transplant patients"
+    "title": "ClinicalTrials.gov NCT00829192: afamelanotide in organ-transplant patients",
+    "dateNote": "First posting on 2009-01-26 is marked as estimated in the registry mirror."
   },
   "https://clinicaltrials.gov/study/NCT03574597": {
-    "title": "ClinicalTrials.gov NCT03574597: semaglutide outcomes trial SELECT"
+    "title": "ClinicalTrials.gov NCT03574597: semaglutide outcomes trial SELECT",
+    "date": "2018-07-02"
   },
   "https://clinicaltrials.gov/study/NCT04704713": {
-    "title": "ClinicalTrials.gov NCT04704713: afamelanotide in polymorphic light eruption (CUV032)"
+    "title": "ClinicalTrials.gov NCT04704713: afamelanotide in polymorphic light eruption (CUV032)",
+    "date": "2021-01-12"
   },
   "https://clinicaltrials.gov/study/NCT05159752": {
-    "title": "ClinicalTrials.gov NCT05159752: afamelanotide in xeroderma pigmentosum (CUV156)"
+    "title": "ClinicalTrials.gov NCT05159752: afamelanotide in xeroderma pigmentosum (CUV156)",
+    "date": "2021-12-16"
   },
   "https://clinicaltrials.gov/study/NCT05854784": {
-    "title": "ClinicalTrials.gov NCT05854784: afamelanotide in variegate porphyria (CUV040)"
+    "title": "ClinicalTrials.gov NCT05854784: afamelanotide in variegate porphyria (CUV040)",
+    "date": "2023-05-11"
+  },
+  "https://clinicaltrials.gov/study/NCT06109649": {
+    "date": "2023-10-31"
   },
   "https://clinuvel.com/wp-content/uploads/2024/06/20240618CUV901.pdf": {
     "title": "Clinuvel on its Parkinson’s study, June 2024",
@@ -49,9 +60,18 @@
   "https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma": {
     "date": "2026-09-18"
   },
+  "https://lingualatina.github.io/texts/browsable/pliny/2.17": {
+    "dateNote": "No edition date confirmed for this transcription of Letter 2.17."
+  },
+  "https://mimoboulevard.org/history-of-the-coppertone-girl-sign": {
+    "dateNote": "Sign installation and restoration dates do not date the article."
+  },
   "https://nation.cymru/news/undercover-investigation-exposes-salons-admitting-to-selling-illegal-tanning-products-in-wales": {
     "title": "Nation.Cymru on the S4C investigation, June 2026",
     "date": "2026-06-09"
+  },
+  "https://pages.pomona.edu/~cmc24747/sources/martial/mart_ep_2.htm": {
+    "date": "1897"
   },
   "https://patents.google.com/patent/US1680818A/en": {
     "date": "1928"
@@ -72,14 +92,20 @@
     "title": "US Patent 6,051,555: sexual response in females",
     "date": "2000-04-18"
   },
+  "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Celsus/2%2A.html": {
+    "date": "1935"
+  },
+  "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/15%2A.html": {
+    "dateNote": "The Mayhoff edition spans multiple volumes. Book XV printing unconfirmed."
+  },
+  "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/28%2A.html": {
+    "dateNote": "The Mayhoff edition spans multiple volumes. Book XXVIII printing unconfirmed."
+  },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582493": {
     "date": "2024"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12942211": {
     "date": "2026-02-03"
-  },
-  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3775277": {
-    "date": "2013-08-15"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6388891": {
     "date": "2019"
@@ -180,6 +206,9 @@
   },
   "https://pubmed.ncbi.nlm.nih.gov/19575725": {
     "date": "2009"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/19846688": {
+    "date": "2009-12"
   },
   "https://pubmed.ncbi.nlm.nih.gov/20519635": {
     "title": "Kadekaro et al., 2010: MC1R and UV damage response",
@@ -435,6 +464,9 @@
     "date": "2026-04-09",
     "type": "regulator"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b6/The_comedies_of_Plautus_-_literally_translated_into_English_prose%2C_with_notes_%28IA_cu31924097287027%29.pdf": {
+    "date": "1894"
+  },
   "https://us.tanabe-pharma.com/news-and-media/press-releases/2026/tanabe-pharma-america-announces-positive-topline-results-for-dersimelagon-in-erythropoietic-protoporphyria-epp-and-x-linked-protoporphyria-xlp": {
     "date": "2026-01-20"
   },
@@ -515,6 +547,9 @@
   "https://www.clinuvel.com/wp-content/uploads/2026/11/20261106-agm2026-managing-director-address.pdf": {
     "date": "2026-11-06"
   },
+  "https://www.clinuvel.com/wp-content/uploads/2026/12/20261216-cuv105-topline-results-presentation.pdf": {
+    "date": "2026-12-16"
+  },
   "https://www.dermatologytimes.com/view/dersimelagon-nda-accepted-fda-priority-review-epp-xlp": {
     "date": "2026"
   },
@@ -522,18 +557,25 @@
     "title": "Drug Topics on the FDA warning letter to Melanocorp, September 2007",
     "date": "2007-09-07"
   },
+  "https://www.ecfr.gov/current/title-21/section-201.327": {
+    "dateNote": "Rolling eCFR text. The currency date applies to the title as a whole."
+  },
   "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q-6-test-procedures-and-acceptance-criteria-new-drug-substances-and-new-drug-products-chemical-substances-step-5_en.pdf": {
     "date": "2000-05"
   },
   "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse": {
     "date": "2015"
   },
+  "https://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/meeting-pharmacy-compounding-advisory-committee": {
+    "dateNote": "Meeting window only. No publication date confirmed for this FDA listing."
+  },
   "https://www.fda.gov/cosmetics/cosmetic-products/sunless-tanners-bronzers": {
     "date": "2024-10-15"
   },
   "https://www.fda.gov/cosmetics/cosmetic-products/tanning-pills": {
     "title": "FDA page on tanning pills",
-    "type": "regulator"
+    "type": "regulator",
+    "date": "2000-10-18"
   },
   "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks": {
     "date": "2026-04-22"
@@ -545,6 +587,9 @@
   },
   "https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation": {
     "date": "2020-08-19"
+  },
+  "https://www.federalregister.gov/documents/2026/04/16/2026-07361/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request": {
+    "date": "2026-04-16"
   },
   "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances": {
     "date": "2026-10-30"
@@ -576,8 +621,14 @@
   "https://www.legitscript.com/about/press/problematic-peptides-legitscript-data-findings": {
     "date": "2025-12-09"
   },
+  "https://www.metmuseum.org/art/collection/search/248881": {
+    "dateNote": "The Met dates the object. No publication date confirmed for the catalog entry."
+  },
   "https://www.ncbi.nlm.nih.gov/books/NBK247166": {
     "date": "2014"
+  },
+  "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know": {
+    "dateNote": "May 2024 is an update date."
   },
   "https://www.news-medical.net/news/20190623/FDA-approves-new-drug-to-treat-hypoactive-sexual-desire-disorder-in-premenopausal-women.aspx": {
     "title": "FDA announcement of Vyleesi, reprinted by News-Medical, June 2019",
@@ -590,7 +641,8 @@
     "date": "2023-12-05"
   },
   "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/symptoms-causes": {
-    "title": "NIDDK on the symptoms of Addison’s disease"
+    "title": "NIDDK on the symptoms of Addison’s disease",
+    "dateNote": "September 2018 is a review date."
   },
   "https://www.nobelprize.org/prizes/medicine/1903/summary": {
     "date": "1903"
@@ -618,6 +670,9 @@
   },
   "https://www.tga.gov.au/foi-disclosure-log/foi-26-3029-adverse-event-reports-associated-peptides": {
     "date": "2026-07-06"
+  },
+  "https://www.tga.gov.au/news/blog/dont-risk-using-tanning-products-containing-melanotan": {
+    "date": "2025-01-24"
   },
   "https://www.tga.gov.au/news/media-releases/individual-issued-27-infringement-notices-allegedly-supplying-melanotan-ii": {
     "date": "2026-05-21"
@@ -654,5 +709,8 @@
   },
   "https://www.usmodernist.org/HG/HG-1970-06.pdf": {
     "date": "1970"
+  },
+  "https://www.venable.com/insights/publications/2026/11/hhs-announces-interim-enforcement-discretion": {
+    "date": "2026-11-06"
   }
 }

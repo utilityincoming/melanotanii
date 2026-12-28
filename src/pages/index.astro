@@ -8,25 +8,12 @@ import { Picture } from 'astro:assets';
 import recordStudy from '../assets/editorial/record-study.webp';
 import frogAndSun from '../assets/editorial/before-the-receptor.svg?raw';
 import { getCollection } from 'astro:content';
-import { clusters, clustersByStrand, clusterStrand, strands, strandOrder } from '../data/clusters';
+import { clusterStrand, strands, strandOrder } from '../data/clusters';
 import { strandPaths } from '../data/strands-pages';
-import type { Strand } from '../data/clusters';
+import { selectFrontPage } from '../lib/front-page';
 
-const all = (await getCollection('articles', ({ data }) => !data.draft))
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-
-const latest = all.slice(0, 4);
-const latestIds = new Set(latest.map(({ id }) => id));
-
-// Each strand has one or two cluster leads. Fill remaining places newest first.
-function articlesForStrand(key: Strand) {
-  const items = all.filter(a => clusterStrand(a.data.cluster) === key && !latestIds.has(a.id));
-  const leads = clustersByStrand[key].map(c => clusters[c].lead);
-  const byId = new Map(items.map(a => [a.id, a]));
-  return [...new Set([...leads, ...byId.keys()])]
-    .flatMap(id => byId.get(id) ?? [])
-    .slice(0, 3);
-}
+const all = await getCollection('articles');
+const { latest, articlesForStrand } = selectFrontPage(all);
 ---
 <Base
   title="Melanotan II: the unapproved tanning peptide — Tan Lines"

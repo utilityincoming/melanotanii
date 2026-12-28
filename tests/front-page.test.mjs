@@ -34,6 +34,37 @@ async function checkPage() {
   verify(doc.querySelector('.art svg[role="img"][aria-labelledby]') && doc.querySelector('.art + figcaption .figure-note a'), 'Evidence caption');
   const button = doc.querySelector('#theme');
   verify(button?.getAttribute('aria-label') && !button.hidden, 'Named theme switch');
+  const fonts = doc.querySelectorAll('link[rel="preload"][as="font"]');
+  verify(fonts.length === 2 && [...fonts].every(link => link.hasAttribute('crossorigin') &&
+    link.compareDocumentPosition(doc.querySelector('script[src="/theme.js"]')) & Node.DOCUMENT_POSITION_FOLLOWING
+  ), 'Discover both critical fonts before the theme script');
+  const study = doc.querySelector('.record-intro img');
+  verify(study.loading === 'lazy' && study.width > 0 && study.getAttribute('width') / study.getAttribute('height') === 1.5,
+    'Record image needs lazy loading and intrinsic dimensions');
+
+  // Compare the same text with and without the primary faces. Geometry is
+  // deterministic even when headless Chrome serves both fonts from cache.
+  const heroText = [...doc.querySelectorAll('.hero, .hero h1, .hero .lede')];
+  const fallbacks = heroText.map(el =>
+    doc.defaultView.getComputedStyle(el).fontFamily.split(',').slice(1).join(',')
+  );
+  for (const width of [375, 768, 1440]) {
+    frame.width = width;
+    const primary = doc.querySelector('header .primary');
+    const navLeft = primary.lastElementChild.getBoundingClientRect().left;
+    button.hidden = true;
+    verify(primary.lastElementChild.getBoundingClientRect().left === navLeft && button.offsetWidth === 44,
+      'Theme control moves navigation at ' + width);
+    button.hidden = false;
+
+    const heroHeight = heroText[0].offsetHeight;
+    heroText.forEach((el, i) => { el.style.fontFamily = fallbacks[i]; });
+    void heroText[0].offsetHeight;
+    await doc.fonts.ready;
+    verify(Math.abs(heroText[0].offsetHeight - heroHeight) <= 32, 'Hero shifts over one lede line at ' + width);
+    heroText.forEach(el => el.style.removeProperty('font-family'));
+  }
+
   for (const theme of ['dark', 'light']) {
     if (button.getAttribute('aria-pressed') !== String(theme === 'dark')) button.click();
     for (const width of [320, 375, 768, 896, 897, 1024, 1440, 1920]) {

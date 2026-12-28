@@ -11,7 +11,7 @@ import SourceLink from '../components/SourceLink.astro';
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import oralLedger from '../data/oral-citations.json';
-import { buildSourceCatalog, type SourceRecord, type SourceType } from '../lib/source-registry';
+import { buildSourceCatalog, type SourceType } from '../lib/source-registry';
 
 const articles = (await getCollection('articles', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
@@ -44,114 +44,197 @@ const typeLabel: Record<SourceType, string> = {
   foi: 'FOI',
   other: 'Other',
 };
-const typeShort: Record<SourceType, string> = {
-  paper: 'Paper',
-  regulator: 'Regulator',
-  company: 'Company',
-  foi: 'FOI',
-  other: 'Other',
-};
-
-const articleTitle = new Map(articles.map((item) => [item.id, item.data.title]));
-function renderMeta(source: SourceRecord) {
-  return [typeShort[source.type], source.year, source.pmid ? `PMID ${source.pmid}` : '']
-    .filter(Boolean)
-    .join(' · ');
-}
-
-const ledger = (oralLedger as { oral: string[][] }).oral;
+const groups = typeOrder.map(type => ({
+  type,
+  label: typeLabel[type],
+  items: sources.filter(source => source.type === type),
+})).filter(group => group.items.length);
+const articleTitle = new Map(articles.map(item => [item.id, item.data.title]));
+const recordTitle = new Map(recordEntries.map(item => [item.id, item.data.title]));
+const ledger = oralLedger.oral;
 ---
 <Base
   title="Sources — Tan Lines"
   description="Every external citation in The Record: primary sources, regulatory filings, and peer-reviewed literature behind each Tan Lines article."
 >
-  <header class="page-head">
-    <p class="eyebrow">The Record</p>
-    <h1 class="page-title">Sources</h1>
-    <p class="page-sub">
-      {sources.length} distinct sources from the articles and record entries.
-      A new article is included when it links a source or lists one in frontmatter.
-      Corrections for title, type, date, or PMID live in the source override file.
-      The method is on the <a href="/standards/">editorial standards</a> page.
-    </p>
+  <header class="directory-head">
+    <div>
+      <p class="eyebrow">The Record</p>
+      <h1>Sources</h1>
+    </div>
+    <div>
+      <p class="lede"><strong>{sources.length}</strong> distinct sources from the articles and record entries.</p>
+      <p class="method">
+        A new article is included when it links a source or lists one in frontmatter.
+        Corrections for title, type, date, or PMID live in the source override file.
+        The method is on the <a href="/standards/">editorial standards</a> page.
+      </p>
+    </div>
   </header>
 
-  <div class="source-index">
-    {typeOrder.map((type) => {
-      const group = sources.filter((source) => source.type === type);
-      if (!group.length) return null;
-      return (
-        <section>
-          <h2>{typeLabel[type]} <span>{group.length}</span></h2>
-          <ul>
-            {group.map((source) => {
-              const gloss = source.articleIds.map((id) => articleTitle.get(id)).filter(Boolean).slice(0, 3).join(' · ');
+  <div class="directory" id="directory" tabindex="-1">
+    <nav aria-label="Source sections">
+      <p class="eyebrow">Browse sources</p>
+      {groups.map(({ type, label, items }) => (
+        <a href={`#${type}`}>{label} <span>{items.length}</span></a>
+      ))}
+      <a class="ledger-link" href="#ledger">Oral-pigmentation ledger <span aria-hidden="true">↓</span></a>
+    </nav>
+
+    <div class="source-index">
+      {groups.map(({ type, label, items }, index) => (
+        <section id={type} tabindex="-1" aria-labelledby={`heading-${type}`}>
+          <div class="section-head">
+            <h2 id={`heading-${type}`}>{label} <span>{items.length}</span></h2>
+            <a href={`#${groups[index + 1]?.type ?? 'ledger'}`}>Next section <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul role="list">
+            {items.map(source => {
+              const uses = [
+                ...source.articleIds.map(id => ({ href: `/articles/${id}/`, title: articleTitle.get(id) })),
+                ...source.recordIds.map(id => ({ href: `/record/${id}/`, title: recordTitle.get(id) })),
+              ];
+              const [first, ...more] = uses;
               return (
-                <li>
-                  <SourceLink {source} />
-                  <span>{renderMeta(source)}{gloss && ` · ${gloss}`}</span>
+                <li class="citation">
+                  <div class="metadata">
+                    {source.year && <span class="year">{source.year}</span>}
+                    <span>{new URL(source.url).hostname.replace(/^www\./, '')}</span>
+                    {source.pmid && <span>PMID {source.pmid}</span>}
+                  </div>
+                  <h3><SourceLink {source} /></h3>
+                  {first && (
+                    <div class="uses">
+                      <span>Cited in</span>
+                      <a href={first.href}>{first.title}</a>
+                      {more.length > 0 && (
+                        <details>
+                          <summary>Show {more.length} more <span class="context">citations of {source.title}</span></summary>
+                          {more.map(use => <a href={use.href}>{use.title}</a>)}
+                        </details>
+                      )}
+                    </div>
+                  )}
                 </li>
               );
             })}
           </ul>
+          <a class="return" href="#directory">Back to index <span aria-hidden="true">↑</span></a>
         </section>
-      );
-    })}
+      ))}
+
+      <section class="ledger" id="ledger" tabindex="-1" aria-label="Oral pigmentation citation ledger">
+        <h2 class="ledger-title">Oral-pigmentation citation ledger</h2>
+        <p class="ledger-sub">
+          The working ledger behind
+          <a href="/articles/the-mouth-is-in-the-record/">The mouth is in the record</a>:
+          each source, what it shows, and the limits of what this site draws from it.
+        </p>
+        {ledger.map((row) => (
+          <article class="ledger-entry">
+            <h3>
+              <a href={row[2]} rel="noopener noreferrer nofollow">{row[0]} {row[1]}</a>
+              <span class="kind">{row[5]}</span>
+            </h3>
+            <dl>
+              <dt>The source reports{' '}</dt>
+              <dd>{row[7]}</dd>
+              <dt>Findings used{' '}</dt>
+              <dd>{row[8]}</dd>
+              <dt>Limits observed{' '}</dt>
+              <dd>{row[9]}</dd>
+              <dt>Dates{' '}</dt>
+              <dd>Checked {row[3]} &middot; source dated {row[4]}</dd>
+            </dl>
+          </article>
+        ))}
+        <a class="return" href="#directory">Back to index <span aria-hidden="true">↑</span></a>
+      </section>
+    </div>
   </div>
 
-  <section class="ledger" aria-label="Oral pigmentation citation ledger">
-    <h2 class="ledger-title">Oral-pigmentation citation ledger</h2>
-    <p class="ledger-sub">
-      The working ledger behind
-      <a href="/articles/the-mouth-is-in-the-record/">The mouth is in the record</a>:
-      each source, what it shows, and the limits of what this site draws from it.
-    </p>
-    {ledger.map((row) => (
-      <article class="ledger-entry">
-        <h3>
-          <a href={row[2]} rel="noopener noreferrer nofollow">{row[0]} {row[1]}</a>
-          <span class="kind"> · {row[5]}</span>
-        </h3>
-        <dl>
-          <dt>The source reports{' '}</dt>
-          <dd>{row[7]}</dd>
-          <dt>Findings used{' '}</dt>
-          <dd>{row[8]}</dd>
-          <dt>Limits observed{' '}</dt>
-          <dd>{row[9]}</dd>
-          <dt>Dates{' '}</dt>
-          <dd>Checked {row[3]} &middot; source dated {row[4]}</dd>
-        </dl>
-      </article>
-    ))}
-  </section>
-
   <style>
-    .page-head { margin-top: 3rem; max-width: 46rem; }
-    .page-head .eyebrow { margin: 0 0 0.35rem; }
-    .page-title { font-size: 2.2rem; margin: 0; }
-    .page-sub { color: var(--ink-soft); margin: 0.5rem 0 0; }
-    .source-index { max-width: 52rem; margin-top: 2rem; }
-    .source-index section { margin-top: 1.6rem; }
-    .source-index h2 { font-size: 1.2rem; margin: 0 0 0.5rem; }
-    .source-index h2 span { color: var(--ink-soft); font-size: 0.85rem; }
-    .source-index ul { list-style: none; margin: 0; padding: 0; }
-    .source-index li { border-top: 1px solid var(--line); padding: 0.65rem 0; }
-    .source-index li span { display: block; color: var(--ink-soft); font-size: 0.8rem; }
-    .ledger { max-width: 52rem; margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid var(--ink); }
-    .ledger-title { font-size: 1.5rem; margin: 0; }
-    .ledger-sub { color: var(--ink-soft); margin: 0.4rem 0 1.4rem; }
-    .ledger-entry { border: 1px solid var(--line); background: var(--surface); padding: 1rem 1.2rem; margin-bottom: 1rem; }
-    .ledger-entry h3 { font-size: 1.02rem; margin: 0 0 0.6rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
-    .ledger-entry h3 a { text-decoration: none; word-break: break-all; }
-    .ledger-entry h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .ledger-entry .kind { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-family: var(--font-body); }
-    .ledger-entry dl { margin: 0; display: grid; grid-template-columns: 9rem 1fr; gap: 0.5rem 1rem; font-size: 0.9rem; }
-    .ledger-entry dt { color: var(--ink-soft); font-variant-caps: all-small-caps; font-weight: 700; letter-spacing: .045em; border-inline-start: 2px solid var(--line); padding-inline-start: .5rem; }
-    .ledger-entry dd { margin: 0; }
+    .directory-head, .directory {
+      display: grid;
+      grid-template-columns: minmax(14rem, 25%) minmax(0, 1fr);
+      gap: clamp(2rem, 5vw, 5rem);
+      overflow-wrap: anywhere;
+    }
+    .directory-head { margin: var(--s7) 0; align-items: center; }
+    h1, h2, h3, p, ul, dl, dd { margin: 0; }
+    .eyebrow, strong, .year { color: var(--uv); }
+    .eyebrow { margin-bottom: var(--s1); }
+    h1 { font-size: clamp(3.25rem, 5vw, 4.75rem); }
+    .lede { max-width: none; }
+    .method, .ledger-sub { max-width: 68ch; color: var(--ink-soft); margin-top: var(--s1); }
+    .method { font-size: .9375rem; }
+    .directory, section { scroll-margin-top: var(--s3); }
+    nav {
+      align-self: start;
+      background: var(--surface-raised);
+      padding: var(--s3);
+      border-radius: var(--radius);
+    }
+    nav a, .section-head, h2, .metadata, .ledger-entry h3 {
+      display: flex;
+      align-items: baseline;
+      gap: var(--s2);
+    }
+    nav a, .section-head { justify-content: space-between; }
+    nav a {
+      padding-block: .65rem;
+      font-size: 1rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .metadata, dd { font-variant-numeric: tabular-nums; }
+    nav span, h2 span { color: var(--ink-soft); font: 500 .9375rem var(--font-body); font-variant-numeric: tabular-nums; }
+    .ledger-link { margin-top: var(--s2); padding-bottom: 0; color: var(--uv); line-height: 1.4; }
+    .section-head { flex-wrap: wrap; gap: var(--s1); margin-bottom: var(--s2); }
+    h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
+    .section-head a, .return, summary { color: var(--uv); font-size: .875rem; font-weight: 600; padding-block: .375rem; }
+    section + section { margin-top: var(--space-section); }
+    section:target h2 { color: var(--uv); }
+    ul { list-style: none; padding: 0; }
+    .citation { padding: var(--s3) var(--s2); border-radius: var(--radius); }
+    .citation:nth-child(odd), .ledger-entry { background: var(--surface); }
+    .citation:focus-within { background: var(--surface-raised); }
+    .metadata { flex-wrap: wrap; gap: .25rem var(--s2); font-size: var(--metadata-size); color: var(--ink-soft); }
+    .year { font-weight: 700; }
+    h3 { font-size: clamp(1.1875rem, 1.5vw, 1.375rem); line-height: 1.28; margin-block: .375rem; text-wrap: pretty; }
+    h3 :global(a) { text-decoration-color: var(--line); text-underline-offset: .18em; }
+    .uses { color: var(--ink-soft); font-size: .9375rem; }
+    .uses > span { font-weight: 600; margin-right: .375rem; }
+    .uses a { color: var(--uv); display: inline-block; max-width: 100%; padding-block: .125rem; }
+    summary { cursor: pointer; width: fit-content; }
+    .uses details a { display: block; width: fit-content; padding-block: .375rem; }
+    .context { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+    .return { display: inline-block; margin-top: var(--s2); }
+    .ledger-entry { padding: var(--s3); margin-block: var(--s3); border-radius: var(--radius); }
+    .ledger-entry h3 { flex-wrap: wrap; margin: 0 0 var(--s3); gap: var(--s1) var(--s2); }
+    .kind, dt { font: 600 .8125rem/1.5 var(--font-body); color: var(--uv); }
+    .kind { text-transform: uppercase; letter-spacing: .08em; }
+    dl { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: var(--s2); align-items: baseline; }
+    dd { font-size: 1rem; max-width: var(--measure); }
+    nav a:hover, summary:hover, h3 :global(a:hover), .uses a:hover { color: var(--uv); text-decoration: underline; text-decoration-thickness: 2px; }
+    @media (min-width: 56rem) {
+      nav { position: sticky; top: var(--s3); max-height: calc(100vh - var(--s6)); overflow: auto; }
+    }
+    @media (max-width: 56rem) {
+      .directory-head, .directory { grid-template-columns: minmax(0, 1fr); gap: var(--s3); }
+      .directory-head { margin-block: var(--s5); }
+      nav { position: static; max-height: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s4); }
+      nav p, .ledger-link { grid-column: 1 / -1; }
+      .ledger-link { margin-top: 0; }
+    }
     @media (max-width: 40rem) {
-      .ledger-entry dl { grid-template-columns: 1fr; }
-      .ledger-entry dt { margin-top: 0.75rem; }
+      nav, .ledger-entry { padding: var(--s2); }
+      nav { column-gap: var(--s2); }
+      nav a { font-size: .875rem; gap: .25rem; }
+      nav span { font-size: .8125rem; }
+      dl { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+      dt:not(:first-child) { margin-top: var(--s2); }
+      .citation { padding-block: var(--s2); }
     }
   </style>
 </Base>

@@ -199,31 +199,6 @@ export function sourcesForArticle(catalog: SourceCatalog, articleId: string): So
   });
 }
 
-export interface RelatedPick<T> {
-  sameStrand: T[];
-  crossStrand: T[];
-}
-
-export function pickRelated<T extends { id: string; strand: Strand; date: number }>(
-  articleId: string,
-  strand: Strand,
-  catalog: SourceCatalog,
-  pool: T[],
-): RelatedPick<T> {
-  const mine = new Set(catalog.urlsByArticle.get(articleId) ?? []);
-  const score = (id: string) => (catalog.urlsByArticle.get(id) ?? []).filter((url) => mine.has(url)).length;
-  const others = pool.filter((item) => item.id !== articleId);
-  const sameStrand = others
-    .filter((item) => item.strand === strand)
-    .sort((a, b) => score(b.id) - score(a.id) || b.date - a.date)
-    .slice(0, 3);
-  const shared = others
-    .filter((item) => item.strand !== strand && score(item.id) > 0)
-    .sort((a, b) => score(b.id) - score(a.id) || b.date - a.date);
-  const crossStrand = shared.slice(0, 2);
-  return { sameStrand, crossStrand };
-}
-
 export function strandOfCluster(cluster: string): Strand {
   return clusterStrand(cluster);
 }

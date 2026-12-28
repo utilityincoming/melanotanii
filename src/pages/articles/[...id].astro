@@ -9,17 +9,61 @@ import { publication, orgRef, recordRef, authorLd } from '../../data/brand';
 import Byline from '../../components/Byline.astro';
 import RelatedReading from '../../components/RelatedReading.astro';
 import SourceList from '../../components/SourceList.astro';
-import { buildSourceCatalog, pickRelated, sourcesForArticle } from '../../lib/source-registry';
+import { articleLinks, pickRelated } from '../../lib/related-reading';
+import { buildSourceCatalog, sourcesForArticle } from '../../lib/source-registry';
 import IntentLinks from '../../components/IntentLinks.astro';
 import { intents, otherIntents } from '../../data/intents';
 import { strandPaths } from '../../data/strands-pages';
 
 export async function getStaticPaths() {
-  const articles = await getCollection('articles', ({ data }) => !data.draft);
-  return articles.map((a) => ({ params: { id: a.id }, props: { article: a } }));
+  // Build the citation catalog and article link sets once per collection.
+  const allLive = await getCollection('articles', ({ data }) => !data.draft);
+  const recordEntries = await getCollection('records', ({ data }) => !data.draft);
+  const catalog = buildSourceCatalog(
+    allLive.map((item) => ({
+      id: item.id,
+      title: item.data.title,
+      cluster: item.data.cluster,
+      body: item.body,
+      sources: item.data.sources,
+    })),
+    recordEntries.map((item) => ({
+      id: item.id,
+      title: item.data.title,
+      sourceUrl: item.data.sourceUrl,
+      sourceLabel: item.data.sourceLabel,
+      sourceDate: item.data.sourceDate,
+      body: item.body,
+    })),
+  );
+  const relatedPool = allLive.map((item) => ({
+    id: item.id,
+    cluster: item.data.cluster,
+    links: articleLinks(item.body),
+    strand: clusterStrand(item.data.cluster),
+    date: item.data.pubDate.valueOf(),
+    title: item.data.title,
+    description: item.data.description,
+  }));
+  const resolveRelated = recordArticleResolver(allLive);
+  return allLive.map((article, index) => {
+    const related = pickRelated(relatedPool[index], relatedPool, catalog.urlsByArticle);
+    const relatedRecords = recordEntries
+      .filter(r => resolveRelated(r.data.related).relatedArticles.some(a => a.id === article.id))
+      .sort((a, b) => b.data.eventDate.valueOf() - a.data.eventDate.valueOf());
+    return {
+      params: { id: article.id },
+      props: {
+        article, relatedRecords,
+        labeledSources: sourcesForArticle(catalog, article.id),
+        siblings: related.sameStrand,
+        crossStrand: related.crossStrand,
+      },
+    };
+  });
 }
 
-const { article } = Astro.props;
+const { article, labeledSources, relatedRecords, siblings, crossStrand } = Astro.props;
 const { Content, headings } = await render(article);
 
 // Reading-time estimate. Strip inline SVG figures and markup first so the
@@ -44,47 +88,9 @@ const accent = clusterColorVar(clusterKey);
 const threadAnchor = strandPaths[strandKey];
 const isQuery = article.data.kind === 'query';
 
-// Siblings in the same thread — the curated lead first, then newest — for the
-// "Continue in this thread" footer (keeps readers moving through the site).
-const allLive = await getCollection('articles', ({ data }) => !data.draft);
-const recordEntries = await getCollection('records', ({ data }) => !data.draft);
-const catalog = buildSourceCatalog(
-  allLive.map((item) => ({
-    id: item.id,
-    title: item.data.title,
-    cluster: item.data.cluster,
-    body: item.body,
-    sources: item.data.sources,
-  })),
-  recordEntries.map((item) => ({
-    id: item.id,
-    title: item.data.title,
-    sourceUrl: item.data.sourceUrl,
-    sourceLabel: item.data.sourceLabel,
-    sourceDate: item.data.sourceDate,
-    body: item.body,
-  })),
-);
-const labeledSources = sourcesForArticle(catalog, article.id);
-const relatedPool = allLive.map((item) => ({
-  id: item.id,
-  strand: clusterStrand(item.data.cluster),
-  date: item.data.pubDate.valueOf(),
-  title: item.data.title,
-  description: item.data.description,
-}));
-const related = pickRelated(article.id, strandKey, catalog, relatedPool);
-const siblings = related.sameStrand;
-const crossStrand = related.crossStrand;
 const directAnswer = article.data.answer;
 const onIntentPage = intents.some((item) => item.id === article.id);
 const intentLinks = onIntentPage ? otherIntents(article.id) : [];
-
-// Reciprocal links to dated Record entries that cite this article.
-const resolveRelated = recordArticleResolver(allLive);
-const relatedRecords = recordEntries
-  .filter((r) => resolveRelated(r.data.related).relatedArticles.some(a => a.id === article.id))
-  .sort((a, b) => b.data.eventDate.valueOf() - a.data.eventDate.valueOf());
 
 const pageUrl = new URL(`/articles/${article.id}/`, Astro.site).href;
 // Per-article social card generated at /og/<id>.png (see src/pages/og/[...id].png.ts).

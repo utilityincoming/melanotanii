@@ -43,6 +43,11 @@ const current = (href: string) =>
   .strands, .desk { grid-column: 1 / -1; }
   .desk { display: flex; flex-wrap: wrap; gap: 0 1rem; }
   .desk h2 { width: 100%; }
+  @media (max-width: 40rem) {
+    nav { display: flex; flex-wrap: wrap; }
+    section { flex: 1 1 10rem; }
+    .strands, .desk { flex-basis: 100%; }
+  }
   @media (width > 56rem) {
     nav { grid-template-columns: auto auto; justify-content: space-between; gap: .25rem 1rem; padding: 0 0 var(--s2); font-size: .8125rem; }
     section, .strands, .desk { grid-column: auto; display: flex; flex-wrap: wrap; gap: 0 clamp(.625rem, 1.25vw, 1.25rem); }

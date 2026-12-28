@@ -66,4 +66,21 @@ const current = (href: string) =>
     details[open]::details-content { grid-column: 1 / -1; }
     details :global(.index) { grid-column: 1 / -1; }
   }
+  @media (max-width: 40rem) {
+    .wrap {
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      column-gap: 4px;
+      padding-inline: 1rem;
+    }
+    .wrap :global(.brand) { min-width: 0; justify-self: start; }
+    .wrap :global(.brand-name svg) { flex: none; }
+    /* Let the wordmark wrap at large text sizes. Keep the disclosure name. */
+    summary span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  }
 </style>

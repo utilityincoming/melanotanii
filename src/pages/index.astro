@@ -107,7 +107,7 @@ function articlesForStrand(key: Strand) {
             <h3 class="cluster-label">{meta.label}</h3>
             <p class="blurb">{meta.caption}</p>
             {items.map(({ id, data }) => (
-              <ArticleCard compact href={`/articles/${id}/`} title={data.title}
+              <ArticleCard compact heading="h4" href={`/articles/${id}/`} title={data.title}
                 description={data.description} accent={meta.colorVar} />
             ))}
             <p class="more"><a href={strandPaths[key]} aria-label={`Strand index — ${meta.label}`}>Strand index →</a></p>

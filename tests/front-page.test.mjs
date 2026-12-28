@@ -21,11 +21,13 @@ async function checkPage() {
   };
   const doc = await load();
   verify(doc.querySelector('.hero').offsetHeight > 0 && doc.defaultView.getComputedStyle(doc.querySelector('.clusters')).display === 'grid', 'Stylesheet missing');
-  const cards = [...doc.querySelectorAll('.article-card h3 a')];
+  const cards = [...doc.querySelectorAll('.article-card .card-title a')];
   verify(cards.length === 13 && new Set(cards.map(a => a.href)).size === 13, 'Expected 13 distinct articles');
-  verify(doc.querySelectorAll('.latest .article-card').length === 4, 'Latest');
+  verify(doc.querySelectorAll('.latest .article-card h3 a').length === 4, 'Latest');
   const strands = [...doc.querySelectorAll('.cluster')];
-  verify(strands.length === 3 && strands.every(s => s.querySelectorAll('.article-card').length === 3), 'Strands');
+  verify(strands.length === 3 && strands.every(s =>
+    s.querySelector('h3.cluster-label') && s.querySelectorAll('.article-card h4 a').length === 3
+  ), 'Strand heading hierarchy');
   verify(!doc.querySelector('.diagram, .strand-index'), 'Archive leaked onto front page');
   verify(doc.querySelector('.skip-link')?.hash === '#main-content' && doc.getElementById('main-content'), 'Skip target');
   verify(doc.querySelectorAll('h1').length === 1, 'Heading');
@@ -45,10 +47,24 @@ async function checkPage() {
         verify(root.scrollWidth === width && menu.querySelector('nav').offsetWidth > width * .8, 'Open menu at ' + width);
         menu.open = false;
       }
+      verify(cards.every(link => link.offsetHeight >= 24), 'Headline target at ' + width);
       const first = strands[0].getBoundingClientRect();
       verify((first.top === strands[2].getBoundingClientRect().top) === (width > 896), 'Strand grid at ' + width);
     }
   }
+  frame.width = 320;
+  frame.height = 20000;
+  doc.documentElement.style.fontSize = '200%';
+  const menu = doc.querySelector('header details');
+  const brand = doc.querySelector('header .brand-name');
+  for (const open of [false, true]) {
+    menu.open = open;
+    verify(doc.documentElement.scrollWidth === 320, 'Overflow with enlarged text, menu open = ' + open);
+    verify(brand.getBoundingClientRect().left + brand.scrollWidth <= button.getBoundingClientRect().left,
+      'Brand overlaps the theme switch');
+    verify(menu.querySelector('summary').offsetWidth >= 44, 'Menu target');
+  }
+  menu.open = false;
   button.click();
   const restored = await load();
   verify(restored.documentElement.dataset.theme === 'dark' &&

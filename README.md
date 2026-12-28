@@ -81,6 +81,19 @@ from 30 days before `checkFrom` in UTC. Calendar changes and metadata
 advisories never block publication. The report does not fetch documents,
 infer staleness from publication age or update review dates.
 
+### Dating a catalog source
+
+Use `date` in `src/data/source-overrides.json` at the precision the source
+supports. Use the cited journal issue, translation or printing for editions,
+and the actual First Posted date for a trial registration. Review dates,
+updates, estimates and event dates do not establish publication.
+
+When a publication date cannot be verified, record the reason in `dateNote`
+and leave `date` absent. The note is for the offline audit only. The JSON
+report keeps every gap in `undated`, with explanations in `dateNotes` and
+unexplained URLs in `needsDateReview`. Remove the note when adding a date.
+The oral ledger maintains its own dates independently of the public catalog.
+
 ## Scheduled Record entries
 
 A `status: scheduled` entry needs a `checkFrom` date: the first day the event

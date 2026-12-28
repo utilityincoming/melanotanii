@@ -68,6 +68,8 @@ export function auditEvidence({ entries, overrides, ledger, today }) {
     }
   }
 
+  // Ledger dates can be cross-checked, but never supply a catalog date.
+  const catalogDates = new Set(dates.keys());
   const ledgerUrls = new Set();
   for (const [id, , raw, checked, date] of ledger) {
     const path = 'src/data/oral-citations.json ' + id;
@@ -78,6 +80,7 @@ export function auditEvidence({ entries, overrides, ledger, today }) {
     else if (validDate(date) && date > checked) warnings.push(path + ': checked before publication');
   }
 
+  const dateNotes = {};
   const keys = new Set();
   for (const [raw, patch] of Object.entries(overrides)) {
     const path = 'src/data/source-overrides.json';
@@ -85,13 +88,22 @@ export function auditEvidence({ entries, overrides, ledger, today }) {
     if (!url) continue;
     if (!catalog.has(url)) warnings.push(`${path}: unused override ${url}`);
     published(url, patch.date, path);
+    if (validDate(patch.date)) catalogDates.add(url);
+    if (patch.dateNote !== undefined) {
+      if (typeof patch.dateNote !== 'string' || !patch.dateNote.trim() || catalogDates.has(url)) {
+        errors.push(`${path}: dateNote requires a reason and an undated source for ${url}`);
+      } else if (catalog.has(url)) {
+        dateNotes[url] = patch.dateNote.trim();
+      }
+    }
     if (patch.pmid !== undefined && (typeof patch.pmid !== 'string' ||
         !/^[1-9]\d*$/.test(patch.pmid) || (pmidFrom(url) && patch.pmid !== pmidFrom(url)))) {
       errors.push(`${path}: invalid or inconsistent PMID ${patch.pmid} for ${url}`);
     }
   }
 
-  const undated = [...catalog].filter(url => !dates.has(url)).sort();
+  const undated = [...catalog].filter(url => !catalogDates.has(url)).sort();
+  const needsDateReview = undated.filter(url => !dateNotes[url]);
   reviews.sort((a, b) => a.checkFrom.localeCompare(b.checkFrom) || a.path.localeCompare(b.path));
-  return { today, counts, sources: catalog.size, undated, reviews, warnings, errors };
+  return { today, counts, sources: catalog.size, undated, dateNotes, needsDateReview, reviews, warnings, errors };
 }

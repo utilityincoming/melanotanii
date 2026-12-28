@@ -1,5 +1,7 @@
 ---
-import StrandDiagram from '../components/StrandDiagram.astro';
+import { tagline } from '../data/brand';
+import ArticleCard from '../components/ArticleCard.astro';
+import StrandGlyph from '../components/StrandGlyph.astro';
 import EditorialFigure from '../components/EditorialFigure.astro';
 import Base from '../layouts/Base.astro';
 import { Picture } from 'astro:assets';
@@ -8,54 +10,70 @@ import frogAndSun from '../assets/editorial/before-the-receptor.svg?raw';
 import { getCollection } from 'astro:content';
 import { clusters, clustersByStrand, clusterStrand, strands, strandOrder } from '../data/clusters';
 import { strandPaths } from '../data/strands-pages';
-import StrandIndex from '../components/StrandIndex.astro';
 import type { Strand } from '../data/clusters';
 
 const all = (await getCollection('articles', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
-// Articles for a strand: each cluster's curated lead first, then the rest newest-first.
+const latest = all.slice(0, 4);
+const latestIds = new Set(latest.map(({ id }) => id));
+
+// Each strand has one or two cluster leads. Fill remaining places newest first.
 function articlesForStrand(key: Strand) {
-  const leadIds = clustersByStrand[key].map((c) => clusters[c].lead);
-  const leads = leadIds
-    .map((id) => all.find((a) => a.id === id))
-    .filter((a): a is (typeof all)[number] => a !== undefined);
-  const seen = new Set(leads.map((a) => a.id));
-  const rest = all.filter((a) => clusterStrand(a.data.cluster) === key && !seen.has(a.id));
-  return [...leads, ...rest];
+  const items = all.filter(a => clusterStrand(a.data.cluster) === key && !latestIds.has(a.id));
+  const leads = clustersByStrand[key].map(c => clusters[c].lead);
+  const byId = new Map(items.map(a => [a.id, a]));
+  return [...new Set([...leads, ...byId.keys()])]
+    .flatMap(id => byId.get(id) ?? [])
+    .slice(0, 3);
 }
 ---
 <Base
   title="Melanotan II: the unapproved tanning peptide — Tan Lines"
   description="Melanotan II was built to prevent melanoma, never approved and sold anyway. No medicine yet delivers the safe, protective tan its researchers sought."
 >
-  <section class="hero">
-    <div class="hero-copy">
-      <h1>The tanning peptide that never shipped &mdash; and the medicines that did.</h1>
-      <p class="eyebrow">History &middot; Analysis &middot; The Record</p>
-      <p class="lede">
-        Search the name and you get a shop or a shrug. This is the file in
-        between. Melanotan II was built to prevent melanoma, never approved, and
-        sold anyway. Its side effects became approved medicines. None of them is
-        a tan. The question the Arizona lab started with is still open: can a
-        drug protect human skin from the sun, safely?
-      </p>
-      <p class="hero-cta">
-        <a class="cta-primary" href="/timeline/">Start with the timeline&nbsp;&rarr;</a>
-        <a class="cta-secondary" href="/articles/">Browse all articles</a>
-      </p>
+  <Fragment slot="front">
+    <p class="masthead">{tagline}</p>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>The tanning peptide that never shipped &mdash; and the medicines that did.</h1>
+        <p class="eyebrow">History &middot; Analysis &middot; The Record</p>
+        <p class="lede">
+          Search the name and you get a shop or a shrug. This is the file in
+          between. Melanotan II was built to prevent melanoma, never approved, and
+          sold anyway. Its side effects became approved medicines. None of them is
+          a tan. The question the Arizona lab started with is still open: can a
+          drug protect human skin from the sun, safely?
+        </p>
+        <p class="hero-cta">
+          <a class="cta-primary" href="/timeline/">Start with the timeline&nbsp;&rarr;</a>
+          <a class="browse" href="/articles/">Browse all articles</a>
+        </p>
+      </div>
+    </section>
+    <div class="pond">
+      <EditorialFigure label="Interpretive illustration" description="Before Melanotan II, the Arizona team tested Melanotan I on frog skin.">
+        <div class="art" set:html={frogAndSun} />
+        <span slot="note">
+          <span class="ruler">1980 · Melanotan I darkens frog skin → 1992 · Human pigment receptor cloned (12 years)</span>
+          The frog assay cannot establish sun protection in humans.<br />
+          <a href="https://pubmed.ncbi.nlm.nih.gov/6777774/">Sawyer (1980)</a> ·
+          <a href="https://pubmed.ncbi.nlm.nih.gov/1325670/">Mountjoy (1992)</a>
+        </span>
+      </EditorialFigure>
     </div>
-    <EditorialFigure label="Interpretive illustration" description="Before Melanotan II, the Arizona team tested Melanotan I on frog skin.">
-      <div class="figure-scroll" role="group" tabindex="0" aria-labelledby="pond-title" set:html={frogAndSun} />
-      <span slot="note">
-        The frog assay cannot establish sun protection in humans.<br />
-        <a href="https://pubmed.ncbi.nlm.nih.gov/6777774/">Sawyer (1980)</a> ·
-        <a href="https://pubmed.ncbi.nlm.nih.gov/1325670/">Mountjoy (1992)</a>
-      </span>
-    </EditorialFigure>
-  </section>
+  </Fragment>
 
-  <StrandDiagram />
+  <section class="latest" aria-labelledby="latest-heading">
+    <h2 id="latest-heading">Latest</h2>
+    <div class="strip">
+      {latest.map(({ id, data }) => {
+        const meta = strands[clusterStrand(data.cluster)];
+        return <ArticleCard compact href={`/articles/${id}/`} title={data.title}
+          date={data.pubDate} strand={meta.label} accent={meta.colorVar} />;
+      })}
+    </div>
+  </section>
 
   <section class="record-intro" aria-labelledby="home-record">
     <div class="section-head">
@@ -68,7 +86,7 @@ function articlesForStrand(key: Strand) {
     </div>
     <EditorialFigure label="Record illustration" description="Each amber vial contains a single pale implant.">
       <Picture src={recordStudy} formats={['avif', 'webp']} fallbackFormat="webp"
-        widths={[360, 540, 720, 1080]} sizes="(min-width: 80rem) 34rem, (min-width: 42rem) 43vw, 92vw"
+        widths={[360, 540, 720, 1080]} sizes="(min-width: 90rem) 34rem, (width > 56rem) 43vw, 92vw"
         width={1080} height={720} loading="lazy" decoding="async"
         alt="A stoppered amber vial tilts on its side. A thin, pale rod rests against the base." />
       <span slot="note">Drawn from the <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">FDA’s 2019 Scenesse label</a>, section 16.</span>
@@ -84,23 +102,16 @@ function articlesForStrand(key: Strand) {
         const meta = strands[key];
         const items = articlesForStrand(key);
         return (
-          <article class="cluster" id={`strand-${key}`} style={`--accent: ${meta.colorVar}`}>
-            <h3 class="cluster-label"><a href={strandPaths[key]}>{meta.label}</a></h3>
+          <section class="cluster" id={`strand-${key}`} style={`--accent: ${meta.colorVar}`}>
+            <StrandGlyph strand={key} />
+            <h3 class="cluster-label">{meta.label}</h3>
             <p class="blurb">{meta.caption}</p>
-            <StrandIndex
-              name={`home-${key}`}
-              accent={meta.colorVar}
-              items={items.map((article) => ({
-                id: article.id,
-                href: `/articles/${article.id}/`,
-                title: article.data.title,
-                description: article.data.description,
-                cluster: article.data.cluster,
-                date: article.data.pubDate,
-              }))}
-            />
-            <p class="more"><a href={strandPaths[key]}>Strand index</a></p>
-          </article>
+            {items.map(({ id, data }) => (
+              <ArticleCard compact href={`/articles/${id}/`} title={data.title}
+                description={data.description} accent={meta.colorVar} />
+            ))}
+            <p class="more"><a href={strandPaths[key]} aria-label={`Strand index — ${meta.label}`}>Strand index →</a></p>
+          </section>
         );
       })}
     </div>
@@ -122,42 +133,83 @@ function articlesForStrand(key: Strand) {
   </aside>
 
   <style>
-    .hero { display: grid; align-items: center; gap: clamp(1.75rem, 4vw, 4rem); padding-block: var(--space-section); }
-    .hero h1 { font-size: clamp(2.125rem, 1.6rem + 3vw, 4rem); line-height: 1.06; margin: 0; }
-    .hero .eyebrow {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin: 1.25rem 0 1rem;
-      letter-spacing: .1em;
+    .masthead {
+      margin: 0;
+      padding: .75rem var(--gutter);
+      border-block: 1px solid var(--line);
+      background: var(--surface-raised);
+      font: 600 0.8125rem/1.5 var(--font-body);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-align: center;
+      text-wrap: balance;
     }
-    .hero .eyebrow::after { content: ''; flex: 1; border-top: 1px solid var(--line); }
-    .lede { max-width: 57ch; margin: 0; color: var(--ink-soft); }
-    .hero-cta { margin: 1.65rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem 1.3rem; }
-    @media (min-width: 48rem) {
-      .hero { grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); }
-      .hero h1 { font-size: clamp(2.25rem, 5vw, 4rem); }
+    .hero {
+      position: relative;
+      padding: var(--s7) var(--gutter) var(--s6);
+      background: var(--surface);
+      box-shadow: var(--shadow-raised);
+      text-align: center;
     }
-
-    /* Threads */
-    .record-intro { display: grid; grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); align-items: center; gap: clamp(1.75rem, 4vw, 4rem); margin: 0 0 clamp(1.5rem, 3vw, 3rem); border-block: 1px solid var(--line); padding-block: 2rem; }
-    .record-intro .section-head { margin: 0; }
-    @media (max-width: 41.99rem) {
-      .record-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+    .hero h1 { margin: auto; max-width: 18ch; }
+    .hero .eyebrow { color: var(--uv); margin: var(--s4) 0 var(--s2); }
+    .lede { margin: auto; text-wrap: pretty; }
+    .hero-cta { margin: var(--s3) 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
+    .hero .hero-cta { justify-content: center; }
+    .browse { font-weight: 600; text-underline-offset: .3em; }
+    .pond :global(.editorial-figure), .record-intro :global(.editorial-figure) { border: none; overflow: visible; }
+    .art { background: var(--brand-ink); }
+    .art :global(svg) { max-width: 64rem; margin: auto; }
+    .pond :global(figcaption) {
+      border: none;
+      max-width: 54rem;
+      margin: auto;
+      text-align: center;
+      padding: var(--s3) var(--gutter) 0;
     }
-    .section-head { max-width: 46rem; margin: 0 0 1.75rem; }
-    .section-head h2, .closer h2 { font-size: clamp(1.875rem, 3.2vw, 2.5rem); margin: 0; }
-    .clusters {
+    .ruler { display: block; font-variant-numeric: tabular-nums; margin-bottom: var(--s1); }
+    .latest, .threads, .record-intro { margin-top: var(--space-section); }
+    .section-head h2, .latest h2, .closer h2 { font-size: clamp(1.875rem, 3.2vw, 2.5rem); margin: 0; }
+    .strip, .clusters { display: grid; gap: var(--s3); margin-top: var(--s3); }
+    .strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .record-intro {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
-      gap: 1.5rem;
+      grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr);
+      align-items: center;
+      gap: var(--s4);
+      padding: var(--s4);
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-raised);
     }
-    .cluster { min-width: 0; border-top: 1px solid var(--ink); padding-top: 1rem; }
+    .record-intro :global(figcaption) { border: none; padding-bottom: 0; }
+    .clusters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cluster {
+      display: flex;
+      flex-direction: column;
+      gap: var(--s3);
+      padding: var(--s3);
+      min-width: 0;
+      background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+      border-radius: var(--radius);
+    }
     .cluster-label { font-size: 1.55rem; margin: 0; color: var(--accent); }
-    .cluster-label a { color: inherit; text-decoration: none; }
-    .cluster-label a:hover { text-decoration: underline; }
-    .cluster .blurb { margin: 0.35rem 0 1rem; font-size: .93rem; color: var(--ink-soft); }
-    .more { margin-bottom: 0; font-size: .9rem; font-weight: 600; }
+    .blurb { margin: calc(-1 * var(--s2)) 0 0; font-size: .9375rem; color: var(--ink-soft); }
+    .more { margin: auto 0 0; font-size: .9375rem; font-weight: 600; }
+    .more a { color: var(--accent); }
+    @media (min-width: 90rem) {
+      .cluster { padding: var(--s4); }
+      .strip { gap: var(--s4); }
+    }
+    @media (max-width: 56rem) {
+      .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .clusters, .record-intro { grid-template-columns: minmax(0, 1fr); }
+      .record-intro { padding: var(--s3); gap: var(--s3); }
+    }
+    @media (max-width: 40rem) {
+      .strip { grid-template-columns: minmax(0, 1fr); }
+      .cluster, .record-intro { padding: var(--s2); }
+    }
 
     .closer { margin-block: var(--space-section); }
     .closer .eyebrow { color: var(--strand-mission); margin: 0; }

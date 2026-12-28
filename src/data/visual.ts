@@ -8,6 +8,8 @@ export const palette = {
 } as const;
 
 export const tones = {
+  caution: '#a03e28',
+  darkCaution: '#ffad98',
   surface: '#fff',
   raised: '#efeae2',
   line: '#d1c9be',
@@ -35,6 +37,7 @@ export const typefaces = {
 } as const;
 
 export const visualProperties = [
+  '--glyph-width:3.5rem',
   ...Object.entries(tones).map(([name, value]) => `--tone-${name}:${value}`),
   ...Object.entries(typefaces).map(([name, value]) => `--font-${name}:${value}`),
   ...Object.entries(palette).map(([name, value]) => `--brand-${name}:${value}`),

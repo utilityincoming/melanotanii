@@ -30,6 +30,7 @@ const siteLd = websiteLd(Astro.site);
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script is:inline src="/theme.js"></script>
   <title>{title}</title>
   <meta name="description" content={description} />
   {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
@@ -62,9 +63,9 @@ const siteLd = websiteLd(Astro.site);
   <script type="application/ld+json" set:html={serializeJsonLd(siteLd)} is:inline />
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
   <SiteHeader />
   <main id="main-content" tabindex="-1">
+    <slot name="front" />
     <div class="wrap"><slot /></div>
     <PigmentScale />
     {Astro.slots.has('closer') && <div class="wrap"><slot name="closer" /></div>}

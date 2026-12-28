@@ -12,8 +12,11 @@
     "date": "2026-08-27",
     "type": "company"
   },
-  "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0062.tlg034.perseus-eng2%3A2": {
+  "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0062.tlg034.perseus-eng2%3A1-5": {
     "date": "1925"
+  },
+  "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Aphi0836.phi002.perseus-eng2%3A2.17": {
+    "date": "1935"
   },
   "https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/33/2021/04/22172648/1974-may.pdf": {
     "date": "1974"
@@ -63,9 +66,6 @@
   "https://lingualatina.github.io/texts/browsable/pliny/2.17": {
     "dateNote": "No edition date confirmed for this transcription of Letter 2.17."
   },
-  "https://mimoboulevard.org/history-of-the-coppertone-girl-sign": {
-    "dateNote": "Sign installation and restoration dates do not date the article."
-  },
   "https://nation.cymru/news/undercover-investigation-exposes-salons-admitting-to-selling-illegal-tanning-products-in-wales": {
     "title": "Nation.Cymru on the S4C investigation, June 2026",
     "date": "2026-06-09"
@@ -92,20 +92,20 @@
     "title": "US Patent 6,051,555: sexual response in females",
     "date": "2000-04-18"
   },
-  "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Celsus/2%2A.html": {
-    "date": "1935"
+  "https://plinys.org/book-15/chapter-5": {
+    "date": "1855"
   },
-  "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/15%2A.html": {
-    "dateNote": "The Mayhoff edition spans multiple volumes. Book XV printing unconfirmed."
-  },
-  "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/28%2A.html": {
-    "dateNote": "The Mayhoff edition spans multiple volumes. Book XXVIII printing unconfirmed."
+  "https://plinys.org/book-28/chapter-13": {
+    "date": "1855"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582493": {
     "date": "2024"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12942211": {
     "date": "2026-02-03"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2452386": {
+    "date": "1929-12-28"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6388891": {
     "date": "2019"
@@ -519,9 +519,6 @@
     "title": "BioCentury on the Palatin settlement, January 2008",
     "date": "2008-01-28"
   },
-  "https://www.bmj.com/content/bmj/2/3599/1206.full.pdf": {
-    "date": "1929"
-  },
   "https://www.cdc.gov/niosh/rhabdo/signs-symptoms": {
     "date": "2026-10-28"
   },
@@ -646,6 +643,9 @@
   },
   "https://www.nobelprize.org/prizes/medicine/1903/summary": {
     "date": "1903"
+  },
+  "https://www.roadarch.com/signs/fl4.html": {
+    "dateNote": "The year of the sign is known. The publication date of the photograph collection is unconfirmed."
   },
   "https://www.science.org/doi/10.1126/science.1325670": {
     "date": "1992"

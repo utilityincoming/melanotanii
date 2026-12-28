@@ -54,6 +54,7 @@ async function checkPage() {
   const fallbacks = heroText.map(el =>
     doc.defaultView.getComputedStyle(el).fontFamily.split(',').slice(1).join(',')
   );
+  for (const width of [375, 768, 1440]) {
   for (const width of [320, 375, 390, 430, 768, 1024, 1440, 1920]) {
     frame.width = width;
     const primary = doc.querySelector('header .primary');
@@ -64,6 +65,9 @@ async function checkPage() {
     button.hidden = false;
 
     const heroHeight = heroText[0].offsetHeight;
+    heroText.forEach((el, i) => { el.style.fontFamily = fallbacks[i]; });
+    void heroText[0].offsetHeight;
+    await doc.fonts.ready;
     const titleHeight = heroText[1].offsetHeight;
     heroText.forEach((el, i) => { el.style.fontFamily = fallbacks[i]; });
     void heroText[0].offsetHeight;

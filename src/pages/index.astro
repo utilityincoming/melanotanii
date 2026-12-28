@@ -143,6 +143,7 @@ function articlesForStrand(key: Strand) {
     @font-face {
       font-family: 'Archivo fallback';
       src: local('Arial'), local('Liberation Sans');
+      size-adjust: 98%;
       size-adjust: 100.25%;
     }
     /* Arial's spaces run wider than Archivo's. Only adjust the local substitute. */
@@ -188,6 +189,7 @@ function articlesForStrand(key: Strand) {
     .lede {
       margin: auto;
       text-wrap: pretty;
+      font-family: 'Archivo', 'Archivo zero', 'Archivo fallback', system-ui, sans-serif;
       font-family: 'Archivo', 'Archivo zero', 'Archivo space', 'Archivo fallback', system-ui, sans-serif;
     }
     .hero-cta { margin: var(--s3) 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }

@@ -158,8 +158,13 @@ function articlesForStrand(key: Strand) {
     .hero .hero-cta { justify-content: center; }
     .browse { font-weight: 600; text-underline-offset: .3em; }
     .pond :global(.editorial-figure), .record-intro :global(.editorial-figure) { border: none; overflow: visible; }
-    .art { background: var(--brand-ink); }
-    .art :global(svg) { max-width: 64rem; margin: auto; }
+    .pond { position: relative; background: linear-gradient(var(--surface) var(--s7), var(--paper) var(--s7)); }
+    .art {
+      overflow: clip;
+      background: var(--brand-ink);
+      border-radius: 50% 50% 0 0 / 8% 8% 0 0;
+    }
+    .art :global(svg) { max-width: 64rem; margin: auto; overflow: visible; background: transparent; }
     .pond :global(figcaption) {
       border: none;
       max-width: 54rem;

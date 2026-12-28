@@ -1,0 +1,92 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile, mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join, extname } from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+
+// This harness only exists on the loopback test server, never in dist.
+async function checkPage() {
+  const frame = document.querySelector('iframe');
+  const verify = (ok, message) => { if (!ok) throw new Error(message); };
+  const load = async () => {
+    await new Promise(resolve => {
+      frame.onload = resolve;
+      frame.src = '/';
+    });
+    await frame.contentDocument.fonts.ready;
+    return frame.contentDocument;
+  };
+  const doc = await load();
+  verify(doc.querySelector('.hero').offsetHeight > 0 && doc.defaultView.getComputedStyle(doc.querySelector('.clusters')).display === 'grid', 'Stylesheet missing');
+  const cards = [...doc.querySelectorAll('.article-card h3 a')];
+  verify(cards.length === 13 && new Set(cards.map(a => a.href)).size === 13, 'Expected 13 distinct articles');
+  verify(doc.querySelectorAll('.latest .article-card').length === 4, 'Latest');
+  const strands = [...doc.querySelectorAll('.cluster')];
+  verify(strands.length === 3 && strands.every(s => s.querySelectorAll('.article-card').length === 3), 'Strands');
+  verify(!doc.querySelector('.diagram, .strand-index'), 'Archive leaked onto front page');
+  verify(doc.querySelector('.skip-link')?.hash === '#main-content' && doc.getElementById('main-content'), 'Skip target');
+  verify(doc.querySelectorAll('h1').length === 1, 'Heading');
+  verify(doc.querySelector('.art svg[role="img"][aria-labelledby]') && doc.querySelector('.art + figcaption .figure-note a'), 'Evidence caption');
+  const button = doc.querySelector('#theme');
+  verify(button?.getAttribute('aria-label') && !button.hidden, 'Named theme switch');
+  for (const theme of ['dark', 'light']) {
+    if (button.getAttribute('aria-pressed') !== String(theme === 'dark')) button.click();
+    for (const width of [320, 375, 768, 896, 897, 1024, 1440, 1920]) {
+      frame.width = width;
+      const root = doc.documentElement;
+      verify(root.clientWidth === width && root.scrollWidth === width, theme + ' overflow at ' + width);
+      const menu = doc.querySelector('header details');
+      verify(Boolean(menu.offsetWidth) === (width <= 896), 'Disclosure at ' + width);
+      if (width <= 896) {
+        menu.open = true;
+        verify(root.scrollWidth === width && menu.querySelector('nav').offsetWidth > width * .8, 'Open menu at ' + width);
+        menu.open = false;
+      }
+      const first = strands[0].getBoundingClientRect();
+      verify((first.top === strands[2].getBoundingClientRect().top) === (width > 896), 'Strand grid at ' + width);
+    }
+  }
+  button.click();
+  const restored = await load();
+  verify(restored.documentElement.dataset.theme === 'dark' &&
+    restored.querySelector('#theme').getAttribute('aria-pressed') === 'true', 'Theme after reload');
+}
+
+test('built front page in Chrome', { skip: !process.env.CI && !process.env.CHROME_BIN }, async t => {
+  const profile = await mkdtemp(join(tmpdir(), 'front-page-'));
+  const types = { '.css': 'text/css', '.js': 'text/javascript', '.woff2': 'font/woff2' };
+  const server = createServer(async (req, res) => {
+    const path = new URL(req.url, 'http://localhost').pathname;
+    if (path === '/check') {
+      res.setHeader('Content-Type', 'text/html');
+      res.end(`<!doctype html><iframe height="10000" style="border:0"></iframe>
+        <script>(${checkPage})().then(() => document.body.textContent = 'passed',
+          e => document.body.textContent = e.stack)</script>`);
+      return;
+    }
+    // Exclude analytics and media requests unrelated to the layout assertions.
+    if (path !== '/' && path !== '/theme.js' && !/^\/_astro\/[\w.-]+\.(css|woff2)$/.test(path)) {
+      res.writeHead(404).end();
+      return;
+    }
+    try {
+      const file = path === '/' ? 'index.html' : path;
+      const content = await readFile(join('dist', file));
+      res.setHeader('Content-Type', types[extname(file)] ?? 'text/html; charset=utf-8');
+      res.end(content);
+    } catch { res.writeHead(404).end(); }
+  });
+  t.after(async () => {
+    server.close();
+    await rm(profile, { recursive: true, force: true, maxRetries: 3 });
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  const { stdout } = await promisify(execFile)(process.env.CHROME_BIN || 'google-chrome', [
+    '--headless', '--disable-background-networking', '--dump-dom', '--virtual-time-budget=15000',
+    '--user-data-dir=' + profile, 'http://127.0.0.1:' + server.address().port + '/check',
+  ], { timeout: 45000 });
+  assert.match(stdout, /<body>passed<\/body>/);
+});

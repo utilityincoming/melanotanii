@@ -86,7 +86,7 @@ function articlesForStrand(key: Strand) {
     </div>
     <EditorialFigure label="Record illustration" description="Each amber vial contains a single pale implant.">
       <Picture src={recordStudy} formats={['avif', 'webp']} fallbackFormat="webp"
-        widths={[360, 540, 720, 1080]} sizes="(min-width: 90rem) 34rem, (min-width: 56rem) 43vw, 92vw"
+        widths={[360, 540, 720, 1080]} sizes="auto, (max-width: 40rem) calc(100vw - 4rem), (max-width: 56rem) calc(93vw - 3rem), min(32rem, calc(43vw - 2.75rem))"
         width={1080} height={720} loading="lazy" decoding="async"
         alt="A stoppered amber vial tilts on its side. A thin, pale rod rests against the base." />
       <span slot="note">Drawn from the <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">FDA’s 2019 Scenesse label</a>, section 16.</span>
@@ -133,6 +133,26 @@ function articlesForStrand(key: Strand) {
   </aside>
 
   <style>
+    /* Local substitutes keep the hero line breaks stable during font swap. */
+    @font-face {
+      font-family: 'Spectral fallback';
+      src: local('Times New Roman Bold'), local('Liberation Serif Bold');
+      font-weight: 600;
+      size-adjust: 107.2%;
+    }
+    @font-face {
+      font-family: 'Archivo fallback';
+      src: local('Arial'), local('Liberation Sans');
+      size-adjust: 98%;
+    }
+    /* Match the zero advance separately because the lede is 54ch wide. */
+    @font-face {
+      font-family: 'Archivo zero';
+      src: local('Arial'), local('Liberation Sans');
+      size-adjust: 103%;
+      unicode-range: U+0030;
+    }
+
     .masthead {
       margin: 0;
       padding: .75rem var(--gutter);
@@ -145,15 +165,24 @@ function articlesForStrand(key: Strand) {
       text-wrap: balance;
     }
     .hero {
+      font-family: 'Archivo', 'Archivo fallback', system-ui, sans-serif;
       position: relative;
       padding: var(--s7) var(--gutter) var(--s6);
       background: var(--surface);
       box-shadow: var(--shadow-raised);
       text-align: center;
     }
-    .hero h1 { margin: auto; max-width: 18ch; }
+    .hero h1 {
+      margin: auto;
+      max-width: 18ch;
+      font-family: 'Spectral', 'Spectral fallback', Georgia, serif;
+    }
     .hero .eyebrow { color: var(--uv); margin: var(--s4) 0 var(--s2); }
-    .lede { margin: auto; text-wrap: pretty; }
+    .lede {
+      margin: auto;
+      text-wrap: pretty;
+      font-family: 'Archivo', 'Archivo zero', 'Archivo fallback', system-ui, sans-serif;
+    }
     .hero-cta { margin: var(--s3) 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
     .hero .hero-cta { justify-content: center; }
     .browse { font-weight: 600; text-underline-offset: .3em; }

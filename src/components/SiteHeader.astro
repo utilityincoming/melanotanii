@@ -50,6 +50,8 @@ const current = (href: string) =>
   .primary a:is(:hover, [aria-current]), summary:hover { text-decoration: underline; }
   button, summary { color: var(--ink); cursor: pointer; }
   button { width: 44px; height: 44px; padding: 0; background: var(--surface-raised); border: none; border-radius: var(--radius); }
+  /* Reserve the grid track before the theme listener is attached. */
+  button[hidden] { display: block; visibility: hidden; }
   button svg { display: block; margin: auto; }
   button[aria-pressed="false"] .sun, button[aria-pressed="true"] .moon,
   details, summary::-webkit-details-marker, details:not([open]) .close-label, details[open] .open-label { display: none; }

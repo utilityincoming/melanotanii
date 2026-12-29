@@ -22,16 +22,46 @@ export function indexText(text: string) {
     .replace(/https?:\/\/[^\s)]+/g, ' ')).join(' ');
 }
 
-export function matchRank(query: string[], title: Set<string>, body: Set<string>, citations: Set<string>) {
+// Keep the evidence for each term alongside the score. An explicit PMID
+// must match a citation identifier, even when the same number occurs in prose.
+export function searchQuery(value: string) {
+  const identifiers = new Set([...value.matchAll(/\bpmid\s*:?\s*(\d+)\b/gi)].map(match => match[1]));
+  return { terms: words(value), identifiers };
+}
+
+function tokenMatch(term: string, tokens: Set<string>) {
+  if (tokens.has(term)) return term;
+  if (term.length < 3 || /\d/.test(term) || term === 'melanotani') return;
+  for (const token of tokens) if (token.startsWith(term)) return token;
+}
+
+const fields = [
+  ['Title', 4], ['Page text', 2], ['Citation title', 1],
+] as const;
+
+export function explainMatch(
+  query: ReturnType<typeof searchQuery>, title: Set<string>, body: Set<string>,
+  citations: Set<string>, pmids: Set<string>,
+) {
+  const tokens = [title, body, citations];
+  const reasons: string[] = [];
+  const papers: string[] = [];
   let rank = 0;
-  for (const term of query) {
-    const matches = (tokens: Set<string>) => tokens.has(term) ||
-      (term.length >= 3 && !/\d/.test(term) && term !== 'melanotani' &&
-        [...tokens].some(token => token.startsWith(term)));
-    if (matches(title)) rank += 4;
-    else if (matches(body)) rank += 2;
-    else if (matches(citations)) rank++;
-    else return -1;
+  for (const term of query.terms) {
+    if (pmids.has(term)) {
+      papers.push(term);
+      rank++;
+      continue;
+    }
+    if (query.identifiers.has(term)) return null;
+    const field = tokens.findIndex(set => tokenMatch(term, set) !== undefined);
+    if (field < 0) return null;
+    const [label, weight] = fields[field];
+    const matched = tokenMatch(term, tokens[field])!;
+    const name = matched === 'melanotani' ? 'Melanotan I' : matched === 'melanotanii' ? 'Melanotan II'
+      : /^(mc[1-5]r|fda|ema|mhra|tga)$/.test(matched) ? matched.toUpperCase() : matched;
+    reasons.push(label + ' · ' + name);
+    rank += weight;
   }
-  return rank;
+  return { rank, reasons, papers };
 }

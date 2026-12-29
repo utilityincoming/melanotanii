@@ -83,7 +83,7 @@ const current = (href: string) =>
     details[open] { display: contents; }
     details[open] summary { grid-area: 1 / 3; }
     details[open]::details-content { grid-column: 1 / -1; }
-    details :global(.index) { grid-column: 1 / -1; }
+    details :global(.index) { grid-column: 1 / -1; min-width: 0; overflow-wrap: anywhere; }
   }
   @media (max-width: 40rem) {
     .wrap {
@@ -94,7 +94,9 @@ const current = (href: string) =>
     .wrap :global(.brand) { min-width: 0; justify-self: start; }
     .wrap :global(.brand-name svg) { flex: none; }
     /* Let the wordmark wrap at large text sizes. Keep the disclosure name. */
+    summary { position: relative; }
     summary span {
+      inset-inline-start: 0;
       position: absolute;
       width: 1px;
       height: 1px;

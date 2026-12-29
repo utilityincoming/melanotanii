@@ -50,9 +50,9 @@ const current = (href: string) =>
   .desk { display: flex; flex-wrap: wrap; gap: 0 1rem; }
   .desk h2 { width: 100%; }
   @media (max-width: 40rem) {
-    nav { display: flex; flex-wrap: wrap; }
-    section { flex: 1 1 10rem; }
-    .strands, .desk { flex-basis: 100%; }
+    nav { grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr)); }
+    .desk { gap: 0 var(--s2); }
+    .strands a { --glyph-width: min(20%, 3.5rem); }
   }
   section, a { min-width: 0; }
   .links { display: contents; }

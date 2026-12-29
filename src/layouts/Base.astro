@@ -22,7 +22,7 @@ interface Props {
 const { title, description, ogImage: ogImageProp, ogImageAlt, ogType = 'website', noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(ogImageProp ?? '/og-image.png', Astro.site).href;
-const cardAlt = ogImageAlt ?? (ogImageProp ? title.split(' | ')[0] : `${title} · ${publication}`);
+const cardAlt = ogImageAlt ?? (ogImageProp ? title.split(' | ')[0] : title);
 const orgLd = organizationLd(Astro.site);
 const siteLd = websiteLd(Astro.site);
 ---
@@ -33,7 +33,6 @@ const siteLd = websiteLd(Astro.site);
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="preload" href={displayFace} as="font" type="font/woff2" crossorigin />
   <link rel="preload" href={bodyFace} as="font" type="font/woff2" crossorigin />
-  <script is:inline src="/theme.js"></script>
   <title>{title}</title>
   <meta name="description" content={description} />
   {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
@@ -44,8 +43,13 @@ const siteLd = websiteLd(Astro.site);
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content={palette.paper} media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content={tones.darkPaper} media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content={palette.paper} data-scheme="light" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content={tones.darkPaper} data-scheme="dark" media="(prefers-color-scheme: dark)" />
+  <script is:inline>try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}
+    const scheme = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.media = m.dataset.scheme === scheme ? 'all' : 'not all');</script>
+  <script is:inline src="/theme.js" defer></script>
+  <noscript><style is:inline>button[hidden] { display: none }</style></noscript>
   <!-- Open Graph / social share -->
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />

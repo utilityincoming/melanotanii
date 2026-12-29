@@ -169,6 +169,15 @@ async function checkPage() {
   verify(archive.querySelector('.finder form').hidden &&
     archive.querySelectorAll('.finder li:not([hidden]) h2 a').length === search.querySelectorAll('.finder li').length,
     'Full archive without scripts');
+  for (const path of ['/directory/', '/directory/bremelanotide/', '/directory/victor-hruby/']) {
+    const page = await load(path);
+    verify(page.querySelector('main h1') && page.querySelector('main li a'), 'Static directory ' + path);
+    for (const width of [320, 375, 768, 896, 1440]) {
+      frame.width = width;
+      verify(page.documentElement.scrollWidth === width, path + ' overflow at ' + width);
+    }
+  }
+  frame.width = 320;
   const staticDoc = await load();
   const switcher = staticDoc.getElementById('theme');
   verify(switcher.hidden && switcher.offsetWidth === 0 && staticDoc.defaultView.getComputedStyle(switcher).visibility === 'hidden',
@@ -192,7 +201,7 @@ test('built front page in Chrome', { skip: !process.env.CI && !process.env.CHROM
       return;
     }
     // Exclude analytics and media requests unrelated to the layout assertions.
-    if (path !== '/' && path !== '/search/' && path !== '/theme.js' && !/^\/_astro\/[\w.-]+\.(css|woff2|js)$/.test(path)) {
+    if (path !== '/' && path !== '/search/' && !/^\/directory\/(?:[a-z0-9-]+\/)?$/.test(path) && path !== '/theme.js' && !/^\/_astro\/[\w.-]+\.(css|woff2|js)$/.test(path)) {
       res.writeHead(404).end();
       return;
     }

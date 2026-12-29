@@ -39,6 +39,7 @@ import { strandPaths } from '../data/strands-pages';
     <div class="utilities">
       <nav aria-label="The desk">
         {desk.map(({ href, label }) => <a href={href}>{label}</a>)}
+        <a href="/search/">Search</a>
         <a href="/rss.xml" type="application/rss+xml">RSS</a>
       </nav>
       <small>&copy; {new Date().getFullYear()} {publication}</small>

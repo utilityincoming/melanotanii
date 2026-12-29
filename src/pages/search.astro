@@ -1,0 +1,203 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { strands, strandOrder, clusterStrand } from '../data/clusters';
+import { strandPaths } from '../data/strands-pages';
+import { recordArticleResolver } from '../lib/record-articles';
+import { buildSourceCatalog } from '../lib/source-registry';
+import { indexText } from '../lib/search';
+import { connection } from '../lib/search-links';
+
+const now = Date.now();
+const articles = await getCollection('articles', ({ data }) => !data.draft && +data.pubDate <= now);
+const records = await getCollection('records', ({ data }) => !data.draft && +data.filedDate <= now);
+const resolve = recordArticleResolver(articles);
+const { sources } = buildSourceCatalog(
+  articles.map(({ id, body, data }) => ({ id, body, ...data })),
+  records.map(({ id, body, data }) => ({ id, body, ...data })),
+);
+const rows = [
+  ...articles.map(({ id, body, data }) => ({
+    href: `/articles/${id}/`, title: data.title, summary: data.description,
+    date: data.pubDate, kind: 'article', strand: clusterStrand(data.cluster),
+    text: indexText([data.title, data.serpTitle, data.description, data.answer, body,
+      ...(data.faq?.flatMap(f => [f.q, f.a]) ?? [])].join(' ')),
+    sources: sources.filter(s => s.articleIds.includes(id)),
+  })),
+  ...records.map(({ id, body, data }) => ({
+    href: `/record/${id}/`, title: data.title, summary: [data.authority, data.when].join(' · '),
+    date: data.filedDate, kind: data.status,
+    strand: resolve(data.related, data.strand).cardStrand,
+    text: indexText([data.title, data.authority, data.when, body].join(' ')),
+    sources: sources.filter(s => s.recordIds.includes(id)),
+  })),
+].sort((a, b) => +b.date - +a.date || a.href.localeCompare(b.href));
+const essays = rows.filter(row => row.kind === 'article');
+const labels: Record<string, string> = { article: 'Article', filed: 'Record', scheduled: 'Scheduled' };
+---
+<Base title="Search Melanotan II research and records — Tan Lines"
+  description="Find articles and dated records by compound, receptor, researcher, regulator or PubMed ID. Follow shared citations across the three Tan Lines strands.">
+  <section class="finder">
+    <p class="eyebrow">Tan Lines / Research index</p>
+    <h1>Search the archive</h1>
+    <p class="intro">Find a compound, receptor, researcher or regulator. A PubMed ID finds the pages that cite the paper.</p>
+    <form role="search" hidden>
+      <label class="query">Search terms
+        <input type="search" maxlength="120" placeholder="Name, alias or PubMed ID" autocomplete="off" />
+      </label>
+      <label>Collection
+        <select id="collection">
+          <option value="">All entries</option>
+          <option value="article">Articles</option>
+          <option value="filed">Filed records</option>
+          <option value="scheduled">Scheduled records</option>
+        </select>
+      </label>
+      <label>Strand
+        <select id="strand">
+          <option value="">All strands</option>
+          {strandOrder.map(key => <option value={key}>{strands[key].label}</option>)}
+        </select>
+      </label>
+      <button type="reset">Clear</button>
+      <div class="examples">Try
+        {['PT-141', 'MC1R', 'Hruby', 'FDA'].map(term => <button type="button">{term}</button>)}
+      </div>
+    </form>
+    <noscript>Browse the full list below or use your browser’s Find command.</noscript>
+    <div class="bar">
+      <p role="status" aria-atomic="true">{rows.length} results</p>
+      <a href="/sources/">Source directory →</a>
+    </div>
+    <p id="empty" hidden>No matching entries. Try a surname, a shorter term or fewer filters.</p>
+    <ol>
+      {rows.map(row => {
+        const match = connection(row, essays);
+        const strand = strands[row.strand];
+        return (
+          <li style={`--accent: ${strand.colorVar}`} data-kind={row.kind} data-strand={row.strand}
+              data-terms={row.text} data-citations={indexText(row.sources.map(s => [s.title, s.pmid].join(' ')).join(' '))}>
+            <div class="meta">
+              <a href={strandPaths[row.strand]}>{strand.label}</a>
+              <span>{labels[row.kind]} · <time datetime={row.date.toISOString()}>{
+                row.date.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric', year: 'numeric' })
+              }</time></span>
+            </div>
+            <div>
+              <h2><a href={row.href}>{row.title}</a></h2>
+              <p>{row.summary}</p>
+              {match && <details>
+                <summary>Shared citation · {strands[match.other.strand].label}</summary>
+                <a href={match.other.href}>{match.other.title}</a>
+                {match.entity && <p>Both discuss {match.entity}.</p>}
+                <p>Both cite <a href={match.shared[0].url}>{match.shared[0].title}</a>.</p>
+              </details>}
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+  </section>
+</Base>
+<style>
+  .finder { max-width: 64rem; margin: var(--s6) auto; overflow-wrap: anywhere; }
+  h1 { margin: var(--s2) 0; }
+  .intro { max-width: 60ch; margin: 0 0 var(--s4); }
+  form:not([hidden]) {
+    display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: var(--s2);
+    background: var(--surface-raised); padding: var(--s3); align-items: end;
+    border-top: 2px solid var(--accent-action);
+  }
+  label { min-width: 0; font-weight: 600; font-size: .875rem; }
+  input, select, button { font: 400 1rem var(--font-body); color: var(--ink); min-height: 44px; }
+  input, select {
+    display: block; width: 100%; margin-top: var(--s1); padding: var(--s1);
+    background: var(--paper); border: 1px solid var(--ink-soft); border-radius: var(--radius);
+  }
+  input::placeholder { color: var(--ink-soft); }
+  button { background: transparent; border: 0; text-decoration: underline; cursor: pointer; padding: 0; }
+  button:hover { color: var(--uv); }
+  .examples, .bar { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 var(--s2); font-size: .9375rem; }
+  .examples { grid-column: 1 / -1; }
+  .bar { justify-content: space-between; margin: var(--s4) 0 var(--s1); font-weight: 600; }
+  .bar p, ol { margin: 0; padding: 0; }
+  li:not([hidden]) { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: var(--s2); }
+  li { list-style: none; padding: var(--s3) 0; border-top: 1px solid var(--line); }
+  .meta { display: flex; flex-direction: column; align-self: start; border-left: 2px solid var(--accent);
+    padding-left: var(--s2); color: var(--ink-soft); font-size: var(--metadata-size); }
+  .meta a { font-weight: 600; color: var(--accent); }
+  h2 { font-size: 1.5rem; margin: 0; }
+  h2 a { text-decoration: none; }
+  h2 a:hover { text-decoration: underline; }
+  li p { margin: var(--s1) 0 0; font-size: 1rem; color: var(--ink-soft); max-width: 66ch; }
+  details { font-size: .9375rem; margin-top: var(--s1); }
+  summary { cursor: pointer; color: var(--uv); padding-block: var(--s1); }
+  details[open] { padding: 0 var(--s2) var(--s2); background: var(--surface-raised); }
+  @media (max-width: 56rem) {
+    form:not([hidden]) { grid-template-columns: 1fr 1fr auto; }
+    .query { grid-column: 1 / -1; }
+    li:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+    .meta { flex-direction: row; flex-wrap: wrap; gap: 0 var(--s2); }
+  }
+  @media (max-width: 36rem) {
+    form:not([hidden]) { grid-template-columns: minmax(0, 1fr); padding: var(--s2); gap: var(--s1); }
+    button { justify-self: start; }
+  }
+</style>
+<script>
+  import { words, matchRank } from '../lib/search';
+  const form = document.querySelector<HTMLFormElement>('.finder form')!;
+  const input = form.querySelector('input')!;
+  const kind = form.querySelector<HTMLSelectElement>('#collection')!;
+  const strand = form.querySelector<HTMLSelectElement>('#strand')!;
+  const list = document.querySelector('.finder ol')!;
+  const status = document.querySelector('.finder [role=status]')!;
+  const empty = document.getElementById('empty')!;
+  const entries = [...list.querySelectorAll('li')].map(el => ({
+    el, title: new Set(words(el.querySelector('h2')!.textContent!)),
+    body: new Set(el.dataset.terms!.split(' ')), citations: new Set(el.dataset.citations!.split(' ')),
+  }));
+  function filter() {
+    const query = words(input.value);
+    const results = entries.map(({ el, title, body, citations }) => {
+      const allowed = (!kind.value || el.dataset.kind === kind.value) &&
+        (!strand.value || el.dataset.strand === strand.value);
+      const rank = allowed ? matchRank(query, title, body, citations) : -1;
+      el.hidden = rank < 0;
+      return { el, rank };
+    }).filter(item => item.rank >= 0).sort((a, b) => b.rank - a.rank);
+    list.append(...results.map(item => item.el));
+    status.textContent = results.length + (results.length === 1 ? ' result' : ' results');
+    empty.hidden = results.length !== 0;
+    const params = new URLSearchParams();
+    if (input.value.trim()) params.set('q', input.value.trim());
+    if (kind.value) params.set('type', kind.value);
+    if (strand.value) params.set('strand', strand.value);
+    const hash = params.size ? '#' + params : '';
+    if (location.hash !== hash) history.replaceState(null, '', location.pathname + location.search + hash);
+  }
+  function restore() {
+    if (location.hash && !location.hash.includes('=')) return;
+    const params = new URLSearchParams(location.hash.slice(1));
+    input.value = (params.get('q') || '').slice(0, input.maxLength);
+    kind.value = params.get('type') || '';
+    strand.value = params.get('strand') || '';
+    if (!kind.value) kind.selectedIndex = 0;
+    if (!strand.value) strand.selectedIndex = 0;
+    filter();
+  }
+  form.addEventListener('input', filter);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    list.querySelector<HTMLAnchorElement>('li:not([hidden]) h2 a')?.focus();
+  });
+  form.addEventListener('reset', () => { requestAnimationFrame(filter); input.focus(); });
+  form.querySelectorAll('button[type=button]').forEach(button => button.addEventListener('click', () => {
+    input.value = button.textContent!.trim();
+    filter();
+    input.focus();
+  }));
+  window.addEventListener('hashchange', restore);
+  form.hidden = false;
+  restore();
+</script>

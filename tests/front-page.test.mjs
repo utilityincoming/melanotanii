@@ -11,10 +11,10 @@ import { promisify } from 'node:util';
 async function checkPage() {
   const frame = document.querySelector('iframe');
   const verify = (ok, message) => { if (!ok) throw new Error(message); };
-  const load = async () => {
+  const load = async (path = '/') => {
     await new Promise(resolve => {
       frame.onload = resolve;
-      frame.src = '/';
+      frame.src = path;
     });
     await frame.contentDocument.fonts.ready;
     return frame.contentDocument;
@@ -136,8 +136,39 @@ async function checkPage() {
   verify(restored.documentElement.dataset.theme === 'dark' &&
     restored.querySelector('#theme').getAttribute('aria-pressed') === 'true', 'Theme after reload');
 
+  const search = await load('/search/#q=MC1R');
+  const form = search.querySelector('.finder form');
+  const input = form.querySelector('input');
+  const visible = () => [...search.querySelectorAll('.finder li:not([hidden]) h2 a')];
+  verify(!form.hidden && input.value === 'MC1R' && visible().length, 'Restore receptor search');
+  verify(search.querySelector('.finder details a[href^="/articles/"]'), 'Linked reading');
+  for (const width of [320, 375, 768, 896, 1024, 1440]) {
+    frame.width = width;
+    verify(search.documentElement.scrollWidth === width, 'Search overflow at ' + width);
+  }
+  frame.width = 320;
+  const query = value => {
+    input.value = value;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    return visible().map(a => a.href);
+  };
+  const hits = query('PT-141');
+  verify(hits.length && hits.join() === query('Vyleesi').join(), 'Compound aliases');
+  form.requestSubmit();
+  verify(search.activeElement === visible()[0], 'Submit focuses first result');
+  verify(!query('no-such-compound-99999999').length && !search.querySelector('#empty').hidden, 'Empty search');
+  query('FDA');
+  const collection = form.querySelector('#collection');
+  collection.value = 'filed';
+  collection.dispatchEvent(new Event('input', { bubbles: true }));
+  verify(visible().length && visible().every(a => a.closest('li').dataset.kind === 'filed'), 'Filed filter');
+
   // Simulate a blocked theme script and ensure native navigation still works.
   frame.setAttribute('sandbox', 'allow-same-origin');
+  const archive = await load('/search/');
+  verify(archive.querySelector('.finder form').hidden &&
+    archive.querySelectorAll('.finder li:not([hidden]) h2 a').length === search.querySelectorAll('.finder li').length,
+    'Full archive without scripts');
   const staticDoc = await load();
   const switcher = staticDoc.getElementById('theme');
   verify(switcher.hidden && switcher.offsetWidth === 0 && staticDoc.defaultView.getComputedStyle(switcher).visibility === 'hidden',
@@ -161,12 +192,12 @@ test('built front page in Chrome', { skip: !process.env.CI && !process.env.CHROM
       return;
     }
     // Exclude analytics and media requests unrelated to the layout assertions.
-    if (path !== '/' && path !== '/theme.js' && !/^\/_astro\/[\w.-]+\.(css|woff2)$/.test(path)) {
+    if (path !== '/' && path !== '/search/' && path !== '/theme.js' && !/^\/_astro\/[\w.-]+\.(css|woff2|js)$/.test(path)) {
       res.writeHead(404).end();
       return;
     }
     try {
-      const file = path === '/' ? 'index.html' : path;
+      const file = path.endsWith('/') ? path + 'index.html' : path;
       const content = await readFile(join('dist', file));
       res.setHeader('Content-Type', types[extname(file)] ?? 'text/html; charset=utf-8');
       res.end(content);

@@ -2,7 +2,7 @@ const timeline = { href: '/timeline/', label: 'Timeline' };
 const articles = { href: '/articles/', label: 'Articles' };
 const record = { href: '/record/', label: 'The Record' };
 
-export const primary = [timeline, articles, record];
+export const primary = [timeline, articles, record, { href: '/search/', label: 'Search' }];
 
 export const sections = [
   {

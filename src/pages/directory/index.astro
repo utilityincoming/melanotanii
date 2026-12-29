@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import { archiveRows } from '../../lib/archive';
+import { categories, directory, directoryText } from '../../lib/directory';
+
+const entries = directory(await archiveRows(directoryText));
+---
+<Base title="Melanotan II scientific directory — Tan Lines"
+  description="Browse compounds, receptors, researchers and regulators in the Tan Lines archive. Find the articles, dated records and citation titles that name each one.">
+  <div class="directory">
+    <header>
+      <p class="eyebrow">Research index</p>
+      <h1>Scientific directory</h1>
+      <p class="lede">Follow a name through the archive. The count beside it includes articles and Record entries. Citation titles appear separately.</p>
+      <a href="/search/">Search the archive →</a>
+    </header>
+    {categories.map((group, i) => (
+      <section id={group.toLowerCase()}>
+        <h2><span aria-hidden="true">0{i + 1}</span>{group}</h2>
+        <ul>
+          {entries.filter(entry => entry.group === group).map(entry => (
+            <li>
+              <a href={`/directory/${entry.slug}/`}>
+                <span>{entry.name}
+                  {entry.terms.length > 1 && <small>{entry.terms.slice(1).join(' · ')}</small>}
+                </span>
+                <span class="count">{entry.pages.length} pages <span aria-hidden="true">→</span></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .directory { max-width: 64rem; margin: var(--s6) auto; overflow-wrap: anywhere; }
+  header { margin-bottom: var(--s5); }
+  .jumps { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); }
+  h1 { margin: var(--s2) 0; }
+  section { display: grid; grid-template-columns: 1fr 2fr; gap: var(--s3); padding-block: var(--s3); border-top: 2px solid var(--ink); }
+  h2 { margin: var(--s1) 0 0; font-size: 1.5rem; }
+  h2 span { margin-right: var(--s2); font: 600 var(--metadata-size) var(--font-body); color: var(--uv); }
+  ul { padding: 0; margin: 0; list-style: none; }
+  li + li { border-top: 1px solid var(--line); }
+  li a { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s2); padding: var(--s2) var(--s1); font: 600 1.25rem/1.2 var(--font-display); text-decoration: none; }
+  li a:is(:hover, :focus-visible) { background: var(--surface-raised); text-decoration: underline; }
+  small, .count { font: 400 .9375rem/1.5 var(--font-body); color: var(--ink-soft); }
+  small { display: block; margin-top: .25rem; }
+  .count { flex: none; font-variant-numeric: tabular-nums; color: var(--uv); }
+  @media (max-width: 52rem) {
+    section { grid-template-columns: minmax(0, 1fr); gap: var(--s1); }
+    li a { padding-inline: 0; flex-wrap: wrap; gap: var(--s1); }
+  }
+</style>

@@ -1,0 +1,105 @@
+---
+import Base from '../../layouts/Base.astro';
+import { archiveRows } from '../../lib/archive';
+import { directory, directoryText, type DirectoryEntry } from '../../lib/directory';
+import { strands } from '../../data/clusters';
+
+export async function getStaticPaths() {
+  return directory(await archiveRows(directoryText)).map(entry => ({
+    params: { slug: entry.slug }, props: { entry },
+  }));
+}
+interface Props { entry: DirectoryEntry }
+const { entry } = Astro.props;
+const { name, group, featured, pages, citations, related, terms } = entry;
+const labels: Record<string, string> = { article: 'Article', filed: 'Filed record', scheduled: 'Scheduled record' };
+const remaining = pages.filter(row => row.href !== featured.href);
+const description = `Browse ${pages.length} pages mentioning ${name} in the Tan Lines archive. Follow dated entries, cited documents and other names found on the same pages.`;
+---
+<Base title={`${name} — ${group} — Tan Lines`} description={description}>
+  <div class="subject">
+    <nav aria-label="Breadcrumb">
+      <a href="/directory/">Scientific directory</a> / <a href={`/directory/#${group.toLowerCase()}`}>{group}</a>
+    </nav>
+    <h1>{name}</h1>
+    <p class="terms">Indexed under {terms.join(' · ')}</p>
+    <nav class="jumps" aria-label="On this page">
+      <a href="#related">Other names on these pages</a>
+      {citations.length > 0 && <a href="#citations">Citation titles ({citations.length})</a>}
+    </nav>
+    <div class="columns">
+      <div>
+        <section class="lead">
+          <p class="eyebrow">Start here · {labels[featured.kind]}</p>
+          <h2><a href={featured.href}>{featured.title}</a></h2>
+          <p>{featured.summary}</p>
+        </section>
+        {remaining.length > 0 && <section>
+          <h2>Also in the archive</h2>
+          <ul>
+            {remaining.map(row => (
+              <li>
+                <div class="meta">
+                  <span style={`color: ${strands[row.strand].colorVar}`}>{strands[row.strand].label}</span>
+                  · {labels[row.kind]} · <time datetime={row.date.toISOString()}>{row.date.toISOString().slice(0, 10)}</time>
+                </div>
+                <a href={row.href}>{row.title}</a>
+              </li>
+            ))}
+          </ul>
+        </section>}
+        {citations.length > 0 && <section id="citations">
+          <h2>In citation titles</h2>
+          <p>These source titles contain an indexed name. Other references appear on the individual pages.</p>
+          <ul>
+            {citations.map(source => (
+              <li>
+                <div class="meta">{new URL(source.url).hostname}{source.year && ` · ${source.year}`}{source.pmid && ` · PMID ${source.pmid}`}</div>
+                <a href={source.url}>{source.title}</a>
+              </li>
+            ))}
+          </ul>
+        </section>}
+      </div>
+      <aside id="related">
+        <h2>On the same pages</h2>
+        <p>Counts show how many of these {pages.length} pages also mention each name.</p>
+        <ul>
+          {related.map(other => (
+            <li><a href={`/directory/${other.slug}/`}>{other.name} <span>{other.count}</span></a></li>
+          ))}
+        </ul>
+        <p><a href={`/search/#q=${encodeURIComponent(terms[0])}`}>Search for {terms[0]} →</a></p>
+        {citations.length > 0 && <p><a href="#citations">Citation titles ({citations.length})</a></p>}
+        <p><a href="/sources/">Source directory →</a></p>
+      </aside>
+    </div>
+  </div>
+</Base>
+<style>
+  .subject { max-width: 64rem; margin: var(--s6) auto; overflow-wrap: anywhere; }
+  nav, .meta, .terms { color: var(--ink-soft); font-size: .9375rem; }
+  .jumps { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); }
+  h1 { margin: var(--s3) 0 var(--s2); }
+  h2 { margin: 0; font-size: 1.55rem; }
+  .columns { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--s6); margin-top: var(--s4); }
+  .lead { background: var(--surface-raised); border-top: 2px solid var(--uv); padding: var(--s3); }
+  .lead h2 { font-size: clamp(1.55rem, 3vw, 2rem); margin-block: var(--s2); }
+  .lead p { margin: 0; }
+  .lead a, section li a { text-decoration: none; }
+  section a:hover { text-decoration: underline; }
+  section + section { margin-top: var(--s5); }
+  ul { margin: var(--s2) 0 0; padding: 0; list-style: none; }
+  li { padding-block: var(--s2); border-top: 1px solid var(--line); }
+  section li a { font: 600 1.15rem/1.35 var(--font-display); }
+  .meta { font-size: var(--metadata-size); margin-bottom: var(--s1); }
+  .meta span { font-weight: 600; }
+  aside { border-top: 2px solid var(--ink); padding-top: var(--s3); font-size: .9375rem; }
+  aside li { padding: 0; }
+  aside li a { display: flex; justify-content: space-between; gap: var(--s2); padding-block: var(--s2); }
+  aside span, time { font-variant-numeric: tabular-nums; }
+  @media (max-width: 48rem) {
+    .columns { display: flex; flex-direction: column; gap: var(--s4); }
+    .lead { padding: var(--s2); }
+  }
+</style>

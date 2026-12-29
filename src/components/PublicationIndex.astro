@@ -83,6 +83,12 @@ const current = (href: string) =>
     .strands a { --glyph-width: var(--s3); font-weight: 600; color: var(--accent); }
     a { color: var(--ink-soft); min-height: 36px; }
   }
+  @media (56rem <= width < 72rem) {
+    /* Give the illustrated strand links more room than the short desk links. */
+    nav { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+    section, .strands, .desk, .links { column-gap: var(--s2); }
+    .strands a { --glyph-width: var(--s2); }
+  }
   @media (min-width: 72rem) {
     nav { grid-template-columns: auto 1fr auto 1fr; font-size: .875rem; }
     section, .desk, .strands { grid-column: span 2; grid-template-columns: subgrid; }

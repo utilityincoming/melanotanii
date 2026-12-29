@@ -36,8 +36,11 @@ async function checkPage() {
   verify(button?.getAttribute('aria-label') && !button.hidden, 'Named theme switch');
   verify(doc.querySelectorAll('nav[aria-label="Publication index"]').length === 1, 'One index');
   verify(doc.querySelector('script[src="/theme.js"]').defer, 'Deferred theme control');
+  const icons = { light: 'sun', dark: 'moon', system: 'system' };
   for (const mode of ['light', 'dark', 'system']) {
     verify(button.getAttribute('aria-label') === 'Switch to ' + mode + ' mode', 'Next theme: ' + mode);
+    const visible = [...button.querySelectorAll('svg > *')].filter(el => el.getBoundingClientRect().width > 0);
+    verify(visible.length === 1 && visible[0].classList.contains(icons[mode]), 'Theme icon for ' + mode);
     button.click();
     const override = mode === 'system' ? null : mode;
     verify(localStorage.getItem('theme') === override && doc.documentElement.getAttribute('data-theme') === override,
@@ -85,13 +88,18 @@ async function checkPage() {
   for (const theme of ['light', 'dark']) {
     button.click();
     verify(button.getAttribute('aria-pressed') === String(theme === 'dark'), 'Active theme: ' + theme);
-    for (const width of [320, 375, 390, 430, 768, 896, 897, 1024, 1440, 1920]) {
+    for (const width of [320, 375, 390, 430, 768, 896, 897, 960, 1024, 1151, 1152, 1280, 1440, 1920]) {
       frame.width = width;
       const root = doc.documentElement;
       verify(root.clientWidth === width && root.scrollWidth === width, theme + ' overflow at ' + width);
       const menu = doc.querySelector('header details');
       verify(Boolean(menu.querySelector('summary').offsetWidth) === (width < 896), 'Disclosure at ' + width);
       if (width >= 896) {
+        for (const group of menu.querySelectorAll('nav section')) {
+          const links = [...group.querySelectorAll('a')];
+          verify(links.every(a => a.offsetTop === links[0].offsetTop && a.offsetHeight === 36),
+            group.querySelector('h2').textContent + ' wraps at ' + width);
+        }
         const link = menu.querySelector('nav a');
         link.focus();
         verify(doc.activeElement === link && link.offsetHeight >= 36, 'Desktop index at ' + width);

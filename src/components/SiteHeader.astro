@@ -20,6 +20,10 @@ const current = (href: string) =>
       <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
         <path class="moon" d="M21 14A9.3 9.3 0 0 1 10 3a9.3 9.3 0 1 0 11 11Z"/>
         <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g>
+        <g class="system">
+          <rect x="2" y="3" width="20" height="14" rx="2"/>
+          <path d="M12 17v4m-5 0h10"/>
+        </g>
       </svg>
     </button>
     <details>
@@ -66,7 +70,12 @@ const current = (href: string) =>
     .wrap { grid-template-columns: auto 1fr; }
   }
   button svg { display: block; margin: auto; }
-  button[aria-pressed="false"] .sun, button[aria-pressed="true"] .moon,
+  /* Show the next action even when system and an explicit mode look alike. */
+  button svg > * { display: none; }
+  :global(:root:not([data-theme])) .sun,
+  :global(:root[data-theme="light"]) .moon,
+  :global(:root[data-theme="dark"]) .system { display: inline; }
+
   summary::-webkit-details-marker, details:not([open]) .close-label, details[open] .open-label { display: none; }
   @media (min-width: 56rem) {
     details { grid-column: 1 / -1; }

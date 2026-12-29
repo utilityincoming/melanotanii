@@ -34,6 +34,15 @@ async function checkPage() {
   verify(doc.querySelector('.art svg[role="img"][aria-labelledby]') && doc.querySelector('.art + figcaption .figure-note a'), 'Evidence caption');
   const button = doc.querySelector('#theme');
   verify(button?.getAttribute('aria-label') && !button.hidden, 'Named theme switch');
+  verify(doc.querySelectorAll('nav[aria-label="Publication index"]').length === 1, 'One index');
+  verify(doc.querySelector('script[src="/theme.js"]').defer, 'Deferred theme control');
+  for (const mode of ['light', 'dark', 'system']) {
+    verify(button.getAttribute('aria-label') === 'Switch to ' + mode + ' mode', 'Next theme: ' + mode);
+    button.click();
+    const override = mode === 'system' ? null : mode;
+    verify(localStorage.getItem('theme') === override && doc.documentElement.getAttribute('data-theme') === override,
+      'Stored theme: ' + mode);
+  }
   // A preload hint can succeed even when CSS never uses the downloaded face.
   for (const [family, weight] of [['Spectral', '600'], ['Archivo', '400 700']]) {
     verify([...doc.fonts].some(face =>
@@ -73,15 +82,20 @@ async function checkPage() {
     heroText.forEach(el => el.style.removeProperty('font-family'));
   }
 
-  for (const theme of ['dark', 'light']) {
-    if (button.getAttribute('aria-pressed') !== String(theme === 'dark')) button.click();
+  for (const theme of ['light', 'dark']) {
+    button.click();
+    verify(button.getAttribute('aria-pressed') === String(theme === 'dark'), 'Active theme: ' + theme);
     for (const width of [320, 375, 390, 430, 768, 896, 897, 1024, 1440, 1920]) {
       frame.width = width;
       const root = doc.documentElement;
       verify(root.clientWidth === width && root.scrollWidth === width, theme + ' overflow at ' + width);
       const menu = doc.querySelector('header details');
-      verify(Boolean(menu.offsetWidth) === (width <= 896), 'Disclosure at ' + width);
-      if (width <= 896) {
+      verify(Boolean(menu.querySelector('summary').offsetWidth) === (width < 896), 'Disclosure at ' + width);
+      if (width >= 896) {
+        const link = menu.querySelector('nav a');
+        link.focus();
+        verify(doc.activeElement === link && link.offsetHeight >= 36, 'Desktop index at ' + width);
+      } else {
         menu.open = true;
         verify(root.scrollWidth === width && menu.querySelector('nav').offsetWidth > width * .8, 'Open menu at ' + width);
         menu.open = false;
@@ -104,7 +118,6 @@ async function checkPage() {
     verify(menu.querySelector('summary').offsetWidth >= 44, 'Menu target');
   }
   menu.open = false;
-  button.click();
   const restored = await load();
   verify(restored.documentElement.dataset.theme === 'dark' &&
     restored.querySelector('#theme').getAttribute('aria-pressed') === 'true', 'Theme after reload');
@@ -113,7 +126,7 @@ async function checkPage() {
   frame.setAttribute('sandbox', 'allow-same-origin');
   const staticDoc = await load();
   const switcher = staticDoc.getElementById('theme');
-  verify(switcher.hidden && staticDoc.defaultView.getComputedStyle(switcher).visibility === 'hidden',
+  verify(switcher.hidden && switcher.offsetWidth === 0 && staticDoc.defaultView.getComputedStyle(switcher).visibility === 'hidden',
     'Inert theme control should stay hidden without JavaScript');
   const disclosure = staticDoc.querySelector('header details');
   disclosure.querySelector('summary').click();

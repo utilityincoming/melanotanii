@@ -58,7 +58,13 @@ const current = (href: string) =>
     border-radius: var(--radius);
   }
   button:hover { background: var(--surface-raised); }
-  button[hidden] { display: none; }
+  button[hidden] { visibility: hidden; }
+  @media (scripting: enabled) {
+    button[hidden] { display: block; }
+  }
+  @media (scripting: none) and (min-width: 56rem) {
+    .wrap { grid-template-columns: auto 1fr; }
+  }
   button svg { display: block; margin: auto; }
   button[aria-pressed="false"] .sun, button[aria-pressed="true"] .moon,
   summary::-webkit-details-marker, details:not([open]) .close-label, details[open] .open-label { display: none; }
@@ -67,7 +73,6 @@ const current = (href: string) =>
     details::details-content { content-visibility: visible; }
     details > :global(.index) { display: grid; }
     summary { display: none; }
-    .wrap:has(button[hidden]) { grid-template-columns: auto 1fr; }
   }
   @media (width < 56rem) {
     .wrap { column-gap: var(--s1); }

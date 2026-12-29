@@ -112,7 +112,9 @@ async function checkPage() {
   const brand = doc.querySelector('header .brand-name');
   for (const open of [false, true]) {
     menu.open = open;
-    verify(doc.documentElement.scrollWidth === 320, 'Overflow with enlarged text, menu open = ' + open);
+    verify(doc.documentElement.scrollWidth === 320, 'Overflow with enlarged text, menu open = ' + open + ': ' +
+      [...doc.querySelectorAll('header *')].filter(el => el.getBoundingClientRect().right > 320)
+        .map(el => el.tagName + '.' + el.className).join(', '));
     verify(brand.getBoundingClientRect().left + brand.scrollWidth <= button.getBoundingClientRect().left,
       'Brand overlaps the theme switch');
     verify(menu.querySelector('summary').offsetWidth >= 44, 'Menu target');

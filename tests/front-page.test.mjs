@@ -154,14 +154,33 @@ async function checkPage() {
   };
   const hits = query('PT-141');
   verify(hits.length && hits.join() === query('Vyleesi').join(), 'Compound aliases');
+  verify(visible().every(a => a.closest('li').querySelector('.why').textContent.includes('bremelanotide')),
+    'Explain alias matches');
   form.requestSubmit();
   verify(search.activeElement === visible()[0], 'Submit focuses first result');
   verify(!query('no-such-compound-99999999').length && !search.querySelector('#empty').hidden, 'Empty search');
+  const citing = query('PMID: 6777774');
+  verify(citing.length > 1 && visible().every(a => {
+    const row = a.closest('li');
+    return row.dataset.pmids.split(' ').includes('6777774') &&
+      row.querySelector('.why a')?.href === 'https://pubmed.ncbi.nlm.nih.gov/6777774/';
+  }), 'Citing pages with exact PMID links');
+  verify(query('').length && !search.querySelector('.why:not([hidden])'), 'Clear match notes');
+  const shared = [...search.querySelectorAll('.finder details')];
+  verify(shared.some(d => d.querySelectorAll('.shared-source').length > 1) &&
+    shared.every(d => parseInt(d.querySelector('summary').textContent, 10) === d.querySelectorAll('.shared-source').length),
+    'Disclosures show every shared source');
+  shared.forEach(d => { d.open = true; });
+  verify(search.documentElement.scrollWidth === 320, 'Expanded evidence fits at 320px');
+  verify(search.querySelector('.shared-source a[href*="PMID"]'), 'Shared PMID search links');
   query('FDA');
   const collection = form.querySelector('#collection');
   collection.value = 'filed';
   collection.dispatchEvent(new Event('input', { bubbles: true }));
   verify(visible().length && visible().every(a => a.closest('li').dataset.kind === 'filed'), 'Filed filter');
+
+  verify(visible().every(a => a.closest('li').querySelector('.primary-document a[href^="https://"]')) &&
+    !search.querySelector('[data-kind="article"] .primary-document'), 'Record-specific primary sources');
 
   // Simulate a blocked theme script and ensure native navigation still works.
   frame.setAttribute('sandbox', 'allow-same-origin');

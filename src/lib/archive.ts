@@ -17,13 +17,14 @@ export async function archiveRows(tokenize = indexText) {
   return [
     ...articles.map(({ id, body, data }) => ({
       href: `/articles/${id}/`, title: data.title, summary: data.description,
-      date: data.pubDate, kind: 'article', strand: clusterStrand(data.cluster),
+      primary: null, date: data.pubDate, kind: 'article', strand: clusterStrand(data.cluster),
       text: tokenize([data.title, data.serpTitle, data.description, data.answer, body,
         ...(data.faq?.flatMap(f => [f.q, f.a]) ?? [])].join(' ')),
       sources: sources.filter(s => s.articleIds.includes(id)),
     })),
     ...records.map(({ id, body, data }) => ({
       href: `/record/${id}/`, title: data.title, summary: [data.authority, data.when].join(' · '),
+      primary: { url: data.sourceUrl, title: data.sourceLabel, date: data.sourceDate },
       date: data.filedDate, kind: data.status,
       strand: resolve(data.related, data.strand).cardStrand,
       text: tokenize([data.title, data.authority, data.when, body].join(' ')),

@@ -1,4 +1,5 @@
 ---
+import SourceLink from '../components/SourceLink.astro';
 import Base from '../layouts/Base.astro';
 import { strands, strandOrder } from '../data/clusters';
 import { strandPaths } from '../data/strands-pages';
@@ -15,7 +16,7 @@ const labels: Record<string, string> = { article: 'Article', filed: 'Record', sc
   <section class="finder">
     <p class="eyebrow">Tan Lines / Research index</p>
     <h1>Search the archive</h1>
-    <p class="intro">Find a compound, receptor, researcher or regulator. A PubMed ID finds the pages that cite the paper.</p>
+    <p class="intro">Find a compound, receptor, researcher or regulator. A PubMed ID finds pages citing the paper. Match notes use indexed names, so PT-141 appears as bremelanotide.</p>
     <form role="search" hidden>
       <label class="query">Search terms
         <input type="search" maxlength="120" placeholder="Name, alias or PubMed ID" autocomplete="off" />
@@ -36,7 +37,7 @@ const labels: Record<string, string> = { article: 'Article', filed: 'Record', sc
       </label>
       <button type="reset">Clear</button>
       <div class="examples">Try
-        {['PT-141', 'MC1R', 'Hruby', 'FDA'].map(term => <button type="button">{term}</button>)}
+        {['PT-141', 'MC1R', 'Hruby', 'FDA', 'PMID 6777774'].map(term => <button type="button">{term}</button>)}
       </div>
     </form>
     <noscript>Browse the full list below or use your browser’s Find command.</noscript>
@@ -52,7 +53,8 @@ const labels: Record<string, string> = { article: 'Article', filed: 'Record', sc
         const strand = strands[row.strand];
         return (
           <li style={`--accent: ${strand.colorVar}`} data-kind={row.kind} data-strand={row.strand}
-              data-terms={row.text} data-citations={indexText(row.sources.map(s => [s.title, s.pmid].join(' ')).join(' '))}>
+              data-terms={row.text} data-citations={row.sources.map(s => indexText(s.title)).join(' ')}
+              data-pmids={row.sources.map(s => s.pmid).filter(Boolean).join(' ')}>
             <div class="meta">
               <a href={strandPaths[row.strand]}>{strand.label}</a>
               <span>{labels[row.kind]} · <time datetime={row.date.toISOString()}>{
@@ -62,11 +64,24 @@ const labels: Record<string, string> = { article: 'Article', filed: 'Record', sc
             <div>
               <h2><a href={row.href}>{row.title}</a></h2>
               <p>{row.summary}</p>
+              <p class="why" hidden></p>
+              {row.primary && <p class="primary-document">
+                <strong>Primary source for this entry</strong> · <a href={row.primary.url}>{row.primary.title}</a>
+                {row.primary.date && <span> · {row.primary.date}</span>}
+              </p>}
               {match && <details>
-                <summary>Shared citation · {strands[match.other.strand].label}</summary>
+                <summary>{match.shared.length} shared {match.shared.length === 1 ? 'citation' : 'citations'} · {strands[match.other.strand].label}</summary>
                 <a href={match.other.href}>{match.other.title}</a>
-                {match.entity && <p>Both discuss {match.entity}.</p>}
-                <p>Both cite <a href={match.shared[0].url}>{match.shared[0].title}</a>.</p>
+                {match.entity && <p>Both mention {match.entity}.</p>}
+                {match.shared.map(source => (
+                  <p class="shared-source">
+                    <SourceLink {source} />
+                    <span>{new URL(source.url).hostname.replace(/^www\./, '')}
+                      {source.year && ` · ${source.year}`}
+                      {source.pmid && <> · <a href={`/search/#q=PMID%20${source.pmid}`}>All pages citing PMID {source.pmid}</a></>}
+                    </span>
+                  </p>
+                ))}
               </details>}
             </div>
           </li>
@@ -106,6 +121,10 @@ const labels: Record<string, string> = { article: 'Article', filed: 'Record', sc
   h2 a { text-decoration: none; }
   h2 a:hover { text-decoration: underline; }
   li p { margin: var(--s1) 0 0; font-size: 1rem; color: var(--ink-soft); max-width: 66ch; }
+  .why, .primary-document, .shared-source span { font-size: .875rem; }
+  .why { color: var(--uv); font-weight: 600; }
+  .shared-source { padding-top: var(--s1); border-top: 1px solid var(--line); }
+  .shared-source span { display: block; font-variant-numeric: tabular-nums; }
   details { font-size: .9375rem; margin-top: var(--s1); }
   summary { cursor: pointer; color: var(--uv); padding-block: var(--s1); }
   details[open] { padding: 0 var(--s2) var(--s2); background: var(--surface-raised); }
@@ -121,7 +140,7 @@ const labels: Record<string, string> = { article: 'Article', filed: 'Record', sc
   }
 </style>
 <script>
-  import { words, matchRank } from '../lib/search';
+  import { words, explainMatch, searchQuery } from '../lib/search';
   const form = document.querySelector<HTMLFormElement>('.finder form')!;
   const input = form.querySelector('input')!;
   const kind = form.querySelector<HTMLSelectElement>('#collection')!;
@@ -130,17 +149,30 @@ const labels: Record<string, string> = { article: 'Article', filed: 'Record', sc
   const status = document.querySelector('.finder [role=status]')!;
   const empty = document.getElementById('empty')!;
   const entries = [...list.querySelectorAll('li')].map(el => ({
-    el, title: new Set(words(el.querySelector('h2')!.textContent!)),
+    el, note: el.querySelector<HTMLElement>('.why')!,
+    pmids: new Set(el.dataset.pmids!.split(' ').filter(Boolean)),
+    title: new Set(words(el.querySelector('h2')!.textContent!)),
     body: new Set(el.dataset.terms!.split(' ')), citations: new Set(el.dataset.citations!.split(' ')),
   }));
   function filter() {
-    const query = words(input.value);
-    const results = entries.map(({ el, title, body, citations }) => {
+    const query = searchQuery(input.value);
+    const results = entries.map(({ el, note, title, body, citations, pmids }) => {
       const allowed = (!kind.value || el.dataset.kind === kind.value) &&
         (!strand.value || el.dataset.strand === strand.value);
-      const rank = allowed ? matchRank(query, title, body, citations) : -1;
-      el.hidden = rank < 0;
-      return { el, rank };
+      const match = allowed ? explainMatch(query, title, body, citations, pmids) : null;
+      el.hidden = !match;
+      note.hidden = !match || !query.terms.length;
+      note.replaceChildren();
+      if (match && !note.hidden) {
+        note.append('Matched in ' + match.reasons.join(' / '));
+        for (const pmid of match.papers) {
+          const link = document.createElement('a');
+          link.href = 'https://pubmed.ncbi.nlm.nih.gov/' + pmid + '/';
+          link.textContent = 'PMID ' + pmid;
+          note.append(match.reasons.length || note.querySelector('a') ? ' / ' : '', 'Citations · ', link);
+        }
+      }
+      return { el, rank: match?.rank ?? -1 };
     }).filter(item => item.rank >= 0).sort((a, b) => b.rank - a.rank);
     list.append(...results.map(item => item.el));
     status.textContent = results.length + (results.length === 1 ? ' result' : ' results');
@@ -173,7 +205,10 @@ const labels: Record<string, string> = { article: 'Article', filed: 'Record', sc
     filter();
     input.focus();
   }));
-  window.addEventListener('hashchange', restore);
+  window.addEventListener('hashchange', () => {
+    restore();
+    if (location.hash.startsWith('#q=')) input.focus();
+  });
   form.hidden = false;
   restore();
 </script>

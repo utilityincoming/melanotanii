@@ -54,6 +54,7 @@ const current = (href: string) =>
     section { flex: 1 1 10rem; }
     .strands, .desk { flex-basis: 100%; }
   }
+  section, a { min-width: 0; }
   .links { display: contents; }
   @media (min-width: 56rem) {
     nav {
@@ -79,7 +80,7 @@ const current = (href: string) =>
     }
     h2 span { display: none; }
     a:is(:hover, :focus-visible, [aria-current]) { color: var(--accent, var(--uv)); text-underline-offset: .3em; }
-    .strands a { font-weight: 600; color: var(--accent); }
+    .strands a { --glyph-width: var(--s3); font-weight: 600; color: var(--accent); }
     a { color: var(--ink-soft); min-height: 36px; }
   }
   @media (min-width: 72rem) {

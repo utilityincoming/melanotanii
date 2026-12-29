@@ -171,7 +171,13 @@ async function checkPage() {
     shared.every(d => parseInt(d.querySelector('summary').textContent, 10) === d.querySelectorAll('.shared-source').length),
     'Disclosures show every shared source');
   shared.forEach(d => { d.open = true; });
-  verify(search.documentElement.scrollWidth === 320, 'Expanded evidence fits at 320px');
+  // Opening the entire archive can exceed the fixture's fixed height.
+  // Measure at a full 320 CSS pixels without a vertical scrollbar gutter.
+  frame.height = search.documentElement.scrollHeight + 1;
+  verify(search.documentElement.clientWidth === 320 && search.documentElement.scrollWidth === 320,
+    'Expanded evidence at 320px: ' + search.documentElement.clientWidth + '/' + search.documentElement.scrollWidth);
+  shared.forEach(d => { d.open = false; });
+  frame.height = 20000;
   verify(search.querySelector('.shared-source a[href*="PMID"]'), 'Shared PMID search links');
   query('FDA');
   const collection = form.querySelector('#collection');
@@ -179,8 +185,8 @@ async function checkPage() {
   collection.dispatchEvent(new Event('input', { bubbles: true }));
   verify(visible().length && visible().every(a => a.closest('li').dataset.kind === 'filed'), 'Filed filter');
 
-  verify(visible().every(a => a.closest('li').querySelector('.primary-document a[href^="https://"]')) &&
-    !search.querySelector('[data-kind="article"] .primary-document'), 'Record-specific primary sources');
+  verify(visible().every(a => a.closest('li').querySelector('.record-document a[href^="https://"]')) &&
+    !search.querySelector('[data-kind="article"] .record-document'), 'Record-specific documents');
 
   // Simulate a blocked theme script and ensure native navigation still works.
   frame.setAttribute('sandbox', 'allow-same-origin');

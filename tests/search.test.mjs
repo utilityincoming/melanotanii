@@ -1,3 +1,4 @@
+import { documentRole } from '../src/lib/document-role.ts';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { words, indexText, explainMatch, searchQuery } from '../src/lib/search.ts';
@@ -58,4 +59,12 @@ test('a shared PMID counts once across alternate URLs and retains other shared d
     source('alternate', '42'), source('one', '42'), source('document'), source('unrelated', '43'),
   ] };
   assert.deepEqual(connection(row, [other]).shared.map(s => s.url), ['one', 'document']);
+});
+
+test('document roles do not generalize by hostname or PubMed indexing', () => {
+  assert.equal(documentRole('https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse#overview'), 'Primary document');
+  assert.equal(documentRole('https://www.clinuvel.com/wp-content/uploads/2019/10/FDA-GRANTS-MARKETING-APPROVAL-FOR-SCENESSE.pdf'), 'Company disclosure');
+  assert.equal(documentRole('https://www.bbc.com/news/uk-england-lancashire-22284433'), 'News coverage');
+  assert.equal(documentRole('https://www.ema.europa.eu/en/other'), 'Record source');
+  assert.equal(documentRole('https://pubmed.ncbi.nlm.nih.gov/6777774/'), 'Record source');
 });

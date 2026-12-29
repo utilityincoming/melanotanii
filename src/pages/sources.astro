@@ -1,4 +1,5 @@
 ---
+import { documentRole } from '../lib/document-role';
 /**
  * /sources/ — the open sourcing page.
  *
@@ -51,7 +52,7 @@ const groups = typeOrder.map(type => ({
 })).filter(group => group.items.length);
 const articleTitle = new Map(articles.map(item => [item.id, item.data.title]));
 const recordTitle = new Map(recordEntries.map(item => [item.id, item.data.title]));
-const primaryUrls = new Map(recordEntries.map(item => [item.id, canonicalSourceUrl(item.data.sourceUrl)]));
+const recordUrls = new Map(recordEntries.map(item => [item.id, canonicalSourceUrl(item.data.sourceUrl)]));
 const ledger = oralLedger.oral;
 ---
 <Base
@@ -93,8 +94,8 @@ const ledger = oralLedger.oral;
           <ul role="list">
             {items.map(source => {
               const uses = [
-                ...source.articleIds.map(id => ({ href: `/articles/${id}/`, title: articleTitle.get(id), primary: false })),
-                ...source.recordIds.map(id => ({ href: `/record/${id}/`, title: recordTitle.get(id), primary: primaryUrls.get(id) === source.url })),
+                ...source.articleIds.map(id => ({ href: `/articles/${id}/`, title: articleTitle.get(id), designated: false })),
+                ...source.recordIds.map(id => ({ href: `/record/${id}/`, title: recordTitle.get(id), designated: recordUrls.get(id) === source.url })),
               ];
               const [first, ...more] = uses;
               return (
@@ -108,11 +109,11 @@ const ledger = oralLedger.oral;
                   {first && (
                     <div class="uses">
                       <span>Cited in</span>
-                      <a href={first.href}>{first.title}{first.primary && <strong> · Primary source for this entry</strong>}</a>
+                      <a href={first.href}>{first.title}{first.designated && <strong> · {documentRole(source.url)}</strong>}</a>
                       {more.length > 0 && (
                         <details>
                           <summary>Show {more.length} more <span class="context">citations of {source.title}</span></summary>
-                          {more.map(use => <a href={use.href}>{use.title}{use.primary && <strong> · Primary source for this entry</strong>}</a>)}
+                          {more.map(use => <a href={use.href}>{use.title}{use.designated && <strong> · {documentRole(source.url)}</strong>}</a>)}
                         </details>
                       )}
                     </div>

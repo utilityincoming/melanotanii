@@ -106,15 +106,19 @@ async function checkPage() {
     }
   }
   frame.width = 320;
+  // Keep the viewport at 320 CSS pixels even when the long page needs a scrollbar.
   frame.height = 20000;
   doc.documentElement.style.fontSize = '200%';
   const menu = doc.querySelector('header details');
   const brand = doc.querySelector('header .brand-name');
   for (const open of [false, true]) {
     menu.open = open;
-    verify(doc.documentElement.scrollWidth === 320, 'Overflow with enlarged text, menu open = ' + open + ': ' +
-      [...doc.querySelectorAll('header *')].filter(el => el.getBoundingClientRect().right > 320)
-        .map(el => el.tagName + '.' + el.className).join(', '));
+    frame.height = Math.max(20000, doc.documentElement.scrollHeight + 1);
+    const root = doc.documentElement;
+    verify(root.clientWidth === 320 && root.scrollWidth === 320,
+      'Enlarged menu open=' + open + ', viewport=' + root.clientWidth + ', scroll=' + root.scrollWidth + ': ' +
+      [...doc.querySelectorAll('body *')].filter(el => el.getBoundingClientRect().right > 320 || el.scrollWidth > el.clientWidth + 1)
+        .map(el => el.tagName + '.' + el.className + ':' + el.scrollWidth).slice(0, 20).join(', '));
     verify(brand.getBoundingClientRect().left + brand.scrollWidth <= button.getBoundingClientRect().left,
       'Brand overlaps the theme switch');
     verify(menu.querySelector('summary').offsetWidth >= 44, 'Menu target');

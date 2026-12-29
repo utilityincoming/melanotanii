@@ -13,7 +13,10 @@ import { strandPaths } from '../data/strands-pages';
 import { selectFrontPage } from '../lib/front-page';
 
 const all = await getCollection('articles');
-const { latest, articlesForStrand } = selectFrontPage(all);
+const now = Date.now();
+const { latest, articlesForStrand } = selectFrontPage(all.filter(a => a.data.pubDate.valueOf() <= now));
+const recent = latest.filter(a => now - a.data.pubDate.valueOf() <= 30 * 86400000);
+const hasFourRecent = recent.length === 4;
 ---
 <Base
   title="Melanotan II: the unapproved tanning peptide — Tan Lines"
@@ -43,18 +46,20 @@ const { latest, articlesForStrand } = selectFrontPage(all);
         <div class="art" set:html={frogAndSun} />
         <span slot="note">
           <span class="ruler">1980 · Melanotan I darkens frog skin → 1992 · Human pigment receptor cloned (12 years)</span>
-          The frog assay cannot establish sun protection in humans.<br />
-          <a href="https://pubmed.ncbi.nlm.nih.gov/6777774/">Sawyer (1980)</a> ·
-          <a href="https://pubmed.ncbi.nlm.nih.gov/1325670/">Mountjoy (1992)</a>
+          The frog assay cannot establish sun protection in humans.
+          <span class="references">
+            <a href="https://pubmed.ncbi.nlm.nih.gov/6777774/">Sawyer (1980)</a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/1325670/">Mountjoy (1992)</a>
+          </span>
         </span>
       </EditorialFigure>
     </div>
   </Fragment>
 
   <section class="latest" aria-labelledby="latest-heading">
-    <h2 id="latest-heading">Latest</h2>
+    <h2 id="latest-heading">{hasFourRecent ? 'Latest' : 'Recent'}</h2>
     <div class="strip">
-      {latest.map(({ id, data }) => {
+      {(hasFourRecent ? recent : latest).map(({ id, data }) => {
         const meta = strands[clusterStrand(data.cluster)];
         return <ArticleCard compact href={`/articles/${id}/`} title={data.title}
           date={data.pubDate} strand={meta.label} accent={meta.colorVar} />;
@@ -73,7 +78,7 @@ const { latest, articlesForStrand } = selectFrontPage(all);
     </div>
     <EditorialFigure label="Record illustration" description="Each amber vial contains a single pale implant.">
       <Picture src={recordStudy} formats={['avif', 'webp']} fallbackFormat="webp"
-        widths={[360, 540, 720, 1080]} sizes="auto, (max-width: 40rem) calc(100vw - 4rem), (max-width: 56rem) calc(93vw - 3rem), min(32rem, calc(43vw - 2.75rem))"
+        widths={[360, 540, 720, 1080]} sizes="(max-width: 40rem) calc(100vw - 4rem), (max-width: 56rem) calc(93vw - 3rem), min(32rem, calc(43vw - 2.75rem))"
         width={1080} height={720} loading="lazy" decoding="async"
         alt="A stoppered amber vial tilts on its side. A thin, pale rod rests against the base." />
       <span slot="note">Drawn from the <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf">FDA’s 2019 Scenesse label</a>, section 16.</span>
@@ -90,8 +95,10 @@ const { latest, articlesForStrand } = selectFrontPage(all);
         const items = articlesForStrand(key);
         return (
           <section class="cluster" id={`strand-${key}`} style={`--accent: ${meta.colorVar}`}>
-            <StrandGlyph strand={key} />
-            <h3 class="cluster-label">{meta.label}</h3>
+            <div class="cluster-head">
+              <StrandGlyph strand={key} />
+              <h3 class="cluster-label">{meta.label}</h3>
+            </div>
             <p class="blurb">{meta.caption}</p>
             {items.map(({ id, data }) => (
               <ArticleCard compact heading="h4" href={`/articles/${id}/`} title={data.title}
@@ -127,28 +134,11 @@ const { latest, articlesForStrand } = selectFrontPage(all);
       font-weight: 600;
       size-adjust: 107.2%;
     }
-    @font-face {
-      font-family: 'Archivo fallback';
-      src: local('Arial'), local('Liberation Sans');
-      size-adjust: 100.25%;
-    }
-    /* Arial's spaces run wider than Archivo's. Only adjust the local substitute. */
-    @font-face {
-      font-family: 'Archivo space';
-      src: local('Arial'), local('Liberation Sans');
-      size-adjust: 80%;
-      unicode-range: U+0020;
-    }
-    /* Match the zero advance separately because the lede is 54ch wide. */
-    @font-face {
-      font-family: 'Archivo zero';
-      src: local('Arial'), local('Liberation Sans');
-      size-adjust: 103%;
-      unicode-range: U+0030;
-    }
 
     .masthead {
-      margin: 0;
+      max-width: 46rem;
+      margin-block: 0;
+      margin-inline: auto;
       padding: .75rem var(--gutter);
       border-block: 1px solid var(--line);
       background: var(--surface-raised);
@@ -156,35 +146,31 @@ const { latest, articlesForStrand } = selectFrontPage(all);
       letter-spacing: 0.14em;
       text-transform: uppercase;
       text-align: center;
-      text-wrap: balance;
     }
     .hero {
-      font-family: 'Archivo', 'Archivo fallback', system-ui, sans-serif;
       position: relative;
       padding: var(--s7) var(--gutter) var(--s6);
-      background: var(--surface);
+      background: var(--surface-raised);
+      border-radius: var(--radius);
       box-shadow: var(--shadow-raised);
-      text-align: center;
     }
+    .hero-copy { max-width: 46rem; margin-inline: auto; }
     .hero h1 {
-      margin: auto;
-      max-width: 18ch;
+      margin: 0;
+      text-align: left;
+      max-width: 22ch;
       font-family: 'Spectral', 'Spectral fallback', Georgia, serif;
     }
     .hero .eyebrow { color: var(--uv); margin: var(--s4) 0 var(--s2); }
-    .lede {
-      margin: auto;
-      text-wrap: pretty;
-      font-family: 'Archivo', 'Archivo zero', 'Archivo space', 'Archivo fallback', system-ui, sans-serif;
-    }
+    .lede { margin: 0; text-align: left; text-wrap: pretty; }
     .hero-cta { margin: var(--s3) 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
     .hero .hero-cta { justify-content: center; }
     .browse { font-weight: 600; text-underline-offset: .3em; }
     .pond :global(.editorial-figure), .record-intro :global(.editorial-figure) { border: none; overflow: visible; }
-    .pond { position: relative; background: linear-gradient(var(--surface) var(--s7), var(--paper) var(--s7)); }
+    .pond { margin-top: var(--s6); }
     .art {
       overflow: clip;
-      background: var(--brand-ink);
+      background: var(--ink);
       border-radius: 50% 50% 0 0 / 8% 8% 0 0;
     }
     .art :global(svg) { max-width: 64rem; margin: auto; overflow: visible; background: transparent; }
@@ -192,11 +178,18 @@ const { latest, articlesForStrand } = selectFrontPage(all);
       border: none;
       max-width: 54rem;
       margin: auto;
-      text-align: center;
+      text-align: left;
       padding: var(--s3) var(--gutter) 0;
     }
-    .pond :global(.figure-label) { justify-self: center; }
-    .ruler { display: block; font-variant-numeric: tabular-nums; margin-bottom: var(--s1); }
+    .pond :global(.figure-label) { justify-self: start; }
+    .ruler {
+      display: block;
+      font-variant-numeric: tabular-nums;
+      padding-bottom: var(--s1);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: var(--s2);
+    }
+    .references { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) var(--s2); margin-top: var(--s1); }
     .latest, .threads, .record-intro { margin-top: var(--space-section); }
     .section-head h2, .latest h2, .closer h2 { font-size: clamp(1.875rem, 3.2vw, 2.5rem); margin: 0; }
     .strip, .clusters { display: grid; gap: var(--s3); margin-top: var(--s3); }
@@ -209,21 +202,23 @@ const { latest, articlesForStrand } = selectFrontPage(all);
       padding: var(--s4);
       background: var(--surface);
       border-radius: var(--radius);
-      box-shadow: var(--shadow-raised);
+      border: 1px solid var(--line);
     }
     .record-intro :global(figcaption) { border: none; padding-bottom: 0; }
     .clusters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .cluster {
       display: flex;
       flex-direction: column;
-      gap: var(--s3);
+      gap: var(--s2);
+      border-top: 2px solid var(--accent);
       padding: var(--s3);
       min-width: 0;
-      background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+      background: color-mix(in srgb, var(--accent) 12%, var(--surface));
       border-radius: var(--radius);
     }
-    .cluster-label { font-size: 1.55rem; margin: 0; color: var(--accent); }
-    .blurb { margin: calc(-1 * var(--s2)) 0 0; font-size: .9375rem; color: var(--ink-soft); }
+    .cluster-head { display: flex; align-items: center; gap: var(--s2); }
+    .cluster-label { min-width: 0; font-size: 1.55rem; margin: 0; color: var(--accent); }
+    .blurb { margin: 0; font-size: .9375rem; color: var(--ink-soft); }
     .more { margin: auto 0 0; font-size: .9375rem; font-weight: 600; }
     .more a { color: var(--accent); }
     @media (min-width: 90rem) {

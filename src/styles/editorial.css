@@ -30,6 +30,26 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Archivo fallback';
+  src: local('Arial'), local('Liberation Sans');
+  size-adjust: 100.25%;
+}
+/* Arial's spaces run wider than Archivo's. Only adjust the local substitute. */
+@font-face {
+  font-family: 'Archivo space';
+  src: local('Arial'), local('Liberation Sans');
+  size-adjust: 80%;
+  unicode-range: U+0020;
+}
+/* Match the zero advance separately because the lede is 54ch wide. */
+@font-face {
+  font-family: 'Archivo zero';
+  src: local('Arial'), local('Liberation Sans');
+  size-adjust: 103%;
+  unicode-range: U+0030;
+}
+
 /* Shared editorial palette. Figure plates retain a light paper surface in both themes. */
 :root {
   color-scheme: light;
@@ -108,7 +128,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--font-body);
+  font-family: 'Archivo', 'Archivo zero', 'Archivo space', 'Archivo fallback', system-ui, sans-serif;
   font-size: clamp(1rem, 0.96rem + 0.22vw, 1.125rem);
   line-height: 1.58;
 }
@@ -117,11 +137,12 @@ a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 3p
   outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
-h1, h2, h3 {
+h4, h5, h6 { margin: 0; }
+h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
   font-weight: 600;
   line-height: 1.15;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   text-wrap: balance;
 }
 h1 { font-size: clamp(2.5rem, 1.8rem + 3.4vw, 4.75rem); line-height: 0.98; letter-spacing: -0.02em; }

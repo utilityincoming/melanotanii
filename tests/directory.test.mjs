@@ -23,6 +23,15 @@ test('only named pages count, even when two entries share a citation', () => {
   assert.deepEqual(one.related, [{ name: 'MC4R', slug: 'mc4r', count: 1 }]);
 });
 
+test('introductions must be present and mention the subject', () => {
+  const selection = subjects.filter(item => item.slug === 'victor-hruby');
+  const latest = { title: 'Hruby', text: 'hruby', href: '/articles/new/', sources: [] };
+  const intro = { ...latest, href: '/articles/before-the-receptor/' };
+  assert.equal(directory([latest, intro], selection)[0].featured, intro);
+  assert.equal(directory([latest, { ...intro, text: 'other' }], selection)[0].featured, latest);
+  assert.equal(directory([latest], selection)[0].featured, latest);
+});
+
 test('all subjects have distinct, linked static pages with published reading', async () => {
   const index = await readFile('dist/directory/index.html', 'utf8');
   assert.equal(new Set(subjects.map(item => item.slug)).size, subjects.length);

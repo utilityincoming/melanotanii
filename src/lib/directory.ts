@@ -34,6 +34,21 @@ export function directoryText(value: string) {
   return indexText(value.replace(/\bmt[\s‐‑–-]*[12]\b/gi, ' '));
 }
 
+// Prefer an introduction over a passing mention in the newest story.
+// Resolve within the eligible pages so an unpublished lead cannot leak.
+const introductions: Record<string, string> = {
+  'mac-hadley': '/articles/where-melanotan-came-from/',
+  'victor-hruby': '/articles/before-the-receptor/',
+  'melanotan-i': '/articles/melanotan-1-vs-melanotan-2/',
+  'melanotan-ii': '/articles/where-melanotan-came-from/',
+  afamelanotide: '/articles/scenesse/',
+  dersimelagon: '/articles/dersimelagon/',
+  setmelanotide: '/articles/one-hormone-five-receptors/',
+  ema: '/record/2014-12-22-scenesse-eu/',
+  mhra: '/articles/the-enforcement-map/',
+  tga: '/articles/the-enforcement-map/',
+};
+
 export function directory(rows: Row[], selection = subjects) {
   const sources = [...new Map(rows.flatMap(row => row.sources.map(s => [s.url, s] as const))).values()];
   const entries = selection.map(item => {
@@ -41,7 +56,10 @@ export function directory(rows: Row[], selection = subjects) {
     const mentions = (text: string) => text.split(' ').some(word => keys.has(word));
     const pages = rows.filter(row => mentions(row.text));
     const citations = sources.filter(source => mentions(directoryText(source.title)));
-    const featured = pages.find(row => mentions(directoryText(row.title))) ?? pages[0];
+    const featured = pages.find(row => row.href === introductions[item.slug])
+      ?? pages.find(row => mentions(directoryText(row.title)))
+      ?? pages.find(row => item.group === 'Receptors' && row.href === '/articles/one-hormone-five-receptors/')
+      ?? pages[0];
     if (!featured) throw new Error(`No published mentions for ${item.name}`);
     return { ...item, pages, featured, citations };
   });

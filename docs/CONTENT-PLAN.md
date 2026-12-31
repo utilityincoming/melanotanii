@@ -241,7 +241,9 @@ the CUV105 topline on 16 December 2026: afamelanotide plus phototherapy did not
 significantly beat phototherapy alone. `/regulatory`, `the-pipeline-right-now`,
 `the-beachhead-indications`, `the-three-doors` and `who-would-pay-for-the-trial`
 were updated with it. Next: the board decision on the vitiligo program, expected
-mid-January 2027, and final results, expected mid-2027.
+mid-January 2027, and final results, expected mid-2027. The board decision is
+on the Record as a scheduled entry, `/record/2027-01-15-cuv-vitiligo-board/`,
+with `checkFrom` 8 January 2027.
 
 ## Next wave — the α-MSH understanding cluster (briefs, 13 Nov 2026)
 
@@ -588,8 +590,13 @@ to `the-side-effect-ledger` and `the-nasal-spray-myth`.
   treatment to February 2027 after a three-month protocol-validation delay.
   `/regulatory` and `the-pipeline-right-now` record that; the study is still
   upcoming. **24 Dec 2026:** CUV105 missed and the PCAC date
-  was set. Next scheduled restamps: CLINUVEL board decision on vitiligo
-  (mid-Jan 2027), PCAC on MT-II (18 Feb 2027), CUV107
+  was set. **31 Dec 2026:** the CLINUVEL board decision was filed as a
+  scheduled Record entry; the dersimelagon `checkFrom` moved to 2 February
+  2027 after a check found no FDA action; the PCAC pages now record that
+  the FDA meeting listing still lagged the 28 December Register notice.
+  Next scheduled restamps: CLINUVEL board decision on vitiligo
+  (mid-Jan 2027), PCAC on MT-II (18 Feb 2027; procedure in
+  `docs/DISTRIBUTION-PCAC-FEB-2027.md`), CUV107
   first patient (Feb 2027), dersimelagon decision
   (~end Feb 2027 — a dated correction on `/articles/dersimelagon/`,
   not a new essay; procedure in `docs/DISTRIBUTION-FEB-2027.md`).

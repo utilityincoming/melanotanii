@@ -21,8 +21,9 @@ interface Catalyst { sort: string; when: string; org: string; strand: Strand; ti
 // ONLY this ISO date — it drives the visible "Last reviewed" label and the
 // JSON-LD dateModified below, so the two can never drift. Restamp when a
 // jurisdiction or program actually changes status (next: CLINUVEL board
-// decision on vitiligo mid-Jan 2027, PCAC on Melanotan II 18 Feb 2027, CUV107
-// first patient Feb 2027, dersimelagon decision ~end Feb 2027).
+// decision on vitiligo mid-Jan 2027, PCAC speaking requests 22 Jan 2027,
+// PCAC on Melanotan II 18 Feb 2027, CUV107 first patient Feb 2027,
+// dersimelagon decision ~end Feb 2027).
 const lastReviewedISO = '2026-12-24';
 const datePublishedISO = '2026-08-26';
 const lastReviewed = new Date(lastReviewedISO).toLocaleDateString('en-US', {
@@ -31,6 +32,12 @@ const lastReviewed = new Date(lastReviewedISO).toLocaleDateString('en-US', {
 
 // Add or update entries here; the page re-sorts and re-files them automatically.
 const catalystCopy: CatalystCopy[] = [
+  {
+    org: 'Clinuvel · vitiligo', strand: 'approved',
+    recordId: '2027-01-15-cuv-vitiligo-board',
+    title: 'Board decision on the SCENESSE vitiligo program',
+    note: 'After CUV105 missed, CLINUVEL said it expected to publish the board’s decision in mid-January 2027, following an independent expert review. The decision is about whether the company continues, redesigns or stops the program. It is not a trial result. CUV107 remains on the calendar until the company changes that date.',
+  },
   {
     org: 'FDA · PCAC', strand: 'mission',
     recordId: '2027-02-18-pcac-melanotan',
@@ -53,7 +60,7 @@ const catalystCopy: CatalystCopy[] = [
     org: 'Clinuvel · CUV107', strand: 'approved',
     recordId: '2027-02-28-cuv107-first-patient',
     title: 'Pivotal vitiligo trial (CUV107): February start, program under review',
-    note: 'On 6 November 2026 the sponsor moved the first patient from November 2026 to February 2027. After CUV105 missed in December, the whole vitiligo program went under review, with a board decision expected in mid-January 2027. CLINUVEL has not given a new date for CUV107. The planned design is about 300 patients, Fitzpatrick IV–VI.',
+    note: 'On 6 November 2026 the sponsor moved the first patient from November 2026 to February 2027. After CUV105 missed in December, the whole vitiligo program went under review. CLINUVEL has not given a new date for CUV107. The planned design is about 300 patients, Fitzpatrick IV–VI.',
   },
   {
     org: 'TGA · Australia', strand: 'caution',

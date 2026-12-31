@@ -163,7 +163,8 @@ Adding the drug to phototherapy did not significantly beat phototherapy alone,
 so there is still no second paid indication. The beachhead ladder has lost a
 rung for now, and the cosmetics strategy looks, in hindsight, like the honest
 one. Clinuvel expects to say in
-mid-January 2027 what its board has decided about the vitiligo program.
+[mid-January 2027](/record/2027-01-15-cuv-vitiligo-board/) what its board has
+decided about the vitiligo program.
 
 A **payer who will cover prevention** in a defined high-risk group —
 transplant, history of melanoma, documented failure to tan — so that the

@@ -152,6 +152,11 @@ The [record-watch workflow](.github/workflows/record-watch.yml) runs this daily
 and keeps one GitHub issue listing what is due. It never edits content. To clear
 an entry, file the result, or move `checkFrom` to the next date worth checking.
 
+Distribution notes for dated corrections live in
+`docs/DISTRIBUTION-FEB-2027.md` (dersimelagon) and
+`docs/DISTRIBUTION-PCAC-FEB-2027.md` (the February compounding committee
+meeting). Neither is a new essay.
+
 ## Content rules (non-negotiable)
 
 - No dosing, sourcing or usage guidance. Figures and market facts appear

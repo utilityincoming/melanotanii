@@ -31,9 +31,9 @@ CLINUVEL reported that its earlier vitiligo trial,
 [CUV105](/record/2026-12-16-cuv105-topline/), found no statistically
 significant benefit from adding the drug to phototherapy. An independent
 expert review is being prepared, and the company expects to report its
-board's decision on the program in mid-January 2027. The CUV105 announcement
-did not mention CUV107, so February remains the last date the company has
-given.
+[board's decision](/record/2027-01-15-cuv-vitiligo-board/) on the program in
+mid-January 2027. The CUV105 announcement did not mention CUV107, so February
+remains the last date the company has given.
 
 A start date is a calendar commitment, not data. This entry moves to filed
 when enrolment opens, or is amended if the board changes the plan.

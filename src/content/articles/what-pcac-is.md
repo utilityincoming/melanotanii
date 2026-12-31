@@ -4,7 +4,7 @@ description: "The FDA’s compounding committee takes up Melanotan II on 18 Febr
 cluster: science
 kind: essay
 pubDate: 2026-12-16
-updatedDate: 2026-12-24
+updatedDate: 2026-12-31
 draft: false
 sources:
   - label: "Federal Register 2026-26316, notice of the 17–18 February 2027 meeting"
@@ -71,6 +71,8 @@ The person or organisation making the nomination can withdraw the request by not
 ## Finding the right comment box
 
 The docket for this meeting is **FDA-2026-N-15119**. Before filing, check the FDA's Pharmacy Compounding Advisory Committee pages for an amendment or a postponement. The notice itself warns that late changes may not reach the Federal Register in time. Several meetings can have almost identical titles and the general docket for nominating ingredients can remain visible alongside the one set up for a meeting.
+
+On 31 December 2026 the [FDA meeting page](https://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/meeting-pharmacy-compounding-advisory-committee) still said the time and location would be scheduled in the coming months, and that a Federal Register notice was forthcoming. The [Register notice of 28 December](https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request) had already been published. Use that notice for the date, the docket and the deadlines until the FDA page catches up.
 
 Copy the docket number into the search field at Regulations.gov. Compare the agency, meeting date and subject on the result with the notice before selecting **Comment**. A search for “melanotan” alone can turn up a document submitted by somebody else, months earlier, for an entirely different purpose.
 

@@ -65,8 +65,9 @@ developed afamelanotide, tested it alongside narrowband UVB phototherapy in a
 Phase III trial of 210 patients, CUV105. On 16 December 2026 the company
 [reported that the combination did not significantly beat phototherapy
 alone](/record/2026-12-16-cuv105-topline/). An independent expert review is being
-prepared, and Clinuvel expects to report its board's decision on the vitiligo
-program in mid-January 2027. Vitiligo is a pigment disease with a substantially
+prepared, and Clinuvel expects to report its
+[board's decision on the vitiligo program](/record/2027-01-15-cuv-vitiligo-board/)
+in mid-January 2027. Vitiligo is a pigment disease with a substantially
 larger population than EPP. For now that rung is unproven.
 
 ## The rungs that would make sense next

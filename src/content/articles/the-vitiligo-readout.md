@@ -174,8 +174,9 @@ never rested on this trial.
 ## What happens next
 
 The vitiligo program is under review. CLINUVEL said an independent expert review
-is being prepared and that it expects to report its board's decision in
-mid-January 2027. The larger pivotal trial, CUV107, was
+is being prepared and that it expects to report its
+[board's decision in mid-January 2027](/record/2027-01-15-cuv-vitiligo-board/).
+The larger pivotal trial, CUV107, was
 last scheduled to see its
 [first patient in February 2027](/record/2027-02-28-cuv107-first-patient/). The
 December announcement did not mention it.

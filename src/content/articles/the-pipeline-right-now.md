@@ -69,8 +69,9 @@ ceiling. Afamelanotide has been studied across a spread of indications that, tak
   *repigment* skin that has lost its colour. Its first Phase III trial missed. On
   16 December 2026 the sponsor reported that in CUV105 the drug plus phototherapy
   [did not significantly beat phototherapy alone](/articles/the-vitiligo-readout/).
-  The program is now under review, with a board decision expected in mid-January
-  2027. A larger pivotal study, CUV107, has
+  The program is now under review, with a
+  [board decision expected in mid-January 2027](/record/2027-01-15-cuv-vitiligo-board/).
+  A larger pivotal study, CUV107, has
   [final EMA scientific advice](/record/2026-04-24-ema-cuv107/) on its design and
   was last scheduled to see its [first patient in February
   2027](/record/2027-02-28-cuv107-first-patient/).
@@ -110,5 +111,6 @@ selling you *that* today, in a vial, from a website, is still the
 [cautionary tale](/articles/barbie-drug-gray-market/), not this page.
 
 We'll update this snapshot as the programs move. The next markers are Clinuvel's
-board decision on vitiligo, expected in mid-January 2027, and the
+[board decision on vitiligo](/record/2027-01-15-cuv-vitiligo-board/), expected in
+mid-January 2027, and the
 [dersimelagon](/articles/dersimelagon/) decision by the end of February.

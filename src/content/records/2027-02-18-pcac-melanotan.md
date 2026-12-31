@@ -3,7 +3,7 @@ title: "FDA's compounding advisory committee takes up Melanotan II"
 when: "18 Feb 2027"
 eventDate: 2027-02-18
 filedDate: 2026-11-22
-updatedDate: 2026-12-24
+updatedDate: 2026-12-31
 status: scheduled
 checkFrom: 2027-01-22
 authority: "US FDA, Pharmacy Compounding Advisory Committee"
@@ -31,3 +31,8 @@ does not appear in the notice.
 The meeting is at the FDA's White Oak campus in Silver Spring, Maryland, with
 an option to take part online. The committee gives advice. The FDA decides
 what goes on the list, and it does that by regulation.
+
+On 31 December 2026 the FDA meeting page still said the time and location
+would be scheduled in the coming months, and that a Federal Register notice
+was forthcoming. The Register notice of 28 December is the dated source for
+the meeting, the docket and the deadlines.

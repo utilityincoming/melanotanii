@@ -93,7 +93,7 @@ panic and against complacency at the same time.
 The user who feels fine cannot use them to calculate personal risk, either.
 **Urgent help is not a protocol adjustment.** An erection lasting **3 to 4
 hours** needs immediate hospital assessment; the [NHS
-threshold](https://www.nhs.uk/conditions/priapism/) reflects the risk of
+threshold](https://www.nhs.uk/symptoms/priapism-painful-erections/) reflects the risk of
 lasting tissue damage. The [CDC's
 advice](https://www.cdc.gov/niosh/rhabdo/signs-symptoms/) for the muscle
 breakdown in the toxicity case is not to wait: seek medical treatment right

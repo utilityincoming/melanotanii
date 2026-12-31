@@ -142,7 +142,8 @@ That expansion has just met a setback. Clinuvel's CUV105, a Phase III trial of
 afamelanotide in **vitiligo**, enrolled 210 patients. In December 2026 the
 company [reported that adding the drug to phototherapy](/record/2026-12-16-cuv105-topline/)
 did not beat phototherapy alone. The vitiligo program is under review, with a
-board decision expected in mid-January 2027. The second indication is still
+[board decision expected in mid-January 2027](/record/2027-01-15-cuv-vitiligo-board/).
+The second indication is still
 unproven. The other movement in the field is a pill. Dersimelagon (MT-7117), a
 separate oral MC1R agonist, is [under FDA priority
 review](/record/2027-02-28-dersimelagon-pdufa/) for two protoporphyrias, with a
